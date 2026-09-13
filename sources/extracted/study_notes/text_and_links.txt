@@ -1,0 +1,805 @@
+Tab 1
+
+Research Papers :
+
+Name
+
+Papers
+
+Page no
+
+Vishnu Dath 
+
+1-7
+
+2-4
+
+Shashi Tej Reddy 
+
+8-15
+
+Surya Narayana 
+
+16-22
+
+9-11
+
+Sama Harinath
+
+23-30
+
+References-Devika
+
+1.Augmented interpretation of HER2, ER, and PR in breast cancer by artificial intelligence analyzer: enhancing interobserver agreement through a reader study of 201 cases(2024)
+
+2.Artificial Intelligence in Breast Cancer Diagnosis and Treatment: Advances in Imaging, Pathology, and Personalized Care(2024-mdpi)
+
+3.Artificial intelligence in breast pathology: Overview and recent updates(2025-elsevier)
+
+Vishnu Dath
+
+1. Jha, S. K., Mishra, P., Mathur, S., Singh, G., Kumar, R., Aatre, K., & Rengarajan, S. (2024). Development and validation of fully automatic deep learning-based algorithms for immunohistochemistry reporting of invasive breast ductal carcinoma. arXiv preprint. https://arxiv.org/abs/2406.10893
+
+LINK: https://arxiv.org/abs/2406.10893
+
+LINK: https://arxiv.org/abs/2406.10893
+
+—------------------------------- Summary (PAPER-1)-----------------------------------------------------
+
+The researchers developed a modular, AI-based DSS capable of automating the entire IHC scoring pipeline—from identifying tumor regions in whole-slide images (WSIs) to calculating clinically accepted scores for each biomarker. The system is based on a semi-supervised deep learning framework that uses both pixel-level and image-level annotations to train robust models.
+
+Each component in the system is independently trainable, making the framework adaptable to different datasets and scalable for use with other cancer types or staining protocols.
+
+Tumor Region Detection (ROI Detection)
+
+The first step in the pipeline involves detecting Regions of Interest (ROIs) by identifying and segmenting tumor areas in WSIs. This is achieved through a semantic segmentation model trained on over 3 million annotated image patches. Training data was sourced from Kasturba Medical College (KMC), Manipal, and validated across three additional institutions: KMC Mangalore, Sikkim Manipal Institute of Medical Sciences (SMIMS), and Neuberg Anand Labs.
+
+To ensure robustness, the validation included slides scanned with three different digital scanners, improving the model’s generalizability to diverse imaging settings.
+
+Biomarker-Specific Scoring Modules
+
+1. Nuclear Biomarkers: ER, PR, Ki67
+
+These markers stain the nuclei of tumor cells. The system uses two parallel approaches:
+
+A Deep Neural Network (DNN) that classifies individual nuclei based on staining intensity and positivity.
+
+A CMYK color space-based method, which proved to be more accurate (93.92% accuracy vs. 88.31% for the DNN) and faster. It also exhibited fewer misclassifications between adjacent staining levels.
+
+Once the classification is complete, the system applies the Allred scoring system to calculate a combined score based on stain proportion and intensity (ranging from 0 to 8).
+
+2. Membranous Biomarker: HER2
+
+HER2 stains the cell membrane, making it more challenging to evaluate. To address this, the authors designed a segmentation model combining EfficientNet-B4 with a UNet architecture. This model effectively isolates membrane staining and handles issues like overstaining or color variation.
+
+HER2 is scored on a 0 to 3+ scale based on membrane completeness and intensity. The model also includes a clustering algorithm to filter out false positives and ensure continuity of membrane staining—key to distinguishing between borderline cases like 2+ and 3+.
+
+Data and Annotations
+
+The training dataset used in this study is exceptionally rich and includes:
+
+3 million image patches annotated for tumor/non-tumor regions.
+
+50,000 cell-level annotations for nuclear markers.
+
+40,000 pixel-level annotations for HER2 membrane staining.
+
+All annotations were created or reviewed by trained pathologists to ensure clinical accuracy.
+
+Validation and Results
+
+The DSS was validated through a prospective multicenter study using 229 slides digitized at the four participating institutions with three different scanners. The system’s scores were compared against the consensus evaluations of board-certified pathologists.
+
+The agreement rates between the DSS and human experts were high:
+
+Ki67: 94%
+
+HER2: 92%
+
+ER: 88%
+
+PR: 82%
+
+Notably, in 5% of the cases, pathologists revised their original scores after reviewing the AI-generated results—demonstrating the system's potential to assist and improve diagnostic confidence in difficult cases.
+
+Technical Performance and Scalability
+
+The tumor segmentation model achieved an Intersection over Union (IoU) of 0.78, indicating strong localization performance. Thanks to its modular design, each scoring module (for ER, PR, Ki67, HER2) can be updated independently, enabling easy adaptation for other diseases or biomarkers in the future.
+
+Conclusion and Clinical Impact
+
+This fully automated DSS marks a major step toward standardizing breast cancer diagnostics by reducing subjectivity and improving reproducibility. Its performance is comparable to expert pathologists and can serve as an invaluable tool in routine pathology, especially in resource-limited settings where access to specialized diagnostic expertise is scarce.
+
+By automating complex and laborious tasks in IHC interpretation, this system has the potential to increase diagnostic accuracy, streamline pathology workflows, and support equitable access to high-quality cancer care across healthcare systems globally.
+
+—--------------------------------------------     END     ------------------------------------------------------
+
+2.Qiu, J., Aubreville, M., Wilm, F., Öttl, M., Utz, J., Schlereth, M., & Breininger, K. (2024). Leveraging image captions for selective whole slide image annotation. arXiv preprint arXiv:2407.06363. Retrieved from https://arxiv.org/abs/2407.06363 
+
+LINK: https://arxiv.org/abs/2407.06363
+
+LINK: https://arxiv.org/abs/2407.06363
+
+3. Akbarnejad, A., Ray, N., Barnes, P. J., & Bigras, G. (2023). Predicting Ki67, ER, PR, and HER2 statuses from H&E-stained breast cancer images. arXiv preprint. https://arxiv.org/abs/2308.01982 
+
+LINK: https://arxiv.org/abs/2308.01982
+
+LINK: https://arxiv.org/abs/2308.01982
+
+Hari nath:
+
+Jia, Y., Yu, X., Ji, Z., Lai., S., & Yue, Y. (2025). Adaptive H&E-IHC information fusion staining framework based on feature extra arXiv https://arxiv.org/abs/2502.20156
+
+LINK: https://arxiv.org/abs/2502.20156
+
+Summary:The paper proposes an adaptive H&E-to-IHC virtual staining framework that addresses key limitations in prior generative approaches—chiefly, their reliance on pixel-level features and absence of robust cross-modality alignment. Using multi-scale feature extraction and contrastive learning, the model fuses semantic and structural information from H&E and IHC domains. A core innovation is the Virtual Multi-scale Feature Extractor (VMFE), which leverages wavelet-based convolutional downsampling and a Multi-scale Sequential Feature Processing Module (MSFPM) integrated with GRUs to capture hierarchical spatial dependencies. Additionally, a contrastive learning setup pre-trains dual encoders for H&E and IHC, aligning their feature spaces using the InfoNCE loss. These encoders are later incorporated via a cross-attention fusion mechanism into a ResNet-based generator to inject domain-specific guidance.
+
+The model introduces an Adaptive Weighted L1 loss (AWL) that modulates pixel-wise loss contributions based on patch-level cosine similarity in the IHC latent space, addressing misalignment and asymmetry in weakly paired data. Evaluated on BCI and MIST datasets containing HER2, PR, ER, and Ki67 markers, the model demonstrates superior PSNR and SSIM, outperforming state-of-the-art methods like CycleGAN, CUT, PyramidPix2Pix, ASP, and ESI. Ablation studies confirm the independent significance of VMFE, cross-attention, and AWL components. The dual encoder’s ability to distinguish paired from unpaired samples with 92.37% accuracy substantiates the contrastive alignment strategy. This framework delivers structurally faithful, semantically enriched virtual IHC images and provides a robust, scalable solution for histopathological analysis, particularly in resource-constrained or tissue-limited clinical settings.
+
+Dubey, S., Chong, Y., Knudsen, B., & Elhabian, S. Y. (2024). VIMs: Virtual immunohistochemistry multiplex staining via text-to-stain diffusion trained on uniplex stains. arXiv. https://arxiv.org/abs/2407.19113
+
+LINK: https://arxiv.org/abs/2407.19113
+
+LINK: https://arxiv.org/abs/2407.19113
+
+Summary:
+
+The study introduces VIMs, a novel Virtual Immunohistochemistry Multiplex staining method that leverages a text-to-stain conditional single-step diffusion model for generating multiple IHC markers from a single hematoxylin and eosin (H&E) stained input. It is the first to employ a large vision-language latent diffusion model (LVDM) trained solely on uniplex H&E-IHC pairs. The dataset consists of 16,000 training and 4,000 paired testing patches from colon biopsies of five ulcerative colitis patients, focusing on nuclear (CDX2) and cytoplasmic (CK8/18) markers. VIMs integrates a CLIP-based text encoder, LoRA adapters for parameter-efficient training, and zero-convolution skip connections to maintain structural fidelity. Unlike prior models that require paired multiplexed data or multiple marker-specific models, VIMs enable efficient multiplex generation from a single model through prompt-based conditioning.
+
+Extensive evaluation compares VIMs to Pix2Pix, ControlNet, and a baseline LDM variant across structural metrics (SSIM, MSE, FID), gland segmentation performance (DICE, IoU, Hausdorff Distance), and qualitative pathologist assessments. VIMs using mixed prompts (MxP) consistently outperformed baselines, achieving superior gland segmentation in unpaired settings and highest SSIM in paired tests. Pathologists ranked VIMs highest in both paired and unpaired evaluations due to lower false negatives and high visual realism. Ablation studies reveal the effectiveness of prompt types and inclusion of negative samples during training. This method demonstrates scalability, fidelity, and diagnostic relevance, overcoming limitations of tissue scarcity and multiplex staining logistics in clinical pathology.
+
+Ahmad, W., Fauzi, M., Hasan, M., Rehman, Z., Lee, J., Khor, S., Looi, L., Abas, F., Adam, A., Chan, E., & Kamata, S. (2023). Multi-Configuration Analysis of DenseNet Architecture for Whole Slide Image Scoring of ER-IHC. IEEE Access, 11, 79911-79928. https://doi.org/10.1109/ACCESS.2023.3296848
+
+LINK: https://doi.org/10.1109/ACCESS.2023.3296848
+
+LINK: https://doi.org/10.1109/ACCESS.2023.3296848
+
+Summary:
+
+The study introduces a deep learning-based approach for automating Allred scoring of ER-IHC stained breast cancer whole-slide images (WSIs). A total of 44 WSIs were sourced from the Universiti Malaya Medical Center, with 37 annotated for ground truth Allred scores by expert pathologists. These WSIs were scanned at 20× magnification and segmented using the StarDIST algorithm within the Cytomine platform. Two distinct ground truth datasets were generated: a 3k nuclei dataset (3,179 validated nuclei) and a 22k dataset (22,431 validated nuclei), both classified into four intensity levels: negative, weak, moderate, and strong. The DenseNet architecture, specifically DenseNet-201 and a novel lightweight DenseNet-21 with only 21 layers (97.5% smaller), was trained from scratch using PyTorch and TensorFlow. Extensive data augmentation was applied using Albumentations to mitigate class imbalance. The classification outputs were used to compute proportion and intensity scores to derive the Allred score for each WSI.
+
+Six model configurations were evaluated in detail, considering variations in framework (TensorFlow vs PyTorch), architecture depth (DenseNet-201 vs DenseNet-21), dataset size (3k vs 22k), input format (crop vs alpha mask), and hybrid use of a pre-filtering Positive-Negative (PN) classification step. The hybrid PN + PyTorch DenseNet-21 model achieved the best performance with 21/37 exact Allred score concordance and 30/37 agreement with hormonal treatment recommendations. Time analysis revealed significant gains in computational efficiency for the trimmed DenseNet-21. Key innovations include the use of hybrid classification, transparent alpha-masked inputs, and an exhaustive per-nucleus classification pipeline. Limitations included segmentation inaccuracies—especially misclassifying stromal or necrotic regions—and confusion between blue-stained negative nuclei and positive-weak classes. The study suggests future improvements through ER-specific segmentation retraining and inclusion of a non-nuclei classification class to reduce false positives. The methodology offers a scalable framework to support clinical decision-making in digital pathology.
+
+Shashi:
+
+Taube, J. M., Sunshine, J. C., Angelo, M., Akturk, G., Eminizer, M., Engle, L. L., Ferreira, C. S., Gnjatic, S., Green, B., Greenbaum, S., Greenwald, N. F., Hedvat, C. V., Hollmann, T. J., Jiménez-Sánchez, D., Korski, K., Lako, A., Parra, E. R., Rebelatto, M. C., Rimm, D. L., Rodig, S. J., … Bifulco, C. B. (2025). Society for Immunotherapy of Cancer: updates and best practices for multiplex immunohistochemistry (IHC) and immunofluorescence (IF) image analysis and data sharing. Journal for immunotherapy of cancer, 13(1), e008875. https://doi.org/10.1136/jitc-2024-008875
+
+LINK: https://doi.org/10.1136/jitc-2024-008875
+
+—----------------------------------- SUMMARY —-----------------------------------------------------
+
+Multiplex immunohistochemistry (mIHC) and multiplex immunofluorescence (mIF) are advanced techniques that allow simultaneous visualization of multiple biomarkers within a single tissue section. These methods are instrumental in characterizing the tumor microenvironment (TME) and have significant implications for cancer diagnostics and immunotherapy. However, the complexity of these techniques necessitates standardized guidelines to ensure consistency, reproducibility, and accurate data interpretation across different laboratories and studies.ResearchGate
+
+LINK: https://www.researchgate.net/publication/341413061_The_Society_for_Immunotherapy_in_Cancer_statement_on_best_practices_for_multiplex_immunohistochemistry_IHC_and_immunofluorescence_IF_staining_and_validation_on_behalf_of_the_Society_for_Immunotherapy_?utm_source=chatgpt.com
+
+Objective
+
+The Society for Immunotherapy of Cancer (SITC) convened a multidisciplinary task force comprising pathologists, laboratory leaders, and experts from academia, industry, and diagnostics to develop comprehensive best practice guidelines for:ResearchGate+2Europe PMC+2PubMed+2
+
+LINK: https://europepmc.org/article/pmc/7239569?utm_source=chatgpt.com
+
+Image acquisition and processing in mIHC/IF.
+
+Quantitative image analysis methodologies.
+
+Quality control (QC) measures.
+
+Data sharing protocols and considerations.jhtie.jhmi.edu+10PubMed+10PMC+10PMC
+
+LINK: https://pubmed.ncbi.nlm.nih.gov/39779210/?utm_source=chatgpt.com
+
+LINK: https://pmc.ncbi.nlm.nih.gov/articles/PMC11749220/?utm_source=chatgpt.com
+
+Key Recommendations
+
+1. Image Acquisition and Processing
+
+Standardization: Implement standardized protocols for tissue preparation, staining, and imaging to minimize variability.
+
+Color Deconvolution and Spectral Unmixing: Employ appropriate techniques to separate overlapping chromogenic or fluorescent signals, ensuring accurate marker identification.
+
+Resolution and Calibration: Use high-resolution imaging systems calibrated for consistent performance across different sessions and instruments.
+
+2. Quantitative Image Analysis
+
+Segmentation: Utilize robust algorithms for tissue and cellular segmentation to accurately delineate regions of interest.
+
+Phenotyping: Apply validated methods to classify cell types and states based on marker expression patterns.
+
+Algorithm Verification: Regularly validate and verify analysis algorithms against known standards or control samples to ensure reliability.
+
+3. Quality Control Measures
+
+Batch-to-Batch Correction: Implement strategies to correct for variability between different staining or imaging batches.
+
+QC for Assembled Images: Conduct thorough quality assessments of composite images to detect and rectify artifacts or inconsistencies.
+
+Documentation: Maintain detailed records of all procedures, settings, and parameters used throughout the imaging and analysis workflow.
+
+4. Data Sharing and Management
+
+Raw and Processed Data: Share both raw image files (e.g., .czi, .tiff, .qptiff) and processed data outputs (e.g., .csv files) to facilitate transparency and reproducibility.
+
+Data Dictionaries: Provide comprehensive data dictionaries that define all variables, abbreviations, and codes used in the datasets.
+
+Software and Code Sharing: Disseminate key analysis programs and source code to enable other researchers to replicate and build upon the work.
+
+Representative Images: Include representative photomicrographs from mIHC/IF assays to illustrate findings and support interpretations.PMCPMC+2PubMed+2BMJ JITC+2
+
+LINK: https://pmc.ncbi.nlm.nih.gov/articles/PMC11749220/?utm_source=chatgpt.com
+
+LINK: https://pubmed.ncbi.nlm.nih.gov/39779210/?utm_source=chatgpt.com
+
+Future Directions
+
+The task force emphasizes the need for ongoing efforts in:PubMed
+
+LINK: https://pubmed.ncbi.nlm.nih.gov/39779210/?utm_source=chatgpt.com
+
+Interinstitutional Harmonization: Developing and adopting harmonized protocols across institutions to ensure data comparability.
+
+Standardization: Continuing to refine and standardize methodologies as technologies evolve.
+
+Error Quantification: Improving understanding and quantification of residual errors in image analysis and their impact on data interpretation.
+
+Clinical Implementation: Facilitating the transition of mIHC/IF technologies from research settings to routine clinical practice through validated and standardized approaches.PMC
+
+LINK: https://pmc.ncbi.nlm.nih.gov/articles/PMC11749220/?utm_source=chatgpt.com
+
+Conclusion
+
+The maturation of mIHC/IF technologies presents significant opportunities for advancing cancer diagnostics and personalized therapy. By adhering to the best practices outlined in these guidelines, researchers and clinicians can ensure the generation of high-quality, reproducible data, thereby enhancing the reliability of findings and accelerating the integration of these technologies into clinical workflows.
+
+—----------------------------------   END —-------------------------------------------------------------
+
+Gallagher-Syed, A., Senior, H., Alwazzan, O., Pontarini, E., Bombardieri, M., Pitzalis, C., Lewis, M. J., Barnes, M. R., Rossi, L., & Slabaugh, G. (2025). BioX-CPath: Biologically-driven explainable diagnostics for multistain IHC computational pathology. arXiv. https://arxiv.org/abs/2503.20880
+
+LINK: https://arxiv.org/abs/2503.20880
+
+LINK: https://arxiv.org/abs/2503.20880
+
+Jha, S. K., Mishra, P., Mathur, S., Singh, G., Kumar, R., Aatre, K., & Rengarajan, S. (2024). Development and validation of fully automatic deep learning-based algorithms for immunohistochemistry reporting of invasive breast ductal carcinoma [Preprint]. arXiv. https://arxiv.org/abs/2406.10893
+
+LINK: https://arxiv.org/abs/2406.10893
+
+LINK: https://arxiv.org/abs/2406.10893
+
+M.Ch.Surya Narayana
+
+Sumit Kumar Jha, Purnendu Mishra, Shubham Mathur, Gursewak Singh, Rajiv Kumar, Kiran Aatre, Suraj Rengarajan; Development and Validation of Fully Automatic Deep Learning-Based Algorithms for Immunohistochemistry Reporting of Invasive Breast Ductal Carcinoma. arXiv. 2024. doi: https://arxiv.org/abs/2406.10893—-------------------------------- SUMMARY —---------------------------------------------
+
+LINK: https://arxiv.org/abs/2406.10893
+
+LINK: https://arxiv.org/abs/2406.10893
+
+This study presents a fully automated deep learning-based decision support system (DSS) for immunohistochemistry (IHC) scoring in invasive ductal carcinoma (IDC), the most common form of breast cancer. IHC is essential for detecting key biomarkers—ER, PR, Ki67, and HER2—but current manual interpretation methods are time-consuming and prone to inconsistency.
+
+The proposed system is modular and semi-supervised, capable of detecting tumor regions from whole-slide images (WSIs) and computing clinically accepted IHC scores. It uses a deep learning pipeline trained on over 3 million image patches and validated across four medical institutions and three different slide scanners, ensuring high generalizability.
+
+For nuclear biomarkers (ER, PR, Ki67), a CMYK-based method outperformed deep neural networks in classification accuracy (93.92% vs. 88.31%). For HER2, which requires membrane-specific analysis, a customized EfficientNet-B4 + UNet architecture was developed for precise segmentation and scoring.
+
+The DSS showed strong agreement with expert pathologist assessments: 94% for Ki67, 92% for HER2, 88% for ER, and 82% for PR. Notably, in 5% of cases, pathologists revised their interpretations after reviewing the system’s output, highlighting its value as a diagnostic aid.
+
+In conclusion, this automated system improves accuracy, consistency, and efficiency in breast cancer biomarker evaluation, with strong potential for deployment in both high-volume and resource-constrained settings.
+
+—-------------------------------- END —--------------------------------------------------------
+
+ Tafavvoghi, M., Sildnes, A., Rakaee, M., Shvetsov, N., Bongo, L. A., Busund, L.-T. R., & Møllersen, K. (2024). Deep learning-based classification of breast cancer molecular subtypes from H&E whole-slide images. arXiv preprint arXiv:2409.09053. Retrieved from https://arxiv.org/abs/2409.09053—----------------------------- SUMMARY —--------------------------------------------------
+
+LINK: https://arxiv.org/abs/2409.09053
+
+LINK: https://arxiv.org/abs/2409.09053
+
+This study explores the feasibility of using hematoxylin and eosin (H&E)-stained whole-slide images (WSIs) to classify breast cancer into its molecular subtypes—Luminal A, Luminal B, HER2-enriched, and Basal—without relying on immunohistochemistry (IHC) or gene expression profiling. Given that IHC can be subjective and gene profiling is often costly and less accessible, the authors propose a deep learning-based pipeline as an alternative.
+
+The researchers developed a two-step classification pipeline. First, they trained a convolutional neural network (CNN) to distinguish tumor from non-tumor regions within WSIs, achieving an F1 score of 0.95. Second, they employed a One-vs-Rest (OvR) strategy to train four binary classifiers, each targeting one molecular subtype. The outputs of these classifiers were then aggregated using an eXtreme Gradient Boosting (XGBoost) model to determine the final subtype classification.PMC+1ScienceDirect+1arXiv+3Munin+3ScienceDirect+3Munin+3arXiv+3ScienceDirect+3
+
+LINK: https://pmc.ncbi.nlm.nih.gov/articles/PMC11667687/?utm_source=chatgpt.com
+
+LINK: https://munin.uit.no/handle/10037/36161?utm_source=chatgpt.com
+
+LINK: https://arxiv.org/abs/2409.09053?utm_source=chatgpt.com
+
+The model was trained on 1,433 WSIs and evaluated on a separate set of 221 WSIs, achieving a macro F1 score of 0.73 for molecular subtyping. The study concludes that, with further validation, this deep learning approach could serve as a supportive tool for molecular subtyping in breast cancer, potentially offering a more accessible and cost-effective alternative to traditional methods.
+
+—------------------------------ END —-----------------------------------------------------------
+
+Amir Akbarnejad, Nilanjan Ray, Penny J. Barnes, Gilbert Bigras; Predicting Ki67, ER, PR, and HER2 Statuses from H&E-stained Breast Cancer Images. arXiv. 2023. doi: https://arxiv.org/abs/2308.01982Hongxia Sun, Qingqing Ding, Aysegul A. Sahin; Immunohistochemistry in the Diagnosis and Classification of Breast Tumors. Arch Pathol Lab Med 1 October 2023; 147 (10): 1119–1132. doi: https://doi.org/10.5858/arpa.2022-0464-RA
+
+LINK: https://arxiv.org/abs/2308.01982
+
+LINK: https://arxiv.org/abs/2308.01982
+
+LINK: https://doi.org/10.5858/arpa.2022-0464-RA
+
+Liu, H., & Kurc, T. (2022). Deep learning for survival analysis in breast cancer with whole slide image data. Bioinformatics, 38(14), 3629–3637. https://doi.org/10.1093/bioinformatics/btac381
+
+LINK: https://doi.org/10.1093/bioinformatics/btac381
+
+Wetstein, S. C., de Jong, V. M. T., Stathonikos, N., Opdam, M., Dackus, G. M. H. E., Pluim, J. P. W., van Diest, P. J., & Veta, M. (2022). Deep learning-based breast cancer grading and survival analysis on whole-slide histopathology images. Scientific Reports, 12(1), 15102. https://doi.org/10.1038/s41598-022-19112-9(PLATFORM)
+
+LINK: https://doi.org/10.1038/s41598-022-19112-9
+
+Dimitriou, N., Arandjelović, O., & Caie, P. D. (2019). Deep learning for whole slide image analysis: An overview. Frontiers in Medicine, 6, 264. https://doi.org/10.3389/fmed.2019.00264
+
+LINK: https://doi.org/10.3389/fmed.2019.00264
+
+Screen Shots
+
+ER - Whole Slide Image Predictions
+
+IMAGE: 01_image8.png [1913, 866]
+
+ER - Tile Wise Prediction
+
+IMAGE: 02_image13.png [1889, 715]
+
+IMAGE: 03_image17.png [959, 960]
+
+PR - Whole Slide Image Prediction
+
+IMAGE: 04_image21.png [1912, 867]
+
+PR - Tile Wise Predictions
+
+IMAGE: 05_image4.png [1886, 715]
+
+IMAGE: 06_image11.png [925, 924]
+
+HER2 Screens
+
+IMAGE: 07_image20.png [173, 169]
+
+IMAGE: 08_image18.png [1920, 847]
+
+IMAGE: 09_image15.png [1908, 701]
+
+IMAGE: 10_image7.png [1912, 570]
+
+IMAGE: 11_image22.png [1899, 571]
+
+IMAGE: 12_image24.png [1920, 751]
+
+IMAGE: 13_image27.png [1920, 1080]
+
+IMAGE: 14_image26.png [1920, 1080]
+
+IMAGE: 15_image35.png [1920, 1080]
+
+IMAGE: 16_image29.png [1920, 1080]
+
+IMAGE: 17_image37.png [1920, 1080]
+
+IMAGE: 18_image38.png [1920, 1080]
+
+IMAGE: 19_image30.png [1920, 1080]
+
+Her2 details:
+
+Test : 4 classes                         Train : 4 classes0 ) 1500 images                       0 ) 10,000 images1 ) 1500 images                       1 ) 10,000 images2 ) 1500 images                       2 ) 10,000 images3 ) 1500 images                       3 ) 10,000 images
+
+Her 2 sample Images:
+
+Test : 
+
+Class - 0 :                                                                       Class - 1 :              
+
+IMAGE: 20_image14.jpg [500, 500]
+
+IMAGE: 21_image6.jpg [500, 500]
+
+Class - 2 :                                                                    Class - 3                            
+
+IMAGE: 22_image3.jpg [500, 500]
+
+IMAGE: 23_image12.jpg [500, 500]
+
+Her 2 sample Images:
+
+Train : 
+
+Class - 0 :                                                                Class - 1 :              
+
+IMAGE: 24_image1.jpg [500, 500]
+
+IMAGE: 25_image9.jpg [500, 500]
+
+Class - 2 :                                                             Class - 3          
+
+IMAGE: 26_image23.jpg [500, 500]
+
+IMAGE: 27_image2.jpg [500, 500]
+
+ALL RED SCORING
+
+Paper (referred by dr rohit) : Template for Reporting Results of Biomarker Testing of Specimens from Patients with Carcinoma of the Breast
+
+link here
+
+LINK: https://documents.cap.org/documents/Breast.Bmk_1.5.0.1.REL_CAPCP.pdf?_gl=1*13u2wek*_ga*MTEyODM1MjEzOC4xNzIxOTAzMTU3*_ga_97ZFJSQQ0X*MTcyMTkwMzE1Ny4xLjEuMTcyMTkwMzE2My4wLjAuMA
+
+IMAGE: 28_image5.png [1910, 956]
+
+IMAGE: 29_image28.png [1920, 1080]
+
+IMAGE: 30_image33.png [1920, 1080]
+
+IMAGE: 31_image34.png [1920, 1080]
+
+IMAGE: 32_image31.png [1920, 1080]
+
+IMAGE: 33_image32.png [1920, 1080]
+
+IMAGE: 34_image16.png [777, 732]
+
+IMAGE: 35_image10.png [637, 745]
+
+Dataset Description:
+
+For the development of an automated Allred scoring pipeline utilizing estrogen receptor (ER) and progesterone receptor (PR) markers, we employed a custom-built annotation platform that allows expert pathologists to annotate whole slide images (WSIs) stained with immunohistochemistry (IHC) and hematoxylin and eosin (H&E).
+
+In clinical pathology, IHC is a pivotal technique used to detect specific antigens in tissue sections by exploiting antigen–antibody interactions. This method is especially critical for breast cancer diagnostics, where ER and PR expression levels serve as essential biomarkers for prognosis and treatment planning. IHC-stained WSIs reveal the presence and intensity of nuclear staining in tumor cells, enabling semi-quantitative scoring systems such as the Allred score. These WSIs are typically gigapixel-scale images, capturing entire tissue slides at high magnification, and are often complemented by H&E-stained slides, which provide general morphological context.
+
+Through the annotation platform, annotated data were collected in the form of two distinct folders: (1) high-resolution tile images extracted from WSIs, and (2) corresponding JSON files containing bounding box coordinates for regions of interest (ROIs) identified by pathologists. These ROIs typically denote immunopositive nuclei or other diagnostically relevant structures. The JSON annotation format was subsequently converted into YOLO-compatible TXT format to facilitate integration with object detection models used in downstream analysis.
+
+Since the YOLO object detection framework requires input annotations in plain text (TXT) format, a preprocessing step was implemented to convert the bounding box data from JSON to the YOLO-compatible TXT format. Each converted file retained alignment with its corresponding image tile, ensuring the integrity of spatial annotations.
+
+Dataset
+
+Image Size
+
+Number of Tiles before Augmentation
+
+Number of Tiles after Augmentation
+
+Number of Labels
+
+Annotation
+
+Type
+
+DC ER
+
+512x512
+
+5,902
+
+23,608
+
+4
+
+JSON
+
+DC PR
+
+512x512
+
+592
+
+2,380
+
+4
+
+JSON
+
+IMAGE: 36_image19.png [1538, 1356]
+
+Converting JSON to TXT
+
+WSI Upload and Format
+
+The system provides a streamlined interface for uploading Whole Slide Images (WSIs) through a React-based web dashboard. The upload module supports both individual TIFF files and ZIP archives containing multiple TIFFs. Upon user selection, the images are uploaded along with a designated topic label (topicName) which is used to organize and retrieve images later.
+
+Upload Workflow
+
+File Selection:
+
+Users initiate an upload by selecting either a .tiff file or a .zip file via a modal dialog interface in the UI.
+
+Uploads are only enabled when the user is in the "Uploads" view.
+
+Backend Communication:
+
+The selected file and topic name are appended to a FormData object.
+
+The client sends this data via a POST request to a Flask-based backend endpoint /upload, which handles:
+
+File saving
+
+TIFF-to-DZI conversion
+
+Metadata extraction (e.g., width, height)
+
+Database Integration:
+
+After successful processing, the frontend sends another request to a separate server (Node/Express or similar) at /api/addImage, which:
+
+Stores metadata (topic, image name, resolution, and type) in a database
+
+Enables future retrieval, filtering, and search functionality
+
+TIFF to DZI Conversion:
+
+The backend uses the VIPS library to convert TIFFs into Deep Zoom Image (DZI) format.
+
+DZI conversion ensures compatibility with the OpenSeadragon viewer for smooth zooming and panning of high-resolution WSIs in the browser.
+
+The converted tiles are stored in a structured folder format following the pattern: uploaded_images/<topic>/<imageName>_files/level/x_y.jpeg
+
+Supported File Types:
+
+.tiff (individual WSI uploads)
+
+.zip (batch upload of multiple TIFFs)
+
+Thumbnail & Browsing:
+
+After upload, a thumbnail preview is generated using tile level 8 (lowest resolution) from the DZI pyramid.
+
+The dashboard displays a grid of available WSIs with options to:
+
+View the full image
+
+Delete the image
+
+Filter/search images by name
+
+Prediction Pipeline
+
+The prediction pipeline is designed to process Whole Slide Images (WSIs) for detecting histopathological features such as mitotic figures or tubules using deep learning models. The process involves tile-based inference, post-processing, and reconstruction of annotated predictions into a DZI format for interactive viewing.
+
+1. Model Architecture and Framework
+
+Model Used: YOLOv8 (Ultralytics)
+
+LINK: https://github.com/ultralytics/ultralytics
+
+LINK: https://github.com/ultralytics/ultralytics
+
+Framework: PyTorch, via the ultralytics library
+
+Model Weights: Pretrained weights loaded from mitosis_best_919.pt, trained specifically for mitotic detection in high-resolution pathology images.
+
+2. Input Format and Tiling
+
+Input images are stored in DZI (Deep Zoom Image) format.
+
+Predictions are performed on tiles extracted from the highest-resolution folder (typically level 15 or 17) within the DZI hierarchy.
+
+Tile naming convention: {x}_{y}.jpeg
+
+Tiles smaller than 15 KB are excluded to avoid processing artifacts or empty areas.
+
+3. Tile Size and Resolution
+
+Tile size used for predictions:
+
+500×500 pixels (for mitosis)
+
+256×256 pixels (for tubule predictions)
+
+This resolution provides a balance between sufficient context for detection and computational feasibility.
+
+4. Batch-wise Inference
+
+Tiles are processed in batches of 500 images using YOLO’s efficient batch processing: pythonresults = mitosis_model(batch_paths, device='cuda', stream=True)
+
+Predictions include:
+
+Bounding boxes in xywh format
+
+Confidence scores
+
+Class label "yes" for mitotic presence
+
+5. Post-Processing
+
+Bounding boxes with confidence > 0.5 are retained.
+
+A glow-style rectangle is drawn on each tile for visualization using OpenCV.
+
+Annotated images are saved in an output directory (predicted_images/<topic>/pred_images/).
+
+6. Annotation Storage
+
+Each tile's predictions are saved as JSON-serialized annotations and also logged in a CSV.sno, imagename, annotations, count, flag
+
+7. Reconstruction of Prediction Overlay
+
+Annotated tiles are combined row-wise and vertically to reconstruct the full image:
+
+Intermediate row-wise TIFFs are created using PIL.
+
+These rows are stacked using tifffile to create a full-sized annotated TIFF.
+
+The combined TIFF is converted back to DZI format using VIPS:vips dzsave result_<image_name>.tiff <dzi_folder> --layout dz --tile-size 500
+
+8. Output
+
+Prediction results are stored as:
+
+result_<image_name>.dzi and associated tile folder in the predicted_images directory
+
+Annotations are rendered over the DZI tiles for web-based review using OpenSeadragon.
+
+Post-processing: Image Reconstruction, Overlay, and Output Format
+
+Following model inference on individual image tiles, the system performs a structured post-processing pipeline to reconstruct the original whole slide image (WSI) with predictive overlays and transform the output into a scalable web-compatible format.
+
+1. Tile-wise Annotation Overlay
+
+Each image tile is overlaid with bounding boxes corresponding to predicted objects (e.g., mitotic figures or tubules), using the coordinates and confidence values output by the model:
+
+Predictions with a confidence score > 0.5 are retained.
+
+Bounding boxes are drawn using OpenCV with a custom "glow effect" to enhance visibility:cv2.rectangle + GaussianBlur overlay
+
+Annotated tiles are saved in the predicted_images/<topic>/pred_images/ directory.
+
+2. Row-wise Stitching
+
+To reconstruct the WSI, the system first performs horizontal concatenation of tiles in the same row:
+
+Tiles are sorted and merged using the Python Imaging Library (PIL) based on their tile indices.
+
+Each horizontal sequence of tiles is saved as a separate row TIFF file:merged_row_image.save(output_file, format='TIFF')
+
+3. Full Image Assembly
+
+The stitched row TIFFs are vertically stacked to regenerate the complete WSI using tifffile and numpy:
+
+Each row is read into a NumPy array.
+
+Rows are concatenated along the vertical axis to produce a unified RGB image of the full slide.
+
+The final image is saved as result_<image_name>.tiff.
+
+4. DZI Conversion for Web Visualization
+
+The full reconstructed TIFF is then converted into Deep Zoom Image (DZI) format using VIPS
+
+vips dzsave result_<image_name>.tiff result_<image_name>_dzi --layout dz --tile-size 500
+
+This creates a .dzi descriptor file and a folder of image tiles optimized for zoom-level navigation.
+
+Output is stored in predicted_images/<topic>/result_<image_name>.dzi and result_<image_name>_files/.
+
+5. Output Structure
+
+Final Output Files:
+
+result_<image_name>.dzi — descriptor for OpenSeadragon viewer
+
+result_<image_name>_files/ — multi-resolution image tiles
+
+result_<image_name>.csv — structured metadata and annotations
+
+Optional: result_<image_name>.json — semantic annotation data.
+
+Visualization:
+
+OpenSeadragon renders the tiled output with interactive zoom.
+
+Bounding boxes and annotations are layered via client-side JSON parsing.
+
+Allred Scoring: Proportion and Intensity-Based Evaluation
+
+To quantitatively assess Estrogen Receptor (ER) expression in immunohistochemistry (IHC) stained WSIs, we implement an automated Allred scoring pipeline using deep learning-based detection and standardized scoring metrics.
+
+1. Tile-wise Inference
+
+The DZI-converted WSI is processed at its highest resolution folder, excluding the topmost tile level.
+
+From this level, all .jpeg tiles are analyzed for eligibility based on a minimum size threshold (≥15KB) to filter out empty or irrelevant tiles.
+
+Tiles are processed in batches of 500 images to optimize GPU memory use.
+
+2. Detection Model
+
+A YOLOv8 model, pretrained for ER classification, is used to detect and categorize stained cells.
+
+Detected classes include:
+
+NEGATIVE
+
+WEAK
+
+MODERATE
+
+STRONG
+
+Each bounding box is associated with a confidence score; detections with confidence ≥ 0.5 are retained.
+
+3. Category Counts
+
+All tiles are classified, and a running count of cells per class is recorded:{
+
+  "negative": n1,
+
+  "weak": n2,
+
+  "moderate": n3,
+
+  "strong": n4
+
+}
+
+These counts are saved as a JSON file named <image_name>.json in the annotations directory for downstream scoring.
+
+4. Allred Score Calculation
+
+Using the JSON summary of cell types, the Allred score is computed based on two components:
+
+a. Proportion Score (PS):
+
+The percentage of positively stained cells (weak + moderate + strong):
+
+0% → PS = 0
+
+<1% → PS = 1
+
+1–10% → PS = 2
+
+11–33% → PS = 3
+
+34–66% → PS = 4
+
+>66% → PS = 5
+
+b. Intensity Score (IS):
+
+The dominant intensity class among positive detections:
+
+Strong → IS = 3
+
+Moderate → IS = 2
+
+Weak → IS = 1
+
+No positive cells → IS = 0
+
+c. Final Score:
+
+Allred Score = PS + IS
+
+Ranges from 0 to 8, as per clinical scoring guidelines.
+
+5. Report Generation
+
+The final Allred result is saved as a structured JSON file named:<image_name>_allred_scores.json
+
+It includes:
+
+ER Status (Positive/Negative)
+
+% Positive Cells
+
+Proportion Score
+
+Intensity Class
+
+Intensity Score
+
+Total Allred Score
+
+Example output:
+
+{
+
+  "ER_Status": "Positive",
+
+  "Positive_Cells_Percentage": 67.1,
+
+  "Proportion_Score": 5,
+
+  "Intensity": "Moderate",
+
+  "Intensity_Score": 2,
+
+  "Allred_Score": 7
+
+}
+
+IMAGE: 37_image25.png [1920, 1080]
+
+IMAGE: 38_image36.png [1920, 1080]

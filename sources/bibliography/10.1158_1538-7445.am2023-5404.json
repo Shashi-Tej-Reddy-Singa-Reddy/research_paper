@@ -1,0 +1,224 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          10
+        ]
+      ],
+      "date-time": "2023-06-10T04:28:51Z",
+      "timestamp": 1686371331166
+    },
+    "reference-count": 0,
+    "publisher": "American Association for Cancer Research (AACR)",
+    "issue": "7_Supplement",
+    "content-domain": {
+      "domain": [
+        "aacrjournals.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:p>Correct prediction of cancer molecular subtype plays a very important role in determining the treatment of cancer patients. In determining the molecular subtype of breast cancer, protein receptors such as estrogen receptors (ER), progesterone receptors (PR), and human epidermal growth factor receptor type 2 (HER2) are used as key factors. These protein receptors also play an important role in determining the treatment method or predicting the prognosis of breast cancer. To confirm this, a test should be performed by immunohistochemical (IHC) staining. In this study, we investigated the morphological relationship between the molecular subtypes and hematoxylin and eosin (H&amp;E) stained whole slide images (WSIs) without IHC stained images, and performed an experiment to evaluate that the protein receptors can be predicted by these morphological features. The TCGA-BRCA data were utilized in this study. There were 728 cases out of the total 1097 cases where the IHC status for ER, PR, and HER2 was either positive or negative. Each individual case is scanned using different scanners and magnifications. In some cases with multiple slides, we use only the first scanned image. The entire WSI was randomly split into 3:1:1, and used for training, tuning, and test, respectively. Individual WSIs was tiled into 1024 × 1024 patches for this study. The multi-task deep learning model predicts the protein receptor status of individual patches. In this study, a confidence measure was added to remove the uncertainty of the deep learning model. When learning WSIs, patches of less than 70% based on these confidence scores did not affect WSIs. Specifically, when learning morphological features, we used strong augmentation such as grayscale, gaussian blur, color jitter, and posterization to ensure that predictions were not biased by color alone. Based on individual patches, ER accuracy of 76%, PR accuracy of 65%, and HER2 accuracy of 79% are shown. As a result of prediction by majority voting on WSI images through patch predicted results, ER accuracy of 74.6% PR accuracy of 66%, and HER2 accuracy of 76.6% Through this study, it was confirmed that the sufficiently trained deep learning model predicted ER, PR, and HER2, which are important factors of molecular subtype, relatively well. Through this, it was found that there was some correlation between morphological characteristics and molecular subtypes in H&amp;E stained WSIs. If more data are collected through future experiments, a molecular subtype prediction model can be developed.</jats:p>\n               <jats:p>Citation Format: Geongyu Lee, Chungyeul Kim, Tae-Yeong Kwak, Sun Woo Kim, Hyeyoon Chang. Predicting protein receptor status from H&amp;E-stained images in breast cancer. [abstract]. In: Proceedings of the American Association for Cancer Research Annual Meeting 2023; Part 1 (Regular and Invited Abstracts); 2023 Apr 14-19; Orlando, FL. Philadelphia (PA): AACR; Cancer Res 2023;83(7_Suppl):Abstract nr 5404.</jats:p>",
+    "DOI": "10.1158/1538-7445.am2023-5404",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          9
+        ]
+      ],
+      "date-time": "2023-06-09T16:43:53Z",
+      "timestamp": 1686329033000
+    },
+    "page": "5404-5404",
+    "update-policy": "http://dx.doi.org/10.1158/crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Abstract 5404: Predicting protein receptor status from H&amp;E-stained images in breast cancer"
+    ],
+    "prefix": "10.1158",
+    "volume": "83",
+    "author": [
+      {
+        "given": "Geongyu",
+        "family": "Lee",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Chungyeul",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "2Korea University Guro Hospital, Seoul, Republic of Korea."
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Tae-Yeong",
+        "family": "Kwak",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sun Woo",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hyeyoon",
+        "family": "Chang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "1086",
+    "container-title": [
+      "Cancer Research"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://aacrjournals.org/cancerres/article/83/7_Supplement/5404/720576/Abstract-5404-Predicting-protein-receptor-status",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://aacrjournals.org/cancerres/article/83/7_Supplement/5404/720576/Abstract-5404-Predicting-protein-receptor-status",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          9
+        ]
+      ],
+      "date-time": "2023-06-09T16:43:53Z",
+      "timestamp": 1686329033000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://aacrjournals.org/cancerres/article/83/7_Supplement/5404/720576/Abstract-5404-Predicting-protein-receptor-status"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "7_Supplement",
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1158/1538-7445.am2023-5404",
+    "relation": {},
+    "ISSN": [
+      "1538-7445"
+    ],
+    "issn-type": [
+      {
+        "value": "1538-7445",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    }
+  }
+}

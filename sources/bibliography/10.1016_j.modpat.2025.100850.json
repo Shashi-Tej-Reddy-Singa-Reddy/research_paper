@@ -1,0 +1,709 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          6
+        ]
+      ],
+      "date-time": "2026-03-06T23:34:54Z",
+      "timestamp": 1772840094920,
+      "version": "3.50.1"
+    },
+    "reference-count": 33,
+    "publisher": "Elsevier BV",
+    "issue": "11",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              1
+            ]
+          ],
+          "date-time": "2025-11-01T00:00:00Z",
+          "timestamp": 1761955200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              1
+            ]
+          ],
+          "date-time": "2025-11-01T00:00:00Z",
+          "timestamp": 1761955200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              7,
+              24
+            ]
+          ],
+          "date-time": "2025-07-24T00:00:00Z",
+          "timestamp": 1753315200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004348",
+        "name": "Region Stockholm",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100004348",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003748",
+        "name": "Swedish Society for Medical Research",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100003748",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "mp.uscap.org",
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Modern Pathology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          11
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.modpat.2025.100850",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          25
+        ]
+      ],
+      "date-time": "2025-07-25T15:56:39Z",
+      "timestamp": 1753458999000
+    },
+    "page": "100850",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Histological Grade Has Clinical Validity in Neoadjuvant-Treated Breast Cancer: A Multicenter Study"
+    ],
+    "prefix": "10.1016",
+    "volume": "38",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-5893-1373",
+        "authenticated-orcid": false,
+        "given": "Sanna",
+        "family": "Steen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Constance",
+        "family": "Boissin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mattias",
+        "family": "Rantalainen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0972-4633",
+        "authenticated-orcid": false,
+        "given": "Balazs",
+        "family": "Acs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Johan",
+        "family": "Hartman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "10",
+        "key": "10.1016/j.modpat.2025.100850_bib1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1216",
+        "DOI": "10.1016/j.annonc.2021.06.023",
+        "article-title": "Customizing local and systemic therapies for women with early breast cancer: the St. Gallen International Consensus Guidelines for treatment of early breast cancer 2021",
+        "volume": "32",
+        "author": "Burstein",
+        "year": "2021",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.modpat.2025.100850_bib2",
+        "doi-asserted-by": "crossref",
+        "first-page": "970",
+        "DOI": "10.1016/j.annonc.2023.08.017",
+        "article-title": "Understanding breast cancer complexity to improve patient outcomes: the St Gallen International Consensus Conference for the Primary Therapy of Individuals with Early Breast Cancer 2023",
+        "volume": "34",
+        "author": "Curigliano",
+        "year": "2023",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "9938",
+        "key": "10.1016/j.modpat.2025.100850_bib3",
+        "doi-asserted-by": "crossref",
+        "first-page": "164",
+        "DOI": "10.1016/S0140-6736(13)62422-8",
+        "article-title": "Pathological complete response and long-term clinical benefit in breast cancer: the CTNeoBC pooled analysis",
+        "volume": "384",
+        "author": "Cortazar",
+        "year": "2014",
+        "journal-title": "Lancet"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib4",
+        "doi-asserted-by": "crossref",
+        "first-page": "149",
+        "DOI": "10.1016/S1470-2045(21)00589-1",
+        "article-title": "Residual cancer burden after neoadjuvant chemotherapy and long-term survival outcomes in breast cancer: a multicentre pooled analysis of 5161 patients",
+        "volume": "23",
+        "author": "Yau",
+        "year": "2022",
+        "journal-title": "Lancet Oncol"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.modpat.2025.100850_bib5",
+        "doi-asserted-by": "crossref",
+        "first-page": "1654",
+        "DOI": "10.1001/jamaoncol.2021.3690",
+        "article-title": "Assessment of residual cancer burden and event-free survival in neoadjuvant treatment for high-risk breast cancer: an analysis of data from the I-SPY2 randomized clinical trial",
+        "volume": "7",
+        "author": "Symmans",
+        "year": "2021",
+        "journal-title": "JAMA Oncol"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.modpat.2025.100850_bib6",
+        "doi-asserted-by": "crossref",
+        "first-page": "429",
+        "DOI": "10.1016/j.annonc.2024.02.002",
+        "article-title": "Event-free survival by residual cancer burden with pembrolizumab in early-stage TNBC: exploratory analysis from KEYNOTE-522",
+        "volume": "35",
+        "author": "Pusztai",
+        "year": "2024",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.modpat.2025.100850_bib7",
+        "doi-asserted-by": "crossref",
+        "first-page": "403",
+        "DOI": "10.1111/j.1365-2559.1991.tb00229.x",
+        "article-title": "Pathological prognostic factors in breast cancer. I. The value of histological grade in breast cancer: experience from a large study with long-term follow-up",
+        "volume": "19",
+        "author": "Elston",
+        "year": "1991",
+        "journal-title": "Histopathology"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.modpat.2025.100850_bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "207",
+        "DOI": "10.1186/bcr2607",
+        "article-title": "Breast cancer prognostic classification in the molecular era: the role of histological grade",
+        "volume": "12",
+        "author": "Rakha",
+        "year": "2010",
+        "journal-title": "Breast Cancer Res"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.modpat.2025.100850_bib9",
+        "doi-asserted-by": "crossref",
+        "first-page": "1048",
+        "DOI": "10.5858/arpa.2013-0435-OA",
+        "article-title": "Histologic grade remains a prognostic factor for breast cancer regardless of the number of positive lymph nodes and tumor size: a study of 161 708 cases of breast cancer from the SEER Program",
+        "volume": "138",
+        "author": "Schwartz",
+        "year": "2014",
+        "journal-title": "Arch Pathol Lab Med"
+      },
+      {
+        "issue": "19",
+        "key": "10.1016/j.modpat.2025.100850_bib10",
+        "doi-asserted-by": "crossref",
+        "first-page": "3153",
+        "DOI": "10.1200/JCO.2007.15.5986",
+        "article-title": "Prognostic significance of Nottingham histologic grade in invasive breast carcinoma",
+        "volume": "26",
+        "author": "Rakha",
+        "year": "2008",
+        "journal-title": "J Clin Oncol"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.modpat.2025.100850_bib11",
+        "doi-asserted-by": "crossref",
+        "first-page": "359",
+        "DOI": "10.1038/bjc.1957.43",
+        "article-title": "Histological grading and prognosis in breast cancer; a study of 1409 cases of which 359 have been followed for 15 years",
+        "volume": "11",
+        "author": "Bloom",
+        "year": "1957",
+        "journal-title": "Br J Cancer"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.modpat.2025.100850_bib12",
+        "doi-asserted-by": "crossref",
+        "first-page": "1111",
+        "DOI": "10.1111/his.15165",
+        "article-title": "A dedicated structured data set for reporting of invasive carcinoma of the breast in the setting of neoadjuvant therapy: recommendations from the International Collaboration on Cancer Reporting (ICCR)",
+        "volume": "84",
+        "author": "Bossuyt",
+        "year": "2024",
+        "journal-title": "Histopathology"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib13",
+        "doi-asserted-by": "crossref",
+        "first-page": "91",
+        "DOI": "10.1007/s10549-013-2411-7",
+        "article-title": "Mitotic counts in breast cancer after neoadjuvant systemic chemotherapy and development of metastatic disease",
+        "volume": "138",
+        "author": "Diaz",
+        "year": "2013",
+        "journal-title": "Breast Cancer Res Treat"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib14",
+        "doi-asserted-by": "crossref",
+        "first-page": "75",
+        "DOI": "10.1093/annonc/mdu508",
+        "article-title": "Residual proliferative cancer burden to predict long-term outcome following neoadjuvant chemotherapy",
+        "volume": "26",
+        "author": "Sheri",
+        "year": "2015",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib15",
+        "doi-asserted-by": "crossref",
+        "first-page": "53",
+        "DOI": "10.1007/s10549-008-0081-7",
+        "article-title": "The prognostic significance of Ki67 before and after neoadjuvant chemotherapy in breast cancer",
+        "volume": "116",
+        "author": "Jones",
+        "year": "2009",
+        "journal-title": "Breast Cancer Res Treat"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib16",
+        "doi-asserted-by": "crossref",
+        "first-page": "22",
+        "DOI": "10.32074/1591-951X-958",
+        "article-title": "Changes in breast cancer grade from biopsy to excision following surgery or primary chemotherapy",
+        "volume": "116",
+        "author": "Ferenczi",
+        "year": "2024",
+        "journal-title": "Pathologica"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.modpat.2025.100850_bib17",
+        "doi-asserted-by": "crossref",
+        "first-page": "141",
+        "DOI": "10.1111/j.1524-4741.2007.00544.x",
+        "article-title": "The effect of neoadjuvant chemotherapy on histologic grade, hormone receptor status, and HER2/neu status in breast carcinoma",
+        "volume": "14",
+        "author": "Adams",
+        "year": "2008",
+        "journal-title": "Breast J"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib18",
+        "doi-asserted-by": "crossref",
+        "first-page": "601",
+        "DOI": "10.1186/s12885-019-5812-0",
+        "article-title": "Prognostic assessment of breast carcinoma submitted to neoadjuvant chemotherapy with pathological non-complete response",
+        "volume": "19",
+        "author": "Resende",
+        "year": "2019",
+        "journal-title": "BMC Cancer"
+      },
+      {
+        "issue": "27",
+        "key": "10.1016/j.modpat.2025.100850_bib19",
+        "doi-asserted-by": "crossref",
+        "first-page": "4433",
+        "DOI": "10.1200/JCO.23.00435",
+        "article-title": "Standardized definitions for efficacy end points in neoadjuvant breast cancer clinical trials: NeoSTEEP",
+        "volume": "41",
+        "author": "Litton",
+        "year": "2023",
+        "journal-title": "J Clin Oncol"
+      },
+      {
+        "key": "10.1016/j.modpat.2025.100850_bib21",
+        "author": "Gordon"
+      },
+      {
+        "issue": "suppl 1",
+        "key": "10.1016/j.modpat.2025.100850_bib22",
+        "doi-asserted-by": "crossref",
+        "first-page": "S31",
+        "DOI": "10.4103/sja.SJA_543_18",
+        "article-title": "The STROBE guidelines",
+        "volume": "13",
+        "author": "Cuschieri",
+        "year": "2019",
+        "journal-title": "Saudi J Anaesth"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib23",
+        "doi-asserted-by": "crossref",
+        "first-page": "51",
+        "DOI": "10.1136/jclinpath-2016-203800",
+        "article-title": "Review of the national external quality assessment (EQA) scheme for breast pathology in the UK",
+        "volume": "70",
+        "author": "Rakha",
+        "year": "2017",
+        "journal-title": "J Clin Pathol"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.modpat.2025.100850_bib24",
+        "doi-asserted-by": "crossref",
+        "first-page": "1047",
+        "DOI": "10.1111/his.13036",
+        "article-title": "The reliability of histological grade in breast cancer core needle biopsies depends on biopsy size: a comparative study with subsequent surgical excisions",
+        "volume": "69",
+        "author": "Focke",
+        "year": "2016",
+        "journal-title": "Histopathology"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.modpat.2025.100850_bib25",
+        "doi-asserted-by": "crossref",
+        "first-page": "644",
+        "DOI": "10.1002/bjs.10128",
+        "article-title": "Meta-analysis of the concordance of histological grade of breast cancer between core needle biopsy and surgical excision specimen",
+        "volume": "103",
+        "author": "Knuttel",
+        "year": "2016",
+        "journal-title": "Br J Surg"
+      },
+      {
+        "key": "10.1016/j.modpat.2025.100850_bib26",
+        "doi-asserted-by": "crossref",
+        "first-page": "51",
+        "DOI": "10.1016/j.humpath.2019.09.006",
+        "article-title": "Interobserver variability in breast carcinoma grading results in prognostic stage differences",
+        "volume": "94",
+        "author": "Rabe",
+        "year": "2019",
+        "journal-title": "Hum Pathol"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.modpat.2025.100850_bib27",
+        "doi-asserted-by": "crossref",
+        "first-page": "159",
+        "DOI": "10.1016/j.annonc.2023.11.016",
+        "article-title": "Early breast cancer: ESMO clinical practice guideline for diagnosis, treatment and follow-up",
+        "volume": "35",
+        "author": "Loibl",
+        "year": "2024",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.modpat.2025.100850_bib28",
+        "doi-asserted-by": "crossref",
+        "first-page": "127",
+        "DOI": "10.1097/00001813-200402000-00005",
+        "article-title": "Only grading has independent impact on breast cancer survival after adjustment for pathological response to preoperative chemotherapy",
+        "volume": "15",
+        "author": "Schneeweiss",
+        "year": "2004",
+        "journal-title": "Anticancer Drugs"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.modpat.2025.100850_bib29",
+        "doi-asserted-by": "crossref",
+        "first-page": "1736",
+        "DOI": "10.1093/annonc/mdr304",
+        "article-title": "Strategies for subtypes--dealing with the diversity of breast cancer: highlights of the St. Gallen International Expert Consensus on the Primary Therapy of Early Breast Cancer 2011",
+        "volume": "22",
+        "author": "Goldhirsch",
+        "year": "2011",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "19",
+        "key": "10.1016/j.modpat.2025.100850_bib30",
+        "doi-asserted-by": "crossref",
+        "first-page": "10869",
+        "DOI": "10.1073/pnas.191367098",
+        "article-title": "Gene expression patterns of breast carcinomas distinguish tumor subclasses with clinical implications",
+        "volume": "98",
+        "author": "Sørlie",
+        "year": "2001",
+        "journal-title": "Proc Natl Acad Sci U S A"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.modpat.2025.100850_bib31",
+        "doi-asserted-by": "crossref",
+        "first-page": "1128",
+        "DOI": "10.1093/annonc/mdu118",
+        "article-title": "Pathological complete response after neoadjuvant chemotherapy is an independent predictive factor irrespective of simplified breast cancer intrinsic subtypes: a landmark and two-step approach analyses from the EORTC 10994/BIG 1-00 phase III trial",
+        "volume": "25",
+        "author": "Bonnefoi",
+        "year": "2014",
+        "journal-title": "Ann Oncol"
+      },
+      {
+        "issue": "15",
+        "key": "10.1016/j.modpat.2025.100850_bib32",
+        "doi-asserted-by": "crossref",
+        "first-page": "1796",
+        "DOI": "10.1200/JCO.2011.38.8595",
+        "article-title": "Definition and impact of pathologic complete response on prognosis after neoadjuvant chemotherapy in various intrinsic breast cancer subtypes",
+        "volume": "30",
+        "author": "von Minckwitz",
+        "year": "2012",
+        "journal-title": "J Clin Oncol"
+      },
+      {
+        "issue": "16",
+        "key": "10.1016/j.modpat.2025.100850_bib33",
+        "doi-asserted-by": "crossref",
+        "first-page": "5158",
+        "DOI": "10.1158/1078-0432.CCR-07-4756",
+        "article-title": "Biological processes associated with breast cancer clinical outcome depend on the molecular subtypes",
+        "volume": "14",
+        "author": "Desmedt",
+        "year": "2008",
+        "journal-title": "Clin Cancer Res"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.modpat.2025.100850_bib34",
+        "doi-asserted-by": "crossref",
+        "first-page": "68",
+        "DOI": "10.1080/0284186X.2016.1237778",
+        "article-title": "Histological grade provides significant prognostic information in addition to breast cancer subtypes defined according to St Gallen 2013",
+        "volume": "56",
+        "author": "Ehinger",
+        "year": "2017",
+        "journal-title": "Acta Oncol"
+      }
+    ],
+    "container-title": [
+      "Modern Pathology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0893395225001474?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0893395225001474?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          6
+        ]
+      ],
+      "date-time": "2026-03-06T14:25:41Z",
+      "timestamp": 1772807141000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0893395225001474"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11
+        ]
+      ]
+    },
+    "references-count": 33,
+    "journal-issue": {
+      "issue": "11",
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            11
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S0893395225001474"
+    ],
+    "URL": "https://doi.org/10.1016/j.modpat.2025.100850",
+    "relation": {},
+    "ISSN": [
+      "0893-3952"
+    ],
+    "issn-type": [
+      {
+        "value": "0893-3952",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Histological Grade Has Clinical Validity in Neoadjuvant-Treated Breast Cancer: A Multicenter Study",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Modern Pathology",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.modpat.2025.100850",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2025 THE AUTHORS. Published by Elsevier Inc. on behalf of the United States & Canadian Academy of Pathology.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "100850"
+  }
+}

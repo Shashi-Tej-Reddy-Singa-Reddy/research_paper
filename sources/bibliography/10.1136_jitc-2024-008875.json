@@ -1,0 +1,1334 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          4
+        ]
+      ],
+      "date-time": "2026-09-04T11:02:02Z",
+      "timestamp": 1788519722472,
+      "version": "build-2803163510"
+    },
+    "reference-count": 95,
+    "publisher": "BMJ",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              1,
+              8
+            ]
+          ],
+          "date-time": "2025-01-08T00:00:00Z",
+          "timestamp": 1736294400000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 7,
+        "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "bmj.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "J Immunother Cancer"
+    ],
+    "accepted": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          12
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Multiplex immunohistochemistry and immunofluorescence (mIHC/IF) are emerging technologies that can be used to help define complex immunophenotypes in tissue, quantify immune cell subsets, and assess the spatial arrangement of marker expression. mIHC/IF assays require concerted efforts to optimize and validate the multiplex staining protocols prior to their application on slides. The best practice guidelines for staining and validation of mIHC/IF assays across platforms were previously published by this task force. The current effort represents a complementary manuscript for mIHC/IF analysis focused on the associated image analysis and data management.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>The Society for Immunotherapy of Cancer convened a task force of pathologists and laboratory leaders from academic centers as well as experts from pharmaceutical and diagnostic companies to develop best practice guidelines for the quantitative image analysis of mIHC/IF output and data management considerations.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Best-practice approaches for image acquisition, color deconvolution and spectral unmixing, tissue and cell segmentation, phenotyping, and algorithm verification are reviewed. Additional quality control (QC) measures such as batch-to-batch correction and QC for assembled images are also discussed. Recommendations for sharing raw outputs, processed results, key analysis programs and source code, and representative photomicrographs from mIHC/IF assays are included. Lastly, multi-institutional harmonization efforts are described.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>mIHC/IF technologies are maturing and are routinely included in research studies and moving towards clinical use. Guidelines for how to perform and standardize image analysis on mIHC/IF-stained slides will likely contribute to more comparable results across laboratories and pave the way for clinical implementation. A checklist encompassing these two-part guidelines for the generation of robust data from quantitative mIHC/IF assays will be provided in a third publication from this task force. While the current effort is mainly focused on best practices for characterizing the tumor microenvironment, these principles are broadly applicable to any mIHC/IF assay and associated image analysis.</jats:p>\n                  </jats:sec>",
+    "DOI": "10.1136/jitc-2024-008875",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          8
+        ]
+      ],
+      "date-time": "2025-01-08T11:09:08Z",
+      "timestamp": 1736334548000
+    },
+    "page": "e008875",
+    "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+    "source": "Crossref",
+    "is-referenced-by-count": 25,
+    "title": [
+      "Society for Immunotherapy of Cancer: updates and best practices for multiplex immunohistochemistry (IHC) and immunofluorescence (IF) image analysis and data sharing"
+    ],
+    "prefix": "10.1136",
+    "volume": "13",
+    "author": [
+      {
+        "given": "Janis M",
+        "family": "Taube",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joel C",
+        "family": "Sunshine",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Angelo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guray",
+        "family": "Akturk",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Margaret",
+        "family": "Eminizer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6375-9060",
+        "authenticated-orcid": false,
+        "given": "Logan L",
+        "family": "Engle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cláudia S",
+        "family": "Ferreira",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sacha",
+        "family": "Gnjatic",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benjamin",
+        "family": "Green",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shirley",
+        "family": "Greenbaum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Noah F",
+        "family": "Greenwald",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cyrus V",
+        "family": "Hedvat",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Travis J",
+        "family": "Hollmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Jiménez-Sánchez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Konstanty",
+        "family": "Korski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ana",
+        "family": "Lako",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Edwin R",
+        "family": "Parra",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marlon C",
+        "family": "Rebelatto",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5820-4397",
+        "authenticated-orcid": false,
+        "given": "David L",
+        "family": "Rimm",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Scott J",
+        "family": "Rodig",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jamie",
+        "family": "Rodriguez-Canales",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeffrey S",
+        "family": "Roskes",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5692-4833",
+        "authenticated-orcid": false,
+        "given": "Kurt A",
+        "family": "Schalper",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emanuel",
+        "family": "Schenck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Keith E",
+        "family": "Steele",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael J",
+        "family": "Surace",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexander S",
+        "family": "Szalay",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael T",
+        "family": "Tetzlaff",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ignacio I",
+        "family": "Wistuba",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jennifer H",
+        "family": "Yearley",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carlo B",
+        "family": "Bifulco",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "239",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          8
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "2025010807103761000_13.1.e008875.1",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1186/s40425-016-0107-3",
+        "article-title": "Novel technologies and emerging biomarkers for personalized cancer immunotherapy",
+        "volume": "4",
+        "author": "Yuan",
+        "year": "2016",
+        "journal-title": "j immunotherapy cancer"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.2",
+        "doi-asserted-by": "crossref",
+        "first-page": "76",
+        "DOI": "10.1186/s40425-016-0178-1",
+        "article-title": "Validation of biomarkers to predict response to immunotherapy in cancer: Volume I — pre-analytical and analytical validation",
+        "volume": "4",
+        "author": "Masucci",
+        "year": "2016",
+        "journal-title": "j immunotherapy cancer"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.3",
+        "doi-asserted-by": "crossref",
+        "first-page": "44",
+        "DOI": "10.1186/s40425-017-0243-4",
+        "article-title": "Identifying baseline immune-related biomarkers to predict clinical outcome of immunotherapy",
+        "volume": "5",
+        "author": "Gnjatic",
+        "year": "2017",
+        "journal-title": "j immunotherapy cancer"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.4",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-018-28944-3",
+        "article-title": "Multiplex immunohistochemistry accurately defines the immune context of metastatic melanoma",
+        "volume": "8",
+        "author": "Halse",
+        "year": "2018",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.5",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1200/PO.19.00086",
+        "article-title": "Biomarker-Driven Oncology Clinical Trials: Key Design Elements, Types, Features, and Practical Considerations",
+        "volume": "3",
+        "author": "Hu",
+        "year": "2019",
+        "journal-title": "JCO Precis Oncol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.6",
+        "doi-asserted-by": "crossref",
+        "first-page": "1349",
+        "DOI": "10.1016/j.jtho.2021.04.016",
+        "article-title": "Intratumoral CD39+CD8+ T Cells Predict Response to Programmed Cell Death Protein-1 or Programmed Death Ligand-1 Blockade in Patients With NSCLC",
+        "volume": "16",
+        "author": "Yeong",
+        "year": "2021",
+        "journal-title": "J Thorac Oncol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Cohen E , Wang D , Engle E , et al . 57 CD8+FoxP3+ cells represent early, effector t-cells and predict outcomes in patients with resectable non-small cell lung carcinoma (nsclc) receiving neoadjuvant anti-pd-1-based therapy. SITC 37th Annual Meeting (SITC 2022) Abstracts; November 2022 doi:10.1136/jitc-2022-SITC2022.0057",
+        "DOI": "10.1136/jitc-2022-SITC2022.0057"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.8",
+        "doi-asserted-by": "crossref",
+        "first-page": "484",
+        "DOI": "10.1016/0016-6480(70)90032-8",
+        "article-title": "Histochemical demonstration of hydroxysteroid dehydrogenase activity in the mature canine ovary",
+        "volume": "14",
+        "author": "Fowler",
+        "year": "1970",
+        "journal-title": "Gen Comp Endocrinol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.9",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1126/science.aba2609",
+        "article-title": "Analysis of multispectral imaging with the AstroPath platform informs efficacy of PD-1 blockade",
+        "volume": "372",
+        "author": "Berry",
+        "year": "2021",
+        "journal-title": "Science"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.10",
+        "first-page": "958",
+        "article-title": "Nursing care study: treatment without surgery for carcinoma of the breast",
+        "volume": "76",
+        "author": "Elliott",
+        "year": "1980",
+        "journal-title": "Nurs Times"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.11",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1136/jitc-2019-000155",
+        "article-title": "The Society for Immunotherapy of Cancer statement on best practices for multiplex immunohistochemistry (IHC) and immunofluorescence (IF) staining and validation",
+        "volume": "8",
+        "author": "Taube",
+        "year": "2020",
+        "journal-title": "J Immunother Cancer"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-1-4939-9773-2_23"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.13",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-017-13942-8",
+        "article-title": "Validation of multiplex immunofluorescence panels using multispectral microscopy for immune-profiling of formalin-fixed and paraffin-embedded human tumor tissues",
+        "volume": "7",
+        "author": "Parra",
+        "year": "2017",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/modpathol.2015.37"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Heindl A , Sestak I , Naidoo K , et al . Relevance of Spatial Heterogeneity of Immune Infiltration for Predicting Risk of Recurrence After Endocrine Therapy of ER+ Breast Cancer. J Natl Cancer Inst 2018;110. doi:10.1093/jnci/djx137",
+        "DOI": "10.1093/jnci/djx137"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1078-0432.CCR-16-0392"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.17",
+        "doi-asserted-by": "crossref",
+        "first-page": "1054",
+        "DOI": "10.1038/s41591-020-0900-x",
+        "article-title": "Geospatial immune variability illuminates differential evolution of lung adenocarcinoma",
+        "volume": "26",
+        "author": "AbdulJabbar",
+        "year": "2020",
+        "journal-title": "Nat Med"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.18",
+        "doi-asserted-by": "crossref",
+        "first-page": "2128",
+        "DOI": "10.1016/S0140-6736(18)30789-X",
+        "article-title": "International validation of the consensus Immunoscore for the classification of colon cancer: a prognostic and accuracy study",
+        "volume": "391",
+        "author": "Pagès",
+        "year": "2018",
+        "journal-title": "The Lancet"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.19",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rodriguez-Canales J , Surace M , Cann J . Abstract 491: tumor heterogeneity and its impact on immunoprofiling data: whole tumor vs regions of interest (roi) analysis of multiplex immunofluorescence in four carcinoma types. American Association for Cancer Research (AACR) 2019 Annual Meeting; Atlanta GA, 2019 doi:10.1158/1538-7445.SABCS18-491",
+        "DOI": "10.1158/1538-7445.SABCS18-491"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.20",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s13058-016-0737-x",
+        "article-title": "Quantitative assessment of the spatial heterogeneity of tumor-infiltrating lymphocytes in breast cancer",
+        "volume": "18",
+        "author": "Mani",
+        "year": "2016",
+        "journal-title": "Breast Cancer Res"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1078-0432.CCR-18-1851"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/jnci/djaa201"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.23",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s13000-014-0216-6",
+        "article-title": "Automated Selection of Hotspots (ASH): enhanced automated segmentation and adaptive step finding for Ki67 hotspot detection in adrenal cortical cancer",
+        "volume": "9",
+        "author": "Lu",
+        "year": "2014",
+        "journal-title": "Diagn Pathol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.24",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0172031",
+        "article-title": "A comparison of Ki-67 counting methods in luminal Breast Cancer: The Average Method vs. the Hot Spot Method",
+        "volume": "12",
+        "author": "Jang",
+        "year": "2017",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.25",
+        "first-page": "291",
+        "article-title": "Quantification of histochemical staining by color deconvolution",
+        "volume": "23",
+        "author": "Ruifrok",
+        "year": "2001",
+        "journal-title": "Anal Quant Cytol Histol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.26",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-017-17204-5",
+        "article-title": "QuPath: Open source software for digital pathology image analysis",
+        "volume": "7",
+        "author": "Bankhead",
+        "year": "2017",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.27",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/srep12096",
+        "article-title": "A Model based Survey of Colour Deconvolution in Diagnostic Brightfield Microscopy: Error Estimation and Spectral Consideration",
+        "volume": "5",
+        "author": "Haub",
+        "year": "2015",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ymeth.2014.08.016"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/bioinformatics/btz751"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/bioinformatics/btaa847"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.31",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41467-022-30168-z",
+        "article-title": "PICASSO allows ultra-multiplexed fluorescence imaging of spatially overlapping proteins without reference spectra measurements",
+        "volume": "13",
+        "author": "Seo",
+        "year": "2022",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.32",
+        "doi-asserted-by": "crossref",
+        "first-page": "2476",
+        "DOI": "10.1200/JCO.20.00201",
+        "article-title": "Neoadjuvant Nivolumab for Patients With Resectable Merkel Cell Carcinoma in the CheckMate 358 Trial",
+        "volume": "38",
+        "author": "Topalian",
+        "year": "2020",
+        "journal-title": "J Clin Oncol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.33",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41467-018-05032-8",
+        "article-title": "A dormant TIL phenotype defines non-small cell lung carcinomas sensitive to immune checkpoint blockers",
+        "volume": "9",
+        "author": "Gettinger",
+        "year": "2018",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.34",
+        "doi-asserted-by": "crossref",
+        "first-page": "100175",
+        "DOI": "10.1016/j.labinv.2023.100175",
+        "article-title": "Whole-Slide Imaging, Mutual Information Registration for Multiplex Immunohistochemistry and Immunofluorescence",
+        "volume": "103",
+        "author": "Doyle",
+        "year": "2023",
+        "journal-title": "Lab Invest"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41587-021-01094-0"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.36",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/cancers14122916",
+        "article-title": "StarDist Image Segmentation Improves Circulating Tumor Cell Detection",
+        "volume": "14",
+        "author": "Stevens",
+        "year": "2022",
+        "journal-title": "Cancers (Basel)"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41592-020-01018-x"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.38",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s40425-018-0404-0",
+        "article-title": "Multidimensional, quantitative assessment of PD-1/PD-L1 expression in patients with Merkel cell carcinoma and association with response to pembrolizumab",
+        "volume": "6",
+        "author": "Giraldo",
+        "year": "2018",
+        "journal-title": "J Immunother Cancer"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/jnci/dji427"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1078-0432.CCR-20-3340"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0002-9440(10)63171-9"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1078-0432.CCR-19-0104"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.43",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41746-023-00795-x",
+        "article-title": "Weakly supervised deep learning to predict recurrence in low-grade endometrial cancer from multiplexed immunofluorescence images",
+        "volume": "6",
+        "author": "Jiménez-Sánchez",
+        "year": "2023",
+        "journal-title": "NPJ Digit Med"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.media.2022.102384"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.45",
+        "first-page": "492",
+        "article-title": "PEPSI: Polarity measurements from spatial proteomics imaging suggest immune cell engagement",
+        "volume": "29",
+        "author": "Wu",
+        "year": "2024",
+        "journal-title": "Pac Symp Biocomput"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.46",
+        "doi-asserted-by": "crossref",
+        "first-page": "104769",
+        "DOI": "10.1016/j.ebiom.2023.104769",
+        "article-title": "Self-supervised deep learning for highly efficient spatial immunophenotyping",
+        "volume": "95",
+        "author": "Zhang",
+        "year": "2023",
+        "journal-title": "EBioMedicine"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nature21349"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1078-0432.CCR-17-2156"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.49",
+        "doi-asserted-by": "crossref",
+        "first-page": "1435",
+        "DOI": "10.1038/s41551-022-00951-w",
+        "article-title": "Graph deep learning for the characterization of tumour microenvironments from spatial protein profiles in tissue specimens",
+        "volume": "6",
+        "author": "Wu",
+        "year": "2022",
+        "journal-title": "Nat Biomed Eng"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.50",
+        "doi-asserted-by": "crossref",
+        "first-page": "247",
+        "DOI": "10.3390/cancers11020247",
+        "article-title": "State-of-the-Art of Profiling Immune Contexture in the Era of Multiplexed Staining and Digital Analysis to Study Paraffin Tumor Tissues",
+        "volume": "11",
+        "author": "Parra",
+        "year": "2019",
+        "journal-title": "Cancers (Basel)"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.51",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s12880-015-0068-x",
+        "article-title": "Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool",
+        "volume": "15",
+        "author": "Taha",
+        "year": "2015",
+        "journal-title": "BMC Med Imaging"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.52",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s13040-016-0088-2",
+        "article-title": "Robust normalization protocols for multiplexed fluorescence bioimage analysis",
+        "volume": "9",
+        "author": "Ahmed Raza",
+        "year": "2016",
+        "journal-title": "BioData Min"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.53",
+        "doi-asserted-by": "crossref",
+        "first-page": "1700",
+        "DOI": "10.1093/bioinformatics/btab877",
+        "article-title": "Quantifying and correcting slide-to-slide variation in multiplexed immunofluorescence images",
+        "volume": "38",
+        "author": "Harris",
+        "year": "2022",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.54",
+        "doi-asserted-by": "crossref",
+        "first-page": "1101",
+        "DOI": "10.1038/s41374-022-00804-9",
+        "article-title": "Quantitative measurement of HER2 expression to subclassify ERBB2 unamplified breast cancer",
+        "volume": "102",
+        "author": "Moutafi",
+        "year": "2022",
+        "journal-title": "Lab Invest"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.55",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1001/jamanetworkopen.2022.52553",
+        "article-title": "Development and Validation of a Machine Learning Model for Detection and Classification of Tertiary Lymphoid Structures in Gastrointestinal Cancers",
+        "volume": "6",
+        "author": "Li",
+        "year": "2023",
+        "journal-title": "JAMA Netw Open"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.56",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1136/jitc-2020-002197",
+        "article-title": "Multi-institutional TSA-amplified Multiplexed Immunofluorescence Reproducibility Evaluation (MITRE) Study",
+        "volume": "9",
+        "author": "Taube",
+        "year": "2021",
+        "journal-title": "J Immunother Cancer"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.57",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/cancers15123109",
+        "article-title": "Comparing and Correcting Spectral Sensitivities between Multispectral Microscopes: A Prerequisite to Clinical Implementation",
+        "volume": "15",
+        "author": "Eminizer",
+        "year": "2023",
+        "journal-title": "Cancers (Basel)"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.58",
+        "doi-asserted-by": "crossref",
+        "first-page": "520",
+        "DOI": "10.1093/bioinformatics/btab686",
+        "article-title": "FLINO: a new method for immunofluorescence bioimage normalization",
+        "volume": "38",
+        "author": "Graf",
+        "year": "2022",
+        "journal-title": "Bioinformatics"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/BIOINFORMATICS/BTAC544"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.60",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-017-04567-y",
+        "article-title": "MIST: Accurate and Scalable Microscopy Image Stitching Tool with Stage Modeling and Error Minimization",
+        "volume": "7",
+        "author": "Chalfoun",
+        "year": "2017",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.61",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/ncomms14836",
+        "article-title": "A BaSiC tool for background and shading correction of optical microscopy images",
+        "volume": "8",
+        "author": "Peng",
+        "year": "2017",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.62",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lin J-R , Izar B , Wang S , et al . Highly multiplexed immunofluorescence imaging of human tissues and tumors using t-CyCIF and conventional optical microscopes. Elife 2018;7. doi:10.7554/eLife.31657",
+        "DOI": "10.7554/eLife.31657"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.63",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cell.2018.07.010"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.64",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-019-41119-y",
+        "article-title": "Ultra-fast and automated immunohistofluorescent multistaining using a microfluidic tissue processor",
+        "volume": "9",
+        "author": "Cappi",
+        "year": "2019",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.65",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lowe DG . Proceedings of the seventh ieee international conference on computer vision1150. Kerkyra, Greece. doi:10.1109/ICCV.1999.790410",
+        "DOI": "10.1109/ICCV.1999.790410"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.66",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0038011",
+        "article-title": "TrakEM2 software for neural circuit reconstruction",
+        "volume": "7",
+        "author": "Cardona",
+        "year": "2012",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.67",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chiaruttini N , Burri O , Haub P , et al . An Open-Source Whole Slide Image Registration Workflow at Cellular Precision Using Fiji, QuPath and Elastix. Front Comput Sci 2022;3. doi:10.3389/fcomp.2021.780026",
+        "DOI": "10.3389/fcomp.2021.780026"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.68",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TMI.2009.2035616"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.69",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fninf.2013.00050",
+        "article-title": "Fast parallel image registration on CPU and GPU for diagnostic classification of Alzheimer’s disease",
+        "volume": "7",
+        "author": "Shamonin",
+        "year": "2013",
+        "journal-title": "Front Neuroinform"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.70",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.crmeth.2022.100348",
+        "article-title": "Spatial statistics is a comprehensive tool for quantifying cell neighbor relationships and biological processes via tissue image analysis",
+        "volume": "2",
+        "author": "Summers",
+        "year": "2022",
+        "journal-title": "Cell Rep Methods"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.71",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/biomet/37.1-2.17"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.72",
+        "first-page": "115",
+        "article-title": "The Contiguity Ratio and Statistical Mapping",
+        "volume": "5",
+        "author": "Geary",
+        "year": "1954",
+        "journal-title": "The Inc Stat"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.73",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nbt.3192"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.74",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41592-021-01358-2"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.75",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1538-4632.1995.tb00338.x"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.76",
+        "doi-asserted-by": "crossref",
+        "first-page": "107523",
+        "DOI": "10.1016/j.celrep.2020.107523",
+        "article-title": "CytoMAP: A Spatial Analysis Toolbox Reveals Features of Myeloid Cell Organization in Lymphoid Tissues",
+        "volume": "31",
+        "author": "Stoltzfus",
+        "year": "2020",
+        "journal-title": "Cell Rep"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.77",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cell.2020.07.005"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.78",
+        "unstructured": "Ester M , Kriegel HP , Sander J . A density-based algorithm for discovering clusters in large spatial databases with noise. Proceedings of the Second International Conference on Knowledge Discovery and Data Mining; Portland, Oregon: AAAI Press, 1996:226–31."
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.79",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1145/2733381",
+        "article-title": "Hierarchical Density Estimates for Data Clustering, Visualization, and Outlier Detection",
+        "volume": "10",
+        "author": "Campello",
+        "year": "2015",
+        "journal-title": "ACM Trans Knowl Discov Data"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.80",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhu Q , Shah S , Dries R , et al . Identification of spatially associated subpopulations by combining scRNAseq and sequential fluorescence in situ hybridization data. Nat Biotechnol 2018. doi:10.1038/nbt.4260",
+        "DOI": "10.1038/nbt.4260"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.81",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nmeth.4634"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.82",
+        "doi-asserted-by": "crossref",
+        "first-page": "193",
+        "DOI": "10.1038/s41592-019-0701-7",
+        "article-title": "Statistical analysis of spatial expression patterns for spatially resolved transcriptomic studies",
+        "volume": "17",
+        "author": "Sun",
+        "year": "2020",
+        "journal-title": "Nat Methods"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.83",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/nmeth.4636"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.84",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/s13059-021-02286-2",
+        "article-title": "Giotto: a toolbox for integrative analysis and visualization of spatial expression data",
+        "volume": "22",
+        "author": "Dries",
+        "year": "2021",
+        "journal-title": "Genome Biol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.85",
+        "doi-asserted-by": "crossref",
+        "first-page": "712",
+        "DOI": "10.1038/s41592-024-02215-8",
+        "article-title": "Benchmarking spatial clustering methods with spatially resolved transcriptomics data",
+        "volume": "21",
+        "author": "Yuan",
+        "year": "2024",
+        "journal-title": "Nat Methods"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.86",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41592-021-01255-8"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.87",
+        "doi-asserted-by": "crossref",
+        "first-page": "296",
+        "DOI": "10.1016/j.canlet.2015.11.018",
+        "article-title": "Computational pathology: Exploring the spatial dimension of tumor ecology",
+        "volume": "380",
+        "author": "Nawaz",
+        "year": "2016",
+        "journal-title": "Cancer Lett"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.88",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/ncomms15095",
+        "article-title": "Spatial computation of intratumoral T cells correlates with survival of patients with pancreatic cancer",
+        "volume": "8",
+        "author": "Carstens",
+        "year": "2017",
+        "journal-title": "Nat Commun"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.89",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41592-021-01308-y"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.90",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41597-023-02108-z",
+        "article-title": "Cross-platform dataset of multiplex fluorescent cellular object image annotations",
+        "volume": "10",
+        "author": "Aleynick",
+        "year": "2023",
+        "journal-title": "Sci Data"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.91",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41592-022-01482-7"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.92",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/sdata.2016.18"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.93",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1078-0432.CCR-21-2051"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.94",
+        "doi-asserted-by": "crossref",
+        "first-page": "187",
+        "DOI": "10.1038/s41586-019-1629-x",
+        "article-title": "The human body at cellular resolution: the NIH Human Biomolecular Atlas Program",
+        "volume": "574",
+        "author": "Snyder",
+        "year": "2019",
+        "journal-title": "Nature New Biol"
+      },
+      {
+        "key": "2025010807103761000_13.1.e008875.95",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/2159-8290.cd-22-1015"
+      }
+    ],
+    "container-title": [
+      "Journal for ImmunoTherapy of Cancer"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://syndication.highwire.org/content/doi/10.1136/jitc-2024-008875",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          8
+        ]
+      ],
+      "date-time": "2025-01-08T11:09:28Z",
+      "timestamp": 1736334568000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://jitc.bmj.com/lookup/doi/10.1136/jitc-2024-008875"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1
+        ]
+      ]
+    },
+    "references-count": 95,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1136/jitc-2024-008875"
+    ],
+    "URL": "https://doi.org/10.1136/jitc-2024-008875",
+    "relation": {},
+    "ISSN": [
+      "2051-1426"
+    ],
+    "issn-type": [
+      {
+        "value": "2051-1426",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          1
+        ]
+      ]
+    }
+  }
+}

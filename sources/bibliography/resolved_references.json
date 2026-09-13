@@ -1,0 +1,4649 @@
+[
+  {
+    "doi": "10.1002/cncr.34828",
+    "title": [
+      "Increased survival of women with luminal breast cancer and progesterone receptor immunohistochemical expression of greater than 10%"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4850-094X",
+        "authenticated-orcid": false,
+        "given": "Steven",
+        "family": "Lehrer",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Radiation Oncology Icahn School of Medicine at Mount Sinai  New York New York USA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Peter H.",
+        "family": "Rheinstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Severn Health Solutions  Severna Park Maryland USA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Cancer"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          27
+        ]
+      ]
+    },
+    "volume": "129",
+    "issue": "13",
+    "page": "2103-2104",
+    "article_number": null,
+    "abstract": null,
+    "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.34828",
+    "error": null
+  },
+  {
+    "doi": "10.1002/cyto.a.23035",
+    "title": [
+      "Simultaneous automatic scoring and co‐registration of hormone receptors in tumor areas in whole slide images of breast cancer tissue slides"
+    ],
+    "authors": [
+      {
+        "given": "Nicholas",
+        "family": "Trahearn",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science University of Warwick Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yee Wah",
+        "family": "Tsang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology University of Warwick Coventry United Kingdom"
+          },
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ian A.",
+        "family": "Cree",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Snead",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology University of Warwick Coventry United Kingdom"
+          },
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Epstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Mathematics Institute, University of Warwick Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Nasir",
+        "family": "Rajpoot",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science University of Warwick Coventry United Kingdom"
+          },
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Cytometry Part A"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          23
+        ]
+      ]
+    },
+    "volume": "91",
+    "issue": "6",
+    "page": "585-594",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Automation of downstream analysis may offer many potential benefits to routine histopathology. One area of interest for automation is in the scoring of multiple immunohistochemical markers to predict the patient's response to targeted therapies. Automated serial slide analysis of this kind requires robust registration to identify common tissue regions across sections. We present an automated method for co‐localized scoring of Estrogen Receptor and Progesterone Receptor (ER/PR) in breast cancer core biopsies using whole slide images. Regions of tumor in a series of fifty consecutive breast core biopsies were identified by annotation on H&amp;E whole slide images. Sequentially cut immunohistochemical stained sections were scored manually, before being digitally scanned and then exported into JPEG 2000 format. A two‐stage registration process was performed to identify the annotated regions of interest in the immunohistochemistry sections, which were then scored using the Allred system. Overall correlation between manual and automated scoring for ER and PR was 0.944 and 0.883, respectively, with 90% of ER and 80% of PR scores within in one point or less of agreement. This proof of principle study indicates slide registration can be used as a basis for automation of the downstream analysis for clinically relevant biomarkers in the majority of cases. The approach is likely to be improved by implantation of safeguarding analysis steps post registration. © 2016 International Society for Advancement of Cytometry</jats:p>",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/cyto.a.23035",
+    "error": null
+  },
+  {
+    "doi": "10.1016/j.clbc.2023.06.004",
+    "title": [
+      "A Review of AI-Based Radiomics and Computational Pathology Approaches in Triple-Negative Breast Cancer: Current Applications and Perspectives"
+    ],
+    "authors": [
+      {
+        "given": "Germán",
+        "family": "Corredor",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Satvika",
+        "family": "Bharadwaj",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tilak",
+        "family": "Pathak",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vidya Sankar",
+        "family": "Viswanathan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paula",
+        "family": "Toro",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anant",
+        "family": "Madabhushi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Clinical Breast Cancer"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "8",
+    "page": "800-812",
+    "article_number": null,
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1526820923001611",
+    "error": null
+  },
+  {
+    "doi": "10.1016/j.eswa.2021.116471",
+    "title": [
+      "Deep learning-based instance segmentation for the precise automated quantification of digital breast cancer immunohistochemistry images"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1609-0429",
+        "authenticated-orcid": false,
+        "given": "Blanca Maria",
+        "family": "Priego-Torres",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Barbara",
+        "family": "Lobato-Delgado",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7349-8802",
+        "authenticated-orcid": false,
+        "given": "Lidia",
+        "family": "Atienza-Cuevas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5603-0936",
+        "authenticated-orcid": false,
+        "given": "Daniel",
+        "family": "Sanchez-Morillo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Expert Systems with Applications"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          5
+        ]
+      ]
+    },
+    "volume": "193",
+    "issue": null,
+    "page": "116471",
+    "article_number": "116471",
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0957417421017516",
+    "error": null
+  },
+  {
+    "doi": "10.1016/j.humpath.2025.105819",
+    "title": [
+      "Artificial intelligence in breast pathology: Overview and recent updates"
+    ],
+    "authors": [
+      {
+        "given": "Sneha",
+        "family": "Datwani",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hikmat",
+        "family": "Khan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad Khalid Khan",
+        "family": "Niazi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anil V.",
+        "family": "Parwani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1325-1696",
+        "authenticated-orcid": false,
+        "given": "Zaibo",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Human Pathology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          8
+        ]
+      ]
+    },
+    "volume": "162",
+    "issue": null,
+    "page": "105819",
+    "article_number": "105819",
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0046817725001066",
+    "error": null
+  },
+  {
+    "doi": "10.1016/j.jpi.2022.100122",
+    "title": [
+      "Integrating and validating automated digital imaging analysis of estrogen receptor immunohistochemistry in a fully digital workflow for clinical use"
+    ],
+    "authors": [
+      {
+        "given": "Saba",
+        "family": "Shafi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David A.",
+        "family": "Kellough",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giovanni",
+        "family": "Lujan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Swati",
+        "family": "Satturwar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anil V.",
+        "family": "Parwani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zaibo",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal of Pathology Informatics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": null,
+    "page": "100122",
+    "article_number": "100122",
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S2153353922007167",
+    "error": null
+  },
+  {
+    "doi": "10.1016/j.media.2024.103289",
+    "title": [
+      "PathoDuet: Foundation models for pathological slide analysis of H&amp;E and IHC stains"
+    ],
+    "authors": [
+      {
+        "given": "Shengyi",
+        "family": "Hua",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0004-4216-3876",
+        "authenticated-orcid": false,
+        "given": "Fang",
+        "family": "Yan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tianle",
+        "family": "Shen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lei",
+        "family": "Ma",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3999-1449",
+        "authenticated-orcid": false,
+        "given": "Xiaofan",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Medical Image Analysis"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          10
+        ]
+      ]
+    },
+    "volume": "97",
+    "issue": null,
+    "page": "103289",
+    "article_number": "103289",
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S1361841524002147",
+    "error": null
+  },
+  {
+    "doi": "10.1016/j.modpat.2025.100850",
+    "title": [
+      "Histological Grade Has Clinical Validity in Neoadjuvant-Treated Breast Cancer: A Multicenter Study"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-5893-1373",
+        "authenticated-orcid": false,
+        "given": "Sanna",
+        "family": "Steen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Constance",
+        "family": "Boissin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mattias",
+        "family": "Rantalainen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0972-4633",
+        "authenticated-orcid": false,
+        "given": "Balazs",
+        "family": "Acs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Johan",
+        "family": "Hartman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Modern Pathology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11
+        ]
+      ]
+    },
+    "volume": "38",
+    "issue": "11",
+    "page": "100850",
+    "article_number": "100850",
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0893395225001474",
+    "error": null
+  },
+  {
+    "doi": "10.1038/s41379-021-00908-5",
+    "title": [
+      "Digital validation of breast biomarkers (ER, PR, AR, and HER2) in cytology specimens using three different scanners"
+    ],
+    "authors": [
+      {
+        "given": "Abeer M.",
+        "family": "Salama",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthew G.",
+        "family": "Hanna",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dilip",
+        "family": "Giri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brie",
+        "family": "Kezlarian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc-Henri",
+        "family": "Jean",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Oscar",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christina",
+        "family": "Vallejo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4737-8468",
+        "authenticated-orcid": false,
+        "given": "Edi",
+        "family": "Brogi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6288-5244",
+        "authenticated-orcid": false,
+        "given": "Marcia",
+        "family": "Edelweiss",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Modern Pathology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          1
+        ]
+      ]
+    },
+    "volume": "35",
+    "issue": "1",
+    "page": "52-59",
+    "article_number": null,
+    "abstract": null,
+    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0893395222003507",
+    "error": null
+  },
+  {
+    "doi": "10.1038/s41467-020-19334-3",
+    "title": [
+      "Deep learning-enabled breast cancer hormonal receptor status determination from base-level H&amp;E stains"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5191-2726",
+        "authenticated-orcid": false,
+        "given": "Nikhil",
+        "family": "Naik",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ali",
+        "family": "Madani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andre",
+        "family": "Esteva",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nitish Shirish",
+        "family": "Keskar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3400-6614",
+        "authenticated-orcid": false,
+        "given": "Michael F.",
+        "family": "Press",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5787-5009",
+        "authenticated-orcid": false,
+        "given": "Daniel",
+        "family": "Ruderman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David B.",
+        "family": "Agus",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard",
+        "family": "Socher",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Nature Communications"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "1",
+    "page": null,
+    "article_number": "5727",
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>For newly diagnosed breast cancer, estrogen receptor status (ERS) is a key molecular marker used for prognosis and treatment decisions. During clinical management, ERS is determined by pathologists from immunohistochemistry (IHC) staining of biopsied tissue for the targeted receptor, which highlights the presence of cellular surface antigens. This is an expensive, time-consuming process which introduces discordance in results due to variability in IHC preparation and pathologist subjectivity. In contrast, hematoxylin and eosin (H&amp;E) staining—which highlights cellular morphology—is quick, less expensive, and less variable in preparation. Here we show that machine learning can determine molecular marker status, as assessed by hormone receptors, directly from cellular morphology. We develop a multiple instance learning-based deep neural network that determines ERS from H&amp;E-stained whole slide images (WSI). Our algorithm—trained strictly with WSI-level annotations—is accurate on a varied, multi-country dataset of 3,474 patients, achieving an area under the curve (AUC) of 0.92 for sensitivity and specificity. Our approach has the potential to augment clinicians’ capabilities in cancer prognosis and theragnosis by harnessing biological signals imperceptible to the human eye.</jats:p>",
+    "url": "https://www.nature.com/articles/s41467-020-19334-3",
+    "error": null
+  },
+  {
+    "doi": "10.1038/s41598-022-19112-9",
+    "title": [
+      "Deep learning-based breast cancer grading and survival analysis on whole-slide histopathology images"
+    ],
+    "authors": [
+      {
+        "given": "Suzanne C.",
+        "family": "Wetstein",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vincent M. T.",
+        "family": "de Jong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nikolas",
+        "family": "Stathonikos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Opdam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gwen M. H. E.",
+        "family": "Dackus",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Josien P. W.",
+        "family": "Pluim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paul J.",
+        "family": "van Diest",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mitko",
+        "family": "Veta",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Scientific Reports"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          6
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "page": null,
+    "article_number": "15102",
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Breast cancer tumor grade is strongly associated with patient survival. In current clinical practice, pathologists assign tumor grade after visual analysis of tissue specimens. However, different studies show significant inter-observer variation in breast cancer grading. Computer-based breast cancer grading methods have been proposed but only work on specifically selected tissue areas and/or require labor-intensive annotations to be applied to new datasets. In this study, we trained and evaluated a deep learning-based breast cancer grading model that works on whole-slide histopathology images. The model was developed using whole-slide images from 706 young (&lt; 40 years) invasive breast cancer patients with corresponding tumor grade (low/intermediate vs. high), and its constituents nuclear grade, tubule formation and mitotic rate. The performance of the model was evaluated using Cohen’s kappa on an independent test set of 686 patients using annotations by expert pathologists as ground truth. The predicted low/intermediate (<jats:italic>n</jats:italic> = 327) and high (<jats:italic>n</jats:italic> = 359) grade groups were used to perform survival analysis. The deep learning system distinguished low/intermediate versus high tumor grade with a Cohen’s Kappa of 0.59 (80% accuracy) compared to expert pathologists. In subsequent survival analysis the two groups predicted by the system were found to have a significantly different overall survival (OS) and disease/recurrence-free survival (DRFS/RFS) (<jats:italic>p</jats:italic> &lt; 0.05). Univariate Cox hazard regression analysis showed statistically significant hazard ratios (<jats:italic>p</jats:italic> &lt; 0.05). After adjusting for clinicopathologic features and stratifying for molecular subtype the hazard ratios showed a trend but lost statistical significance for all endpoints. In conclusion, we developed a deep learning-based model for automated grading of breast cancer on whole-slide images. The model distinguishes between low/intermediate and high grade tumors and finds a trend in the survival of the two predicted groups.</jats:p>",
+    "url": "https://www.nature.com/articles/s41598-022-19112-9",
+    "error": null
+  },
+  {
+    "doi": "10.1093/ajcp/aqab191.052",
+    "title": [
+      "To evaluate if ultrasound gel or water-based media affects ER/PR staining patterns on breast core biopsy specimens"
+    ],
+    "authors": [
+      {
+        "given": "J K",
+        "family": "Chng",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Pathology, Singapore General Hospital, Singapore, SINGAPORE"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "G",
+        "family": "Mihir",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "KK Women’s and Children’s Hospital, Singapore, SINGAPORE"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Y",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "KK Women’s and Children’s Hospital, Singapore, SINGAPORE"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "C",
+        "family": "Tan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "KK Women’s and Children’s Hospital, Singapore, SINGAPORE"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "S",
+        "family": "Mansor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "KK Women’s and Children’s Hospital, Singapore, SINGAPORE"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "American Journal of Clinical Pathology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          10,
+          1
+        ]
+      ]
+    },
+    "volume": "156",
+    "issue": "Supplement_1",
+    "page": "S27-S27",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:sec>\n                  <jats:title>Introduction/Objective</jats:title>\n                  <jats:p>IHC staining for biomarkers ER, PR and HER-2 (CerB2) forms an essential component of breast cancer management and prognostication. Staining for these biomarkers is dependent on optimal fixation of the specimen in formalin. Scoring systems employed for ER and PR grade the intensity of the nuclear staining along with the percentage of the cells stained. This study aims to determine if ultrasound gel used during core biopsy as opposed to water affects immunohistochemical staining of biomarkers ER and PR in breast cancer specimens, following an observation that ultrasound gel assisted core biopsies may affect ER/PR nuclear staining scores through excess cytoplasmic staining.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Methods/Case Report</jats:title>\n                  <jats:p>We included a total of 50 cases of invasive breast carcinoma diagnosed on core biopsy from KK Women’s and Children’s Hospital from February 2019 to July 2020. These included 25 cases with gel and 25 cases with water applied to the breast prior to the procedure. All biopsies were optimally fixed in formalin as per recommended latest ASCO/CAP guidelines. The control group included 25 resection cases of invasive breast carcinoma which had neither gel nor water and had been optimally fixed in formalin. Cytoplasmic staining for ER and PR was graded as being present or absent and was compared against the excision specimens (control group) to determine if using the gel was significant in producing cytoplasmic staining. The data was analyzed on SPSS using multiple logistic regression.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Results (if a Case Study enter NA)</jats:title>\n                  <jats:p>Using the gel appeared to be statistically significant in producing cytoplasmic staining for ER (p=0.042) as opposed to using water (p=0.274). For PR staining, both gel-based (p=0.250) and water-based media (p=0.286) were not statistically significant in causing cytoplasmic staining.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Conclusion</jats:title>\n                  <jats:p>The preliminary findings of this small retrospective case-control study gives an insight that gel-based media may have a role in causing cytoplasmic staining for oestrogen receptor in breast cancer biopsy specimens which may interfere with accurate scoring and impact results of external quality assurance schemes to which laboratories subscribe to. However the study is limited by the small sample size and exclusion of any other pre- analytical factors like needle bore or number of cores taken which may have had an impact on the staining.</jats:p>\n               </jats:sec>",
+    "url": "https://academic.oup.com/ajcp/article/156/Supplement_1/S27/6413092",
+    "error": null
+  },
+  {
+    "doi": "10.1093/ajcp/aqad150.223",
+    "title": [
+      "Qualitopix: Artificial intelligence-based quantitative quality assurance of immunohistochemistry staining-The Henry Ford Health experience"
+    ],
+    "authors": [
+      {
+        "given": "O",
+        "family": "Baba",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Pathology and Laboratory Medicine, Henry Ford Health , Detroit, Michigan , UNITED STATES"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "American Journal of Clinical Pathology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ]
+    },
+    "volume": "160",
+    "issue": "Supplement_1",
+    "page": "S101-S102",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:sec>\n                  <jats:title>Introduction/Objective</jats:title>\n                  <jats:p>Immunohistochemistry (IHC) offers crucial patient data for diagnosis, prognosis, and treatment. Pathologists currently assess stain quality subjectively, comparing control sections to patient tissue. Qualitopix (Visiopharm, Denmark) is a cloud-based platform that enables objective, quantitative analysis of staining consistency through external cell line controls.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Methods/Case Report</jats:title>\n                  <jats:p>Over six months, we tested 1121 slides from five cell-line blocks with epitopes of different intensities for ER, PR, Ki-67, Her-2 Neu, and PD-L1. Slides were stained using Ventana Benchmark Ultra (Roche, Basel, Switzerland) for ER, PR, and Her-2 and Dako Omnis (Agilent, Santa Clara, California, United states) for Ki-67 and PD-L1. They were scanned with DP 200 scanner (Roche) and uploaded to Qualitopix for image analysis. Cells were detected using artificial intelligence and classified based on diaminobenzidine (DAB) staining intensity, reported as H-scores (0-100). Outliers were determined at 1 standard deviation. a selection of outliers was rescanned. Inter- scanner comparisons and repeatability studies were performed for ER and 50 within and between the DP 200 and HT scanners (Roche).</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Results (if a Case Study enter NA)</jats:title>\n                  <jats:p>Our analysis revealed a 26-34% rate of outliers at 1 SD for the five stains, 10 times higher than the currently reported number from our lab. Most outliers (70-100%) remained out of range at rescanning, suggesting pre-analytical technical issues. 5-33% of slides failed analysis due to technical errors. Poor discrimination between sequential cores of varying intensity for ER and Ki-67 was noted. Inter-scanner comparison and repeatability studies demonstrated precise and consistent H-scores within and across both scanning platforms for ER and PR.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Conclusion</jats:title>\n                  <jats:p>Qualitopix offers automated, objective, and quantitative quality assurance for IHC stain quality assessment, a hitherto manual, subjective and qualitative-driven process. Our findings emphasize the need for continuous IHC quality monitoring. The origin of outliers, technical failures, and their correlation with pathologist's subjective findings require further investigation.</jats:p>\n               </jats:sec>",
+    "url": "https://academic.oup.com/ajcp/article/160/Supplement_1/S101/7455591",
+    "error": null
+  },
+  {
+    "doi": "10.1093/bioinformatics/btac381",
+    "title": [
+      "Deep learning for survival analysis in breast cancer with whole slide image data"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3833-9475",
+        "authenticated-orcid": false,
+        "given": "Huidong",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science, Stony Brook University , Stony Brook, NY 11794, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tahsin",
+        "family": "Kurc",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Biomedical Informatics, Stony Brook University , Stony Brook, NY 11794, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Bioinformatics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          8
+        ]
+      ]
+    },
+    "volume": "38",
+    "issue": "14",
+    "page": "3629-3637",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title><jats:sec><jats:title>Motivation</jats:title><jats:p>Whole slide tissue images contain detailed data on the sub-cellular structure of cancer. Quantitative analyses of this data can lead to novel biomarkers for better cancer diagnosis and prognosis and can improve our understanding of cancer mechanisms. Such analyses are challenging to execute because of the sizes and complexity of whole slide image data and relatively limited volume of training data for machine learning methods.</jats:p></jats:sec><jats:sec><jats:title>Results</jats:title><jats:p>We propose and experimentally evaluate a multi-resolution deep learning method for breast cancer survival analysis. The proposed method integrates image data at multiple resolutions and tumor, lymphocyte and nuclear segmentation results from deep learning models. Our results show that this approach can significantly improve the deep learning model performance compared to using only the original image data. The proposed approach achieves a c-index value of 0.706 compared to a c-index value of 0.551 from an approach that uses only color image data at the highest image resolution. Furthermore, when clinical features (sex, age and cancer stage) are combined with image data, the proposed approach achieves a c-index of 0.773.</jats:p></jats:sec><jats:sec><jats:title>Availability and implementation</jats:title><jats:p>https://github.com/SBU-BMI/deep_survival_analysis</jats:p></jats:sec>",
+    "url": "https://academic.oup.com/bioinformatics/article/38/14/3629/6604265",
+    "error": null
+  },
+  {
+    "doi": "10.1109/38.946629",
+    "title": [
+      "Color transfer between images"
+    ],
+    "authors": [
+      {
+        "given": "E.",
+        "family": "Reinhard",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Adhikhmin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "B.",
+        "family": "Gooch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P.",
+        "family": "Shirley",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "IEEE Computer Graphics and Applications"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "4",
+    "page": "34-41",
+    "article_number": null,
+    "abstract": null,
+    "url": "http://ieeexplore.ieee.org/document/946629/",
+    "error": null
+  },
+  {
+    "doi": "10.1109/ACCESS.2020.3011294",
+    "title": [
+      "An Advanced Automated Image Analysis Model for Scoring of ER, PR, HER-2 and Ki-67 in Breast Carcinoma"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6861-6595",
+        "authenticated-orcid": false,
+        "given": "Min",
+        "family": "Feng",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7376-1706",
+        "authenticated-orcid": false,
+        "given": "Jie",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9920-7199",
+        "authenticated-orcid": false,
+        "given": "Xuhui",
+        "family": "Xiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9677-3475",
+        "authenticated-orcid": false,
+        "given": "Yang",
+        "family": "Deng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0559-9449",
+        "authenticated-orcid": false,
+        "given": "Yanyan",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4822-4471",
+        "authenticated-orcid": false,
+        "given": "Zhang",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7046-8480",
+        "authenticated-orcid": false,
+        "given": "Zhongxi",
+        "family": "Zheng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8413-3270",
+        "authenticated-orcid": false,
+        "given": "Ji",
+        "family": "Bao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7472-6443",
+        "authenticated-orcid": false,
+        "given": "Hong",
+        "family": "Bu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "IEEE Access"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": null,
+    "page": "108441-108451",
+    "article_number": null,
+    "abstract": null,
+    "url": "https://ieeexplore.ieee.org/document/9146137/",
+    "error": null
+  },
+  {
+    "doi": "10.1109/ACCESS.2023.3296848",
+    "title": [
+      "Multi-Configuration Analysis of DenseNet Architecture for Whole Slide Image Scoring of ER-IHC"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6364-6341",
+        "authenticated-orcid": false,
+        "given": "Wan Siti Halimatul Munirah Wan",
+        "family": "Ahmad",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5382-6269",
+        "authenticated-orcid": false,
+        "given": "Mohammad Faizal",
+        "family": "Ahmad Fauzi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7173-9353",
+        "authenticated-orcid": false,
+        "given": "Md Jahid",
+        "family": "Hasan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1341-6366",
+        "authenticated-orcid": false,
+        "given": "Zaka Ur",
+        "family": "Rehman",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jenny Tung Hiong",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Sarawak General Hospital, Kuching, Sarawak, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "See Yee",
+        "family": "Khor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hospital Seberang Jaya, Seberang Jaya, Penang, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8325-0117",
+        "authenticated-orcid": false,
+        "given": "Lai-Meng",
+        "family": "Looi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4308-131X",
+        "authenticated-orcid": false,
+        "given": "Fazly Salleh",
+        "family": "Abas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering and Technology, Multimedia University, Ayer Keroh, Malacca, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1116-1005",
+        "authenticated-orcid": false,
+        "given": "Afzan",
+        "family": "Adam",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Center for Artificial Intelligence Technology, Faculty of Information Science and Technology, Universiti Kebangsaan Malaysia, Bangi, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8627-0161",
+        "authenticated-orcid": false,
+        "given": "Elaine Wan Ling",
+        "family": "Chan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Fusionex AI Laboratory, International Medical University, Kuala Lumpur, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1496-2417",
+        "authenticated-orcid": false,
+        "given": "Sei-Ichiro",
+        "family": "Kamata",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Kamata Laboratory, Waseda University, Kitakyushu-shi, Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "IEEE Access"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": null,
+    "page": "79911-79928",
+    "article_number": null,
+    "abstract": null,
+    "url": "https://ieeexplore.ieee.org/document/10187125/",
+    "error": null
+  },
+  {
+    "doi": "10.1109/TENCON50793.2020.9293726",
+    "title": [
+      "Cells Detection and Segmentation in ER-IHC Stained Breast Histopathology Images"
+    ],
+    "authors": [
+      {
+        "given": "M. F.",
+        "family": "Jamaluddin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "M. F. A.",
+        "family": "Fauzi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "F. S.",
+        "family": "Abas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "J. T. H.",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "S. Y.",
+        "family": "Khor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "K. H.",
+        "family": "Teoh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "L. M.",
+        "family": "Looi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "2020 IEEE REGION 10 CONFERENCE (TENCON)"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ]
+    },
+    "volume": null,
+    "issue": null,
+    "page": "73-76",
+    "article_number": null,
+    "abstract": null,
+    "url": "https://ieeexplore.ieee.org/document/9293726/",
+    "error": null
+  },
+  {
+    "doi": "10.1136/jclinpath-2021-207464",
+    "title": [
+      "Clinicopathological significance of WT1 expression in invasive breast carcinoma with &gt;90% mucinous component"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9788-1534",
+        "authenticated-orcid": false,
+        "given": "Xiaoli",
+        "family": "Xu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1217-1838",
+        "authenticated-orcid": false,
+        "given": "Rui",
+        "family": "Bi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ruohong",
+        "family": "Shui",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Baohua",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yufan",
+        "family": "Cheng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Tu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wentao",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Fudan University Shanghai Cancer Center, Shanghai, China"
+          },
+          {
+            "name": "Department of Oncology, Shanghai Medical College, Fudan University, Shanghai, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal of Clinical Pathology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          7,
+          8
+        ]
+      ]
+    },
+    "volume": "75",
+    "issue": "12",
+    "page": "832-836",
+    "article_number": null,
+    "abstract": "<jats:sec>\n                    <jats:title>Aims</jats:title>\n                    <jats:p>This study was aimed to investigate the clinicopathological significance of immunohistochemical (IHC) Wilm’s tumour 1 (WT1) expression in invasive breast carcinoma with &gt;90% mucinous components.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>One hundred specimens of invasive breast carcinoma with &gt;90% mucinous component were collected. All H&amp;E-stained slides were reviewed, and the clinicopathological data, including sex, age, tumour size, nuclear grade, histological grade, growth pattern and lymph node (LN) status, were collected. IHC staining of WT1, oestrogen receptor (ER), progesterone receptor (PR), human epidermal growth factor receptor 2 (HER2) and Ki-67 was performed. Fluorescence in situ hybridisation was used to verify the amplification of the HER2 gene. The relationship between WT1 expression and clinicopathological features was analysed statistically.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>WT1 expression was detected in 67% (67/100) of invasive breast carcinoma with &gt;90% mucinous components. WT1 expression was significantly associated with low-to-intermediate nuclear grade/histological grade, ER and PR positivity, HER2 negativity, Ki-67 proliferation index &lt;30% and noLN metastasis (all p&lt;0.001). Micropapillary architecture was observed in 80% of cases. WT1 expression was not significantly correlated with different percentage of micropapillary components (p=0.422). None of the histological grade 3 tumours, tumours with HER2 overexpression/amplification and triple-negative specimens showed WT1 expression.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>WT1 expression was significantly related with low-intermediate nuclear/histological grade, ER positivity, HER2 negativity, a lower Ki-67 proliferation index and no LN metastasis in invasive breast carcinoma with &gt;90% mucinous component. The micropapillary growth pattern in this type of tumour did not show a specific relationship with WT1 expression.</jats:p>\n                  </jats:sec>",
+    "url": "https://jcp.bmj.com/lookup/doi/10.1136/jclinpath-2021-207464",
+    "error": null
+  },
+  {
+    "doi": "10.1136/jitc-2024-008875",
+    "title": [
+      "Society for Immunotherapy of Cancer: updates and best practices for multiplex immunohistochemistry (IHC) and immunofluorescence (IF) image analysis and data sharing"
+    ],
+    "authors": [
+      {
+        "given": "Janis M",
+        "family": "Taube",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joel C",
+        "family": "Sunshine",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Angelo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guray",
+        "family": "Akturk",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Margaret",
+        "family": "Eminizer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6375-9060",
+        "authenticated-orcid": false,
+        "given": "Logan L",
+        "family": "Engle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cláudia S",
+        "family": "Ferreira",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sacha",
+        "family": "Gnjatic",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Benjamin",
+        "family": "Green",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shirley",
+        "family": "Greenbaum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Noah F",
+        "family": "Greenwald",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cyrus V",
+        "family": "Hedvat",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Travis J",
+        "family": "Hollmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "Jiménez-Sánchez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Konstanty",
+        "family": "Korski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ana",
+        "family": "Lako",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Edwin R",
+        "family": "Parra",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marlon C",
+        "family": "Rebelatto",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5820-4397",
+        "authenticated-orcid": false,
+        "given": "David L",
+        "family": "Rimm",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Scott J",
+        "family": "Rodig",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jamie",
+        "family": "Rodriguez-Canales",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeffrey S",
+        "family": "Roskes",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5692-4833",
+        "authenticated-orcid": false,
+        "given": "Kurt A",
+        "family": "Schalper",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emanuel",
+        "family": "Schenck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Keith E",
+        "family": "Steele",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael J",
+        "family": "Surace",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexander S",
+        "family": "Szalay",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael T",
+        "family": "Tetzlaff",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ignacio I",
+        "family": "Wistuba",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jennifer H",
+        "family": "Yearley",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carlo B",
+        "family": "Bifulco",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal for ImmunoTherapy of Cancer"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          1
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "1",
+    "page": "e008875",
+    "article_number": null,
+    "abstract": "<jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Multiplex immunohistochemistry and immunofluorescence (mIHC/IF) are emerging technologies that can be used to help define complex immunophenotypes in tissue, quantify immune cell subsets, and assess the spatial arrangement of marker expression. mIHC/IF assays require concerted efforts to optimize and validate the multiplex staining protocols prior to their application on slides. The best practice guidelines for staining and validation of mIHC/IF assays across platforms were previously published by this task force. The current effort represents a complementary manuscript for mIHC/IF analysis focused on the associated image analysis and data management.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>The Society for Immunotherapy of Cancer convened a task force of pathologists and laboratory leaders from academic centers as well as experts from pharmaceutical and diagnostic companies to develop best practice guidelines for the quantitative image analysis of mIHC/IF output and data management considerations.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Best-practice approaches for image acquisition, color deconvolution and spectral unmixing, tissue and cell segmentation, phenotyping, and algorithm verification are reviewed. Additional quality control (QC) measures such as batch-to-batch correction and QC for assembled images are also discussed. Recommendations for sharing raw outputs, processed results, key analysis programs and source code, and representative photomicrographs from mIHC/IF assays are included. Lastly, multi-institutional harmonization efforts are described.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>mIHC/IF technologies are maturing and are routinely included in research studies and moving towards clinical use. Guidelines for how to perform and standardize image analysis on mIHC/IF-stained slides will likely contribute to more comparable results across laboratories and pave the way for clinical implementation. A checklist encompassing these two-part guidelines for the generation of robust data from quantitative mIHC/IF assays will be provided in a third publication from this task force. While the current effort is mainly focused on best practices for characterizing the tumor microenvironment, these principles are broadly applicable to any mIHC/IF assay and associated image analysis.</jats:p>\n                  </jats:sec>",
+    "url": "https://jitc.bmj.com/lookup/doi/10.1136/jitc-2024-008875",
+    "error": null
+  },
+  {
+    "doi": "10.1158/1538-7445.am2023-5357",
+    "title": [
+      "Abstract 5357: Estrogen receptor gene expression prediction from H&amp;E-stained whole slide images"
+    ],
+    "authors": [
+      {
+        "given": "Anvita A.",
+        "family": "Srinivas",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "1Google Health, Palo Alto, CA;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ronnachai",
+        "family": "Jaroensri",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Google Health, Palo Alto, CA;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ellery",
+        "family": "Wulczyn",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Google Health, Palo Alto, CA;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "James H.",
+        "family": "Wren",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "2Henry M Jackson Foundation, Bethesda, MD;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Elaine E.",
+        "family": "Thompson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "2Henry M Jackson Foundation, Bethesda, MD;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Niels",
+        "family": "Olson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "3US Navy, Washington, DC;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Fabien",
+        "family": "Beckers",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "4Verily, South San Francisco, CA."
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Melissa",
+        "family": "Miao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "4Verily, South San Francisco, CA."
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Google Health, Palo Alto, CA;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Cameron",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Google Health, Palo Alto, CA;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "David F.",
+        "family": "Steiner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Google Health, Palo Alto, CA;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Cancer Research"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    },
+    "volume": "83",
+    "issue": "7_Supplement",
+    "page": "5357-5357",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:p>Gene expression profiling (GEP) represents an important approach to inform breast cancer treatment. However, access to GEP involves challenges associated with cost, tissue transportation, and turn around time. In this work, we explore the prediction of estrogen receptor gene (ESR1) expression directly from images of hematoxylin and eosin (H&amp;E) stained, formalin-fixed paraffin-embedded (FFPE) breast cancer tissue. Since H&amp;E staining is a fast and inexpensive component of the standard tissue preparation in pathology, this approach is tissue preserving and requires no additional tissue processing. Our method uses a deep multiple instance learning approach to process cropped image patches from whole-slide images (WSI) into a numeric embedding vector summarizing the information in each patch. A gated attention mechanism then aggregates these embeddings into a single prediction for the WSI. We train and tune the model on a site-based split of The Cancer Genome Atlas (TCGA) BRCA dataset, and evaluate it on both a heldout split of TCGA (independent sites) and a separate dataset from a tertiary teaching hospital (TTH). All splits of TCGA have ESR1 value, immunohistochemistry (IHC) estrogen receptor (ER) status, and limited clinical outcome data. The TTH dataset has IHC-based ER status and clinical outcome, but not ESR1 expression. On the TCGA heldout test split, our model’s root mean square error (RMSE) for predicting normalized gene expression counts (TPM) was 2.90 [95% CI: 2.57, 3.23], and the Pearson correlation was 0.57 [95%CI; 0.46, 0.67]. For predicting IHC-based ER status on the same TCGA split, this weakly-supervised ESR1-predicting model had an area under the receiver-operator curve (AUROC) of 0.81 [0.74, 0.87]. This was comparable to a strongly-supervised method directly predicting ER status (AUROC: 0.85 [0.77, 0.92]). Lastly, when evaluated for association with patient outcomes (progression-free interval; PFI) using the independent TTH dataset, this ESR1-predicting model had a concordance index (c-index) of 0.59 [0.52, 0.65]. For comparison, the c-index for PFI using the IHC-based ER status for these cases was 0.61 [0.54, 0.66]. This work further demonstrates the potential to infer gene expression from H&amp;E stained images in a manner that shows meaningful associations with clinical variables. Because obtaining H&amp;E stained images is substantially easier and faster than genetic testing, the capability to derive molecular genetic information from these images may increase access to this type of information for patient risk stratification and provide research insights into molecular-morphological associations. Future work incorporating more comprehensive sets of genes remains a valuable next step.</jats:p>\n               <jats:p>Citation Format: Anvita A. Srinivas, Ronnachai Jaroensri, Ellery Wulczyn, James H. Wren, Elaine E. Thompson, Niels Olson, Fabien Beckers, Melissa Miao, Yun Liu, Cameron Chen, David F. Steiner. Estrogen receptor gene expression prediction from H&amp;E-stained whole slide images. [abstract]. In: Proceedings of the American Association for Cancer Research Annual Meeting 2023; Part 1 (Regular and Invited Abstracts); 2023 Apr 14-19; Orlando, FL. Philadelphia (PA): AACR; Cancer Res 2023;83(7_Suppl):Abstract nr 5357.</jats:p>",
+    "url": "https://aacrjournals.org/cancerres/article/83/7_Supplement/5357/720619/Abstract-5357-Estrogen-receptor-gene-expression",
+    "error": null
+  },
+  {
+    "doi": "10.1158/1538-7445.am2023-5404",
+    "title": [
+      "Abstract 5404: Predicting protein receptor status from H&amp;E-stained images in breast cancer"
+    ],
+    "authors": [
+      {
+        "given": "Geongyu",
+        "family": "Lee",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Chungyeul",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "2Korea University Guro Hospital, Seoul, Republic of Korea."
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Tae-Yeong",
+        "family": "Kwak",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sun Woo",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hyeyoon",
+        "family": "Chang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "1Deep Bio Inc., Seoul, Republic of Korea;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Cancer Research"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    },
+    "volume": "83",
+    "issue": "7_Supplement",
+    "page": "5404-5404",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:p>Correct prediction of cancer molecular subtype plays a very important role in determining the treatment of cancer patients. In determining the molecular subtype of breast cancer, protein receptors such as estrogen receptors (ER), progesterone receptors (PR), and human epidermal growth factor receptor type 2 (HER2) are used as key factors. These protein receptors also play an important role in determining the treatment method or predicting the prognosis of breast cancer. To confirm this, a test should be performed by immunohistochemical (IHC) staining. In this study, we investigated the morphological relationship between the molecular subtypes and hematoxylin and eosin (H&amp;E) stained whole slide images (WSIs) without IHC stained images, and performed an experiment to evaluate that the protein receptors can be predicted by these morphological features. The TCGA-BRCA data were utilized in this study. There were 728 cases out of the total 1097 cases where the IHC status for ER, PR, and HER2 was either positive or negative. Each individual case is scanned using different scanners and magnifications. In some cases with multiple slides, we use only the first scanned image. The entire WSI was randomly split into 3:1:1, and used for training, tuning, and test, respectively. Individual WSIs was tiled into 1024 × 1024 patches for this study. The multi-task deep learning model predicts the protein receptor status of individual patches. In this study, a confidence measure was added to remove the uncertainty of the deep learning model. When learning WSIs, patches of less than 70% based on these confidence scores did not affect WSIs. Specifically, when learning morphological features, we used strong augmentation such as grayscale, gaussian blur, color jitter, and posterization to ensure that predictions were not biased by color alone. Based on individual patches, ER accuracy of 76%, PR accuracy of 65%, and HER2 accuracy of 79% are shown. As a result of prediction by majority voting on WSI images through patch predicted results, ER accuracy of 74.6% PR accuracy of 66%, and HER2 accuracy of 76.6% Through this study, it was confirmed that the sufficiently trained deep learning model predicted ER, PR, and HER2, which are important factors of molecular subtype, relatively well. Through this, it was found that there was some correlation between morphological characteristics and molecular subtypes in H&amp;E stained WSIs. If more data are collected through future experiments, a molecular subtype prediction model can be developed.</jats:p>\n               <jats:p>Citation Format: Geongyu Lee, Chungyeul Kim, Tae-Yeong Kwak, Sun Woo Kim, Hyeyoon Chang. Predicting protein receptor status from H&amp;E-stained images in breast cancer. [abstract]. In: Proceedings of the American Association for Cancer Research Annual Meeting 2023; Part 1 (Regular and Invited Abstracts); 2023 Apr 14-19; Orlando, FL. Philadelphia (PA): AACR; Cancer Res 2023;83(7_Suppl):Abstract nr 5404.</jats:p>",
+    "url": "https://aacrjournals.org/cancerres/article/83/7_Supplement/5404/720576/Abstract-5404-Predicting-protein-receptor-status",
+    "error": null
+  },
+  {
+    "doi": "10.1158/1538-7445.sabcs21-p1-02-17",
+    "title": [
+      "Abstract P1-02-17: Artificial intelligence-based whole slide scoring of nuclear breast cancer IHC markers Ki67, ER, and PR matches performance of manual clinical scoring"
+    ],
+    "authors": [
+      {
+        "given": "Monesh",
+        "family": "Kapadia",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mehrnoush",
+        "family": "Khojasteh",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Margarita",
+        "family": "Kouzova",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Carol",
+        "family": "Jones",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Xiao-Meng",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Matthew T.",
+        "family": "Olson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sarah",
+        "family": "Gladden",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Nancy",
+        "family": "Sapanara",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Shalini",
+        "family": "Singh",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Chen Chun",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Isaac",
+        "family": "Bai",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jim",
+        "family": "Ranger-Moore",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Landon J.",
+        "family": "Inge",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Tucson, AZ;"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Uday",
+        "family": "Kurkure",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ipshita",
+        "family": "Bhattacharya",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Margaret",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Karel",
+        "family": "Zuiderveld",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Chandana",
+        "family": "Chintakindi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Bryan",
+        "family": "Lopez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Christoph",
+        "family": "Guetter",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Roche Tissue Diagnostics, Santa Clara, CA"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Cancer Research"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          2,
+          15
+        ]
+      ]
+    },
+    "volume": "82",
+    "issue": "4_Supplement",
+    "page": "P1-02-17-P1-02-17",
+    "article_number": null,
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:p>Background: 2.1 million breast cancers are newly diagnosed each year. Current guidelines endorse routine testing for estrogen receptor (ER) and progesterone receptor (PR), while use of the Ki67 biomarker can provide additional prognostic value. All three biomarkers currently require quantitative evaluation using manual review of a glass slide, resulting in reproducibility issues across labs due to interpretative and scoring variabilities. Current on-market image analysis algorithms only offer limited field-of-view (FOV) that analyze a tiny fraction of the entire tissue. Whole slide image (WSI) analysis, in comparison, analyzes the entire tissue and, therefore, more closely mimics how pathologists assess these slides in clinical practice. In this work, we developed three deep learning artificial intelligence (AI) based algorithms for WSI analysis (IA) of digitized images from Ki67, ER, and PR stained slides that address these variabilities and allow pathologists across labs to consistently score at the same accuracy as selected expert labs. The complete software solution delivers high throughput analyzing whole-slide images in less than 2 minutes during pre-computation on conventional computer hardware and returning results on user-provided annotations in milliseconds. Methods: We assembled a benchmark validation data set of 312 breast cancer cases (100 Ki67, 102 ER, and 110 PR slides, stained at multiple sites) representative of breast cancer subtypes (i.e. ductal, lobular, mucinous, medullary, tubular), score (i.e. 0%-100% positivity), tumor grade (i.e. well, moderately, and poorly differentiated), and specimen type (i.e. biopsy and resection). Three pre-clinical validation studies were performed using the Roche uPath enterprise software and each of the ER, PR and Ki67 image analysis algorithms. A total of 6 pathologists participated in the study split into expert (n=3) and study (n=3) readers. A non-inferiority Ground-Truth (GT) study design was implemented in which the study and expert readers performed manual read (MR) followed by AI-assisted scoring. The expert manual scores were used as GT to which the readers’ manual and AI scores were compared for each marker and case. Results: The overall concordance rates between AI scores and expert GT was as follows: For Ki67, OPA=97.2% (95% CI: 94.0, 99.7), NPA=97.8% (95% CI: 93.4,100), and PPA=96.7% (95% CI: 91.3, 100), for ER, OPA=95.4% (CI:91.4,98.4), NPA=96.4% (CI:92.5,99.4), and PPA=94.4% (CI:87.4,100), and for PR, OPA=96.1% (95% CI:92.7,99.1), NPA=96.7% (95% CI:92.5,100), and PPA=95.6% (95% CI:89.9,100). The differences between AI and MR overall concordance rates (AI-MR) when compared to the expert GT were: for Ki67: OPA-diff=1.4% (2-sided 95% CI:-0.7,3.7), NPA-diff=3.8% (CI:0.6,7.8), PPA-diff=-1.0% (CI:-3.5,0.0), for ER: OPA-diff=-0.9% (CI:-3.3,1.0), NPA-diff=-0.1% (CI:-3.1,3.0), PPA-diff=-1.8% (CI:-6.2,0.0), and for PR: OPA-diff=-1.5% (CI:-3.9,0.6), NPA-diff=-2.4% (CI:-6.8,1.2), PPA-diff= -0.7%(CI:-2.8,1.1) using the cutoffs 20% (Ki67), 1% (ER), and 1% (PR) respectively. Conclusion: Our preliminary feasibility data shows that pathologists using WSI analysis assisted scoring was equivalent to manual scoring and an expert panel GT using a truly representative benchmark data set. Additionally, image analysis algorithms are known to provide high reproducibility and precision. We will provide those numbers at a later stage as they were not fully available at time of submission. Our results show the value and potential of deep learning technologies to improve the diagnosis and care of patients with breast cancer.</jats:p>\n               <jats:p>Citation Format: Monesh Kapadia, Mehrnoush Khojasteh, Margarita Kouzova, Carol Jones, Xiao-Meng Xu, Matthew T. Olson, Sarah Gladden, Nancy Sapanara, Shalini Singh, Chen Chun Chen, Isaac Bai, Jim Ranger-Moore, Landon J. Inge, Uday Kurkure, Ipshita Bhattacharya, Margaret Zhao, Karel Zuiderveld, Chandana Chintakindi, Bryan Lopez, Christoph Guetter. Artificial intelligence-based whole slide scoring of nuclear breast cancer IHC markers Ki67, ER, and PR matches performance of manual clinical scoring [abstract]. In: Proceedings of the 2021 San Antonio Breast Cancer Symposium; 2021 Dec 7-10; San Antonio, TX. Philadelphia (PA): AACR; Cancer Res 2022;82(4 Suppl):Abstract nr P1-02-17.</jats:p>",
+    "url": "https://aacrjournals.org/cancerres/article/82/4_Supplement/P1-02-17/680455/Abstract-P1-02-17-Artificial-intelligence-based",
+    "error": null
+  },
+  {
+    "doi": "10.1159/000521149",
+    "title": [
+      "Digital Technology in Diagnostic Breast Pathology and Immunohistochemistry"
+    ],
+    "authors": [
+      {
+        "given": "Emad A.",
+        "family": "Rakha",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Konstantinos",
+        "family": "Vougas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Puay Hoon",
+        "family": "Tan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Pathobiology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          30
+        ]
+      ]
+    },
+    "volume": "89",
+    "issue": "5",
+    "page": "334-342",
+    "article_number": null,
+    "abstract": "<jats:p>Digital technology has been used in the field of diagnostic breast pathology and immunohistochemistry (IHC) for decades. Examples include automated tissue processing and staining, digital data processing, storing and management, voice recognition systems, and digital technology-based production of antibodies and other IHC reagents. However, the recent application of whole slide imaging technology and artificial intelligence (AI)-based tools has attracted a lot of attention. The use of AI tools in breast pathology is discussed briefly as it is covered in other reviews. Here, we present the main application of digital technology in IHC. This includes automation of IHC staining, using image analysis systems and computer vision technology to interpret IHC staining, and the use of AI-based tools to predict marker expression from haematoxylin and eosin-stained digitalized images. </jats:p>",
+    "url": "https://karger.com/article/doi/10.1159/000521149",
+    "error": null
+  },
+  {
+    "doi": "10.1186/s13058-024-01784-y",
+    "title": [
+      "Augmented interpretation of HER2, ER, and PR in breast cancer by artificial intelligence analyzer: enhancing interobserver agreement through a reader study of 201 cases"
+    ],
+    "authors": [
+      {
+        "given": "Minsun",
+        "family": "Jung",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Seung Geun",
+        "family": "Song",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Soo Ick",
+        "family": "Cho",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sangwon",
+        "family": "Shin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Taebum",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wonkyung",
+        "family": "Jung",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hajin",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jiyoung",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sanghoon",
+        "family": "Song",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gahee",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Heon",
+        "family": "Song",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Seonwook",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jinhee",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mingu",
+        "family": "Kang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jongchan",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sergio",
+        "family": "Pereira",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Donggeun",
+        "family": "Yoo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Keunhyung",
+        "family": "Chung",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Siraj M.",
+        "family": "Ali",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "So-Woon",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Breast Cancer Research"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          23
+        ]
+      ]
+    },
+    "volume": "26",
+    "issue": "1",
+    "page": null,
+    "article_number": "31",
+    "abstract": "<jats:title>Abstract</jats:title><jats:sec>\n                <jats:title>Background</jats:title>\n                <jats:p>Accurate classification of breast cancer molecular subtypes is crucial in determining treatment strategies and predicting clinical outcomes. This classification largely depends on the assessment of human epidermal growth factor receptor 2 (HER2), estrogen receptor (ER), and progesterone receptor (PR) status. However, variability in interpretation among pathologists pose challenges to the accuracy of this classification. This study evaluates the role of artificial intelligence (AI) in enhancing the consistency of these evaluations.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Methods</jats:title>\n                <jats:p>AI-powered HER2 and ER/PR analyzers, consisting of cell and tissue models, were developed using 1,259 HER2, 744 ER, and 466 PR-stained immunohistochemistry (IHC) whole-slide images of breast cancer. External validation cohort comprising HER2, ER, and PR IHCs of 201 breast cancer cases were analyzed with these AI-powered analyzers. Three board-certified pathologists independently assessed these cases without AI annotation. Then, cases with differing interpretations between pathologists and the AI analyzer were revisited with AI assistance, focusing on evaluating the influence of AI assistance on the concordance among pathologists during the revised evaluation compared to the initial assessment.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Results</jats:title>\n                <jats:p>Reevaluation was required in 61 (30.3%), 42 (20.9%), and 80 (39.8%) of HER2, in 15 (7.5%), 17 (8.5%), and 11 (5.5%) of ER, and in 26 (12.9%), 24 (11.9%), and 28 (13.9%) of PR evaluations by the pathologists, respectively. Compared to initial interpretations, the assistance of AI led to a notable increase in the agreement among three pathologists on the status of HER2 (from 49.3 to 74.1%, <jats:italic>p</jats:italic> &lt; 0.001), ER (from 93.0 to 96.5%, <jats:italic>p</jats:italic> = 0.096), and PR (from 84.6 to 91.5%, <jats:italic>p</jats:italic> = 0.006). This improvement was especially evident in cases of HER2 2+ and 1+, where the concordance significantly increased from 46.2 to 68.4% and from 26.5 to 70.7%, respectively. Consequently, a refinement in the classification of breast cancer molecular subtypes (from 58.2 to 78.6%, <jats:italic>p</jats:italic> &lt; 0.001) was achieved with AI assistance.</jats:p>\n              </jats:sec><jats:sec>\n                <jats:title>Conclusions</jats:title>\n                <jats:p>This study underscores the significant role of AI analyzers in improving pathologists' concordance in the classification of breast cancer molecular subtypes.</jats:p>\n              </jats:sec>",
+    "url": "https://breast-cancer-research.biomedcentral.com/articles/10.1186/s13058-024-01784-y",
+    "error": null
+  },
+  {
+    "doi": "10.15407/exp-oncology.2024.04.289",
+    "title": [
+      "Digital Pathology as an Innovative Tool for Improving Cancer Diagnosis and Treatment"
+    ],
+    "authors": [
+      {
+        "given": "T.",
+        "family": "ZADVORNYI",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Experimental Oncology"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          20
+        ]
+      ]
+    },
+    "volume": "46",
+    "issue": "4",
+    "page": "289-294",
+    "article_number": null,
+    "abstract": "<jats:p>For more than a century, the “gold” standard for diagnosing malignant neoplasms has been pathohistology. However, the continuous advancement of modern technologies is leading to a radical transformation of this field and the emergence of digital pathology. The main advantages of digital pathology include the convenience of the data storage and transfer, as well as the potential for automating diagnostic processes through the application of artificial intelligence technologies. Integrating digital pathology into clinical practice is expected to accelerate the analysis of histological samples, reduce the costs associated with such procedures, and enable the accumulation of large datasets for future scientific research. At the same time, the development of digital pathology faces certain challenges such as the need for technical upgrades in laboratories, ensuring data cybersecurity, and training qualified personnel.</jats:p>",
+    "url": "https://exp-oncology.com.ua/index.php/Exp/article/view/425",
+    "error": null
+  },
+  {
+    "doi": "10.3389/fmed.2019.00264",
+    "title": [
+      "Deep Learning for Whole Slide Image Analysis: An Overview"
+    ],
+    "authors": [
+      {
+        "given": "Neofytos",
+        "family": "Dimitriou",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ognjen",
+        "family": "Arandjelović",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Peter D.",
+        "family": "Caie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Frontiers in Medicine"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          22
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": null,
+    "page": null,
+    "article_number": "264",
+    "abstract": null,
+    "url": "https://www.frontiersin.org/article/10.3389/fmed.2019.00264/full",
+    "error": null
+  },
+  {
+    "doi": "10.3390/cancers11091235",
+    "title": [
+      "Cancer Diagnosis Using Deep Learning: A Bibliographic Review"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-4867-5707",
+        "authenticated-orcid": false,
+        "given": "Khushboo",
+        "family": "Munir",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Information Engineering, Electronics and Telecommunications (DIET), Sapienza University of Rome, Via Eudossiana 18, 00184 Rome, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6836-604X",
+        "authenticated-orcid": false,
+        "given": "Hassan",
+        "family": "Elahi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical and Aerospace Engineering (DIMA), Sapienza University of Rome, Via Eudossiana 18, 00184 Rome, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Afsheen",
+        "family": "Ayub",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Basic and Applied Science for Engineering (SBAI), Sapienza University of Rome, Via Antonio Scarpa 14/16, 00161 Rome, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9457-7617",
+        "authenticated-orcid": false,
+        "given": "Fabrizio",
+        "family": "Frezza",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Information Engineering, Electronics and Telecommunications (DIET), Sapienza University of Rome, Via Eudossiana 18, 00184 Rome, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8244-0015",
+        "authenticated-orcid": false,
+        "given": "Antonello",
+        "family": "Rizzi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Information Engineering, Electronics and Telecommunications (DIET), Sapienza University of Rome, Via Eudossiana 18, 00184 Rome, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Cancers"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          8,
+          23
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "9",
+    "page": "1235",
+    "article_number": null,
+    "abstract": "<jats:p>In this paper, we first describe the basics of the field of cancer diagnosis, which includes steps of cancer diagnosis followed by the typical classification methods used by doctors, providing a historical idea of cancer classification techniques to the readers. These methods include Asymmetry, Border, Color and Diameter (ABCD) method, seven-point detection method, Menzies method, and pattern analysis. They are used regularly by doctors for cancer diagnosis, although they are not considered very efficient for obtaining better performance. Moreover, considering all types of audience, the basic evaluation criteria are also discussed. The criteria include the receiver operating characteristic curve (ROC curve), Area under the ROC curve (AUC), F1 score, accuracy, specificity, sensitivity, precision, dice-coefficient, average accuracy, and Jaccard index. Previously used methods are considered inefficient, asking for better and smarter methods for cancer diagnosis. Artificial intelligence and cancer diagnosis are gaining attention as a way to define better diagnostic tools. In particular, deep neural networks can be successfully used for intelligent image analysis. The basic framework of how this machine learning works on medical imaging is provided in this study, i.e., pre-processing, image segmentation and post-processing. The second part of this manuscript describes the different deep learning techniques, such as convolutional neural networks (CNNs), generative adversarial models (GANs), deep autoencoders (DANs), restricted Boltzmann’s machine (RBM), stacked autoencoders (SAE), convolutional autoencoders (CAE), recurrent neural networks (RNNs), long short-term memory (LTSM), multi-scale convolutional neural network (M-CNN), multi-instance learning convolutional neural network (MIL-CNN). For each technique, we provide Python codes, to allow interested readers to experiment with the cited algorithms on their own diagnostic problems. The third part of this manuscript compiles the successfully applied deep learning models for different types of cancers. Considering the length of the manuscript, we restrict ourselves to the discussion of breast cancer, lung cancer, brain cancer, and skin cancer. The purpose of this bibliographic review is to provide researchers opting to work in implementing deep learning and artificial neural networks for cancer diagnosis a knowledge from scratch of the state-of-the-art achievements.</jats:p>",
+    "url": "https://www.mdpi.com/2072-6694/11/9/1235",
+    "error": null
+  },
+  {
+    "doi": "10.3390/data7060075",
+    "title": [
+      "EndoNuke: Nuclei Detection Dataset for Estrogen and Progesterone Stained IHC Endometrium Scans"
+    ],
+    "authors": [
+      {
+        "given": "Anton",
+        "family": "Naumov",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Information Systems Department, Ivannikov Institute for System Programming, Russian Academy of Sciences (ISP RAS), 109004 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8370-6911",
+        "authenticated-orcid": false,
+        "given": "Egor",
+        "family": "Ushakov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Information Systems Department, Ivannikov Institute for System Programming, Russian Academy of Sciences (ISP RAS), 109004 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Andrey",
+        "family": "Ivanov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Information Systems Department, Ivannikov Institute for System Programming, Russian Academy of Sciences (ISP RAS), 109004 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Konstantin",
+        "family": "Midiber",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "A.P. Avtsyn Scientific Research Institute of Human Morphology, 117418 Moscow, Russia"
+          },
+          {
+            "name": "City Clinical Hospital No. 31 of the Moscow Healthcare Department, 119415 Moscow, Russia"
+          },
+          {
+            "name": "Medical Institute, Peoples’ Friendship University of Russia (RUDN University), 117198 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5646-2605",
+        "authenticated-orcid": false,
+        "given": "Tatyana",
+        "family": "Khovanskaya",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "A.P. Avtsyn Scientific Research Institute of Human Morphology, 117418 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Alexandra",
+        "family": "Konyukova",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "A.P. Avtsyn Scientific Research Institute of Human Morphology, 117418 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8650-8240",
+        "authenticated-orcid": false,
+        "given": "Polina",
+        "family": "Vishnyakova",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Medical Institute, Peoples’ Friendship University of Russia (RUDN University), 117198 Moscow, Russia"
+          },
+          {
+            "name": "Laboratory of Regenerative Medicine, National Medical Research Center for Obstetrics, Gynecology and Perinatology Named after Academician V.I. Kulakov of Ministry of Healthcare of Russian Federation, 117997 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3541-5110",
+        "authenticated-orcid": false,
+        "given": "Sergei",
+        "family": "Nora",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Microbiology, Immunology and Infectious Diseases, Yaroslav-the-Wise Novgorod State University, 173003 Veliky Novgorod, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2052-914X",
+        "authenticated-orcid": false,
+        "given": "Liudmila",
+        "family": "Mikhaleva",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "A.P. Avtsyn Scientific Research Institute of Human Morphology, 117418 Moscow, Russia"
+          },
+          {
+            "name": "City Clinical Hospital No. 31 of the Moscow Healthcare Department, 119415 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6498-5764",
+        "authenticated-orcid": false,
+        "given": "Timur",
+        "family": "Fatkhudinov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "A.P. Avtsyn Scientific Research Institute of Human Morphology, 117418 Moscow, Russia"
+          },
+          {
+            "name": "Medical Institute, Peoples’ Friendship University of Russia (RUDN University), 117198 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6771-2163",
+        "authenticated-orcid": false,
+        "given": "Evgeny",
+        "family": "Karpulevich",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Information Systems Department, Ivannikov Institute for System Programming, Russian Academy of Sciences (ISP RAS), 109004 Moscow, Russia"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Data"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          1
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "6",
+    "page": "75",
+    "article_number": null,
+    "abstract": "<jats:p>We present EndoNuke, an open dataset consisting of tiles from endometrium immunohistochemistry slides with the nuclei annotated as keypoints. Several experts with various experience have annotated the dataset. Apart from gathering the data and creating the annotation, we have performed an agreement study and analyzed the distribution of nuclei staining intensity.</jats:p>",
+    "url": "https://www.mdpi.com/2306-5729/7/6/75",
+    "error": null
+  },
+  {
+    "doi": "10.3390/diagnostics12123093",
+    "title": [
+      "Allred Scoring of ER-IHC Stained Whole-Slide Images for Hormone Receptor Status in Breast Carcinoma"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-5382-6269",
+        "authenticated-orcid": false,
+        "given": "Mohammad Faizal",
+        "family": "Ahmad Fauzi",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6364-6341",
+        "authenticated-orcid": false,
+        "given": "Wan Siti Halimatul Munirah",
+        "family": "Wan Ahmad",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mohammad Fareed",
+        "family": "Jamaluddin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jenny Tung Hiong",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Sarawak General Hospital, Kuching 93586, Sarawak, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "See Yee",
+        "family": "Khor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Queen Elizabeth Hospital, Kota Kinabalu 88200, Sabah, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8325-0117",
+        "authenticated-orcid": false,
+        "given": "Lai Meng",
+        "family": "Looi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur 59100, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fazly Salleh",
+        "family": "Abas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering and Technology, Multimedia University, Ayer Keroh 75450, Melaka, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5522-0033",
+        "authenticated-orcid": false,
+        "given": "Nouar",
+        "family": "Aldahoul",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Diagnostics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          8
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "12",
+    "page": "3093",
+    "article_number": null,
+    "abstract": "<jats:p>Hormone receptor status is determined primarily to identify breast cancer patients who may benefit from hormonal therapy. The current clinical practice for the testing using either Allred score or H-score is still based on laborious manual counting and estimation of the amount and intensity of positively stained cancer cells in immunohistochemistry (IHC)-stained slides. This work integrates cell detection and classification workflow for breast carcinoma estrogen receptor (ER)-IHC-stained images and presents an automated evaluation system. The system first detects all cells within the specific regions and classifies them into negatively, weakly, moderately, and strongly stained, followed by Allred scoring for ER status evaluation. The generated Allred score relies heavily on accurate cell detection and classification and is compared against pathologists’ manual estimation. Experiments on 40 whole-slide images show 82.5% agreement on hormonal treatment recommendation, which we believe could be further improved with an advanced learning model and enhancement to address the cases with 0% ER status. This promising system can automate the exhaustive exercise to provide fast and reliable assistance to pathologists and medical personnel. The system has the potential to improve the overall standards of prognostic reporting for cancer patients, benefiting pathologists, patients, and also the public at large.</jats:p>",
+    "url": "https://www.mdpi.com/2075-4418/12/12/3093",
+    "error": null
+  },
+  {
+    "doi": "10.3390/diseases12060111",
+    "title": [
+      "Prognostic Factors Associated with Breast Cancer-Specific Survival from 1995 to 2022: A Systematic Review and Meta-Analysis of 1,386,663 Cases from 30 Countries"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3022-8690",
+        "authenticated-orcid": false,
+        "given": "Hanif",
+        "family": "Abdul Rahman",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "PAPRSB Institute of Health Sciences, Universiti Brunei Darussalam, Tungku Link Road, Gadong BE1410, Brunei"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Siti Nurzaimah Nazhirah",
+        "family": "Zaim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "PAPRSB Institute of Health Sciences, Universiti Brunei Darussalam, Tungku Link Road, Gadong BE1410, Brunei"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ummi Salwa",
+        "family": "Suhaimei",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "PAPRSB Institute of Health Sciences, Universiti Brunei Darussalam, Tungku Link Road, Gadong BE1410, Brunei"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Al Amin",
+        "family": "Jamain",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "PAPRSB Institute of Health Sciences, Universiti Brunei Darussalam, Tungku Link Road, Gadong BE1410, Brunei"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Diseases"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          5,
+          23
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "6",
+    "page": "111",
+    "article_number": null,
+    "abstract": "<jats:p>Breast cancer is the fifth-ranked cancer globally. Despite early diagnosis and advances in treatment, breast cancer mortality is increasing. This meta-analysis aims to examine all possible prognostic factors that improve/deteriorate breast cancer-specific survival. MEDLINE, PubMed, ScienceDirect, Ovid, and Google Scholar were systematically searched until September 16, 2023. The retrieved studies from 1995 to 2022 accumulated 1,386,663 cases from 30 countries. A total of 13 out of 22 prognostic factors were significantly associated with breast cancer-specific survival. A random-effects model provided a pooled estimate of the top five poorest prognostic factors, including Stage 4 (HR = 12.12; 95% CI: 5.70, 25.76), followed by Stage 3 (HR = 3.42, 95% CI: 2.51, 4.67), a comorbidity index ≥ 3 (HR = 3.29; 95% CI: 4.52, 7.35), the poor differentiation of cancer cell histology (HR = 2.43; 95% CI: 1.79, 3.30), and undifferentiated cancer cell histology (HR = 2.24; 95% CI: 1.66, 3.01). Other survival-reducing factors include positive nodes, age, race, HER2-receptor positivity, and overweight/obesity. The top five best prognostic factors include different types of mastectomies and breast-conserving therapies (HR = 0.56; 95% CI: 0.44, 0.70), medullary histology (HR = 0.62; 95% CI: 0.53, 0.72), higher education (HR = 0.72; 95% CI: 0.68, 0.77), and a positive estrogen receptor status (HR = 0.78; 95% CI: 0.65, 0.94). Heterogeneity was observed in most studies. Data from developing countries are still scarce.</jats:p>",
+    "url": "https://www.mdpi.com/2079-9721/12/6/111",
+    "error": null
+  },
+  {
+    "doi": "10.3390/jcm9030749",
+    "title": [
+      "Artificial Intelligence-Based Mitosis Detection in Breast Cancer Histopathology Images Using Faster R-CNN and Deep CNNs"
+    ],
+    "authors": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-1691-9532",
+        "authenticated-orcid": false,
+        "given": "Tahir",
+        "family": "Mahmood",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Division of Electronics and Electrical Engineering, Dongguk University, 30 Pildong-ro 1-gil, Jung-gu, Seoul 04620, Korea"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1868-5207",
+        "authenticated-orcid": false,
+        "given": "Muhammad",
+        "family": "Arsalan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Electronics and Electrical Engineering, Dongguk University, 30 Pildong-ro 1-gil, Jung-gu, Seoul 04620, Korea"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7679-081X",
+        "authenticated-orcid": false,
+        "given": "Muhammad",
+        "family": "Owais",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Electronics and Electrical Engineering, Dongguk University, 30 Pildong-ro 1-gil, Jung-gu, Seoul 04620, Korea"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Min Beom",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Electronics and Electrical Engineering, Dongguk University, 30 Pildong-ro 1-gil, Jung-gu, Seoul 04620, Korea"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kang Ryoung",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Electronics and Electrical Engineering, Dongguk University, 30 Pildong-ro 1-gil, Jung-gu, Seoul 04620, Korea"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal of Clinical Medicine"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          3,
+          10
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "3",
+    "page": "749",
+    "article_number": null,
+    "abstract": "<jats:p>Breast cancer is the leading cause of mortality in women. Early diagnosis of breast cancer can reduce the mortality rate. In the diagnosis, the mitotic cell count is an important biomarker for predicting the aggressiveness, prognosis, and grade of breast cancer. In general, pathologists manually examine histopathology images under high-resolution microscopes for the detection of mitotic cells. However, because of the minute differences between the mitotic and normal cells, this process is tiresome, time-consuming, and subjective. To overcome these challenges, artificial-intelligence-based (AI-based) techniques have been developed which automatically detect mitotic cells in the histopathology images. Such AI techniques accelerate the diagnosis and can be used as a second-opinion system for a medical doctor. Previously, conventional image-processing techniques were used for the detection of mitotic cells, which have low accuracy and high computational cost. Therefore, a number of deep-learning techniques that demonstrate outstanding performance and low computational cost were recently developed; however, they still require improvement in terms of accuracy and reliability. Therefore, we present a multistage mitotic-cell-detection method based on Faster region convolutional neural network (Faster R-CNN) and deep CNNs. Two open datasets (international conference on pattern recognition (ICPR) 2012 and ICPR 2014 (MITOS-ATYPIA-14)) of breast cancer histopathology were used in our experiments. The experimental results showed that our method achieves the state-of-the-art results of 0.876 precision, 0.841 recall, and 0.858 F1-measure for the ICPR 2012 dataset, and 0.848 precision, 0.583 recall, and 0.691 F1-measure for the ICPR 2014 dataset, which were higher than those obtained using previous methods. Moreover, we tested the generalization capability of our technique by testing on the tumor proliferation assessment challenge 2016 (TUPAC16) dataset and found that our technique also performs well in a cross-dataset experiment which proved the generalization capability of our proposed technique.</jats:p>",
+    "url": "https://www.mdpi.com/2077-0383/9/3/749",
+    "error": null
+  },
+  {
+    "doi": "10.3390/life14111451",
+    "title": [
+      "Artificial Intelligence in Breast Cancer Diagnosis and Treatment: Advances in Imaging, Pathology, and Personalized Care"
+    ],
+    "authors": [
+      {
+        "given": "Petar",
+        "family": "Uchikov",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Special Surgery, Faculty of Medicine, Medical University of Plovdiv, 4002 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0004-9425-2539",
+        "authenticated-orcid": false,
+        "given": "Usman",
+        "family": "Khalid",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Medicine, Medical University of Plovdiv, 4000 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0006-8201-4933",
+        "authenticated-orcid": false,
+        "given": "Granit Harris",
+        "family": "Dedaj-Salad",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Medicine, Medical University of Plovdiv, 4000 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dibya",
+        "family": "Ghale",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Medicine, Medical University of Plovdiv, 4000 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Harney",
+        "family": "Rajadurai",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Medicine, Medical University of Plovdiv, 4000 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maria",
+        "family": "Kraeva",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Otorhinolaryngology, Medical Faculty, Medical University of Plovdiv, 4002 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1155-117X",
+        "authenticated-orcid": false,
+        "given": "Krasimir",
+        "family": "Kraev",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Propedeutics of Internal Diseases, Medical Faculty, Medical University of Plovdiv, 4002 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2943-1766",
+        "authenticated-orcid": false,
+        "given": "Bozhidar",
+        "family": "Hristov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Second Department of Internal Diseases, Section “Gastroenterology”, Medical Faculty, Medical University of Plovdiv, 4002 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7029-8397",
+        "authenticated-orcid": false,
+        "given": "Mladen",
+        "family": "Doykov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Urology and General Medicine, Medical Faculty, Medical University of Plovdiv, 4001 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vanya",
+        "family": "Mitova",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University Specialized Hospital for Active Oncology Treatment “Prof. Ivan Chernozemsky”, 1756 Sofia, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maria",
+        "family": "Bozhkova",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Medical College, Medical University of Plovdiv, 4000 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stoyan",
+        "family": "Markov",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Otorhinolaryngology, Medical Faculty, Medical University of Plovdiv, 4002 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pavel",
+        "family": "Stanchev",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Clinic of Endocrinology and Metabolic Diseases, St George University Hospital, Medical University of Plovdiv, 4002 Plovdiv, Bulgaria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Life"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          8
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "11",
+    "page": "1451",
+    "article_number": null,
+    "abstract": "<jats:p>Breast cancer is the most prevalent cancer worldwide, affecting both low- and middle-income countries, with a growing number of cases. In 2024, about 310,720 women in the U.S. are projected to receive an invasive breast cancer diagnosis, alongside 56,500 cases of ductal carcinoma in situ (DCIS). Breast cancer occurs in every country of the world in women at any age after puberty but with increasing rates in later life. About 65% of women with the BRCA1 and 45% with the BRCA2 gene variants develop breast cancer by age 70. While these genes account for 5% of breast cancers, their prevalence is higher in certain populations. Advances in early detection, personalised medicine, and AI-driven diagnostics are improving outcomes by enabling a more precise analysis, reducing recurrence, and minimising treatment side effects. Our paper aims to explore the vast applications of artificial intelligence within the diagnosis and treatment of breast cancer and how these advancements can contribute to elevating patient care as well as discussing the potential drawbacks of such integrations into modern medicine. We structured our paper as a non-systematic review and utilised Google Scholar and PubMed databases to review literature regarding the incorporation of AI in the diagnosis and treatment of non-palpable breast masses. AI is revolutionising breast cancer management by enhancing imaging, pathology, and personalised treatment. In imaging, AI can improve the detection of cancer in mammography, MRIs, and ultrasounds, rivalling expert radiologists in accuracy. In pathology, AI enhances biomarker detection, improving HER2 and Ki67 assessments. Personalised medicine benefits from AI’s predictive power, aiding risk stratification and treatment response. AI also shows promise in triple-negative breast cancer management, offering better prognosis and subtype classification. However, challenges include data variability, ethical concerns, and real-world validation. Despite limitations, AI integration offers significant potential in improving breast cancer diagnosis, prognosis, and treatment outcomes.</jats:p>",
+    "url": "https://www.mdpi.com/2075-1729/14/11/1451",
+    "error": null
+  },
+  {
+    "doi": "10.4132/jptm.2020.09.29",
+    "title": [
+      "Automated immunohistochemical assessment ability to evaluate estrogen and progesterone receptor status compared with quantitative reverse transcription-polymerase chain reaction in breast carcinoma patients"
+    ],
+    "authors": [
+      {
+        "given": "Taesung",
+        "family": "Jeon",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aeree",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chungyeul",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Journal of Pathology and Translational Medicine"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          15
+        ]
+      ]
+    },
+    "volume": "55",
+    "issue": "1",
+    "page": "33-42",
+    "article_number": null,
+    "abstract": null,
+    "url": "http://jpatholtm.org/journal/view.php?doi=10.4132/jptm.2020.09.29",
+    "error": null
+  },
+  {
+    "doi": "10.5858/arpa.2022-0464-RA",
+    "title": [
+      "Immunohistochemistry in the Diagnosis and Classification of Breast Tumors"
+    ],
+    "authors": [
+      {
+        "given": "Hongxia",
+        "family": "Sun",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "From the Department of Pathology, The University of Texas MD Anderson Cancer Center, Houston"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qingqing",
+        "family": "Ding",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Department of Pathology, The University of Texas MD Anderson Cancer Center, Houston"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Aysegul A.",
+        "family": "Sahin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "From the Department of Pathology, The University of Texas MD Anderson Cancer Center, Houston"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      "Archives of Pathology &amp; Laboratory Medicine"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          25
+        ]
+      ]
+    },
+    "volume": "147",
+    "issue": "10",
+    "page": "1119-1132",
+    "article_number": null,
+    "abstract": "<jats:sec>\n                    <jats:title>Context.—</jats:title>\n                    <jats:p>In the clinical practice of breast pathology, immunohistochemistry (IHC) of different markers is widely used for the diagnosis and classification of breast lesions.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Objective.—</jats:title>\n                    <jats:p>To provide an overview of currently used and recently identified IHC stains that have been implemented in the field of diagnostic breast pathology.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Data Sources.—</jats:title>\n                    <jats:p>Data were obtained from literature review and clinical experience of the authors as breast pathologists.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions.—</jats:title>\n                    <jats:p>In the current review, we summarize the common uses of IHC stains for diagnosing different types of breast lesions, especially invasive and noninvasive breast lesions, and benign and malignant spindle cell lesions. In addition, the cutting-edge knowledge of diagnostic carcinoma markers will lead us to further understand the different types of breast carcinoma and differentiate breast carcinomas from other carcinomas of similar morphology. Knowing the strengths and limitations of these markers is essential to the clinical practice of breast pathology.</jats:p>\n                  </jats:sec>",
+    "url": "https://aplm.kglmeridian.com/view/journals/arpa/147/10/article-p1119.xml",
+    "error": null
+  }
+]

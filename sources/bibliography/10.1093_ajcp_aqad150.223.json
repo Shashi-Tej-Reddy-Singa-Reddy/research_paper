@@ -1,0 +1,207 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          26
+        ]
+      ],
+      "date-time": "2025-06-26T06:27:09Z",
+      "timestamp": 1750919229406
+    },
+    "reference-count": 0,
+    "publisher": "Oxford University Press (OUP)",
+    "issue": "Supplement_1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              11,
+              1
+            ]
+          ],
+          "date-time": "2023-11-01T00:00:00Z",
+          "timestamp": 1698796800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://academic.oup.com/pages/standard-publication-reuse-rights"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          29
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n               <jats:sec>\n                  <jats:title>Introduction/Objective</jats:title>\n                  <jats:p>Immunohistochemistry (IHC) offers crucial patient data for diagnosis, prognosis, and treatment. Pathologists currently assess stain quality subjectively, comparing control sections to patient tissue. Qualitopix (Visiopharm, Denmark) is a cloud-based platform that enables objective, quantitative analysis of staining consistency through external cell line controls.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Methods/Case Report</jats:title>\n                  <jats:p>Over six months, we tested 1121 slides from five cell-line blocks with epitopes of different intensities for ER, PR, Ki-67, Her-2 Neu, and PD-L1. Slides were stained using Ventana Benchmark Ultra (Roche, Basel, Switzerland) for ER, PR, and Her-2 and Dako Omnis (Agilent, Santa Clara, California, United states) for Ki-67 and PD-L1. They were scanned with DP 200 scanner (Roche) and uploaded to Qualitopix for image analysis. Cells were detected using artificial intelligence and classified based on diaminobenzidine (DAB) staining intensity, reported as H-scores (0-100). Outliers were determined at 1 standard deviation. a selection of outliers was rescanned. Inter- scanner comparisons and repeatability studies were performed for ER and 50 within and between the DP 200 and HT scanners (Roche).</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Results (if a Case Study enter NA)</jats:title>\n                  <jats:p>Our analysis revealed a 26-34% rate of outliers at 1 SD for the five stains, 10 times higher than the currently reported number from our lab. Most outliers (70-100%) remained out of range at rescanning, suggesting pre-analytical technical issues. 5-33% of slides failed analysis due to technical errors. Poor discrimination between sequential cores of varying intensity for ER and Ki-67 was noted. Inter-scanner comparison and repeatability studies demonstrated precise and consistent H-scores within and across both scanning platforms for ER and PR.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Conclusion</jats:title>\n                  <jats:p>Qualitopix offers automated, objective, and quantitative quality assurance for IHC stain quality assessment, a hitherto manual, subjective and qualitative-driven process. Our findings emphasize the need for continuous IHC quality monitoring. The origin of outliers, technical failures, and their correlation with pathologist's subjective findings require further investigation.</jats:p>\n               </jats:sec>",
+    "DOI": "10.1093/ajcp/aqad150.223",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          29
+        ]
+      ],
+      "date-time": "2023-11-29T21:03:29Z",
+      "timestamp": 1701291809000
+    },
+    "page": "S101-S102",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "title": [
+      "Qualitopix: Artificial intelligence-based quantitative quality assurance of immunohistochemistry staining-The Henry Ford Health experience"
+    ],
+    "prefix": "10.1093",
+    "volume": "160",
+    "author": [
+      {
+        "given": "O",
+        "family": "Baba",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Pathology and Laboratory Medicine, Henry Ford Health , Detroit, Michigan , UNITED STATES"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "286",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          29
+        ]
+      ]
+    },
+    "container-title": [
+      "American Journal of Clinical Pathology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://academic.oup.com/ajcp/article-pdf/160/Supplement_1/S101/53934568/aqad150.223.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "syndication"
+      },
+      {
+        "URL": "https://academic.oup.com/ajcp/article-pdf/160/Supplement_1/S101/53934568/aqad150.223.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          29
+        ]
+      ],
+      "date-time": "2023-11-29T21:03:30Z",
+      "timestamp": 1701291810000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://academic.oup.com/ajcp/article/160/Supplement_1/S101/7455591"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "Supplement_1",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            29
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            29
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1093/ajcp/aqad150.223",
+    "relation": {},
+    "ISSN": [
+      "0002-9173",
+      "1943-7722"
+    ],
+    "issn-type": [
+      {
+        "value": "0002-9173",
+        "type": "print"
+      },
+      {
+        "value": "1943-7722",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published-other": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ]
+    },
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          11,
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          7
+        ]
+      ],
+      "date-time": "2026-09-07T22:56:27Z",
+      "timestamp": 1788821787938,
+      "version": "build-2803163510"
+    },
+    "reference-count": 20,
+    "publisher": "MDPI AG",
+    "issue": "12",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              12,
+              8
+            ]
+          ],
+          "date-time": "2022-12-08T00:00:00Z",
+          "timestamp": 1670457600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Ministry of Higher Education (MOHE) Malaysia under the Research Excellence Consortium (Konsortium Kecemerlangan Pendidikan, KKP)",
+        "award": [
+          "KKP-2021"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "KKP-2021"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Multimedia University and the University of Malaya",
+        "award": [
+          "KKP-2021"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "KKP-2021"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Diagnostics"
+    ],
+    "abstract": "<jats:p>Hormone receptor status is determined primarily to identify breast cancer patients who may benefit from hormonal therapy. The current clinical practice for the testing using either Allred score or H-score is still based on laborious manual counting and estimation of the amount and intensity of positively stained cancer cells in immunohistochemistry (IHC)-stained slides. This work integrates cell detection and classification workflow for breast carcinoma estrogen receptor (ER)-IHC-stained images and presents an automated evaluation system. The system first detects all cells within the specific regions and classifies them into negatively, weakly, moderately, and strongly stained, followed by Allred scoring for ER status evaluation. The generated Allred score relies heavily on accurate cell detection and classification and is compared against pathologists’ manual estimation. Experiments on 40 whole-slide images show 82.5% agreement on hormonal treatment recommendation, which we believe could be further improved with an advanced learning model and enhancement to address the cases with 0% ER status. This promising system can automate the exhaustive exercise to provide fast and reliable assistance to pathologists and medical personnel. The system has the potential to improve the overall standards of prognostic reporting for cancer patients, benefiting pathologists, patients, and also the public at large.</jats:p>",
+    "DOI": "10.3390/diagnostics12123093",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          9
+        ]
+      ],
+      "date-time": "2022-12-09T02:50:51Z",
+      "timestamp": 1670554251000
+    },
+    "page": "3093",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 50,
+    "title": [
+      "Allred Scoring of ER-IHC Stained Whole-Slide Images for Hormone Receptor Status in Breast Carcinoma"
+    ],
+    "prefix": "10.3390",
+    "volume": "12",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-5382-6269",
+        "authenticated-orcid": false,
+        "given": "Mohammad Faizal",
+        "family": "Ahmad Fauzi",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6364-6341",
+        "authenticated-orcid": false,
+        "given": "Wan Siti Halimatul Munirah",
+        "family": "Wan Ahmad",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mohammad Fareed",
+        "family": "Jamaluddin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jenny Tung Hiong",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Sarawak General Hospital, Kuching 93586, Sarawak, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "See Yee",
+        "family": "Khor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Queen Elizabeth Hospital, Kota Kinabalu 88200, Sabah, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8325-0117",
+        "authenticated-orcid": false,
+        "given": "Lai Meng",
+        "family": "Looi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur 59100, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fazly Salleh",
+        "family": "Abas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering and Technology, Multimedia University, Ayer Keroh 75450, Melaka, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5522-0033",
+        "authenticated-orcid": false,
+        "given": "Nouar",
+        "family": "Aldahoul",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          8
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "2784",
+        "DOI": "10.1200/JCO.2009.25.6529",
+        "article-title": "American Society of Clinical Oncology/College of American Pathologists Guideline Recommendations for Immunohistochemical Testing of Estrogen and Progesterone Receptors in Breast Cancer",
+        "volume": "28",
+        "author": "Hammond",
+        "year": "2010",
+        "journal-title": "J. Clin. Oncol."
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jamaluddin, M.F., Fauzi, M.F.A., Abas, F.S., Lee, J.T.H., Khor, S.Y., Teoh, K.H., and Looi, L.M. (2020, January 16–19). Cells Detection and Segmentation in ER-IHC Stained Breast Histopathology Images. Proceedings of the 2020 IEEE Region 10 Conference (Tencon), Osaka, Japan.",
+        "DOI": "10.1109/TENCON50793.2020.9293726"
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "first-page": "393",
+        "DOI": "10.1007/s11060-015-1872-4",
+        "article-title": "A multi-resolution textural approach to diagnostic neuropathology reporting",
+        "volume": "124",
+        "author": "Fauzi",
+        "year": "2015",
+        "journal-title": "J. Neuro-Oncol."
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Jamaluddin, M.F., Fauzi, M.F.A., Abas, F.S., Lee, J.T.H., Khor, S.Y., Teoh, K.H., and Looi, L.M. (2018, January 18–21). Cell Classification in ER-Stained Whole Slide Breast Cancer Images Using Convolutional Neural Network. Proceedings of the 2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), Honolulu, HI, USA.",
+        "DOI": "10.1109/EMBC.2018.8512386"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "346",
+        "DOI": "10.1111/j.1365-2559.2008.03075.x",
+        "article-title": "Oestrogen receptor status of breast carcinoma: Allred/H score conversion table",
+        "volume": "53",
+        "author": "Shousha",
+        "year": "2008",
+        "journal-title": "Histopathology"
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "930",
+        "DOI": "10.5858/134.6.930",
+        "article-title": "Recommendations for Validating Estrogen and Progesterone Receptor Immunohistochemistry Assays",
+        "volume": "134",
+        "author": "Fitzgibbons",
+        "year": "2010",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "107136",
+        "DOI": "10.1016/j.asoc.2021.107136",
+        "article-title": "IHC-Net: A fully convolutional neural network for automated nuclear segmentation and ensemble classification for Allred scoring in breast pathology",
+        "volume": "103",
+        "author": "Mahanta",
+        "year": "2021",
+        "journal-title": "Appl. Soft Comput."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "37",
+        "DOI": "10.1016/j.cmpb.2018.08.005",
+        "article-title": "Fast unsupervised nuclear segmentation and classification scheme for automatic allred cancer scoring in immunohistochemical breast tissue images",
+        "volume": "165",
+        "author": "Mouelhi",
+        "year": "2018",
+        "journal-title": "Comput. Methods Programs Biomed."
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1111/jmi.12552",
+        "article-title": "MRF-ANN: A machine learning approach for automated ER scoring of breast cancer immunohistochemical images",
+        "volume": "2017. 267",
+        "author": "Mungle",
+        "year": "2017",
+        "journal-title": "J. Microsc."
+      },
+      {
+        "key": "ref_10",
+        "first-page": "276",
+        "article-title": "You Should Use Regression to Detect Cells",
+        "volume": "Volume 9351",
+        "author": "Kainz",
+        "year": "2015",
+        "journal-title": "Medical Image Computing and Computer-Assisted Intervention— MICCAI 2015"
+      },
+      {
+        "key": "ref_11",
+        "unstructured": "Xue, Y., Ray, N., Hugh, J., and Bigras, G. Cell Counting by Regression Using Convolutional Neural Network. Proceedings of the ECCV Workshops (1)."
+      },
+      {
+        "key": "ref_12",
+        "unstructured": "Fauzi, M.F.A., Gokozan, H.N., Pierson, C.R., Otero, J.J., and Gürcan, M.N. Prognostic Reporting of p53 Expression by Image Analysis in Glioblastoma Patients: Detection and Classification. Proceedings of the HIS."
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "first-page": "2278",
+        "DOI": "10.1109/5.726791",
+        "article-title": "Gradient-based learning applied to document recognition",
+        "volume": "86",
+        "author": "Lecun",
+        "year": "1998",
+        "journal-title": "Proc. IEEE"
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "84",
+        "DOI": "10.1145/3065386",
+        "article-title": "ImageNet classification with deep convolutional neural networks",
+        "volume": "60",
+        "author": "Krizhevsky",
+        "year": "2017",
+        "journal-title": "Commun. ACM"
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Szegedy, C., Liu, W., Jia, Y., Sermanet, P., Reed, S., Anguelov, D., Erhan, D., Vanhoucke, V., and Rabinovich, A. (2015, January 7–12). Going deeper with convolutions. Proceedings of the 2015 IEEE Conference on Computer Vision and Pattern Recognition (CVPR), Boston, MA, USA.",
+        "DOI": "10.1109/CVPR.2015.7298594"
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zeiler, M.D., and Fergus, R. (2014, January 6–12). Visualizing and Understanding Convolutional Networks. Proceedings of the European Conference on Computer Vision, Zurich, Switzerland.",
+        "DOI": "10.1007/978-3-319-10590-1_53"
+      },
+      {
+        "key": "ref_17",
+        "unstructured": "Simonyan, K., and Zisserman, A. (2014). Very Deep Convolutional Networks for Large-Scale Image Recognition. arXiv."
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Vedaldi, A., and Lenc, K. (2015, January 26–30). MatConvNet: Convolutional Neural Networks for MATLAB. Proceedings of the 23rd ACM International Conference on Multimedia, Brisbane, Australia.",
+        "DOI": "10.1145/2733373.2807412"
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "first-page": "595",
+        "DOI": "10.5858/arpa.2013-0566-CP",
+        "article-title": "Template for Reporting Results of Biomarker Testing of Specimens From Patients With Carcinoma of the Breast",
+        "volume": "138",
+        "author": "Fitzgibbons",
+        "year": "2014",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "1395",
+        "DOI": "10.1093/bioinformatics/btw013",
+        "article-title": "Collaborative analysis of multi-gigapixel imaging data using Cytomine",
+        "volume": "32",
+        "author": "Rollus",
+        "year": "2016",
+        "journal-title": "Bioinformatics"
+      }
+    ],
+    "container-title": [
+      "Diagnostics"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2075-4418/12/12/3093/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2025-10-11T01:36:39Z",
+      "timestamp": 1760146599000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2075-4418/12/12/3093"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          8
+        ]
+      ]
+    },
+    "references-count": 20,
+    "journal-issue": {
+      "issue": "12",
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "diagnostics12123093"
+    ],
+    "URL": "https://doi.org/10.3390/diagnostics12123093",
+    "relation": {},
+    "ISSN": [
+      "2075-4418"
+    ],
+    "issn-type": [
+      {
+        "value": "2075-4418",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          8
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,967 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          3
+        ]
+      ],
+      "date-time": "2026-08-03T15:18:29Z",
+      "timestamp": 1785770309004,
+      "version": "3.56.0"
+    },
+    "reference-count": 44,
+    "publisher": "Elsevier BV",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2022-01-01T00:00:00Z",
+          "timestamp": 1640995200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2022-01-01T00:00:00Z",
+          "timestamp": 1640995200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              11
+            ]
+          ],
+          "date-time": "2023-01-11T00:00:00Z",
+          "timestamp": 1673395200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 375,
+        "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100000054",
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "P30CA008748"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P30CA008748"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000054",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000054",
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "P30CA008748"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P30CA008748"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000054",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000054",
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "P30CA008748"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P30CA008748"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000054",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000054",
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "P30CA008748"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P30CA008748"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000054",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000054",
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "P30CA008748"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P30CA008748"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000054",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100000054",
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "P30CA008748"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P30CA008748"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100000054",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute"
+      },
+      {
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute"
+      },
+      {
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute"
+      },
+      {
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute"
+      },
+      {
+        "name": "U.S. Department of Health & Human Services | NIH | National Cancer Institute"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "mp.uscap.org",
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Modern Pathology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41379-021-00908-5",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2021,
+          9,
+          13
+        ]
+      ],
+      "date-time": "2021-09-13T03:04:37Z",
+      "timestamp": 1631502277000
+    },
+    "page": "52-59",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 12,
+    "title": [
+      "Digital validation of breast biomarkers (ER, PR, AR, and HER2) in cytology specimens using three different scanners"
+    ],
+    "prefix": "10.1016",
+    "volume": "35",
+    "author": [
+      {
+        "given": "Abeer M.",
+        "family": "Salama",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthew G.",
+        "family": "Hanna",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dilip",
+        "family": "Giri",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brie",
+        "family": "Kezlarian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc-Henri",
+        "family": "Jean",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Oscar",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christina",
+        "family": "Vallejo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4737-8468",
+        "authenticated-orcid": false,
+        "given": "Edi",
+        "family": "Brogi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6288-5244",
+        "authenticated-orcid": false,
+        "given": "Marcia",
+        "family": "Edelweiss",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1038/s41379-021-00908-5_bib1",
+        "doi-asserted-by": "crossref",
+        "first-page": "214",
+        "DOI": "10.1097/PAI.0b013e318234aa12",
+        "article-title": "Systematic review on hormone receptor testing in breast cancer",
+        "volume": "20",
+        "author": "Nofech-Mozes",
+        "year": "2012",
+        "journal-title": "Appl. Immunohistochem. Mol. Morphol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib2",
+        "doi-asserted-by": "crossref",
+        "first-page": "289",
+        "DOI": "10.1159/000337436",
+        "article-title": "Comparison of breast carcinoma prognostic/predictive biomarkers on cell blocks obtained by various methods: cellient, formalin and thrombin",
+        "volume": "56",
+        "author": "Gorman",
+        "year": "2012",
+        "journal-title": "Acta Cytol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib3",
+        "doi-asserted-by": "crossref",
+        "first-page": "1082",
+        "DOI": "10.1016/j.humpath.2009.04.005",
+        "article-title": "Virtual slide telepathology enables an innovative telehealth rapid breast care clinic.",
+        "volume": "40",
+        "author": "López",
+        "year": "2009",
+        "journal-title": "Hum. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib4",
+        "first-page": "735",
+        "article-title": "Digital slides: present status of a tool for consultation, teaching, and quality control in pathology",
+        "volume": "205",
+        "author": "Rocha",
+        "year": "2009",
+        "journal-title": "Pathology"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib5",
+        "doi-asserted-by": "crossref",
+        "first-page": "67",
+        "DOI": "10.1053/adpa.2003.50021",
+        "article-title": "Use of virtual microscopy for didactic live-audience presentation in anatomic pathology.",
+        "volume": "7",
+        "author": "Romer",
+        "year": "2003",
+        "journal-title": "Ann Diagn Pathol"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib6",
+        "doi-asserted-by": "crossref",
+        "first-page": "218",
+        "DOI": "10.1136/jclinpath-2012-201104",
+        "article-title": "Whole slide images for primary diagnostics of pediatric pathology specimens: a feasibility study",
+        "volume": "66",
+        "author": "Al-Janabi",
+        "year": "2013",
+        "journal-title": "J. Clin. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib7",
+        "doi-asserted-by": "crossref",
+        "first-page": "269",
+        "DOI": "10.1007/s00428-018-02519-z",
+        "article-title": "The performance of digital microscopy for primary diagnosis in human pathology: a systematic review",
+        "volume": "474",
+        "author": "Araujo",
+        "year": "2019",
+        "journal-title": "Virchows Arch"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib8",
+        "doi-asserted-by": "crossref",
+        "first-page": "518",
+        "DOI": "10.5858/arpa.2011-0678-OA",
+        "article-title": "Validation of whole slide imaging for primary diagnosis in surgical pathology",
+        "volume": "137",
+        "author": "Bauer",
+        "year": "2013",
+        "journal-title": "Arch Pathol. Lab. Med."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib9",
+        "doi-asserted-by": "crossref",
+        "first-page": "1713",
+        "DOI": "10.1016/j.humpath.2014.04.007",
+        "article-title": "Whole slide imaging diagnostic concordance with light microscopy for breast needle biopsies.",
+        "volume": "45",
+        "author": "Campbell",
+        "year": "2014",
+        "journal-title": "Hum. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib10",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.1186/1746-1596-7-35",
+        "article-title": "Validation of diagnostic accuracy using digital slides in routine histopathology",
+        "volume": "7",
+        "author": "Fónyad",
+        "year": "2012",
+        "journal-title": "Diagn. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib11",
+        "doi-asserted-by": "crossref",
+        "first-page": "151",
+        "DOI": "10.5858/arpa.2016-0025-RA",
+        "article-title": "The diagnostic concordance of whole slide imaging and light microscopy: a systematic review",
+        "volume": "141",
+        "author": "Goacher",
+        "year": "2017",
+        "journal-title": "Arch Pathol. Lab. Med."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hanna, M. G., et al. Validation of a digital pathology system including remote review during the COVID-19 pandemic. Mod. Pathol.33, 2115–2127 (2020).",
+        "DOI": "10.1038/s41379-020-0601-5"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib13",
+        "doi-asserted-by": "crossref",
+        "first-page": "627",
+        "DOI": "10.5858/arpa.2014-0133-OA",
+        "article-title": "Interinstitutional whole slide imaging teleconsultation service development: Assessment using internal training and clinical consultation cases.",
+        "volume": "139",
+        "author": "Jones",
+        "year": "2015",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib14",
+        "doi-asserted-by": "crossref",
+        "first-page": "1285",
+        "DOI": "10.1001/jamadermatol.2017.3284",
+        "article-title": "Diagnostic accuracy of virtual pathology vs traditional microscopy in a large dermatopathology study",
+        "volume": "153",
+        "author": "Kent",
+        "year": "2017",
+        "journal-title": "JAMA Dermatol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib15",
+        "doi-asserted-by": "crossref",
+        "first-page": "1710",
+        "DOI": "10.5858/arpa.2013-0093-CP",
+        "article-title": "Validating whole slide imaging for diagnostic purposes in pathology: Guideline from the college of american pathologists pathology and laboratory quality enter.",
+        "volume": "137",
+        "author": "Pantanowitz",
+        "year": "2013",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib16",
+        "doi-asserted-by": "crossref",
+        "first-page": "1240",
+        "DOI": "10.1016/j.dld.2017.07.002",
+        "article-title": "Validation of whole-slide imaging in the primary diagnosis of liver biopsies in a university hospital",
+        "volume": "49",
+        "author": "Saco",
+        "year": "2017",
+        "journal-title": "Dig. Liver Dis."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib17",
+        "doi-asserted-by": "crossref",
+        "first-page": "680",
+        "DOI": "10.1136/jclinpath-2017-204979",
+        "article-title": "Breast cancer histologic grading using digital microscopy: concordance and outcome association",
+        "volume": "71",
+        "author": "Rakha",
+        "year": "2018",
+        "journal-title": "J. Clin. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib18",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.1007/s12253-008-9087-z",
+        "article-title": "The potential of digital microscopy in breast pathology",
+        "volume": "15",
+        "author": "Krenacs",
+        "year": "2009",
+        "journal-title": "Pathol. Oncol. Res."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib19",
+        "doi-asserted-by": "crossref",
+        "first-page": "702",
+        "DOI": "10.1016/j.humpath.2011.06.017",
+        "article-title": "Whole slide images for primary diagnostics of gastrointestinal tract pathology: a feasibility study.",
+        "volume": "43",
+        "author": "Al-Janabi",
+        "year": "2012",
+        "journal-title": "Hum. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib20",
+        "doi-asserted-by": "crossref",
+        "first-page": "372",
+        "DOI": "10.1111/cyt.12806",
+        "article-title": "Current state of whole slide imaging use in cytopathology: pros and pitfalls",
+        "volume": "31",
+        "author": "Eccher",
+        "year": "2020",
+        "journal-title": "Cytopathology"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib21",
+        "doi-asserted-by": "crossref",
+        "first-page": "519",
+        "DOI": "10.1002/cncy.21855",
+        "article-title": "Why is digital pathology in cytopathology lagging behind surgical pathology?",
+        "volume": "125",
+        "author": "Hanna",
+        "year": "2017",
+        "journal-title": "Cancer Cytopathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib22",
+        "doi-asserted-by": "crossref",
+        "first-page": "17",
+        "DOI": "10.1002/cncy.22195",
+        "article-title": "Diagnostic concordance between whole slide imaging and conventional light microscopy in cytopathology: a systematic review",
+        "volume": "128",
+        "author": "Girolami",
+        "year": "2020",
+        "journal-title": "Cancer Cytopathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib23",
+        "doi-asserted-by": "crossref",
+        "first-page": "918",
+        "DOI": "10.1002/cncy.21921",
+        "article-title": "Application of microscope-based scanning software (Panoptiq) for the interpretation of cervicovaginal cytology specimens",
+        "volume": "125",
+        "author": "Groen",
+        "year": "2017",
+        "journal-title": "Cancer Cytopathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib24",
+        "doi-asserted-by": "crossref",
+        "first-page": "701",
+        "DOI": "10.1002/cncy.21880",
+        "article-title": "Comparison of glass slides and various digital-slide modalities for cytopathology screening and interpretation",
+        "volume": "125",
+        "author": "Hanna",
+        "year": "2017",
+        "journal-title": "Cancer Cytopathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib25",
+        "doi-asserted-by": "crossref",
+        "first-page": "456",
+        "DOI": "10.1016/j.mpdhp.2014.10.006",
+        "article-title": "Whole-slide imaging: widening the scope of cytopathology",
+        "volume": "20",
+        "author": "ElGabry",
+        "year": "2014",
+        "journal-title": "Diagn. Histopathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib26",
+        "unstructured": "U.S. Food and Drug Administration. FDA News Release: FDA allows marketing of first whole slide imaging system for digital pathology. https://www.fda.gov/drugs/informationondrugs/approveddrugs/ucm553358.htm. 2017. Accessed: 12 April 2017."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib27",
+        "unstructured": "U.S. Food and Drug Administration. Leica biosystems receives FDA clearance for Aperio AT2 DX digital pathology system. https://www.accessdata.fda.gov/cdrh_docs/pdf19/K190332.pdf. 2019."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib28",
+        "doi-asserted-by": "crossref",
+        "first-page": "662",
+        "DOI": "10.1111/his.13403",
+        "article-title": "Digital pathology for the primary diagnosis of breast histopathological specimens: an innovative validation and concordance study on digital pathology validation and training",
+        "volume": "72",
+        "author": "Williams",
+        "year": "2018",
+        "journal-title": "Histopathology"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib29",
+        "doi-asserted-by": "crossref",
+        "first-page": "326",
+        "DOI": "10.1111/cyt.12552",
+        "article-title": "Digital vs traditional: are diagnostic accuracy rates similar for glass slides vs whole slide images in a non-gynaecological external quality assurance setting?",
+        "volume": "29",
+        "author": "Ross",
+        "year": "2018",
+        "journal-title": "Cytopathology"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib30",
+        "doi-asserted-by": "crossref",
+        "first-page": "916",
+        "DOI": "10.1038/s41379-019-0205-0",
+        "article-title": "Whole slide imaging equivalency and efficiency study: experience at a large academic center",
+        "volume": "32",
+        "author": "Hanna",
+        "year": "2019",
+        "journal-title": "Mod. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib31",
+        "doi-asserted-by": "crossref",
+        "first-page": "545",
+        "DOI": "10.5858/arpa.2019-0904-SA",
+        "article-title": "Estrogen and progesterone receptor testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists guideline update",
+        "volume": "144",
+        "author": "Allison",
+        "year": "2020",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib32",
+        "doi-asserted-by": "crossref",
+        "first-page": "1364",
+        "DOI": "10.5858/arpa.2018-0902-SA",
+        "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American pathologists clinical practice guideline focused update",
+        "volume": "142",
+        "author": "Wolff",
+        "year": "2018",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib33",
+        "doi-asserted-by": "crossref",
+        "first-page": "298",
+        "DOI": "10.1111/j.1600-0463.2011.02872.x",
+        "article-title": "Utility of whole slide imaging and virtual microscopy in prostate pathology",
+        "volume": "120",
+        "author": "Camparo",
+        "year": "2012",
+        "journal-title": "APMIS"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib34",
+        "doi-asserted-by": "crossref",
+        "first-page": "33",
+        "DOI": "10.1136/jclinpath-2014-202524",
+        "article-title": "Validation of whole slide imaging in the primary diagnosis of gynecological pathology in a university hospital",
+        "volume": "68",
+        "author": "Ordi",
+        "year": "2015",
+        "journal-title": "J. Clin. Pathol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib35",
+        "doi-asserted-by": "crossref",
+        "first-page": "11",
+        "DOI": "10.4103/jpi.jpi_29_18",
+        "article-title": "Breast cancer prognostic factors in the digital era: comparison of Nottingham grade using whole slide images and glass slides",
+        "volume": "10",
+        "author": "Davidson",
+        "year": "2019",
+        "journal-title": "J. Pathol. Inf."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib36",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Hoda, R. S., et al. Interobserver variation of PD-L1 SP142 immunohistochemistry interpretation in breast carcinoma: a study of 79 cases using whole slide imaging. Arch. Pathol. Lab. Med. 2021.",
+        "DOI": "10.5858/arpa.2020-0451-OA"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib37",
+        "doi-asserted-by": "crossref",
+        "first-page": "22",
+        "DOI": "10.4103/2153-3539.157788",
+        "article-title": "Whole slide imaging for human epidermal growth factor receptor 2 immunohistochemistry interpretation: accuracy, precision, and reproducibility studies for digital manual and paired glass slide manual interpretation",
+        "volume": "6",
+        "author": "Wilbur",
+        "year": "2015",
+        "journal-title": "J. Pathol. Inf."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib38",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1186/1471-2407-9-165",
+        "article-title": "Inter-observer reproducibility of HER2 immunohistochemical assessment and concordance with fluorescent in situhybridization (FISH): pathologist assessment compared to quantitative image analysis",
+        "volume": "9",
+        "author": "Turashvili",
+        "year": "2009",
+        "journal-title": "BMC Cancer"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib39",
+        "doi-asserted-by": "crossref",
+        "first-page": "547",
+        "DOI": "10.1111/pin.12590",
+        "article-title": "Whole-slide imaging at primary pathological diagnosis: validation of whole-slide imaging-based primary pathological diagnosis at twelve Japanese academic institutes",
+        "volume": "67",
+        "author": "Tabata",
+        "year": "2017",
+        "journal-title": "Pathol. Int."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib40",
+        "doi-asserted-by": "crossref",
+        "first-page": "1063",
+        "DOI": "10.1111/his.12879",
+        "article-title": "Validation of digital pathology imaging for primary histopathological diagnosis",
+        "volume": "68",
+        "author": "Snead",
+        "year": "2016",
+        "journal-title": "Histopathology"
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib41",
+        "doi-asserted-by": "crossref",
+        "first-page": "212",
+        "DOI": "10.1097/PAI.0b013e3181f5e84d",
+        "article-title": "Reading immunohistochemical slides on a computer monitor—a multisite performance study using 180 HER2-stained breast carcinomas",
+        "volume": "19",
+        "author": "Nassar",
+        "year": "2011",
+        "journal-title": "Appl. Immunohistochem. Mol. Morphol."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib42",
+        "doi-asserted-by": "crossref",
+        "first-page": "592",
+        "DOI": "10.1111/j.1440-1827.2012.02847.x",
+        "article-title": "Evaluation of immunohistochemical staining using whole-slide imaging for HER2 scoring of breast cancer in comparison with real glass slides.",
+        "volume": "62",
+        "author": "Kondo",
+        "year": "2012",
+        "journal-title": "Pathol. Int."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib43",
+        "doi-asserted-by": "crossref",
+        "first-page": "184",
+        "DOI": "10.1002/col.22187",
+        "article-title": "Development of a novel tissue-mimicking color calibration slide for digital microscopy",
+        "volume": "43",
+        "author": "Clarke",
+        "year": "2018",
+        "journal-title": "Color Res. Appl."
+      },
+      {
+        "key": "10.1038/s41379-021-00908-5_bib44",
+        "doi-asserted-by": "crossref",
+        "first-page": "1710",
+        "DOI": "10.5858/arpa.2013-0093-CP",
+        "article-title": "Validating whole slide imaging for diagnostic purposes in pathology: guideline from the College of American Pathologists Pathology and Laboratory Quality Center.",
+        "volume": "137",
+        "author": "Pantanowitz",
+        "year": "2013",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      }
+    ],
+    "container-title": [
+      "Modern Pathology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41379-021-00908-5.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41379-021-00908-5",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0893395222003507?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0893395222003507?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41379-021-00908-5.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          12
+        ]
+      ],
+      "date-time": "2025-10-12T00:31:09Z",
+      "timestamp": 1760229069000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0893395222003507"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          1
+        ]
+      ]
+    },
+    "references-count": 44,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            1
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S0893395222003507"
+    ],
+    "URL": "https://doi.org/10.1038/s41379-021-00908-5",
+    "relation": {},
+    "ISSN": [
+      "0893-3952"
+    ],
+    "issn-type": [
+      {
+        "value": "0893-3952",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          1
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Digital validation of breast biomarkers (ER, PR, AR, and HER2) in cytology specimens using three different scanners",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Modern Pathology",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1038/s41379-021-00908-5",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "© 2021 United States & Canadian Academy of Pathology.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

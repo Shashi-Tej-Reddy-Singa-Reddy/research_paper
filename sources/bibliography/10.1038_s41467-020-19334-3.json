@@ -1,0 +1,702 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          9
+        ]
+      ],
+      "date-time": "2026-09-09T13:59:00Z",
+      "timestamp": 1788962340826,
+      "version": "build-2803163510"
+    },
+    "reference-count": 38,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              11,
+              16
+            ]
+          ],
+          "date-time": "2020-11-16T00:00:00Z",
+          "timestamp": 1605484800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              11,
+              16
+            ]
+          ],
+          "date-time": "2020-11-16T00:00:00Z",
+          "timestamp": 1605484800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Nat Commun"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>For newly diagnosed breast cancer, estrogen receptor status (ERS) is a key molecular marker used for prognosis and treatment decisions. During clinical management, ERS is determined by pathologists from immunohistochemistry (IHC) staining of biopsied tissue for the targeted receptor, which highlights the presence of cellular surface antigens. This is an expensive, time-consuming process which introduces discordance in results due to variability in IHC preparation and pathologist subjectivity. In contrast, hematoxylin and eosin (H&amp;E) staining—which highlights cellular morphology—is quick, less expensive, and less variable in preparation. Here we show that machine learning can determine molecular marker status, as assessed by hormone receptors, directly from cellular morphology. We develop a multiple instance learning-based deep neural network that determines ERS from H&amp;E-stained whole slide images (WSI). Our algorithm—trained strictly with WSI-level annotations—is accurate on a varied, multi-country dataset of 3,474 patients, achieving an area under the curve (AUC) of 0.92 for sensitivity and specificity. Our approach has the potential to augment clinicians’ capabilities in cancer prognosis and theragnosis by harnessing biological signals imperceptible to the human eye.</jats:p>",
+    "DOI": "10.1038/s41467-020-19334-3",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ],
+      "date-time": "2020-11-16T06:04:49Z",
+      "timestamp": 1605506689000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 251,
+    "title": [
+      "Deep learning-enabled breast cancer hormonal receptor status determination from base-level H&amp;E stains"
+    ],
+    "prefix": "10.1038",
+    "volume": "11",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5191-2726",
+        "authenticated-orcid": false,
+        "given": "Nikhil",
+        "family": "Naik",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ali",
+        "family": "Madani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andre",
+        "family": "Esteva",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nitish Shirish",
+        "family": "Keskar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3400-6614",
+        "authenticated-orcid": false,
+        "given": "Michael F.",
+        "family": "Press",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5787-5009",
+        "authenticated-orcid": false,
+        "given": "Daniel",
+        "family": "Ruderman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David B.",
+        "family": "Agus",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard",
+        "family": "Socher",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "19334_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "806",
+        "DOI": "10.5858/arpa.2015-0133-RA",
+        "volume": "140",
+        "author": "P Tang",
+        "year": "2016",
+        "unstructured": "Tang, P. & Tse, G. M. Immunohistochemical surrogates for molecular classification of breast carcinoma: a 2015 update. Arch. Pathol. Lab. Med. 140, 806–814 (2016).",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "key": "19334_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "S8",
+        "DOI": "10.1038/modpathol.2008.34",
+        "volume": "21",
+        "author": "AM Gown",
+        "year": "2008",
+        "unstructured": "Gown, A. M. Current issues in ER and HER2 testing by IHC in breast cancer. Mod. Pathol. 21, S8–S15 (2008).",
+        "journal-title": "Mod. Pathol."
+      },
+      {
+        "key": "19334_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "195",
+        "DOI": "10.1200/JOP.777003",
+        "volume": "6",
+        "author": "MEH Hammond",
+        "year": "2010",
+        "unstructured": "Hammond, M. E. H., Hayes, D. F., Wolff, A. C., Mangu, P. B. & Temin, S. American Society of Clinical Oncology/College of American Pathologists Guideline Recommendations for Immunohistochemical Testing of Estrogen and Progesterone Receptors in Breast Cancer. J. Oncol. Pract. 6, 195–197 (2010).",
+        "journal-title": "J. Oncol. Pract."
+      },
+      {
+        "key": "19334_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "e197700",
+        "DOI": "10.1001/jamanetworkopen.2019.7700",
+        "volume": "2",
+        "author": "G Shamai",
+        "year": "2019",
+        "unstructured": "Shamai, G. et al. Artificial intelligence algorithms to assess hormonal status from tissue microarrays in patients with breast cancer. JAMA Netw. Open 2, e197700 (2019).",
+        "journal-title": "JAMA Netw. Open"
+      },
+      {
+        "key": "19334_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "394",
+        "DOI": "10.3322/caac.21492",
+        "volume": "68",
+        "author": "F Bray",
+        "year": "2018",
+        "unstructured": "Bray, F. et al. Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J. Clin. 68, 394–424 (2018).",
+        "journal-title": "CA Cancer J. Clin."
+      },
+      {
+        "key": "19334_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "S22",
+        "DOI": "10.6004/jnccn.2009.0079",
+        "volume": "7",
+        "author": "DC Allred",
+        "year": "2009",
+        "unstructured": "Allred, D. C. et al. NCCN Task Force Report: estrogen receptor and progesterone receptor testing in breast cancer by immunohistochemistry. J. Natl Compr. Canc. Netw. 7, S22–S23 (2009). S1–S21; quiz.",
+        "journal-title": "J. Natl Compr. Canc. Netw."
+      },
+      {
+        "key": "19334_CR7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41523-018-0079-1",
+        "volume": "4",
+        "author": "HD Couture",
+        "year": "2018",
+        "unstructured": "Couture, H. D. et al. Image analysis with deep learning to predict breast cancer grade, ER status, histologic subtype, and intrinsic subtype. NPJ Breast Cancer 4, 30 (2018).",
+        "journal-title": "NPJ Breast Cancer"
+      },
+      {
+        "key": "19334_CR8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41523-018-0084-4",
+        "volume": "4",
+        "author": "RR Rawat",
+        "year": "2018",
+        "unstructured": "Rawat, R. R., Ruderman, D., Macklin, P., Rimm, D. L. & Agus, D. B. Correlating nuclear morphometric patterns with estrogen receptor status in breast cancer pathologic specimens. NPJ Breast Cancer 4, 32 (2018).",
+        "journal-title": "NPJ Breast Cancer"
+      },
+      {
+        "key": "19334_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "1181",
+        "DOI": "10.1097/01.MP.0000097284.40421.D6",
+        "volume": "16",
+        "author": "MC Griffin",
+        "year": "2003",
+        "unstructured": "Griffin, M. C., Robinson, R. A. & Trask, D. K. Validation of tissue microarrays using p53 immunohistochemical studies of squamous cell carcinoma of the larynx. Mod. Pathol. 16, 1181–1188 (2003).",
+        "journal-title": "Mod. Pathol."
+      },
+      {
+        "key": "19334_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "827",
+        "DOI": "10.3892/ol_00000145",
+        "volume": "1",
+        "author": "MH Khouja",
+        "year": "2010",
+        "unstructured": "Khouja, M. H., Baekelandt, M., Sarab, A., Nesland, J. M. & Holm, R. Limitations of tissue microarrays compared with whole tissue sections in survival analysis. Oncol. Lett. 1, 827–831 (2010).",
+        "journal-title": "Oncol. Lett."
+      },
+      {
+        "key": "19334_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "1559",
+        "DOI": "10.1038/s41591-018-0177-5",
+        "volume": "24",
+        "author": "N Coudray",
+        "year": "2018",
+        "unstructured": "Coudray, N. et al. Classification and mutation prediction from non-small cell lung cancer histopathology images using deep learning. Nat. Med. 24, 1559–1567 (2018).",
+        "journal-title": "Nat. Med."
+      },
+      {
+        "key": "19334_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "1502",
+        "DOI": "10.1038/s41379-018-0073-z",
+        "volume": "31",
+        "author": "B Ehteshami Bejnordi",
+        "year": "2018",
+        "unstructured": "Ehteshami Bejnordi, B. et al. Using deep convolutional neural networks to identify and classify tumor-associated stroma in diagnostic breast biopsies. Mod. Pathol. 31, 1502–1512 (2018).",
+        "journal-title": "Mod. Pathol."
+      },
+      {
+        "key": "19334_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "E2970",
+        "DOI": "10.1073/pnas.1717139115",
+        "volume": "115",
+        "author": "P Mobadersany",
+        "year": "2018",
+        "unstructured": "Mobadersany, P. et al. Predicting cancer outcomes from histology and genomics using convolutional networks. Proc. Natl Acad. Sci. USA 115, E2970–E2979 (2018).",
+        "journal-title": "Proc. Natl Acad. Sci. USA"
+      },
+      {
+        "key": "19334_CR14",
+        "unstructured": "Wang, D., Khosla, A., Gargeya, R., Irshad, H. & Beck, A. H. Deep Learning for Identifying Metastatic Breast Cancer. Preprint at https://arxiv.org/list/q-bio.QM/new (2016)."
+      },
+      {
+        "key": "19334_CR15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep26286",
+        "volume": "6",
+        "author": "G Litjens",
+        "year": "2016",
+        "unstructured": "Litjens, G. et al. Deep learning as a tool for increased accuracy and efficiency of histopathological diagnosis. Sci. Rep. 6, 26286 (2016).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "19334_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "31",
+        "DOI": "10.1016/S0004-3702(96)00034-3",
+        "volume": "89",
+        "author": "TG Dietterich",
+        "year": "1997",
+        "unstructured": "Dietterich, T. G., Lathrop, R. H. & Lozano-Pérez, T. Solving the multiple instance problem with axis-parallel rectangles. Artif. Intell. 89, 31–71 (1997).",
+        "journal-title": "Artif. Intell."
+      },
+      {
+        "key": "19334_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "1301",
+        "DOI": "10.1038/s41591-019-0508-1",
+        "volume": "25",
+        "author": "G Campanella",
+        "year": "2019",
+        "unstructured": "Campanella, G. et al. Clinical-grade computational pathology using weakly supervised deep learning on whole slide images. Nat. Med. 25, 1301–1309 (2019).",
+        "journal-title": "Nat. Med."
+      },
+      {
+        "key": "19334_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "1519",
+        "DOI": "10.1038/s41591-019-0583-3",
+        "volume": "25",
+        "author": "P Courtiol",
+        "year": "2019",
+        "unstructured": "Courtiol, P. et al. Deep learning-based classification of mesothelioma improves prediction of patient outcome. Nat. Med. 25, 1519–1525 (2019).",
+        "journal-title": "Nat. Med."
+      },
+      {
+        "key": "19334_CR19",
+        "unstructured": "Ilse, M., Tomczak, J. M. & Welling, M. Attention-Based Deep Multiple Instance Learning. In Proc. International Conference on Machine Learning 3376–3391 (2018)."
+      },
+      {
+        "key": "19334_CR20",
+        "unstructured": "DeVries, T. & Taylor, G. W. Improved Regularization of Convolutional Neural Networks With Cutout. Preprint at https://arxiv.org/list/cs.CV/recent (2017)."
+      },
+      {
+        "key": "19334_CR21",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shrivastava, A., Gupta, A. & Girshick, R. Training region-based object detectors with online hard example mining. in Proc. IEEE Conference on Computer Vision and Pattern Recognition 761–769 (2016).",
+        "DOI": "10.1109/CVPR.2016.89"
+      },
+      {
+        "key": "19334_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1016/j.yexmp.2009.05.001",
+        "volume": "87",
+        "author": "JA Freudenberg",
+        "year": "2009",
+        "unstructured": "Freudenberg, J. A. et al. The role of HER2 in early breast cancer metastasis and the origins of resistance to HER2-targeted therapies. Exp. Mol. Pathol. 87, 1–11 (2009).",
+        "journal-title": "Exp. Mol. Pathol."
+      },
+      {
+        "key": "19334_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "503",
+        "DOI": "10.1046/j.1365-2559.2001.01252.x",
+        "volume": "39",
+        "author": "D Frolik",
+        "year": "2001",
+        "unstructured": "Frolik, D., Caduff, R. & Varga, Z. Pleomorphic lobular carcinoma of the breast: its cell kinetics, expression of oncogenes and tumour suppressor genes compared with invasive ductal carcinomas and classical infiltrating lobular carcinomas. Histopathology 39, 503–513 (2001).",
+        "journal-title": "Histopathology"
+      },
+      {
+        "key": "19334_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "233",
+        "DOI": "10.2217/14796694.5.2.233",
+        "volume": "5",
+        "author": "A-C Vargas",
+        "year": "2009",
+        "unstructured": "Vargas, A.-C., Lakhani, S. R. & Simpson, P. T. Pleomorphic lobular carcinoma of the breast: molecular pathology and clinical impact. Future Oncol. 5, 233–243 (2009).",
+        "journal-title": "Future Oncol."
+      },
+      {
+        "key": "19334_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "64",
+        "DOI": "10.1016/j.anndiagpath.2015.01.005",
+        "volume": "19",
+        "author": "S Narendra",
+        "year": "2015",
+        "unstructured": "Narendra, S., Jenkins, S. M., Khoor, A. & Nassar, A. Clinical outcome in pleomorphic lobular carcinoma: a case-control study with comparison to classic invasive lobular carcinoma. Ann. Diagn. Pathol. 19, 64–69 (2015).",
+        "journal-title": "Ann. Diagn. Pathol."
+      },
+      {
+        "key": "19334_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "26",
+        "DOI": "10.1038/modpathol.3800255",
+        "volume": "18",
+        "author": "TC Putti",
+        "year": "2005",
+        "unstructured": "Putti, T. C. et al. Estrogen receptor-negative breast carcinomas: a review of morphology and immunophenotypical analysis. Mod. Pathol. 18, 26–35 (2005).",
+        "journal-title": "Mod. Pathol."
+      },
+      {
+        "key": "19334_CR27",
+        "first-page": "103",
+        "volume": "12",
+        "author": "S Masood",
+        "year": "2016",
+        "unstructured": "Masood, S. Breast cancer subtypes: morphologic and biologic characterization. Women’s Health 12, 103–119 (2016).",
+        "journal-title": "Women’s Health"
+      },
+      {
+        "key": "19334_CR28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/bcr1639",
+        "volume": "9",
+        "author": "LK Dunnwald",
+        "year": "2007",
+        "unstructured": "Dunnwald, L. K., Rossing, M. A. & Li, C. I. Hormone receptor status, tumor characteristics, and prognosis: a prospective cohort of breast cancer patients. Breast Cancer Res. 9, R6 (2007).",
+        "journal-title": "Breast Cancer Res."
+      },
+      {
+        "key": "19334_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "103047",
+        "DOI": "10.18632/oncotarget.21461",
+        "volume": "8",
+        "author": "P Cheng",
+        "year": "2017",
+        "unstructured": "Cheng, P. et al. Treatment and survival outcomes of lobular carcinoma in situ of the breast: a SEER population based study. Oncotarget 8, 103047–103054 (2017).",
+        "journal-title": "Oncotarget"
+      },
+      {
+        "key": "19334_CR30",
+        "first-page": "208",
+        "volume": "11",
+        "author": "B Zafrani",
+        "year": "1994",
+        "unstructured": "Zafrani, B. et al. Mammographically-detected ductal in situ carcinoma of the breast analyzed with a new classification. A study of 127 cases: correlation with estrogen and progesterone receptors, p53 and c-erbB-2 proteins, and proliferative activity. Semin. Diagn. Pathol. 11, 208–214 (1994).",
+        "journal-title": "Semin. Diagn. Pathol."
+      },
+      {
+        "key": "19334_CR31",
+        "first-page": "2579",
+        "volume": "9",
+        "author": "Lvander Maaten",
+        "year": "2008",
+        "unstructured": "Maaten, Lvander & Hinton, G. Visualizing data using t-SNE. J. Mach. Learn. Res. 9, 2579–2605 (2008).",
+        "journal-title": "J. Mach. Learn. Res."
+      },
+      {
+        "key": "19334_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "3240",
+        "DOI": "10.1245/s10434-019-07566-7",
+        "volume": "26",
+        "author": "AR Kupstas",
+        "year": "2019",
+        "unstructured": "Kupstas, A. R., Hoskin, T. L., Day, C. N., Habermann, E. B. & Boughey, J. C. Effect of surgery type on time to adjuvant chemotherapy and impact of delay on breast cancer survival: a National Cancer Database Analysis. Ann. Surg. Oncol. 26, 3240–3249 (2019).",
+        "journal-title": "Ann. Surg. Oncol."
+      },
+      {
+        "key": "19334_CR33",
+        "first-page": "584",
+        "volume": "18",
+        "author": "M Colleoni",
+        "year": "2000",
+        "unstructured": "Colleoni, M. et al. Early start of adjuvant chemotherapy may improve treatment outcome for premenopausal breast cancer patients with tumors not expressing estrogen receptors. J. Clin. Orthod. 18, 584–584 (2000).",
+        "journal-title": "J. Clin. Orthod."
+      },
+      {
+        "key": "19334_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "62",
+        "DOI": "10.1109/TSMC.1979.4310076",
+        "volume": "9",
+        "author": "N Otsu",
+        "year": "1979",
+        "unstructured": "Otsu, N. A threshold selection method from gray-level histograms. IEEE Trans. Syst. Man Cybern. 9, 62–66 (1979).",
+        "journal-title": "IEEE Trans. Syst. Man Cybern."
+      },
+      {
+        "key": "19334_CR35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. in Proc. IEEE Conference on Computer Vision and Pattern Recognition 770–778 (2016).",
+        "DOI": "10.1109/CVPR.2016.90"
+      },
+      {
+        "key": "19334_CR36",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Deng, J. et al. Imagenet: a large-scale hierarchical image database. in Proc. 2009 IEEE Conference on Computer Vision and Pattern Recognition 248–255 (IEEE, 2009).",
+        "DOI": "10.1109/CVPR.2009.5206848"
+      },
+      {
+        "key": "19334_CR37",
+        "first-page": "90",
+        "volume": "1",
+        "author": "TM Kodinariya",
+        "year": "2013",
+        "unstructured": "Kodinariya, T. M. & Makwana, P. R. Review on determining number of Cluster in K-Means Clustering. Aquat. Microb. Ecol. 1, 90–95 (2013).",
+        "journal-title": "Aquat. Microb. Ecol."
+      },
+      {
+        "key": "19334_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "837",
+        "DOI": "10.2307/2531595",
+        "volume": "44",
+        "author": "ER DeLong",
+        "year": "1988",
+        "unstructured": "DeLong, E. R., DeLong, D. M. & Clarke-Pearson, D. L. Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach. Biometrics 44, 837–845 (1988).",
+        "journal-title": "Biometrics"
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41467-020-19334-3.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-020-19334-3",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41467-020-19334-3.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2022-12-05T20:50:39Z",
+      "timestamp": 1670273439000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41467-020-19334-3"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ]
+    },
+    "references-count": 38,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "19334"
+    ],
+    "URL": "https://doi.org/10.1038/s41467-020-19334-3",
+    "relation": {},
+    "ISSN": [
+      "2041-1723"
+    ],
+    "issn-type": [
+      {
+        "value": "2041-1723",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          16
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "18 April 2020",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "25 September 2020",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "16 November 2020",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "5727"
+  }
+}

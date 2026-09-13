@@ -1,0 +1,402 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          3
+        ]
+      ],
+      "date-time": "2026-04-03T22:39:35Z",
+      "timestamp": 1775255975285,
+      "version": "3.50.1"
+    },
+    "reference-count": 18,
+    "publisher": "Wiley",
+    "issue": "6",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2016,
+              12,
+              23
+            ]
+          ],
+          "date-time": "2016-12-23T00:00:00Z",
+          "timestamp": 1482451200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000266",
+        "name": "Engineering and Physical Sciences Research Council",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100000266",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Cytometry Pt A"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Automation of downstream analysis may offer many potential benefits to routine histopathology. One area of interest for automation is in the scoring of multiple immunohistochemical markers to predict the patient's response to targeted therapies. Automated serial slide analysis of this kind requires robust registration to identify common tissue regions across sections. We present an automated method for co‐localized scoring of Estrogen Receptor and Progesterone Receptor (ER/PR) in breast cancer core biopsies using whole slide images. Regions of tumor in a series of fifty consecutive breast core biopsies were identified by annotation on H&amp;E whole slide images. Sequentially cut immunohistochemical stained sections were scored manually, before being digitally scanned and then exported into JPEG 2000 format. A two‐stage registration process was performed to identify the annotated regions of interest in the immunohistochemistry sections, which were then scored using the Allred system. Overall correlation between manual and automated scoring for ER and PR was 0.944 and 0.883, respectively, with 90% of ER and 80% of PR scores within in one point or less of agreement. This proof of principle study indicates slide registration can be used as a basis for automation of the downstream analysis for clinically relevant biomarkers in the majority of cases. The approach is likely to be improved by implantation of safeguarding analysis steps post registration. © 2016 International Society for Advancement of Cytometry</jats:p>",
+    "DOI": "10.1002/cyto.a.23035",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          25
+        ]
+      ],
+      "date-time": "2016-12-25T04:20:30Z",
+      "timestamp": 1482639630000
+    },
+    "page": "585-594",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "title": [
+      "Simultaneous automatic scoring and co‐registration of hormone receptors in tumor areas in whole slide images of breast cancer tissue slides"
+    ],
+    "prefix": "10.1002",
+    "volume": "91",
+    "author": [
+      {
+        "given": "Nicholas",
+        "family": "Trahearn",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science University of Warwick Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yee Wah",
+        "family": "Tsang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology University of Warwick Coventry United Kingdom"
+          },
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ian A.",
+        "family": "Cree",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Snead",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology University of Warwick Coventry United Kingdom"
+          },
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Epstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Mathematics Institute, University of Warwick Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Nasir",
+        "family": "Rajpoot",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Computer Science University of Warwick Coventry United Kingdom"
+          },
+          {
+            "name": "Centre of Excellence for Digital Pathology University Hospitals Coventry and Warwickshire Coventry United Kingdom"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "member": "311",
+    "published-online": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          23
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_7_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/his.12879"
+      },
+      {
+        "key": "e_1_2_7_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1200/JCO.2007.11.9453"
+      },
+      {
+        "key": "e_1_2_7_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/jnci/88.21.1529"
+      },
+      {
+        "key": "e_1_2_7_5_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/modpathol.3800255"
+      },
+      {
+        "key": "e_1_2_7_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/scientificamerican0510-74"
+      },
+      {
+        "key": "e_1_2_7_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/bjc.2012.558"
+      },
+      {
+        "key": "e_1_2_7_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1158/1055-9965.EPI-09-1023"
+      },
+      {
+        "key": "e_1_2_7_9_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "KhanAM MohammedAF Al‐HajiriSA et al. A novel system for scoring of hormone receptors in breast cancer histopathology slides. In: IEEE Middle East Conference on Biomedical Engineering Doha Qatar.2014. pp 155–158.",
+        "DOI": "10.1109/MECBME.2014.6783229"
+      },
+      {
+        "key": "e_1_2_7_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5858/133.10.1515"
+      },
+      {
+        "key": "e_1_2_7_11_1",
+        "first-page": "90410E",
+        "article-title": "A fast method for approximate registration of whole‐slide images of serial sections using local curvature",
+        "volume": "9041",
+        "author": "Trahearn N",
+        "year": "2014",
+        "journal-title": "Proc SPIE Int Soc Opt Eng Med Imaging"
+      },
+      {
+        "key": "e_1_2_7_12_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/34.391387"
+      },
+      {
+        "key": "e_1_2_7_13_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/nav.3800020109"
+      },
+      {
+        "key": "e_1_2_7_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s004280050254"
+      },
+      {
+        "key": "e_1_2_7_15_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/modpathol.3800574"
+      },
+      {
+        "key": "e_1_2_7_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10549-013-2716-6"
+      },
+      {
+        "key": "e_1_2_7_17_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1309/AJCP6DKRND5CKVDD"
+      },
+      {
+        "key": "e_1_2_7_18_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/bcr2615"
+      },
+      {
+        "key": "e_1_2_7_19_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00428-002-0646-5"
+      }
+    ],
+    "container-title": [
+      "Cytometry Part A"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcyto.a.23035",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2Fcyto.a.23035",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cyto.a.23035",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          9,
+          12
+        ]
+      ],
+      "date-time": "2023-09-12T21:13:11Z",
+      "timestamp": 1694553191000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://onlinelibrary.wiley.com/doi/10.1002/cyto.a.23035"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          23
+        ]
+      ]
+    },
+    "references-count": 18,
+    "journal-issue": {
+      "issue": "6",
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1002/cyto.a.23035"
+    ],
+    "URL": "https://doi.org/10.1002/cyto.a.23035",
+    "archive": [
+      "Portico"
+    ],
+    "relation": {},
+    "ISSN": [
+      "1552-4922",
+      "1552-4930"
+    ],
+    "issn-type": [
+      {
+        "value": "1552-4922",
+        "type": "print"
+      },
+      {
+        "value": "1552-4930",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          12,
+          23
+        ]
+      ]
+    }
+  }
+}

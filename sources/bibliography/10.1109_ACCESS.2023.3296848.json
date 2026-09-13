@@ -1,0 +1,557 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          27
+        ]
+      ],
+      "date-time": "2026-06-27T07:17:04Z",
+      "timestamp": 1782544624846,
+      "version": "3.54.5"
+    },
+    "reference-count": 38,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2023-01-01T00:00:00Z",
+          "timestamp": 1672531200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100003093",
+        "name": "Ministry of Higher Education (MOHE) Malaysia through the Research Excellence Consortium, Artificial Intelligence for Digital Pathology",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "KKP-2020"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "KKP-2020"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003093",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Access"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "DOI": "10.1109/access.2023.3296848",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          19
+        ]
+      ],
+      "date-time": "2023-07-19T20:58:52Z",
+      "timestamp": 1689800332000
+    },
+    "page": "79911-79928",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "title": [
+      "Multi-Configuration Analysis of DenseNet Architecture for Whole Slide Image Scoring of ER-IHC"
+    ],
+    "prefix": "10.1109",
+    "volume": "11",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6364-6341",
+        "authenticated-orcid": false,
+        "given": "Wan Siti Halimatul Munirah Wan",
+        "family": "Ahmad",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5382-6269",
+        "authenticated-orcid": false,
+        "given": "Mohammad Faizal",
+        "family": "Ahmad Fauzi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7173-9353",
+        "authenticated-orcid": false,
+        "given": "Md Jahid",
+        "family": "Hasan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1341-6366",
+        "authenticated-orcid": false,
+        "given": "Zaka Ur",
+        "family": "Rehman",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jenny Tung Hiong",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, Sarawak General Hospital, Kuching, Sarawak, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "See Yee",
+        "family": "Khor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hospital Seberang Jaya, Seberang Jaya, Penang, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8325-0117",
+        "authenticated-orcid": false,
+        "given": "Lai-Meng",
+        "family": "Looi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4308-131X",
+        "authenticated-orcid": false,
+        "given": "Fazly Salleh",
+        "family": "Abas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Engineering and Technology, Multimedia University, Ayer Keroh, Malacca, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1116-1005",
+        "authenticated-orcid": false,
+        "given": "Afzan",
+        "family": "Adam",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Center for Artificial Intelligence Technology, Faculty of Information Science and Technology, Universiti Kebangsaan Malaysia, Bangi, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8627-0161",
+        "authenticated-orcid": false,
+        "given": "Elaine Wan Ling",
+        "family": "Chan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Fusionex AI Laboratory, International Medical University, Kuala Lumpur, Malaysia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1496-2417",
+        "authenticated-orcid": false,
+        "given": "Sei-Ichiro",
+        "family": "Kamata",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Kamata Laboratory, Waseda University, Kitakyushu-shi, Japan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4103/jpi.jpi_82_18"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TENCON55691.2022.9977874"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4103/jpi.jpi_38_20"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/bioinformatics/btw013"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.media.2016.06.037"
+      },
+      {
+        "key": "ref37",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.12688/f1000research.73161.1"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4132/jptm.2019.12.31"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/info11020125"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TBME.2019.2900378"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ISBI.2017.7950689"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/his.13079"
+      },
+      {
+        "key": "ref33",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/WACV45572.2020.9093435"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1159/000441192"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/diagnostics12123093"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/03007995.2017.1385450"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1088/1742-6596/1767/1/012031"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41571-019-0252-y"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/RBME.2016.2515127"
+      },
+      {
+        "key": "ref38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-319-19156-0_17"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/cjp2.127"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S1470-2045(19)30154-8"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1200/JOP.777003"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "crossref",
+        "first-page": "461",
+        "DOI": "10.3390/medicina55080461",
+        "article-title": "The quantitative ER immunohistochemical analysis in breast cancer: Detecting the 3 + 0, 4 + 0, and 5 + 0 allred score cases",
+        "volume": "55",
+        "author": "ili?",
+        "year": "2019",
+        "journal-title": "Medicina"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2017.2766168"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.compbiomed.2020.104129"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/path.5310"
+      },
+      {
+        "key": "ref22",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/tbj.13858"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SPIN48934.2020.9070874"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JBHI.2017.2705583"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "crossref",
+        "first-page": "3",
+        "DOI": "10.1007/978-3-030-33128-3_1",
+        "article-title": "Deep learning in medical image analysis",
+        "volume": "1213",
+        "author": "chan",
+        "year": "2020",
+        "journal-title": "Adv Exp Med Biol"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JBHI.2016.2526603"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/jop.12825"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1136/jclinpath-2020-206764"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41581-020-0321-6"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.4103/2153-3539.68332"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1752-8062.2011.00291.x"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00428-020-02908-3"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/jcm9113697"
+      }
+    ],
+    "container-title": [
+      "IEEE Access"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/6287639/10005208/10187125.pdf?arnumber=10187125",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          21
+        ]
+      ],
+      "date-time": "2023-08-21T17:59:56Z",
+      "timestamp": 1692640796000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/10187125/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "references-count": 38,
+    "URL": "https://doi.org/10.1109/access.2023.3296848",
+    "relation": {},
+    "ISSN": [
+      "2169-3536"
+    ],
+    "issn-type": [
+      {
+        "value": "2169-3536",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    }
+  }
+}

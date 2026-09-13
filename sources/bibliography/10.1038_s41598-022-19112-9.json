@@ -1,0 +1,978 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          9
+        ]
+      ],
+      "date-time": "2026-09-09T13:57:47Z",
+      "timestamp": 1788962267531,
+      "version": "build-2803163510"
+    },
+    "reference-count": 60,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              9,
+              6
+            ]
+          ],
+          "date-time": "2022-09-06T00:00:00Z",
+          "timestamp": 1662422400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2022,
+              9,
+              6
+            ]
+          ],
+          "date-time": "2022-09-06T00:00:00Z",
+          "timestamp": 1662422400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "name": "The Dutch Research Council",
+        "award": [
+          "P15-26"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "P15-26"
+            ]
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100015703",
+        "name": "Philips Research",
+        "doi-asserted-by": "crossref",
+        "id": [
+          {
+            "id": "10.13039/100015703",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Sci Rep"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Breast cancer tumor grade is strongly associated with patient survival. In current clinical practice, pathologists assign tumor grade after visual analysis of tissue specimens. However, different studies show significant inter-observer variation in breast cancer grading. Computer-based breast cancer grading methods have been proposed but only work on specifically selected tissue areas and/or require labor-intensive annotations to be applied to new datasets. In this study, we trained and evaluated a deep learning-based breast cancer grading model that works on whole-slide histopathology images. The model was developed using whole-slide images from 706 young (&lt; 40 years) invasive breast cancer patients with corresponding tumor grade (low/intermediate vs. high), and its constituents nuclear grade, tubule formation and mitotic rate. The performance of the model was evaluated using Cohen’s kappa on an independent test set of 686 patients using annotations by expert pathologists as ground truth. The predicted low/intermediate (<jats:italic>n</jats:italic> = 327) and high (<jats:italic>n</jats:italic> = 359) grade groups were used to perform survival analysis. The deep learning system distinguished low/intermediate versus high tumor grade with a Cohen’s Kappa of 0.59 (80% accuracy) compared to expert pathologists. In subsequent survival analysis the two groups predicted by the system were found to have a significantly different overall survival (OS) and disease/recurrence-free survival (DRFS/RFS) (<jats:italic>p</jats:italic> &lt; 0.05). Univariate Cox hazard regression analysis showed statistically significant hazard ratios (<jats:italic>p</jats:italic> &lt; 0.05). After adjusting for clinicopathologic features and stratifying for molecular subtype the hazard ratios showed a trend but lost statistical significance for all endpoints. In conclusion, we developed a deep learning-based model for automated grading of breast cancer on whole-slide images. The model distinguishes between low/intermediate and high grade tumors and finds a trend in the survival of the two predicted groups.</jats:p>",
+    "DOI": "10.1038/s41598-022-19112-9",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          6
+        ]
+      ],
+      "date-time": "2022-09-06T10:03:01Z",
+      "timestamp": 1662458581000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 100,
+    "title": [
+      "Deep learning-based breast cancer grading and survival analysis on whole-slide histopathology images"
+    ],
+    "prefix": "10.1038",
+    "volume": "12",
+    "author": [
+      {
+        "given": "Suzanne C.",
+        "family": "Wetstein",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vincent M. T.",
+        "family": "de Jong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nikolas",
+        "family": "Stathonikos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Opdam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gwen M. H. E.",
+        "family": "Dackus",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Josien P. W.",
+        "family": "Pluim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paul J.",
+        "family": "van Diest",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mitko",
+        "family": "Veta",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          6
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "issue": "1",
+        "key": "19112_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "5",
+        "DOI": "10.3322/caac.21254",
+        "volume": "65",
+        "author": "RL Siegel",
+        "year": "2020",
+        "unstructured": "Siegel, R. L., Miller, K. D. & Jemal, A. Cancer statistics, 2020. CA Cancer J. Clin. 65(1), 5–29 (2020).",
+        "journal-title": "CA Cancer J. Clin."
+      },
+      {
+        "issue": "11",
+        "key": "19112_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "e017842",
+        "DOI": "10.1136/bmjopen-2017-017842",
+        "volume": "7",
+        "author": "GM Dackus",
+        "year": "2017",
+        "unstructured": "Dackus, G. M. et al. Long-term prognosis of young breast cancer patients (≤ 40 years) who did not receive adjuvant systemic treatment: Protocol for the PARADIGM initiative cohort study. BMJ Open 7(11), e017842 (2017).",
+        "journal-title": "BMJ Open"
+      },
+      {
+        "issue": "3",
+        "key": "19112_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "237",
+        "DOI": "10.1053/j.seminoncol.2009.03.001",
+        "volume": "36",
+        "author": "CK Anders",
+        "year": "2009",
+        "unstructured": "Anders, C. K., Johnson, R., Litton, J., Phillips, M. & Bleyer, A. Breast cancer before age 40 years. Semin. Oncol. 36(3), 237–249 (2009).",
+        "journal-title": "Semin. Oncol."
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1186/bcr1639",
+        "volume": "9",
+        "author": "LK Dunnwald",
+        "year": "2007",
+        "unstructured": "Dunnwald, L. K. & Rossing, M. A. Li CI (2007) Hormone receptor status, tumor characteristics, and prognosis: A prospective cohort of breast cancer patients. Breast Cancer Res. 9(1), 1–10 (2007).",
+        "journal-title": "Breast Cancer Res."
+      },
+      {
+        "issue": "5",
+        "key": "19112_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "403",
+        "DOI": "10.1111/j.1365-2559.1991.tb00229.x",
+        "volume": "19",
+        "author": "CW Elston",
+        "year": "1991",
+        "unstructured": "Elston, C. W. & Ellis, I. O. Pathological prognostic factors in breast cancer. I. The value of histological grade in breast cancer: Experience from a large study with long-term follow-up. Histopathology 19(5), 403–410 (1991).",
+        "journal-title": "Histopathology"
+      },
+      {
+        "issue": "5",
+        "key": "19112_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "e63204",
+        "DOI": "10.1371/journal.pone.0063204",
+        "volume": "8",
+        "author": "D Colak",
+        "year": "2013",
+        "unstructured": "Colak, D. et al. Agespecific gene expression signatures for breast tumors and crossspecies conserved potential cancer progression markers in young women. PLoS ONE 8(5), e63204 (2013).",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "30",
+        "DOI": "10.1054/brst.2001.0358",
+        "volume": "11",
+        "author": "M Sundquist",
+        "year": "2002",
+        "unstructured": "Sundquist, M., Thorstenson, S., Brudin, L., Wingren, S. & Nordenskjold, B. Incidence and prognosis in early onset breast cancer. Breast 11(1), 30–35 (2002).",
+        "journal-title": "Breast"
+      },
+      {
+        "issue": "3",
+        "key": "19112_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "359",
+        "DOI": "10.1038/bjc.1957.43",
+        "volume": "11",
+        "author": "H Bloom",
+        "year": "1957",
+        "unstructured": "Bloom, H. & Richardson, W. Histological grading and prognosis in breast cancer: A study of 1409 cases of which 359 have been followed for 15 years. Br. J. Cancer 11(3), 359 (1957).",
+        "journal-title": "Br. J. Cancer"
+      },
+      {
+        "issue": "6",
+        "key": "19112_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "627",
+        "DOI": "10.1007/s00428-007-0400-0",
+        "volume": "450",
+        "author": "O Tawfik",
+        "year": "2007",
+        "unstructured": "Tawfik, O. et al. Grading invasive ductal carcinoma of the breast: Advantages of using automated proliferation index instead of mitotic count. Virchows Arch. 450(6), 627–636 (2007).",
+        "journal-title": "Virchows Arch."
+      },
+      {
+        "issue": "3",
+        "key": "19112_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "769",
+        "DOI": "10.1002/ijc.32330",
+        "volume": "146",
+        "author": "C Van Dooijeweert",
+        "year": "2020",
+        "unstructured": "Van Dooijeweert, C. et al. Significant inter- and intra-laboratory variation in grading of invasive breast cancer: A nationwide study of 33,043 patients in the Netherlands. Int. J. Cancer 146(3), 769–780 (2020).",
+        "journal-title": "Int. J. Cancer"
+      },
+      {
+        "key": "19112_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "264",
+        "DOI": "10.3389/fmed.2019.00264",
+        "volume": "6",
+        "author": "N Dimitriou",
+        "year": "2019",
+        "unstructured": "Dimitriou, N., Arandjelović, O. & Caie, P. D. Deep learning for whole slide image analysis: An overview. Front. Med. 6, 264 (2019).",
+        "journal-title": "Front. Med."
+      },
+      {
+        "key": "19112_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "26286",
+        "DOI": "10.1038/srep26286",
+        "volume": "6",
+        "author": "G Litjens",
+        "year": "2016",
+        "unstructured": "Litjens, G. et al. Deep learning as a tool for increased accuracy and efficiency of histopathological diagnosis. Sci. Rep. 6, 26286 (2016).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "issue": "108",
+        "key": "19112_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "108ra113",
+        "DOI": "10.1126/scitranslmed.3002564",
+        "volume": "3",
+        "author": "AH Beck",
+        "year": "2011",
+        "unstructured": "Beck, A. H. et al. Systematic analysis of breast cancer morphology uncovers stromal features associated with survival. Sci. Transl. Med. 3(108), 108ra113 (2011).",
+        "journal-title": "Sci. Transl. Med."
+      },
+      {
+        "issue": "157",
+        "key": "19112_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "157ra143",
+        "DOI": "10.1126/scitranslmed.3004330",
+        "volume": "4",
+        "author": "Y Yuan",
+        "year": "2012",
+        "unstructured": "Yuan, Y. et al. Quantitative image analysis of cellular heterogeneity in breast tumors complements genomic profiling. Sci. Transl. Med. 4(157), 157ra143 (2012).",
+        "journal-title": "Sci. Transl. Med."
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR15",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1186/1746-1596-8-1",
+        "volume": "8",
+        "author": "V Ojansivu",
+        "year": "2013",
+        "unstructured": "Ojansivu, V. et al. Automated classification of breast cancer morphology in histopathological images. Diagn. Pathol. 8(1), 1–4 (2013).",
+        "journal-title": "Diagn. Pathol."
+      },
+      {
+        "key": "19112_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "34",
+        "DOI": "10.1016/j.neucom.2016.05.084",
+        "volume": "229",
+        "author": "T Wan",
+        "year": "2017",
+        "unstructured": "Wan, T., Cao, J., Chen, J. & Qin, Z. Automated grading of breast cancer histopathology using cascaded ensemble with combination of multi-level image features. Neurocomputing 229, 34–44 (2017).",
+        "journal-title": "Neurocomputing"
+      },
+      {
+        "issue": "9",
+        "key": "19112_CR17",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0185110",
+        "DOI": "10.1371/journal.pone.0185110",
+        "volume": "12",
+        "author": "K Dimitropoulos",
+        "year": "2017",
+        "unstructured": "Dimitropoulos, K. et al. Grading of invasive breast carcinoma through Grassmannian VLAD encoding. PLoS ONE 12(9), e0185110 (2017).",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "19112_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "233",
+        "DOI": "10.1016/S1470-2045(19)30739-9",
+        "volume": "21",
+        "author": "W Bulten",
+        "year": "2020",
+        "unstructured": "Bulten, W. et al. Automated deep-learning system for Gleason grading of prostate cancer using biopsies: A diagnostic study. Lancet Oncol. 21, 233–241 (2020).",
+        "journal-title": "Lancet Oncol."
+      },
+      {
+        "key": "19112_CR19",
+        "unstructured": "Ertosun, M. G. & Rubin, D. L. Automated grading of gliomas using deep learning in digital pathology images: A modular approach with ensemble of convolutional neural networks. In AMIA Annual Symposium Proceedings 2015, 1899–908 (2015)."
+      },
+      {
+        "key": "19112_CR20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Källén, H., Molin, J., Heyden, A., Lundström, C. & Åström, K. Towards grading gleason score using generically trained deep convolutional neural networks. In Proceedings of the 13th International Symposium on Biomedical Imaging (ISBI) 2016, 1163–1167 (2016).",
+        "DOI": "10.1109/ISBI.2016.7493473"
+      },
+      {
+        "key": "19112_CR21",
+        "unstructured": "Yue, X., Dimitriou, N., Caie, D. P., Harrison, J. D. & Arandjelovic, O. Colorectal cancer outcome prediction from H&E whole slides images using machine learning and automatically inferred phenotype profiles. In Conference on Bioinformatics and Computational Biology Vol. 60, 139–149 (2019)."
+      },
+      {
+        "key": "19112_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "525",
+        "DOI": "10.1038/s41374-021-00540-6",
+        "volume": "101",
+        "author": "SC Wetstein",
+        "year": "2021",
+        "unstructured": "Wetstein, S. C. et al. Deep learning-based grading of ductal carcinoma in situ in breast histopathology images. Lab. Investig. 101, 525–533 (2021).",
+        "journal-title": "Lab. Investig."
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1038/s41523-018-0079-1",
+        "volume": "4",
+        "author": "HD Couture",
+        "year": "2018",
+        "unstructured": "Couture, H. D. et al. Image analysis with deep learning to predict breast cancer grade, ER status, histologic subtype, and intrinsic subtype. NPJ Breast Cancer 4(1), 1–8 (2018).",
+        "journal-title": "NPJ Breast Cancer"
+      },
+      {
+        "key": "19112_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "111",
+        "DOI": "10.1016/j.media.2019.02.012",
+        "volume": "54",
+        "author": "M Veta",
+        "year": "2019",
+        "unstructured": "Veta, M. et al. Predicting breast tumor proliferation from whole-slide images: The TUPAC16 challenge. Med. Image Anal. 54, 111–121 (2019).",
+        "journal-title": "Med. Image Anal."
+      },
+      {
+        "key": "19112_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0231653",
+        "DOI": "10.1371/journal.pone.0231653",
+        "volume": "15",
+        "author": "SC Wetstein",
+        "year": "2020",
+        "unstructured": "Wetstein, S. C. et al. Deep learning assessment of breast terminal duct lobular unit involution: Towards automated prediction of breast cancer risk. PLoS ONE 15, e0231653 (2020).",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "19112_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "2358",
+        "DOI": "10.1158/1055-9965.EPI-20-0723",
+        "volume": "29",
+        "author": "KH Kensler",
+        "year": "2020",
+        "unstructured": "Kensler, K. H. et al. Automated quantitative measures of terminal duct lobular unit involution and breast cancer risk. Cancer Epidemiol. Biomark. Prev. 29, 2358–2368 (2020).",
+        "journal-title": "Cancer Epidemiol. Biomark. Prev."
+      },
+      {
+        "key": "19112_CR27",
+        "doi-asserted-by": "publisher",
+        "first-page": "1502",
+        "DOI": "10.1038/s41379-018-0073-z",
+        "volume": "31",
+        "author": "BE Bejnordi",
+        "year": "2018",
+        "unstructured": "Bejnordi, B. E. et al. Using deep convolutional neural networks to identify and classify tumor-associated stroma in diagnostic breast biopsies. Mod. Pathol. 31, 1502 (2018).",
+        "journal-title": "Mod. Pathol."
+      },
+      {
+        "key": "19112_CR28",
+        "doi-asserted-by": "publisher",
+        "first-page": "1596",
+        "DOI": "10.1038/s41374-019-0275-0",
+        "volume": "99",
+        "author": "MCA Balkenhol",
+        "year": "2019",
+        "unstructured": "Balkenhol, M. C. A. et al. Deep learning assisted mitotic counting for breast cancer. Lab. Investig. 99, 1596–1606 (2019).",
+        "journal-title": "Lab. Investig."
+      },
+      {
+        "key": "19112_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0161286",
+        "DOI": "10.1371/journal.pone.0161286",
+        "volume": "11",
+        "author": "M Veta",
+        "year": "2016",
+        "unstructured": "Veta, M., van Diest, P. J., Jiwa, M., Al-Janabi, S. & Pluim, J. P. W. Mitosis counting in breast cancer: Object-level interobserver agreement and comparison to an automatic method. PLoS ONE 11, e0161286 (2016).",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "19112_CR30",
+        "unstructured": "Wang, D., Khosla, A., Gargeya, R., Irshad, H. & Beck, A. H. Deep learning for identifying metastatic breast cancer. Preprint at https://arxiv.org/abs/1606.05718 (2016)."
+      },
+      {
+        "key": "19112_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "2199",
+        "DOI": "10.1001/jama.2017.14585",
+        "volume": "318",
+        "author": "BE Bejnordi",
+        "year": "2017",
+        "unstructured": "Bejnordi, B. E. et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA 318, 2199–2210 (2017).",
+        "journal-title": "JAMA"
+      },
+      {
+        "key": "19112_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "2141",
+        "DOI": "10.1109/TMI.2016.2550620",
+        "volume": "35",
+        "author": "BE Bejnordi",
+        "year": "2016",
+        "unstructured": "Bejnordi, B. E. et al. Automated detection of DCIS in whole-slide H&E stained breast histopathology images. IEEE Trans. Med. Imaging 35, 2141–2150 (2016).",
+        "journal-title": "IEEE Trans. Med. Imaging"
+      },
+      {
+        "key": "19112_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "89",
+        "DOI": "10.1016/j.annonc.2021.09.007",
+        "volume": "33",
+        "author": "Y Wang",
+        "year": "2022",
+        "unstructured": "Wang, Y. et al. Improved breast cancer histological grading using deep learning. Ann. Oncol. 33, 89–98 (2022).",
+        "journal-title": "Ann. Oncol."
+      },
+      {
+        "issue": "5",
+        "key": "19112_CR34",
+        "doi-asserted-by": "publisher",
+        "first-page": "1637",
+        "DOI": "10.1109/JBHI.2015.2447008",
+        "volume": "19",
+        "author": "AM Khan",
+        "year": "2015",
+        "unstructured": "Khan, A. M., Sirinukunwattana, K. & Rajpoot, N. A global covariance descriptor for nuclear atypia scoring in breast histopathology images. IEEE J. Biomed. Health Inform. 19(5), 1637–1647 (2015).",
+        "journal-title": "IEEE J. Biomed. Health Inform."
+      },
+      {
+        "issue": "3",
+        "key": "19112_CR35",
+        "doi-asserted-by": "publisher",
+        "first-page": "233",
+        "DOI": "10.1111/jmi.12237",
+        "volume": "258",
+        "author": "C Lu",
+        "year": "2015",
+        "unstructured": "Lu, C., Ji, M., Ma, Z. & Mandal, M. Automated image analysis of nuclear atypia in high-power field histopathological image. J. Microsc. 258(3), 233–240 (2015).",
+        "journal-title": "J. Microsc."
+      },
+      {
+        "issue": "4",
+        "key": "19112_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "044501",
+        "DOI": "10.1117/1.JMI.3.4.044501",
+        "volume": "3",
+        "author": "H Rezaeilouyeh",
+        "year": "2016",
+        "unstructured": "Rezaeilouyeh, H., Mollahosseini, A. & Mahoor, M. H. Microscopic medical image classification framework via deep learning and shearlet transform. J. Med. Imaging 3(4), 044501 (2016).",
+        "journal-title": "J. Med. Imaging"
+      },
+      {
+        "key": "19112_CR37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xu, J., Zhou, C., Lang, B. & Liu, Q. Deep learning for histopathological image analysis: Towards computerized diagnosis on cancers. In Deep Learning and Convolutional Neural Networks for Medical Image Computing, 73–95 (2017).",
+        "DOI": "10.1007/978-3-319-42999-1_6"
+      },
+      {
+        "issue": "5",
+        "key": "19112_CR38",
+        "doi-asserted-by": "publisher",
+        "first-page": "1091",
+        "DOI": "10.1007/s10278-019-00295-z",
+        "volume": "33",
+        "author": "A Das",
+        "year": "2020",
+        "unstructured": "Das, A., Nair, M. S. & Peter, S. D. Computer-aided histopathological image analysis techniques for automated nuclear atypia scoring of breast cancer: A review. J. Digit. Imaging 33(5), 1091–1121 (2020).",
+        "journal-title": "J. Digit. Imaging"
+      },
+      {
+        "key": "19112_CR39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Basavanhally, A. et al. Incorporating domain knowledge for tubule detection in breast histopathology using O'Callaghan neighborhoods. In Medical Imaging 2011: Computer-Aided Diagnosis Vol. 7963, 796310 (2011).",
+        "DOI": "10.1117/12.878092"
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1038/srep32706",
+        "volume": "6",
+        "author": "D Romo-Bucheli",
+        "year": "2016",
+        "unstructured": "Romo-Bucheli, D., Janowczyk, A., Gilmore, H., Romero, E. & Madabhushi, A. Automated tubule nuclei quantification and correlation with oncotype DX risk categories in ER+ breast cancer whole slide images. Sci. Rep. 6(1), 1–9 (2016).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "237",
+        "DOI": "10.1016/j.media.2014.11.010",
+        "volume": "20",
+        "author": "M Veta",
+        "year": "2015",
+        "unstructured": "Veta, M. et al. Assessment of algorithms for mitosis detection in breast cancer histopathology images. Med. Image Anal. 20(1), 237–248 (2015).",
+        "journal-title": "Med. Image Anal."
+      },
+      {
+        "issue": "8",
+        "key": "19112_CR42",
+        "doi-asserted-by": "publisher",
+        "first-page": "1301",
+        "DOI": "10.1038/s41591-019-0508-1",
+        "volume": "25",
+        "author": "G Campanella",
+        "year": "2019",
+        "unstructured": "Campanella, G. et al. Clinical-grade computational pathology using weakly supervised deep learning on whole slide images. Nat. Med. 25(8), 1301–1309 (2019).",
+        "journal-title": "Nat. Med."
+      },
+      {
+        "issue": "6",
+        "key": "19112_CR43",
+        "doi-asserted-by": "publisher",
+        "first-page": "555",
+        "DOI": "10.1038/s41551-020-00682-w",
+        "volume": "5",
+        "author": "MY Lu",
+        "year": "2021",
+        "unstructured": "Lu, M. Y. et al. Data-efficient and weakly supervised computational pathology on whole-slide images. Nat. Biomed. Eng. 5(6), 555–570 (2021).",
+        "journal-title": "Nat. Biomed. Eng."
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR44",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1038/s41467-020-19334-3",
+        "volume": "11",
+        "author": "N Naik",
+        "year": "2020",
+        "unstructured": "Naik, N. et al. Deep learning-enabled breast cancer hormonal receptor status determination from base-level H&E stains. Nat. Commun. 11(1), 1–8 (2020).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR45",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1038/s41598-020-66333-x",
+        "volume": "10",
+        "author": "F Kanavati",
+        "year": "2020",
+        "unstructured": "Kanavati, F. et al. Weakly-supervised learning for lung carcinoma classification using deep learning. Sci. Rep. 10(1), 1–11 (2020).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "19112_CR46",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Bilal, M. et al. Novel deep learning algorithm predicts the status of molecular pathways and key mutations in colorectal cancer from routine histology images. Preprint at https://www.medrxiv.org/content/10.1101/2021.01.19.21250122v2.full (2021).",
+        "DOI": "10.1101/2021.01.19.21250122"
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR47",
+        "doi-asserted-by": "publisher",
+        "first-page": "19",
+        "DOI": "10.1155/2007/971816",
+        "volume": "29",
+        "author": "M Casparie",
+        "year": "2007",
+        "unstructured": "Casparie, M. et al. Pathology databanking and biobanking in The Netherlands, a central role for PALGA, the nationwide histopathology and cytopathology data network and archive. Anal. Cell Pathol. 29(1), 19–24 (2007).",
+        "journal-title": "Anal. Cell Pathol."
+      },
+      {
+        "key": "19112_CR48",
+        "doi-asserted-by": "crossref",
+        "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. In Proceedings of IEEE Conference on Computer Vision and Pattern Recognition 2016, 770–778 (2016).",
+        "DOI": "10.1109/CVPR.2016.90"
+      },
+      {
+        "key": "19112_CR49",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Deng, J. et al. Imagenet: A large-scale hierarchical image database. In Proceedings of IEEE Conference on Computer Vision and Pattern Recognition 2009, 248–255 (2009).",
+        "DOI": "10.1109/CVPR.2009.5206848"
+      },
+      {
+        "key": "19112_CR50",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Lafarge, M. W., Pluim, J. P. W., Eppenhof, K. A., Moeskops, P. & Veta, M. Domain-adversarial neural networks to address the appearance variability of histopathology images. In Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support 2017, 83–91 (2017).",
+        "DOI": "10.1007/978-3-319-67558-9_10"
+      },
+      {
+        "issue": "1",
+        "key": "19112_CR51",
+        "doi-asserted-by": "publisher",
+        "first-page": "41",
+        "DOI": "10.1023/A:1007379606734",
+        "volume": "28",
+        "author": "R Caruana",
+        "year": "1997",
+        "unstructured": "Caruana, R. Multitask learning. Mach. Learn. 28(1), 41–75 (1997).",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "issue": "2",
+        "key": "19112_CR52",
+        "doi-asserted-by": "publisher",
+        "first-page": "195",
+        "DOI": "10.1093/ajcp/103.2.195",
+        "volume": "103",
+        "author": "HF Frierson Jr",
+        "year": "1995",
+        "unstructured": "Frierson, H. F. Jr. et al. Interobserver reproducibility of the Nottingham modification of the Bloom and Richardson histologic grading scheme for infiltrating ductal carcinoma. Am. J. Clin. Pathol. 103(2), 195–198 (1995).",
+        "journal-title": "Am. J. Clin. Pathol."
+      },
+      {
+        "issue": "3",
+        "key": "19112_CR53",
+        "first-page": "126",
+        "volume": "106",
+        "author": "GS Delides",
+        "year": "1982",
+        "unstructured": "Delides, G. S. et al. Intralaboratory variations in the grading of breast carcinoma. Arch. Pathol. Lab. Med. 106(3), 126–128 (1982).",
+        "journal-title": "Arch. Pathol. Lab. Med."
+      },
+      {
+        "issue": "6",
+        "key": "19112_CR54",
+        "doi-asserted-by": "publisher",
+        "first-page": "732",
+        "DOI": "10.1016/S0344-0338(11)80263-3",
+        "volume": "186",
+        "author": "F Theissig",
+        "year": "1990",
+        "unstructured": "Theissig, F., Kunze, K. D., Haroske, G. & Meyer, W. Histological grading of breast cancer: Interobserver, reproducibility and prognostic significance. Pathol. Res. Pract. 186(6), 732–736 (1990).",
+        "journal-title": "Pathol. Res. Pract."
+      },
+      {
+        "issue": "2",
+        "key": "19112_CR55",
+        "doi-asserted-by": "publisher",
+        "first-page": "63",
+        "DOI": "10.3109/00313029209063625",
+        "volume": "24",
+        "author": "JM Harvey",
+        "year": "1992",
+        "unstructured": "Harvey, J. M., de Klerk, N. H. & Sterrett, G. F. Histological grading in breast cancer: Interobserver agreement, and relation to other prognostic factors including ploidy. Pathology 24(2), 63–68 (1992).",
+        "journal-title": "Pathology"
+      },
+      {
+        "key": "19112_CR56",
+        "unstructured": "Holzinger, A., Biemann, C., Pattichis, C. S. & Kell, D. B. What do we need to build explainable AI systems for the medical domain?. Preprint at https://arxiv.org/abs/1712.09923 (2017)."
+      },
+      {
+        "issue": "3",
+        "key": "19112_CR57",
+        "doi-asserted-by": "publisher",
+        "first-page": "31",
+        "DOI": "10.1145/3236386.3241340",
+        "volume": "16",
+        "author": "ZC Lipton",
+        "year": "2018",
+        "unstructured": "Lipton, Z. C. The mythos of model interpretability: In machine learning, the concept of interpretability is both important and slippery. Queue 16(3), 31–57 (2018).",
+        "journal-title": "Queue"
+      },
+      {
+        "key": "19112_CR58",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhu, X., Yao, J., Zhu, F. & Huang, J. Wsisa: Making survival prediction from whole slide histopathological images. In Proceedings of IEEE Conference on Computer Vision and Pattern Recognition 2017, 7234–7242 (2017).",
+        "DOI": "10.1109/CVPR.2017.725"
+      },
+      {
+        "issue": "13",
+        "key": "19112_CR59",
+        "doi-asserted-by": "publisher",
+        "first-page": "E2970",
+        "DOI": "10.1073/pnas.1717139115",
+        "volume": "115",
+        "author": "P Mobadersany",
+        "year": "2018",
+        "unstructured": "Mobadersany, P. et al. Predicting cancer outcomes from histology and genomics using convolutional networks. Proc. Natl. Acad. Sci. 115(13), E2970–E2979 (2018).",
+        "journal-title": "Proc. Natl. Acad. Sci."
+      },
+      {
+        "key": "19112_CR60",
+        "doi-asserted-by": "publisher",
+        "first-page": "26022",
+        "DOI": "10.1109/ACCESS.2019.2901049",
+        "volume": "7",
+        "author": "B Tang",
+        "year": "2019",
+        "unstructured": "Tang, B., Li, A., Li, B. & Wang, M. CapSurv: Capsule network for survival analysis with whole slide pathological images. IEEE Access 7, 26022–26030 (2019).",
+        "journal-title": "IEEE Access"
+      }
+    ],
+    "container-title": [
+      "Scientific Reports"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41598-022-19112-9.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41598-022-19112-9",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41598-022-19112-9.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          18
+        ]
+      ],
+      "date-time": "2022-11-18T16:08:33Z",
+      "timestamp": 1668787713000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41598-022-19112-9"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          6
+        ]
+      ]
+    },
+    "references-count": 60,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "19112"
+    ],
+    "URL": "https://doi.org/10.1038/s41598-022-19112-9",
+    "relation": {},
+    "ISSN": [
+      "2045-2322"
+    ],
+    "issn-type": [
+      {
+        "value": "2045-2322",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "22 December 2021",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "24 August 2022",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "6 September 2022",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "15102"
+  }
+}
