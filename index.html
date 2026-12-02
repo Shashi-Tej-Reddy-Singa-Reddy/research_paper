@@ -250,6 +250,15 @@ table.grid tr:first-child td, table.grid th { background: var(--panel-2); font-w
 (() => {
 "use strict";
 
+/* ---------- settings ----------
+   On a github.io address the owner and repository are read from the URL and these two values are ignored.
+   They are used on any other address (a custom domain, or a local preview). */
+const CONFIG = {
+  owner: "Shashi-Tej-Reddy-Singa-Reddy",  // GitHub user or organisation
+  repo: "research_paper",                 // repository name
+  branch: "",                             // empty = the repository's default branch
+};
+
 /* ---------- libraries (loaded only when a file type needs them) ---------- */
 const LIB = {
   jszip: "https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js",
@@ -305,11 +314,6 @@ function fmtSize(b) {
   do { b /= 1024; i++; } while (b >= 1024 && i < u.length - 1);
   return (b >= 100 ? b.toFixed(0) : b.toFixed(1)) + " " + u[i];
 }
-function fmtDate(s) {
-  if (!s) return "";
-  const d = new Date(s); if (isNaN(d)) return "";
-  return d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
-}
 const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
 const byName = (a, b) => collator.compare(a.name, b.name);
 const badge = p => { const e = extOf(p) || "file"; return `<span class="badge k-${kindOf(p)}">${esc(e.slice(0, 5))}</span>`; };
@@ -334,7 +338,7 @@ let ROOT = null;               // folder tree
 const FILES = new Map();       // path -> file record
 const FOLDERS = new Map();     // path -> folder node
 
-function newFolder(name, path) { return { name, path, folders: new Map(), files: [], count: 0, size: 0, modified: "" }; }
+function newFolder(name, path) { return { name, path, folders: new Map(), files: [], count: 0, size: 0 }; }
 function buildTree(list) {
   ROOT = newFolder("Home", ""); FOLDERS.set("", ROOT);
   for (const f of list) {
@@ -349,7 +353,7 @@ function buildTree(list) {
       node = node.folders.get(part); chain.push(node);
     }
     node.files.push(f);
-    for (const n of chain) { n.count++; n.size += f.size; if ((f.modified || "") > n.modified) n.modified = f.modified; }
+    for (const n of chain) { n.count++; n.size += f.size; }
   }
 }
 const sortedFolders = n => [...n.folders.values()].sort(byName);
@@ -407,6 +411,7 @@ function currentPath() {
 }
 let navToken = 0;
 function render() {
+  if (!ROOT) return;
   const token = ++navToken;
   document.body.classList.remove("nav-open");
   const q = $("#q").value.trim();
@@ -432,24 +437,24 @@ function crumbs(path) {
 /* ---------- folder view ---------- */
 function fileRow(f, showPath) {
   return `<tr data-href="${route(f.path)}"><td><div class="nm">${badge(f.path)}<span class="t"><a href="${route(f.path)}">${esc(f.name)}</a>${showPath ? `<div class="path">${esc(f.path)}</div>` : ""}</span></div></td>
-    <td class="num">${fmtSize(f.size)}</td><td class="num hide-sm">${fmtDate(f.modified)}</td></tr>`;
+    <td class="num">${fmtSize(f.size)}</td></tr>`;
 }
 function listingTable(folders, files, showPath) {
   if (!folders.length && !files.length) return `<div class="viewer"><div class="empty">This folder is empty.</div></div>`;
   let rows = "";
   for (const d of folders) rows += `<tr data-href="${route(d.path)}"><td><div class="nm">${FOLDER_SVG}<span class="t"><a href="${route(d.path)}">${esc(d.name)}</a></span></div></td>
-      <td class="num">${d.count} file${d.count === 1 ? "" : "s"} · ${fmtSize(d.size)}</td><td class="num hide-sm">${fmtDate(d.modified)}</td></tr>`;
+      <td class="num">${d.count} file${d.count === 1 ? "" : "s"} · ${fmtSize(d.size)}</td></tr>`;
   for (const f of files) rows += fileRow(f, showPath);
-  return `<div class="table-wrap"><table class="listing"><thead><tr><th>Name</th><th class="num">Size</th><th class="num hide-sm">Updated</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  return `<div class="table-wrap"><table class="listing"><thead><tr><th>Name</th><th class="num">Size</th></tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 function renderFolder(folder) {
   const isRoot = folder.path === "";
   let html = isRoot ? "" : crumbs(folder.path);
   html += `<h1 class="title">${esc(isRoot ? "All files" : folder.name)}</h1>
-    <p class="sub">${folder.count} file${folder.count === 1 ? "" : "s"} · ${fmtSize(folder.size)}${folder.modified ? " · updated " + fmtDate(folder.modified) : ""}</p>`;
+    <p class="sub">${folder.count} file${folder.count === 1 ? "" : "s"} · ${fmtSize(folder.size)}</p>`;
   if (isRoot) {
-    const types = {}; let all = [];
-    for (const f of FILES.values()) { const e = extOf(f.path) || "file"; types[e] = (types[e] || 0) + 1; all.push(f); }
+    const types = {};
+    for (const f of FILES.values()) { const e = extOf(f.path) || "file"; types[e] = (types[e] || 0) + 1; }
     html += `<div class="cards">
       <div class="card"><div class="v">${FILES.size}</div><div class="l">Files</div></div>
       <div class="card"><div class="v">${FOLDERS.size - 1}</div><div class="l">Folders</div></div>
@@ -457,12 +462,10 @@ function renderFolder(folder) {
       <div class="card"><div class="v">${Object.keys(types).length}</div><div class="l">File types</div></div></div>`;
     html += `<div class="chips">` + Object.entries(types).sort((a, b) => b[1] - a[1])
       .map(([e, n]) => `<span class="chip" data-q=".${esc(e)}"><span class="badge k-${kindOf("x." + e)}">${esc(e.slice(0, 5))}</span>${n}</span>`).join("") + `</div>`;
-    all.sort((a, b) => (b.modified || "").localeCompare(a.modified || "") || collator.compare(a.path, b.path));
-    html += `<h2 class="section">Recently updated</h2>` + listingTable([], all.slice(0, 8), true);
     html += `<h2 class="section">Folders and files</h2>`;
   }
   html += listingTable(sortedFolders(folder), sortedFiles(folder), false);
-  if (isRoot && MANIFEST_DATE) html += `<p class="footer">File list generated ${esc(new Date(MANIFEST_DATE).toLocaleString())}.</p>`;
+  if (isRoot) html += `<p class="footer">${esc(LIST_INFO)} <a href="#" id="reloadList">Reload file list</a></p>`;
   $("#main").innerHTML = html;
 }
 
@@ -487,7 +490,7 @@ function renderFile(f, token) {
   $("#main").innerHTML = crumbs(f.path) + `
     <div class="file-head">
       <div class="info"><h1 class="title">${esc(f.name)}</h1>
-        <div class="meta"><span>${badge(f.path)}</span><span>${fmtSize(f.size)}</span>${f.modified ? `<span>Updated ${fmtDate(f.modified)}</span>` : ""}<span>${esc(f.path)}</span></div></div>
+        <div class="meta"><span>${badge(f.path)}</span><span>${fmtSize(f.size)}</span><span>${esc(f.path)}</span></div></div>
       <div class="actions">
         <a class="btn" ${prev ? `href="${route(prev.path)}" title="${esc(prev.name)}"` : "disabled"}>← Prev</a>
         <a class="btn" ${next ? `href="${route(next.path)}" title="${esc(next.name)}"` : "disabled"}>Next →</a>
@@ -725,17 +728,104 @@ window.addEventListener("hashchange", () => { if ($("#q").value) $("#q").value =
 $("#menuBtn").onclick = () => document.body.classList.toggle("nav-open");
 $("#backdrop").onclick = () => document.body.classList.remove("nav-open");
 
+/* ---------- file list from GitHub ----------
+   A static site cannot list its own folders, so the page asks GitHub's public API for the
+   repository's file tree (one request) and then loads each file from this same site. */
+const API = "https://api.github.com";
+function detectRepo() {
+  let owner = CONFIG.owner, repo = CONFIG.repo;
+  const host = location.hostname.toLowerCase();
+  if (host.endsWith(".github.io")) {
+    const user = host.slice(0, -".github.io".length);
+    const first = location.pathname.split("/").filter(Boolean)[0] || "";
+    owner = user;
+    repo = first && !/\.html?$/i.test(first) ? decodeURIComponent(first) : host;
+  }
+  return { owner, repo };
+}
+async function gh(path) {
+  const r = await fetch(API + path, { headers: { Accept: "application/vnd.github+json" } });
+  if (!r.ok) {
+    const e = new Error("GitHub API error " + r.status);
+    e.status = r.status;
+    e.remaining = r.headers.get("x-ratelimit-remaining");
+    e.reset = Number(r.headers.get("x-ratelimit-reset")) || 0;
+    throw e;
+  }
+  return r.json();
+}
+const HIDDEN = new Set(["index.html", ".nojekyll", ".gitignore", ".gitattributes"]);
+const isHidden = p => {
+  const parts = p.split("/"), name = parts[parts.length - 1];
+  if (name === ".DS_Store" || name === "Thumbs.db" || name.startsWith("~$")) return true;
+  if (parts.length === 1 && (HIDDEN.has(name) || name.startsWith("."))) return true;
+  return parts[0] === ".github";
+};
+const CACHE_MIN = 5;
+function readCache(key) { try { return JSON.parse(sessionStorage.getItem(key) || "null"); } catch (e) { return null; } }
+function writeCache(key, val) { try { sessionStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* storage full or blocked */ } try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* ignore */ } }
+function readStale(key) { try { return JSON.parse(localStorage.getItem(key) || "null"); } catch (e) { return null; } }
+
+async function loadFileList(force) {
+  const { owner, repo } = detectRepo();
+  if (!owner || !repo) throw Object.assign(new Error("no-repo"), { status: 0 });
+  const key = `tree:${owner}/${repo}/${CONFIG.branch}`.toLowerCase();
+  const cached = readCache(key);
+  if (!force && cached && Date.now() - cached.time < CACHE_MIN * 60000) return cached;
+  try {
+    let branch = CONFIG.branch;
+    if (!branch) branch = (await gh(`/repos/${owner}/${repo}`)).default_branch;
+    const tree = await gh(`/repos/${owner}/${repo}/git/trees/${branch.split("/").map(encodeURIComponent).join("/")}?recursive=1`);
+    const files = tree.tree.filter(e => e.type === "blob" && !isHidden(e.path)).map(e => ({ path: e.path, size: e.size || 0 }));
+    const val = { time: Date.now(), owner, repo, branch, truncated: !!tree.truncated, files };
+    writeCache(key, val);
+    return val;
+  } catch (e) {
+    const stale = readStale(key);
+    if (stale && e.status !== 404) { stale.stale = e; return stale; }
+    throw e;
+  }
+}
+
+let LIST_INFO = "";
+function start(force) {
+  $("#main").innerHTML = statusHtml("Reading folders from GitHub…");
+  loadFileList(force).then(list => {
+    FILES.clear(); FOLDERS.clear();
+    buildTree(list.files);
+    LIST_INFO = `Files listed from github.com/${list.owner}/${list.repo} (branch ${list.branch}), read ${new Date(list.time).toLocaleTimeString()}.` +
+      (list.truncated ? " GitHub truncated this list because the repository is very large." : "") +
+      (list.stale ? " GitHub is not answering right now, so this is the last list this browser saw." : "");
+    render();
+  }).catch(showListError);
+}
+function showListError(e) {
+  const { owner, repo } = detectRepo();
+  const name = owner && repo ? `<b>${esc(owner)}/${esc(repo)}</b>` : "this repository";
+  let msg;
+  if (e.status === 404) {
+    msg = `<p>GitHub did not return the file list for ${name}. This happens when the repository is <b>private</b>
+      (a public web page cannot read a private repository's folders) or when the name is wrong.</p>
+      <p>Make the repository public (<i>Settings → General → Danger Zone → Change visibility</i>), or correct
+      <code>owner</code>, <code>repo</code> and <code>branch</code> in the <code>CONFIG</code> block at the top of the script in <code>index.html</code>.</p>`;
+  } else if ((e.status === 403 || e.status === 429) && e.remaining === "0") {
+    const when = e.reset ? new Date(e.reset * 1000).toLocaleTimeString() : "about an hour";
+    msg = `<p>GitHub allows 60 file-list requests per hour from one network, and that limit has been reached. It resets at <b>${esc(when)}</b>.</p>`;
+  } else if (e.message === "no-repo") {
+    msg = `<p>This page is not running on a <code>github.io</code> address, so it cannot tell which repository to list.
+      Set <code>owner</code> and <code>repo</code> in the <code>CONFIG</code> block at the top of the script in <code>index.html</code>.</p>`;
+  } else {
+    msg = `<p>Could not reach GitHub to read the file list (${esc(e.message || String(e))}). Check the internet connection and reload.</p>`;
+  }
+  $("#main").innerHTML = `<div class="viewer pad"><h1 class="title">File list unavailable</h1>${msg}
+    <p><button class="btn" id="retryList">Try again</button></p></div>`;
+}
+document.addEventListener("click", e => {
+  if (e.target.id === "retryList" || e.target.id === "reloadList") { e.preventDefault(); start(true); }
+});
+
 /* ---------- start ---------- */
-let MANIFEST_DATE = "";
-fetch("manifest.json?t=" + Date.now())
-  .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-  .then(m => { MANIFEST_DATE = m.generated || ""; buildTree(m.files || []); render(); })
-  .catch(() => {
-    $("#main").innerHTML = `<div class="viewer pad"><h1 class="title">File list not found</h1>
-      <p>The site reads <code>manifest.json</code>. Create it by running <code>python3 build_manifest.py</code> in the repository root.</p>
-      <p>To preview locally, serve the folder over HTTP (browsers block file access from <code>file://</code>):
-      <code>python3 -m http.server</code>, then open <code>http://localhost:8000</code>.</p></div>`;
-  });
+start(false);
 })();
 </script>
 </body>
