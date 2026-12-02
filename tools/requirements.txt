@@ -1,5 +1,0 @@
-python-docx
-Pillow
-reportlab
-PyMuPDF
-requests

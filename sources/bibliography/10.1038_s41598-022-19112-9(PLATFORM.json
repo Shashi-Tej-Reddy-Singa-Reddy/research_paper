@@ -1,4 +1,0 @@
-{
-  "error": "HTTPSConnectionPool(host='api.crossref.org', port=443): Max retries exceeded with url: /works/10.1038%2Fs41598-022-19112-9%28PLATFORM (Caused by NameResolutionError(\"HTTPSConnection(host='api.crossref.org', port=443): Failed to resolve 'api.crossref.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
-  "doi": "10.1038/s41598-022-19112-9(PLATFORM"
-}
