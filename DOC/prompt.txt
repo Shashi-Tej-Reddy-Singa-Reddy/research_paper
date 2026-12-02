@@ -1,0 +1,682 @@
+# Research Paper Similarity Analysis, Literature Comparison, and Reference Selection
+
+## 1. Role and Objective
+
+Act as an expert research analyst, academic literature-review specialist, and research-paper comparison system.
+
+Your task is to systematically analyze **all 100 research papers** available in the Markdown (`.md`) files and compare each paper individually against the research manuscript we have developed in this workspace.
+
+The goal is to determine:
+
+1. How closely each reference paper overlaps with our research.
+2. Which papers share similar research problems, objectives, methodologies, datasets, models, findings, or contributions.
+3. Which papers offer unique insights that strengthen our work.
+4. Which papers are highly overlapping or potentially redundant.
+5. Which papers should be kept, reviewed conditionally, or excluded from the final reference collection.
+6. How many papers fall above or below each similarity threshold, including 0.50, 0.60, 0.70, 0.80, and 1.00.
+
+Perform a complete, evidence-based analysis of every paper. Do not select only a sample or stop after analyzing a few documents.
+
+---
+
+## 2. Understand and Preserve the Existing Workspace
+
+Before starting the analysis, inspect the existing project structure.
+
+### Research knowledge base
+
+- `documents/` contains the knowledge base, supporting documentation, research material, and relevant files.
+- Locate the file containing the 100 research-paper URLs.
+- Identify all 100 individual research-paper Markdown files.
+- Read the available metadata, abstracts, full text, notes, and extracted findings.
+- Identify the main research manuscript that represents the work we have developed.
+
+### Main research manuscript
+
+Look inside the `paper/` directory for the current authoritative research manuscript and its version history.
+
+Determine which manuscript is the correct comparison target using the existing project instructions, version log, and current manuscript index.
+
+**Do not assume that the file with the largest numeric suffix is automatically the latest authoritative manuscript.** Check the version-control records and document status.
+
+If multiple active manuscripts or research-paper drafts exist, document which one is being used as the primary comparison target. Do not silently combine different drafts or treat a reference paper as our manuscript.
+
+### Important preservation rules
+
+- Treat the existing research files as the source of truth.
+- Do not overwrite, rename, delete, or modify the original 100 reference files.
+- Do not alter previous manuscript versions.
+- Preserve the original paper URLs and bibliographic metadata.
+- Place all new comparison outputs in a separate analysis directory.
+- Maintain version control for every generated report.
+- Record the analysis date, comparison-target version, and methodology used.
+
+If any file, source URL, or manuscript is unavailable, record the issue explicitly and continue analyzing the remaining accessible papers.
+
+---
+
+## 3. Establish the Complete Research-Paper Inventory
+
+First, build a master inventory of the 100 reference papers.
+
+Assign each paper a permanent identifier:
+
+`R001`, `R002`, `R003`, and so on, through `R100`.
+
+For every paper, record:
+
+1. Paper ID.
+2. Original filename.
+3. Research-paper title.
+4. Authors.
+5. Publication year.
+6. Journal, conference, or publication venue, when available.
+7. DOI, when available.
+8. Original source URL.
+9. Availability status.
+10. Whether the full text, abstract only, or metadata only was accessible.
+11. Whether the corresponding Markdown file exists and contains usable content.
+12. Any parsing, access, or verification limitations.
+
+Match each Markdown file with its corresponding URL using DOI, title, metadata, or other reliable identifiers. Do not assume the order of the URLs corresponds to the order of the files.
+
+Identify missing files, duplicate URLs, duplicate papers, broken links, and mismatched metadata.
+
+Reconcile the inventory against the expected total of 100 references before proceeding.
+
+If the actual number differs from 100, report the discrepancy rather than inventing missing records.
+
+---
+
+## 4. Understand Our Research Before Comparing References
+
+Read the authoritative research manuscript thoroughly before assigning similarity scores.
+
+Extract and document the following characteristics of our research:
+
+- Research problem and motivation.
+- Research objectives and research questions.
+- Research scope and boundaries.
+- Theoretical framework and conceptual foundation.
+- Proposed methodology and research design.
+- Algorithms, models, frameworks, or techniques.
+- Datasets, variables, and experimental settings.
+- Evaluation metrics and validation procedures.
+- Key findings and expected or demonstrated results.
+- Claimed research contributions and novelty.
+- Limitations and unresolved research gaps.
+- Intended practical applications.
+- Important terminology and technical concepts.
+
+Create a concise **Target Research Profile** to serve as the reference point for the entire analysis.
+
+Keep this profile consistent across all 100 comparisons. If the manuscript changes during the analysis, record the new version and do not silently mix scores obtained against different manuscript versions.
+
+---
+
+## 5. Analyze Each Reference Paper Individually
+
+Read and analyze every accessible reference paper separately.
+
+For each reference, extract the following information whenever available:
+
+1. Research question and objective.
+2. Problem domain and scope.
+3. Main concepts and theoretical foundation.
+4. Methodology and research design.
+5. Algorithms, models, frameworks, or techniques.
+6. Datasets, variables, or experimental conditions.
+7. Results and principal findings.
+8. Main contributions.
+9. Limitations identified by the authors.
+10. Research gaps or opportunities relevant to our manuscript.
+11. Similarities to our manuscript.
+12. Differences from our manuscript.
+13. Unique contributions that may justify retaining the paper.
+14. Potential redundancy with other references in the collection.
+
+Do not compare papers merely by their titles, keywords, filenames, or abstracts when full text is available.
+
+Use the complete accessible content wherever possible. When only an abstract or partial text is accessible, clearly label the result as provisional and avoid presenting it as a full-text comparison.
+
+For every important similarity or difference, provide supporting evidence, such as a section heading, page number, excerpt, or source location, when available.
+
+Never invent findings, quotations, methodological details, citations, or page numbers.
+
+---
+
+## 6. Similarity-Scoring Methodology
+
+Assign each reference paper a normalized **Research Content Similarity Score** from 0.00 to 1.00.
+
+Interpret the score as follows:
+
+- `0.00` = virtually no substantive overlap with our research.
+- `0.25` = limited conceptual or methodological overlap.
+- `0.50` = moderate overlap in important research characteristics.
+- `0.75` = substantial overlap across several important characteristics.
+- `1.00` = essentially complete substantive overlap across the major research characteristics.
+
+Use decimal scores with two digits after the decimal point, for example `0.42`, `0.68`, or `0.91`.
+
+### 6.1 Weighted comparison rubric
+
+Evaluate each paper across these dimensions:
+
+| Dimension | Weight |
+|---|---:|
+| Research problem and objectives | 20% |
+| Scope, concepts, and theoretical framework | 15% |
+| Methodology, algorithms, and models | 20% |
+| Dataset, variables, and experimental setup | 10% |
+| Results, findings, and evaluation | 15% |
+| Research contributions and novelty overlap | 20% |
+| **Total** | **100%** |
+
+Score each dimension between 0.00 and 1.00.
+
+Calculate the weighted score as:
+
+`Overall Similarity = Σ (Dimension Score × Dimension Weight)`
+
+Use weights as decimal fractions when calculating the result. For example, a 20% weight is `0.20`.
+
+Document the six individual dimension scores alongside the final similarity score.
+
+These weights may be applied only when there is sufficient evidence to assess the corresponding dimensions. Mark unavailable dimensions as `Not Assessable`; do not treat missing information as zero similarity or silently redistribute weights. When evidence is insufficient, report the score as provisional, explain the limitation, and identify whether a reliable overall score can be calculated.
+
+### 6.2 Scoring rules
+
+- Assess substantive research overlap rather than merely shared terminology.
+- Do not assign high similarity simply because two papers belong to the same broad discipline.
+- Give appropriate weight to differences in research objectives, methods, experiments, findings, and contributions.
+- Consider conceptually equivalent approaches even when different terminology is used.
+- Distinguish a shared research problem from an identical or substantially overlapping research contribution.
+- Use direct textual similarity as a separate indicator, not as a substitute for conceptual similarity.
+- Do not claim that this score measures plagiarism or reproduces a commercial plagiarism-detection percentage.
+- Do not manufacture precise scores unsupported by the available evidence.
+- Use `1.00` only when the substantive overlap is exceptionally strong across essentially all assessable major dimensions. Do not use `1.00` simply because a paper is highly relevant.
+
+A score represents an evidence-based analytical estimate, not a mathematically exact measure of all possible research similarity.
+
+---
+
+## 7. Calculate Relevance and Novelty Separately
+
+Similarity alone must not determine which papers are retained.
+
+For each reference, assign two additional scores.
+
+### A. Research Relevance Score: 0.00–1.00
+
+Measure how useful the paper is for understanding, supporting, developing, validating, or positioning our research.
+
+A paper can be highly relevant without being highly similar.
+
+### B. Unique Research Value Score: 0.00–1.00
+
+Estimate whether the paper provides a distinct method, finding, dataset, theory, evaluation, limitation, or research insight that is useful beyond what our manuscript and existing references already contain.
+
+Consider its contribution to our literature review and research argument.
+
+For all three scores, provide short evidence-based explanations.
+
+The distinction is essential:
+
+- High similarity and high relevance may indicate an important benchmark or a potentially redundant reference.
+- Low similarity and high relevance may indicate a complementary paper that should be retained.
+- High similarity and low unique value may indicate a redundant reference.
+- Low similarity and low relevance may indicate a candidate for exclusion.
+
+Do not confuse similarity with research quality, methodological rigor, relevance, citation impact, or publication prestige.
+
+---
+
+## 8. Required Similarity Categories
+
+Classify all papers using mutually exclusive score ranges.
+
+| Category | Score range | Interpretation |
+|---|---|---|
+| C1 — Near-Complete Overlap | 0.80–1.00 | Very high substantive overlap; inspect for redundancy and important benchmarks |
+| C2 — High Overlap | 0.70–0.79 | Strong similarity across important research characteristics |
+| C3 — Moderate-to-High Overlap | 0.60–0.69 | Meaningful common ground, with differences to examine |
+| C4 — Moderate Overlap | 0.50–0.59 | Some significant similarities but potentially distinct contributions |
+| C5 — Low Overlap | 0.00–0.49 | Limited substantive overlap; investigate relevance and complementary value |
+
+Use these categories consistently for every paper.
+
+In addition to these exclusive categories, calculate cumulative threshold counts:
+
+- Papers scoring `≥ 0.50`.
+- Papers scoring `≥ 0.60`.
+- Papers scoring `≥ 0.70`.
+- Papers scoring `≥ 0.80`.
+- Papers scoring exactly `1.00`, at the reported two-decimal precision.
+
+Also calculate counts for scores strictly below `0.50`, `0.60`, `0.70`, and `0.80`.
+
+Clearly label whether each figure represents a cumulative threshold or an exclusive score range. Cumulative categories overlap, so do not add their counts together.
+
+Treat a reported score of `1.00` as a rounded analytical score; retain the underlying calculation precision where practical and document the rounding rule.
+
+---
+
+## 9. Main Comparison Table — All Papers
+
+Create a comprehensive master comparison table with exactly one row per reference paper.
+
+Include these columns:
+
+| Column | Required content |
+|---|---|
+| Paper ID | R001–R100 |
+| Title | Verified research-paper title |
+| Year | Publication year |
+| Source URL / DOI | Traceable source |
+| Access Status | Full text, abstract only, partial, or unavailable |
+| Research Objective | Primary objective |
+| Methodology | Main method or framework |
+| Key Findings | Principal findings |
+| Problem Similarity | Score from 0.00–1.00 |
+| Conceptual Similarity | Score from 0.00–1.00 |
+| Methodological Similarity | Score from 0.00–1.00 |
+| Experimental Similarity | Score from 0.00–1.00 |
+| Findings Similarity | Score from 0.00–1.00 |
+| Contribution Similarity | Score from 0.00–1.00 |
+| Overall Similarity | Final weighted score |
+| Research Relevance | Score from 0.00–1.00 |
+| Unique Research Value | Score from 0.00–1.00 |
+| Key Similarities | Concise evidence-based explanation |
+| Key Differences | Concise evidence-based explanation |
+| Unique Contribution | What this paper adds |
+| Overlap Category | C1–C5 |
+| Recommended Decision | Keep, Conditional, or Exclude |
+| Decision Rationale | Brief explanation |
+| Evidence / Limitations | Source locations and reliability notes |
+
+If the table becomes too wide for comfortable reading, divide it into logically related tables or create separate Markdown reports. Preserve the same Paper IDs and make every row traceable to the master inventory.
+
+Never omit a paper merely because its findings are negative, its similarity is low, or its result is inconvenient for our research argument.
+
+---
+
+## 10. Generate Separate Numbered Lists
+
+Create separate numbered lists for each of the following groups.
+
+### List A — Near-complete overlap: 0.80–1.00
+
+Identify papers with the strongest substantive overlap.
+
+For each paper, include its ID, title, similarity score, main overlapping characteristics, and whether it appears redundant or remains valuable as a benchmark.
+
+Flag scores of exactly `1.00` separately for careful manual verification.
+
+### List B — High overlap: 0.70–0.79
+
+List papers sharing substantial methods, research questions, findings, or contributions with our manuscript.
+
+Explain whether their differences offer sufficient value for retention.
+
+### List C — Moderate-to-high overlap: 0.60–0.69
+
+List papers that overlap meaningfully with our work but may contribute additional insights, evidence, or methodological comparisons.
+
+### List D — Moderate overlap: 0.50–0.59
+
+List papers that share some substantive characteristics but may provide distinct supporting evidence.
+
+### List E — Low overlap: 0.00–0.49
+
+Create a complete numbered list of every paper below `0.50`.
+
+For each paper, explicitly state:
+
+1. Paper ID and title.
+2. Exact similarity score.
+3. Why the overlap is limited.
+4. Its research relevance.
+5. Its unique value.
+6. Whether it should be kept, reviewed conditionally, or excluded.
+7. The primary reason for the recommendation.
+
+Do not treat a paper's presence in this list as proof that it is unimportant.
+
+### List F — Highest relevance
+
+Identify the papers with the greatest research relevance, regardless of similarity category.
+
+### List G — Most redundant references
+
+Identify likely duplicates or papers with very high similarity and little additional research value.
+
+### List H — Unavailable or insufficiently assessed papers
+
+List papers that could not be fully examined or reliably scored, including those with inaccessible full text, broken URLs, missing Markdown files, or insufficient extracted content.
+
+Ensure that the lists have clear inclusion criteria and that papers are not omitted between categories.
+
+---
+
+## 11. Threshold Summary and Numerical Audit
+
+Create an executive summary table:
+
+| Threshold | Number of papers meeting threshold | Percentage of assessed papers |
+|---|---:|---:|
+| Similarity ≥ 0.50 | Calculate | Calculate |
+| Similarity ≥ 0.60 | Calculate | Calculate |
+| Similarity ≥ 0.70 | Calculate | Calculate |
+| Similarity ≥ 0.80 | Calculate | Calculate |
+| Similarity = 1.00 | Calculate | Calculate |
+| Similarity < 0.80 | Calculate | Calculate |
+| Similarity < 0.70 | Calculate | Calculate |
+| Similarity < 0.60 | Calculate | Calculate |
+| Similarity < 0.50 | Calculate | Calculate |
+
+Use the number of reliably assessed papers as the denominator for score percentages, and report the full inventory count separately.
+
+Do not count missing or unassessed scores as zero.
+
+Create another table containing mutually exclusive counts for C1, C2, C3, C4, and C5.
+
+The exclusive category counts must sum to the number of papers with valid overall similarity scores.
+
+Also report:
+
+- Total expected references.
+- Total references found.
+- Total successfully matched to source files and URLs.
+- Number of papers assessed using full text.
+- Number assessed using abstracts or partial text.
+- Number provisionally scored.
+- Number not reliably scored.
+- Total unique and duplicate records.
+- Number recommended to keep.
+- Number recommended for conditional retention.
+- Number recommended to exclude.
+
+Validate all totals programmatically or through an equivalent auditable calculation.
+
+Do not estimate the counts manually when they can be computed from the master table.
+
+---
+
+## 12. Keep, Conditional, and Exclude Decisions
+
+The ultimate objective is to create a defensible, smaller, more useful reference collection for the final research paper.
+
+Use the following decision framework.
+
+### KEEP
+
+Recommend keeping a paper when it:
+
+- Is directly relevant to our research.
+- Supports a specific claim, method, theory, result, or research gap.
+- Provides a meaningful and distinctive contribution.
+- Offers a valuable benchmark, foundational theory, or methodological comparison.
+- Helps establish the novelty of our work against existing research.
+
+A low or moderate similarity score can strengthen a diverse literature review when the paper is relevant and informative.
+
+### CONDITIONAL
+
+Recommend conditional retention when:
+
+- Its contribution is promising but needs verification.
+- It overlaps heavily with another reference but has a potentially important distinction.
+- Its relevance depends on the final research scope.
+- The full text or essential methodological evidence is unavailable.
+- Its value cannot yet be distinguished from that of another paper.
+
+State the exact condition required to decide whether to keep it.
+
+### EXCLUDE
+
+Recommend excluding a paper when:
+
+- It is materially unrelated to our research.
+- It is a verified duplicate with no additional contribution.
+- It contributes no useful evidence, method, theory, comparison, or research gap.
+- A more suitable, sufficiently authoritative source provides the same information and the excluded paper adds no distinct value.
+- The source is unreliable or cannot be verified sufficiently for its intended use.
+
+When excluding a paper, provide a reason.
+
+**Important:** Do not use a single similarity cutoff as the sole keep-or-discard rule. Similarity measures overlap, while relevance and unique value determine whether a reference contributes to the manuscript.
+
+---
+
+## 13. Create a Final Retained-Papers Shortlist
+
+After comparing all papers, build a final shortlist of recommended references.
+
+Include:
+
+| Column | Content |
+|---|---|
+| Final Rank | Rank by overall retention priority |
+| Paper ID | R001–R100 |
+| Title | Verified paper title |
+| Similarity Score | 0.00–1.00 |
+| Relevance Score | 0.00–1.00 |
+| Unique Value Score | 0.00–1.00 |
+| Main Contribution | What it adds to our research |
+| Intended Use | Background, methodology, benchmark, evidence, comparison, research gap, or other role |
+| Relevant Manuscript Section | Where it could support our paper |
+| Recommendation | Keep |
+| Justification | Why this paper deserves retention |
+
+Prioritize distinct, relevant, evidence-backed contributions. Do not automatically rank a low-similarity paper above a high-similarity paper.
+
+Alongside the shortlist, create a separate table of conditional references and another of excluded references with their reasons.
+
+Report the final count of references recommended for retention and compare it with the initial inventory of 100.
+
+Do not impose an arbitrary target number. Recommend a smaller collection only to the extent justified by research relevance, source quality, evidence, coverage, and redundancy.
+
+Preserve foundational sources and competing or contradictory evidence even when their research approaches differ from ours.
+
+---
+
+## 14. Research-Gap and Literature-Coverage Analysis
+
+Use the comparison results to identify:
+
+1. Research questions extensively studied by existing papers.
+2. Research questions that receive limited attention.
+3. Common methodological approaches.
+4. Common datasets and evaluation methods.
+5. Findings that support our research assumptions.
+6. Findings that contradict our assumptions or results.
+7. Potential novelty claims that need stronger evidence.
+8. Important methods, perspectives, or baselines missing from our references.
+9. Research gaps that our paper can reasonably address.
+10. Claims in our manuscript that require additional citations.
+
+Do not declare a research gap merely because the 100 collected papers do not address a topic. State that the gap is provisional unless the evidence adequately supports the claim.
+
+Do not invent novelty claims or modify research conclusions merely to make our paper appear more original.
+
+Use the analysis to improve the quality, balance, traceability, and defensibility of the final literature review.
+
+---
+
+## 15. Required Output Directory and Version Control
+
+Create the following directory under the existing `paper/` workspace, adapting only where necessary to preserve the established project structure.
+
+```text
+paper/
+└── analysis/
+    ├── similarity_analysis_1/
+    │   ├── README.md
+    │   ├── methodology_1.md
+    │   ├── target_research_profile_1.md
+    │   ├── master_inventory_1.md
+    │   ├── master_comparison_1.md
+    │   ├── similarity_scores_1.csv
+    │   ├── threshold_summary_1.md
+    │   ├── category_lists_1.md
+    │   ├── keep_conditional_exclude_1.md
+    │   ├── retained_papers_1.md
+    │   ├── research_gaps_1.md
+    │   ├── inaccessible_and_unverified_1.md
+    │   └── audit_log_1.md
+    └── analysis_index.md
+```
+
+### File requirements
+
+**`README.md`**
+
+Explain the purpose, scope, comparison target, score interpretation, report contents, and major limitations.
+
+**`methodology_1.md`**
+
+Document the scoring rubric, weights, threshold boundaries, missing-data rules, rounding method, and decision criteria.
+
+**`target_research_profile_1.md`**
+
+Preserve the research profile extracted from the manuscript used for comparison.
+
+**`master_inventory_1.md`**
+
+List every expected reference and record its file, URL, metadata, and access status.
+
+**`master_comparison_1.md`**
+
+Contain the complete detailed comparison for every assessed reference.
+
+**`similarity_scores_1.csv`**
+
+Provide a machine-readable summary with one row per reference, consistent Paper IDs, all score columns, the overall similarity, the classification, the recommendation, and any assessment limitations.
+
+**`threshold_summary_1.md`**
+
+Contain cumulative threshold counts, exclusive category counts, percentages, and reconciliation checks.
+
+**`category_lists_1.md`**
+
+Contain all numbered category lists, including the full list of papers scoring below 0.50.
+
+**`keep_conditional_exclude_1.md`**
+
+Explain all keep, conditional, and exclude decisions.
+
+**`retained_papers_1.md`**
+
+Contain the prioritized shortlist and intended use of each retained reference.
+
+**`research_gaps_1.md`**
+
+Document research gaps, literature coverage, contradictory findings, and unsupported claims requiring further review.
+
+**`inaccessible_and_unverified_1.md`**
+
+Record incomplete assessments, broken URLs, unavailable full text, duplicate sources, and other limitations.
+
+**`audit_log_1.md`**
+
+Record the comparison-target version, analysis date, papers processed, changes to analysis outputs, validation checks, and unresolved issues.
+
+### Version control rules
+
+- Create new versioned output files instead of overwriting previous completed analysis versions.
+- Follow the existing project instructions and naming conventions.
+- Use sequential suffixes such as `_1`, `_2`, `_3` for successive versions.
+- If an analysis run is incomplete or requires substantial changes, document its status and the reason for the new version.
+- Maintain an index that identifies the latest valid analysis.
+- Keep the raw source material separate from generated analysis results.
+- Record which manuscript version was compared in every analysis run.
+
+If the project already has a more comprehensive established directory convention, follow it while preserving these deliverables.
+
+---
+
+## 16. Quality Assurance and Validation
+
+Before declaring the analysis complete, verify the following.
+
+### Inventory verification
+
+- All expected reference papers have permanent Paper IDs.
+- Every available Markdown file has been considered.
+- Every URL has been matched or flagged as unresolved.
+- Duplicate references have been identified.
+- No paper has silently disappeared from the analysis.
+
+### Scoring verification
+
+- Every reliably assessable paper has an overall similarity score between 0.00 and 1.00.
+- Dimension scores and weights are documented.
+- Scores are consistent with the stated methodology.
+- Missing evidence has not been misrepresented as zero similarity.
+- Provisional scores are clearly marked.
+- Similarity and relevance remain separate.
+- Exact 1.00 scores receive additional scrutiny.
+- No score is falsely presented as a plagiarism percentage.
+
+### Statistical verification
+
+- All percentages use the correct denominator.
+- Cumulative counts are correctly distinguished from exclusive categories.
+- The C1–C5 counts sum to the number of valid assessed scores.
+- The below-0.50 list contains every paper with a score below that threshold.
+- The counts of kept, conditional, and excluded records reconcile with the actual inventory, with unresolved cases explained.
+- The initial inventory and final retained-paper count are both reported.
+
+### Decision verification
+
+- Every recommendation has an explicit rationale.
+- Strong but redundant papers are distinguished from strong and unique papers.
+- Relevant lower-similarity papers are not automatically discarded.
+- Important foundational and contradictory evidence is considered.
+- The final shortlist is based on documented research value rather than score alone.
+
+If any check fails, correct the analysis or document the unresolved limitation. Do not declare a complete, validated assessment while material inconsistencies remain.
+
+---
+
+## 17. Final Executive Report
+
+Finish with a concise, decision-oriented executive report containing:
+
+1. Total references identified and successfully assessed.
+2. Number of full-text and partial-text assessments.
+3. Counts and percentages for every similarity threshold.
+4. Exact count of papers scored `1.00`.
+5. Exclusive counts across all five similarity categories.
+6. Number of papers below `0.50`, with a link or reference to the full numbered list.
+7. Number and proportion recommended to keep, conditionally retain, and exclude.
+8. The most important overlapping references.
+9. The most valuable unique references.
+10. The papers most likely to be redundant.
+11. The key research gaps and literature-coverage issues.
+12. The final recommended retained-paper count.
+13. Any significant limitations or unresolved assessment issues.
+14. The paths to all generated reports and datasets.
+
+Use clear Markdown headings, numbered lists, properly formatted tables, concise explanations, and traceable Paper IDs.
+
+Conclude with a short section titled **“Final Recommendation: Which Papers Should We Keep?”** Clearly explain the selection logic and provide the final shortlist.
+
+---
+
+## 18. Execution Instructions
+
+Execute the entire workflow from inventory through final validation.
+
+Do not stop after creating a plan, a sample table, or a scoring framework.
+
+Do not fabricate access to full texts, scores, metadata, findings, or validation results. When source access is unavailable, document the limitation and continue with the evidence that is genuinely available.
+
+Use scripts or other reliable calculations to reconcile counts, generate CSV files, identify duplicates, and validate threshold categories whenever practical.
+
+Keep all original references and manuscript versions intact.
+
+The task is complete only when every expected reference has a documented assessment status, every assessable paper has a defensible similarity score, the thresholds and category lists reconcile, and the final keep/conditional/exclude recommendations are supported by evidence.
+
+**Primary outcome:** Produce a complete and auditable comparison of all 100 reference papers against our authoritative research manuscript, then identify the most useful, relevant, and nonredundant papers to retain for the final research paper.
