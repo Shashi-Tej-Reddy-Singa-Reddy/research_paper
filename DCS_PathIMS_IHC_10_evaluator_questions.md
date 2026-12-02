@@ -180,7 +180,7 @@ Fill in the **Answer** lines (or use the .docx version of this file, which has a
 
 **What we need from you:** Answer AQ15. If tiles were annotated once, say so. *(Linked: AQ15)*
 
-**Answer:** 
+**Answer:**  Each and every tile is marked as either benign, malignant, or none. After marking every tile with the AI result, we correlate and decide the accuracy, and we also use this input to retrain our models. 
 
 ### EQ15 · Critical · §3.4, §5.7(3)
 
