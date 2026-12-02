@@ -74,7 +74,7 @@ Fill in the **Answer** lines (or use the .docx version of this file, which has a
 
 **Answer:** 
 
-### EQ5 · Major · Title, §3.7, §4.4
+### EQ5 . Major · Title, §3.7, §4.4
 
 **Evaluator asks:** Why is HER2 in the title? HER2 is tile classification only, with no slide-level result, no ISH, an unclear dataset origin and no per-class results.
 

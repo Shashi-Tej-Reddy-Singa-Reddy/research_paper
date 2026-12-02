@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Paper Files</title>
+<meta name="description" content="Browse and read every file in the DCS_PathIMS IHC research paper repository: Word, PDF, Markdown, text, data, images, video and audio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%232f6fdf' d='M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --panel-2: #f0f2f5; --text: #1c2330; --muted: #5d6778;
+  --border: #dde1e7; --accent: #2f6fdf; --accent-soft: #e6eefc; --hover: #eef1f5;
+  --code-bg: #f3f4f6; --shadow: 0 1px 2px rgba(16,24,40,.06), 0 1px 3px rgba(16,24,40,.08);
+  --doc-stage: #e4e7ec;
+  --t-word: #2b579a; --t-pdf: #c4302b; --t-md: #6b46c1; --t-text: #5d6778; --t-data: #0f7b6c;
+  --t-image: #b7791f; --t-video: #c2185b; --t-audio: #00838f; --t-sheet: #217346;
+  --t-office: #d24726; --t-zip: #795548; --t-html: #e44d26; --t-other: #7a8394;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1218; --panel: #161a22; --panel-2: #1c212b; --text: #e3e7ee; --muted: #9aa4b5;
+    --border: #2a303c; --accent: #6b9cff; --accent-soft: #1d2a44; --hover: #1f2531;
+    --code-bg: #1b2029; --shadow: 0 1px 2px rgba(0,0,0,.4); --doc-stage: #232833;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1218; --panel: #161a22; --panel-2: #1c212b; --text: #e3e7ee; --muted: #9aa4b5;
+  --border: #2a303c; --accent: #6b9cff; --accent-soft: #1d2a44; --hover: #1f2531;
+  --code-bg: #1b2029; --shadow: 0 1px 2px rgba(0,0,0,.4); --doc-stage: #232833;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--text);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: hidden;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; color: inherit; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; font-weight: 650; font-size: 15px; color: var(--text); }
+.brand svg { flex: none; color: var(--accent); }
+.brand span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.search { flex: 1; max-width: 520px; margin-left: auto; position: relative; }
+.search input {
+  width: 100%; padding: 8px 12px 8px 34px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--text); font: inherit; outline: none;
+}
+.search input:focus { border-color: var(--accent); background: var(--panel); }
+.search svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.icon-btn {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px;
+  border-radius: 8px; border: 1px solid var(--border); background: var(--panel); cursor: pointer;
+}
+.icon-btn:hover { background: var(--hover); }
+#menuBtn { display: none; }
+
+/* ---------- layout ---------- */
+.layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: calc(100vh - 57px); }
+.sidebar {
+  position: sticky; top: 57px; height: calc(100vh - 57px); overflow: auto;
+  background: var(--panel); border-right: 1px solid var(--border); padding: 10px 6px 24px;
+}
+.main { min-width: 0; padding: 20px 24px 48px; }
+
+/* ---------- tree ---------- */
+.tree, .tree ul { list-style: none; margin: 0; padding: 0; }
+.tree ul { padding-left: 14px; }
+.node {
+  display: flex; align-items: center; gap: 6px; padding: 3px 8px; border-radius: 6px; cursor: pointer;
+  white-space: nowrap; color: var(--text); font-size: 13px; user-select: none;
+}
+.node:hover { background: var(--hover); text-decoration: none; }
+.node.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.node .name { overflow: hidden; text-overflow: ellipsis; }
+.node .count { margin-left: auto; color: var(--muted); font-size: 11px; padding-left: 6px; }
+.caret { width: 14px; flex: none; color: var(--muted); transition: transform .12s; }
+.caret.open { transform: rotate(90deg); }
+.caret.blank { visibility: hidden; }
+
+/* ---------- badges ---------- */
+.badge {
+  flex: none; display: inline-block; min-width: 38px; padding: 1px 5px; border-radius: 4px; font-size: 10px;
+  font-weight: 700; letter-spacing: .03em; text-align: center; color: #fff; background: var(--t-other);
+  text-transform: uppercase;
+}
+.k-word { background: var(--t-word); } .k-pdf { background: var(--t-pdf); } .k-md { background: var(--t-md); }
+.k-text { background: var(--t-text); } .k-data, .k-csv, .k-json { background: var(--t-data); }
+.k-image { background: var(--t-image); } .k-video { background: var(--t-video); } .k-audio { background: var(--t-audio); }
+.k-sheet { background: var(--t-sheet); } .k-office { background: var(--t-office); } .k-zip { background: var(--t-zip); }
+.k-html { background: var(--t-html); }
+.folder-ico { flex: none; color: #d9a21b; }
+
+/* ---------- page parts ---------- */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+.crumbs a { color: var(--muted); }
+.crumbs a:hover { color: var(--accent); }
+.crumbs .sep { opacity: .6; }
+h1.title { font-size: 22px; line-height: 1.3; margin: 0 0 4px; word-break: break-word; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; box-shadow: var(--shadow); }
+.card .v { font-size: 22px; font-weight: 700; }
+.card .l { color: var(--muted); font-size: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px 3px 4px; border-radius: 999px; background: var(--panel); border: 1px solid var(--border); font-size: 12px; cursor: pointer; }
+.chip:hover { background: var(--hover); }
+h2.section { font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 22px 0 8px; }
+
+.listing { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); }
+.listing th, .listing td { padding: 8px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+.listing th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--panel-2); }
+.listing tr:last-child td { border-bottom: 0; }
+.listing tbody tr { cursor: pointer; }
+.listing tbody tr:hover { background: var(--hover); }
+.listing .nm { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.listing .nm span.t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.listing .num { text-align: right; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+.listing .path { color: var(--muted); font-size: 12px; }
+.table-wrap { overflow-x: auto; }
+
+/* ---------- file view ---------- */
+.file-head { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+.file-head .info { flex: 1; min-width: 220px; }
+.meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--panel); color: var(--text); font-size: 13px; white-space: nowrap;
+}
+.btn:hover { background: var(--hover); text-decoration: none; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { filter: brightness(1.08); background: var(--accent); }
+.btn[disabled] { opacity: .45; cursor: default; }
+.viewer { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow); overflow: hidden; }
+.viewer.pad { padding: 20px 24px; }
+.status { padding: 40px 20px; text-align: center; color: var(--muted); }
+.status.err { color: #c4302b; }
+.spinner { width: 26px; height: 26px; border: 3px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin .8s linear infinite; margin: 0 auto 10px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.note { padding: 8px 12px; background: var(--accent-soft); color: var(--text); font-size: 13px; border-bottom: 1px solid var(--border); }
+
+pre.text {
+  margin: 0; padding: 16px 20px; background: var(--code-bg); color: var(--text); overflow: auto; max-height: 80vh;
+  font: 12.5px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; word-break: break-word;
+}
+pre.text.nowrap { white-space: pre; word-break: normal; }
+.j-key { color: #8250df; } .j-str { color: #0a7f4f; } .j-num { color: #b35900; } .j-bool { color: #cf222e; }
+:root[data-theme="dark"] .j-key { color: #c3a6ff; } :root[data-theme="dark"] .j-str { color: #7ee2a8; }
+:root[data-theme="dark"] .j-num { color: #ffb86b; } :root[data-theme="dark"] .j-bool { color: #ff8a8a; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .j-key { color: #c3a6ff; } :root:not([data-theme="light"]) .j-str { color: #7ee2a8; }
+  :root:not([data-theme="light"]) .j-num { color: #ffb86b; } :root:not([data-theme="light"]) .j-bool { color: #ff8a8a; }
+}
+
+.frame { display: block; width: 100%; height: 82vh; border: 0; background: #fff; }
+.media { display: flex; justify-content: center; align-items: center; padding: 16px; background: var(--doc-stage); min-height: 200px; }
+.media img, .media video { max-width: 100%; max-height: 80vh; border-radius: 4px; }
+.media.checker { background-color: #fff; background-image: linear-gradient(45deg,#eee 25%,transparent 25%,transparent 75%,#eee 75%),linear-gradient(45deg,#eee 25%,transparent 25%,transparent 75%,#eee 75%); background-size: 20px 20px; background-position: 0 0,10px 10px; }
+.media audio { width: min(600px, 100%); }
+
+/* Word documents */
+.docx-stage { background: var(--doc-stage); overflow: auto; max-height: 85vh; }
+.docx-stage .docx-wrapper { background: transparent !important; padding: 20px 10px !important; }
+.docx-stage .docx-wrapper > section.docx { box-shadow: 0 2px 10px rgba(0,0,0,.18) !important; margin-bottom: 20px !important; }
+
+/* Markdown */
+.md { max-width: 900px; overflow-wrap: anywhere; }
+.md h1, .md h2, .md h3 { line-height: 1.3; margin: 1.4em 0 .5em; }
+.md h1 { font-size: 1.6em; border-bottom: 1px solid var(--border); padding-bottom: .3em; margin-top: 0; }
+.md h2 { font-size: 1.3em; border-bottom: 1px solid var(--border); padding-bottom: .25em; }
+.md p, .md li { line-height: 1.65; }
+.md code { background: var(--code-bg); padding: .1em .35em; border-radius: 4px; font-size: .9em; font-family: ui-monospace, Menlo, Consolas, monospace; }
+.md pre { background: var(--code-bg); padding: 12px 14px; border-radius: 8px; overflow: auto; }
+.md pre code { background: none; padding: 0; }
+.md table { border-collapse: collapse; display: block; overflow-x: auto; margin: 1em 0; }
+.md th, .md td { border: 1px solid var(--border); padding: 6px 10px; vertical-align: top; min-width: 8em; overflow-wrap: break-word; }
+.md th { background: var(--panel-2); }
+.md blockquote { margin: 1em 0; padding: 0 1em; color: var(--muted); border-left: 4px solid var(--border); }
+.md img { max-width: 100%; }
+.md hr { border: 0; border-top: 1px solid var(--border); }
+
+/* Data tables (CSV, spreadsheets) */
+.grid-wrap { overflow: auto; max-height: 80vh; }
+table.grid { border-collapse: collapse; font-size: 12.5px; }
+table.grid th, table.grid td { border: 1px solid var(--border); padding: 4px 8px; white-space: nowrap; max-width: 420px; overflow: hidden; text-overflow: ellipsis; vertical-align: top; }
+table.grid tr:first-child td, table.grid th { background: var(--panel-2); font-weight: 600; position: sticky; top: 0; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--border); background: var(--panel-2); }
+.tab { padding: 4px 10px; border-radius: 6px; border: 1px solid transparent; background: none; cursor: pointer; font-size: 13px; }
+.tab.on { background: var(--panel); border-color: var(--border); font-weight: 600; }
+
+.empty { color: var(--muted); padding: 24px; text-align: center; }
+.footer { margin-top: 28px; color: var(--muted); font-size: 12px; }
+.backdrop { display: none; }
+
+@media (max-width: 860px) {
+  #menuBtn { display: inline-flex; }
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .sidebar {
+    position: fixed; top: 57px; left: 0; z-index: 30; width: min(320px, 86vw); transform: translateX(-102%);
+    transition: transform .18s ease; box-shadow: 4px 0 18px rgba(0,0,0,.18);
+  }
+  body.nav-open .sidebar { transform: none; }
+  body.nav-open .backdrop { display: block; position: fixed; inset: 57px 0 0 0; z-index: 25; background: rgba(0,0,0,.3); }
+  .main { padding: 16px 16px 40px; }
+  .topbar { gap: 8px; padding: 10px 12px; }
+  .brand span { display: none; }
+  .search { min-width: 0; }
+  .listing .hide-sm { display: none; }
+  .listing { table-layout: fixed; }
+  .listing th:first-child { width: auto; }
+  .listing th.num { width: 96px; }
+  .listing .nm span.t { white-space: normal; overflow-wrap: anywhere; }
+  .listing td.num { white-space: normal; font-size: 12px; }
+  .file-head .actions .btn { padding: 6px 10px; }
+  .viewer.pad { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Show files">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <a class="brand" href="#/">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+    <span>Research Paper Files</span><span class="long" style="font-weight:400;color:var(--muted)">· DCS_PathIMS IHC</span>
+  </a>
+  <label class="search">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search all files  ( / )" autocomplete="off" aria-label="Search files">
+  </label>
+  <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark theme" title="Switch theme">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="Folders and files"><ul class="tree" id="tree"></ul></nav>
+  <div class="backdrop" id="backdrop"></div>
+  <main class="main" id="main"><div class="status"><div class="spinner"></div>Loading file list…</div></main>
+</div>
+
+<script>
+(() => {
+"use strict";
+
+/* ---------- libraries (loaded only when a file type needs them) ---------- */
+const LIB = {
+  jszip: "https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js",
+  docx: "https://cdn.jsdelivr.net/npm/docx-preview@0.3.2/dist/docx-preview.min.js",
+  marked: "https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js",
+  purify: "https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js",
+  xlsx: "https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js",
+};
+const scriptCache = {};
+function loadScript(src) {
+  if (!scriptCache[src]) {
+    scriptCache[src] = new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = src; s.onload = resolve;
+      s.onerror = () => { delete scriptCache[src]; reject(new Error("Could not load viewer library (check your internet connection).")); };
+      document.head.appendChild(s);
+    });
+  }
+  return scriptCache[src];
+}
+
+/* ---------- file kinds ---------- */
+const KINDS = {
+  word: "docx docm dotx dotm",
+  pdf: "pdf",
+  md: "md markdown mdown mkd",
+  csv: "csv tsv",
+  json: "json geojson ipynb jsonl",
+  html: "html htm xhtml",
+  image: "png jpg jpeg gif svg webp bmp ico avif apng",
+  video: "mp4 webm ogv mov m4v",
+  audio: "mp3 wav ogg oga m4a aac flac opus",
+  sheet: "xlsx xlsm xlsb xls ods",
+  office: "pptx ppt pps ppsx doc odt odp rtf pages key numbers",
+  zip: "zip",
+  text: "txt log text xml yml yaml toml ini cfg conf py js mjs cjs ts tsx jsx css scss less sh bash zsh r rmd tex bib sql java c cc cpp h hpp cs go rs rb php swift kt m pl lua bat ps1 env srt vtt gitignore gitattributes",
+};
+const EXT_KIND = {};
+for (const [k, list] of Object.entries(KINDS)) for (const e of list.split(" ")) EXT_KIND[e] = k;
+const extOf = p => { const n = p.split("/").pop(); const i = n.lastIndexOf("."); return i > 0 ? n.slice(i + 1).toLowerCase() : ""; };
+const kindOf = p => EXT_KIND[extOf(p)] || "other";
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const enc = p => p.split("/").map(encodeURIComponent).join("/");
+const rawUrl = p => enc(p);
+const route = p => "#/" + enc(p);
+const absUrl = p => new URL(rawUrl(p), location.href).href;
+function fmtSize(b) {
+  if (b < 1024) return b + " B";
+  const u = ["KB", "MB", "GB"]; let i = -1;
+  do { b /= 1024; i++; } while (b >= 1024 && i < u.length - 1);
+  return (b >= 100 ? b.toFixed(0) : b.toFixed(1)) + " " + u[i];
+}
+function fmtDate(s) {
+  if (!s) return "";
+  const d = new Date(s); if (isNaN(d)) return "";
+  return d.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+}
+const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+const byName = (a, b) => collator.compare(a.name, b.name);
+const badge = p => { const e = extOf(p) || "file"; return `<span class="badge k-${kindOf(p)}">${esc(e.slice(0, 5))}</span>`; };
+const FOLDER_SVG = '<svg class="folder-ico" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>';
+const CARET = '<svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 6 6 6-6 6"/></svg>';
+const statusHtml = (msg, err) => `<div class="status${err ? " err" : ""}">${err ? "" : '<div class="spinner"></div>'}${esc(msg)}</div>`;
+
+/* ---------- theme ---------- */
+function getStored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function setStored(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage unavailable */ } }
+const storedTheme = getStored("theme");
+if (storedTheme) document.documentElement.dataset.theme = storedTheme;
+$("#themeBtn").onclick = () => {
+  const cur = document.documentElement.dataset.theme ||
+    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const next = cur === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next; setStored("theme", next);
+};
+
+/* ---------- data model ---------- */
+let ROOT = null;               // folder tree
+const FILES = new Map();       // path -> file record
+const FOLDERS = new Map();     // path -> folder node
+
+function newFolder(name, path) { return { name, path, folders: new Map(), files: [], count: 0, size: 0, modified: "" }; }
+function buildTree(list) {
+  ROOT = newFolder("Home", ""); FOLDERS.set("", ROOT);
+  for (const f of list) {
+    f.name = f.path.split("/").pop();
+    FILES.set(f.path, f);
+    const parts = f.path.split("/"); parts.pop();
+    let node = ROOT, acc = "";
+    const chain = [ROOT];
+    for (const part of parts) {
+      acc = acc ? acc + "/" + part : part;
+      if (!node.folders.has(part)) { const n = newFolder(part, acc); node.folders.set(part, n); FOLDERS.set(acc, n); }
+      node = node.folders.get(part); chain.push(node);
+    }
+    node.files.push(f);
+    for (const n of chain) { n.count++; n.size += f.size; if ((f.modified || "") > n.modified) n.modified = f.modified; }
+  }
+}
+const sortedFolders = n => [...n.folders.values()].sort(byName);
+const sortedFiles = n => [...n.files].sort(byName);
+
+/* ---------- sidebar tree ---------- */
+const expanded = new Set([""]);
+function renderTree() {
+  const ul = $("#tree"); ul.innerHTML = "";
+  ul.appendChild(treeItem(ROOT, true));
+}
+function treeItem(folder, isRoot) {
+  const li = document.createElement("li");
+  const open = expanded.has(folder.path);
+  const a = document.createElement("a");
+  a.className = "node"; a.href = route(folder.path); a.dataset.path = folder.path;
+  a.innerHTML = `${CARET.replace('class="caret"', `class="caret${open ? " open" : ""}"`)}${FOLDER_SVG}<span class="name">${esc(isRoot ? "All files" : folder.name)}</span><span class="count">${folder.count}</span>`;
+  a.querySelector(".caret").addEventListener("click", ev => {
+    ev.preventDefault(); ev.stopPropagation();
+    if (expanded.has(folder.path) && folder.path !== "") expanded.delete(folder.path); else expanded.add(folder.path);
+    li.replaceWith(treeItem(folder, isRoot)); markActive();
+  });
+  li.appendChild(a);
+  if (open) {
+    const ul = document.createElement("ul");
+    for (const sub of sortedFolders(folder)) ul.appendChild(treeItem(sub, false));
+    for (const f of sortedFiles(folder)) {
+      const fl = document.createElement("li");
+      fl.innerHTML = `<a class="node" href="${route(f.path)}" data-path="${esc(f.path)}"><span class="caret blank"></span>${badge(f.path)}<span class="name" title="${esc(f.name)}">${esc(f.name)}</span></a>`;
+      ul.appendChild(fl);
+    }
+    li.appendChild(ul);
+  }
+  return li;
+}
+function markActive(scroll) {
+  const cur = currentPath();
+  let active = null;
+  document.querySelectorAll("#tree .node").forEach(n => {
+    const on = n.dataset.path === cur; n.classList.toggle("active", on); if (on) active = n;
+  });
+  if (scroll && active) active.scrollIntoView({ block: "nearest" });
+}
+function expandTo(path) {
+  const parts = path.split("/"); let acc = "";
+  const isFile = FILES.has(path);
+  const upto = isFile ? parts.length - 1 : parts.length;
+  for (let i = 0; i < upto; i++) { acc = acc ? acc + "/" + parts[i] : parts[i]; expanded.add(acc); }
+}
+
+/* ---------- routing ---------- */
+function currentPath() {
+  const h = location.hash.replace(/^#\/?/, "");
+  try { return h.split("/").map(decodeURIComponent).join("/").replace(/\/+$/, ""); } catch (e) { return h; }
+}
+let navToken = 0;
+function render() {
+  const token = ++navToken;
+  document.body.classList.remove("nav-open");
+  const q = $("#q").value.trim();
+  if (q) return renderSearch(q);
+  const path = currentPath();
+  expandTo(path); renderTree(); markActive(true);
+  window.scrollTo(0, 0);
+  if (FILES.has(path)) renderFile(FILES.get(path), token);
+  else if (FOLDERS.has(path)) renderFolder(FOLDERS.get(path));
+  else $("#main").innerHTML = crumbs(path) + `<div class="viewer">${statusHtml("Not found: " + path, true)}</div>`;
+}
+
+function crumbs(path) {
+  const parts = path ? path.split("/") : [];
+  let html = `<nav class="crumbs"><a href="#/">Home</a>`, acc = "";
+  parts.forEach((p, i) => {
+    acc = acc ? acc + "/" + p : p;
+    html += `<span class="sep">/</span>` + (i === parts.length - 1 ? `<span>${esc(p)}</span>` : `<a href="${route(acc)}">${esc(p)}</a>`);
+  });
+  return html + "</nav>";
+}
+
+/* ---------- folder view ---------- */
+function fileRow(f, showPath) {
+  return `<tr data-href="${route(f.path)}"><td><div class="nm">${badge(f.path)}<span class="t"><a href="${route(f.path)}">${esc(f.name)}</a>${showPath ? `<div class="path">${esc(f.path)}</div>` : ""}</span></div></td>
+    <td class="num">${fmtSize(f.size)}</td><td class="num hide-sm">${fmtDate(f.modified)}</td></tr>`;
+}
+function listingTable(folders, files, showPath) {
+  if (!folders.length && !files.length) return `<div class="viewer"><div class="empty">This folder is empty.</div></div>`;
+  let rows = "";
+  for (const d of folders) rows += `<tr data-href="${route(d.path)}"><td><div class="nm">${FOLDER_SVG}<span class="t"><a href="${route(d.path)}">${esc(d.name)}</a></span></div></td>
+      <td class="num">${d.count} file${d.count === 1 ? "" : "s"} · ${fmtSize(d.size)}</td><td class="num hide-sm">${fmtDate(d.modified)}</td></tr>`;
+  for (const f of files) rows += fileRow(f, showPath);
+  return `<div class="table-wrap"><table class="listing"><thead><tr><th>Name</th><th class="num">Size</th><th class="num hide-sm">Updated</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function renderFolder(folder) {
+  const isRoot = folder.path === "";
+  let html = isRoot ? "" : crumbs(folder.path);
+  html += `<h1 class="title">${esc(isRoot ? "All files" : folder.name)}</h1>
+    <p class="sub">${folder.count} file${folder.count === 1 ? "" : "s"} · ${fmtSize(folder.size)}${folder.modified ? " · updated " + fmtDate(folder.modified) : ""}</p>`;
+  if (isRoot) {
+    const types = {}; let all = [];
+    for (const f of FILES.values()) { const e = extOf(f.path) || "file"; types[e] = (types[e] || 0) + 1; all.push(f); }
+    html += `<div class="cards">
+      <div class="card"><div class="v">${FILES.size}</div><div class="l">Files</div></div>
+      <div class="card"><div class="v">${FOLDERS.size - 1}</div><div class="l">Folders</div></div>
+      <div class="card"><div class="v">${fmtSize(ROOT.size)}</div><div class="l">Total size</div></div>
+      <div class="card"><div class="v">${Object.keys(types).length}</div><div class="l">File types</div></div></div>`;
+    html += `<div class="chips">` + Object.entries(types).sort((a, b) => b[1] - a[1])
+      .map(([e, n]) => `<span class="chip" data-q=".${esc(e)}"><span class="badge k-${kindOf("x." + e)}">${esc(e.slice(0, 5))}</span>${n}</span>`).join("") + `</div>`;
+    all.sort((a, b) => (b.modified || "").localeCompare(a.modified || "") || collator.compare(a.path, b.path));
+    html += `<h2 class="section">Recently updated</h2>` + listingTable([], all.slice(0, 8), true);
+    html += `<h2 class="section">Folders and files</h2>`;
+  }
+  html += listingTable(sortedFolders(folder), sortedFiles(folder), false);
+  if (isRoot && MANIFEST_DATE) html += `<p class="footer">File list generated ${esc(new Date(MANIFEST_DATE).toLocaleString())}.</p>`;
+  $("#main").innerHTML = html;
+}
+
+/* ---------- search ---------- */
+function renderSearch(q) {
+  const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const hits = [...FILES.values()].filter(f => terms.every(t => f.path.toLowerCase().includes(t)))
+    .sort((a, b) => collator.compare(a.path, b.path));
+  $("#main").innerHTML = `<h1 class="title">Search</h1><p class="sub">${hits.length} file${hits.length === 1 ? "" : "s"} matching “${esc(q)}”</p>` +
+    (hits.length ? listingTable([], hits.slice(0, 500), true) : `<div class="viewer"><div class="empty">No files match.</div></div>`);
+}
+
+/* ---------- file view ---------- */
+function renderFile(f, token) {
+  const parent = f.path.includes("/") ? f.path.slice(0, f.path.lastIndexOf("/")) : "";
+  const sibs = sortedFiles(FOLDERS.get(parent));
+  const i = sibs.findIndex(s => s.path === f.path);
+  const prev = sibs[i - 1], next = sibs[i + 1];
+  const kind = kindOf(f.path);
+  const officeBtn = (kind === "word" || kind === "office" || kind === "sheet")
+    ? `<a class="btn" href="https://view.officeapps.live.com/op/view.aspx?src=${encodeURIComponent(absUrl(f.path))}" target="_blank" rel="noopener" title="Works only when the site is publicly reachable">Open in Office Online</a>` : "";
+  $("#main").innerHTML = crumbs(f.path) + `
+    <div class="file-head">
+      <div class="info"><h1 class="title">${esc(f.name)}</h1>
+        <div class="meta"><span>${badge(f.path)}</span><span>${fmtSize(f.size)}</span>${f.modified ? `<span>Updated ${fmtDate(f.modified)}</span>` : ""}<span>${esc(f.path)}</span></div></div>
+      <div class="actions">
+        <a class="btn" ${prev ? `href="${route(prev.path)}" title="${esc(prev.name)}"` : "disabled"}>← Prev</a>
+        <a class="btn" ${next ? `href="${route(next.path)}" title="${esc(next.name)}"` : "disabled"}>Next →</a>
+        <a class="btn" href="${rawUrl(f.path)}" target="_blank" rel="noopener">Open raw</a>
+        ${officeBtn}
+        <a class="btn primary" href="${rawUrl(f.path)}" download="${esc(f.name)}">Download</a>
+      </div>
+    </div>
+    <div class="viewer" id="viewer">${statusHtml("Opening " + f.name + "…")}</div>`;
+  const v = $("#viewer");
+  const alive = () => token === navToken;
+  const fail = e => { if (alive()) { v.className = "viewer"; v.innerHTML = statusHtml(e.message || String(e), true) + downloadHint(f); } };
+  const viewer = VIEWERS[kind] || viewOther;
+  Promise.resolve().then(() => viewer(f, v, alive)).catch(fail);
+}
+const downloadHint = f => `<div class="empty"><a class="btn primary" href="${rawUrl(f.path)}" download="${esc(f.name)}">Download ${esc(f.name)}</a></div>`;
+
+async function fetchOk(f, as) {
+  const r = await fetch(rawUrl(f.path));
+  if (!r.ok) throw new Error(`Could not load the file (HTTP ${r.status}).`);
+  return as === "blob" ? r.blob() : as === "buffer" ? r.arrayBuffer() : r.text();
+}
+const MAX_TEXT = 4 * 1024 * 1024;
+async function fetchText(f) {
+  if (f.size <= MAX_TEXT) return { text: await fetchOk(f, "text"), cut: false };
+  const buf = await fetchOk(f, "buffer");
+  return { text: new TextDecoder().decode(buf.slice(0, MAX_TEXT)), cut: true };
+}
+const cutNote = (cut, f) => cut ? `<div class="note">Showing the first ${fmtSize(MAX_TEXT)} of ${fmtSize(f.size)}. Download the file to see all of it.</div>` : "";
+
+const VIEWERS = {
+  async word(f, v, alive) {
+    await loadScript(LIB.jszip); await loadScript(LIB.docx);
+    const blob = await fetchOk(f, "blob");
+    if (!alive()) return;
+    v.className = "viewer";
+    v.innerHTML = statusHtml("Rendering document (" + fmtSize(f.size) + ")…") + `<div class="docx-stage" id="docxStage" hidden></div>`;
+    const stage = $("#docxStage");
+    await window.docx.renderAsync(blob, stage, null, {
+      className: "docx", inWrapper: true, ignoreWidth: false, ignoreHeight: false, breakPages: true,
+      renderHeaders: true, renderFooters: true, renderFootnotes: true, renderEndnotes: true, experimental: true,
+    });
+    if (!alive()) return;
+    v.querySelector(".status")?.remove(); stage.hidden = false;
+    fitDocx(stage);
+  },
+  pdf(f, v) {
+    v.className = "viewer";
+    v.innerHTML = `<iframe class="frame" src="${rawUrl(f.path)}#view=FitH" title="${esc(f.name)}"></iframe>`;
+  },
+  async md(f, v, alive) {
+    await loadScript(LIB.marked); await loadScript(LIB.purify);
+    const { text, cut } = await fetchText(f);
+    if (!alive()) return;
+    const html = window.DOMPurify.sanitize(window.marked.parse(text, { gfm: true }));
+    v.className = "viewer"; v.innerHTML = cutNote(cut, f) + `<div class="pad md" style="padding:20px 24px">${html}</div>`;
+    fixLinks(v, f.path);
+  },
+  async text(f, v, alive) {
+    const { text, cut } = await fetchText(f);
+    if (!alive()) return;
+    v.className = "viewer"; v.innerHTML = cutNote(cut, f) + `<pre class="text">${esc(text)}</pre>`;
+  },
+  async json(f, v, alive) {
+    const { text, cut } = await fetchText(f);
+    if (!alive()) return;
+    let out = text, pretty = false;
+    if (!cut && extOf(f.path) !== "jsonl") { try { out = JSON.stringify(JSON.parse(text), null, 2); pretty = true; } catch (e) { /* show as-is */ } }
+    const body = pretty ? highlightJson(out) : esc(out);
+    v.className = "viewer"; v.innerHTML = cutNote(cut, f) + `<pre class="text">${body}</pre>`;
+  },
+  async csv(f, v, alive) {
+    const { text, cut } = await fetchText(f);
+    if (!alive()) return;
+    const rows = parseCsv(text, extOf(f.path) === "tsv" ? "\t" : ",");
+    const LIMIT = 3000;
+    const shown = rows.slice(0, LIMIT);
+    const body = shown.map(r => "<tr>" + r.map(c => `<td title="${esc(c)}">${esc(c)}</td>`).join("") + "</tr>").join("");
+    v.className = "viewer";
+    v.innerHTML = cutNote(cut, f) + (rows.length > LIMIT ? `<div class="note">Showing ${LIMIT} of ${rows.length} rows.</div>` : "") +
+      `<div class="grid-wrap"><table class="grid">${body}</table></div>`;
+  },
+  async html(f, v, alive) {
+    const { text } = await fetchText(f);
+    if (!alive()) return;
+    v.className = "viewer";
+    v.innerHTML = `<div class="tabs"><button class="tab on" data-t="r">Rendered</button><button class="tab" data-t="s">Source</button></div>
+      <div id="hv"></div>`;
+    const show = t => {
+      v.querySelectorAll(".tab").forEach(b => b.classList.toggle("on", b.dataset.t === t));
+      $("#hv").innerHTML = t === "r"
+        ? `<iframe class="frame" sandbox="" src="${rawUrl(f.path)}" title="${esc(f.name)}"></iframe>`
+        : `<pre class="text">${esc(text)}</pre>`;
+    };
+    v.querySelectorAll(".tab").forEach(b => b.onclick = () => show(b.dataset.t));
+    show("r");
+  },
+  image(f, v) {
+    v.className = "viewer";
+    v.innerHTML = `<div class="media${extOf(f.path) === "svg" || extOf(f.path) === "png" ? " checker" : ""}"><a href="${rawUrl(f.path)}" target="_blank" rel="noopener"><img src="${rawUrl(f.path)}" alt="${esc(f.name)}"></a></div>`;
+  },
+  video(f, v) {
+    v.className = "viewer";
+    v.innerHTML = `<div class="media"><video controls preload="metadata" src="${rawUrl(f.path)}"></video></div>`;
+    v.querySelector("video").onerror = () => { v.innerHTML = statusHtml("Your browser cannot play this video format.", true) + downloadHint(f); };
+  },
+  audio(f, v) {
+    v.className = "viewer";
+    v.innerHTML = `<div class="media"><audio controls preload="metadata" src="${rawUrl(f.path)}"></audio></div>`;
+  },
+  async sheet(f, v, alive) {
+    await loadScript(LIB.xlsx);
+    const buf = await fetchOk(f, "buffer");
+    if (!alive()) return;
+    const wb = window.XLSX.read(buf, { type: "array" });
+    v.className = "viewer";
+    v.innerHTML = `<div class="tabs">${wb.SheetNames.map((n, i) => `<button class="tab${i ? "" : " on"}" data-i="${i}">${esc(n)}</button>`).join("")}</div><div class="grid-wrap" id="sv"></div>`;
+    const show = i => {
+      v.querySelectorAll(".tab").forEach(b => b.classList.toggle("on", +b.dataset.i === i));
+      const html = window.XLSX.utils.sheet_to_html(wb.Sheets[wb.SheetNames[i]], { header: "", footer: "" });
+      $("#sv").innerHTML = html.replace("<table", '<table class="grid"');
+    };
+    v.querySelectorAll(".tab").forEach(b => b.onclick = () => show(+b.dataset.i));
+    show(0);
+  },
+  async zip(f, v, alive) {
+    await loadScript(LIB.jszip);
+    const buf = await fetchOk(f, "buffer");
+    if (!alive()) return;
+    const z = await window.JSZip.loadAsync(buf);
+    const entries = Object.values(z.files).filter(e => !e.dir).sort((a, b) => collator.compare(a.name, b.name));
+    const rows = entries.map(e => `<tr><td><div class="nm">${badge(e.name)}<span class="t">${esc(e.name)}</span></div></td><td class="num">${e._data && e._data.uncompressedSize != null ? fmtSize(e._data.uncompressedSize) : ""}</td></tr>`).join("");
+    v.className = "viewer";
+    v.innerHTML = `<div class="note">Archive contents (${entries.length} files). Download the archive to open them.</div>
+      <div class="table-wrap"><table class="listing" style="border:0;box-shadow:none"><thead><tr><th>Name</th><th class="num">Size</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+  },
+  office(f, v) {
+    v.className = "viewer";
+    v.innerHTML = `<div class="status">This format (.${esc(extOf(f.path))}) cannot be displayed directly in the browser.<br>
+      Use <b>Open in Office Online</b> above (when the site is public) or download it.</div>` + downloadHint(f);
+  },
+};
+
+/* Shrink Word pages to the screen width on narrow screens (pages are a fixed paper width). */
+function fitDocx(stage) {
+  const wrap = stage.querySelector(".docx-wrapper");
+  if (!wrap) return;
+  wrap.style.zoom = "";
+  const page = wrap.querySelector("section.docx");
+  if (!page) return;
+  const scale = Math.min(1, (stage.clientWidth - 20) / page.offsetWidth);
+  if (scale < 1) wrap.style.zoom = scale.toFixed(3);
+}
+let fitTimer;
+window.addEventListener("resize", () => {
+  clearTimeout(fitTimer);
+  fitTimer = setTimeout(() => { const s = document.getElementById("docxStage"); if (s && !s.hidden) fitDocx(s); }, 150);
+});
+
+/* Unknown types: show as text if the content looks like text, otherwise offer a download. */
+async function viewOther(f, v, alive) {
+  if (f.size > MAX_TEXT) { v.className = "viewer"; v.innerHTML = `<div class="status">No preview for this file type.</div>` + downloadHint(f); return; }
+  const buf = await fetchOk(f, "buffer");
+  if (!alive()) return;
+  const head = new Uint8Array(buf.slice(0, 4096));
+  if (head.includes(0)) { v.className = "viewer"; v.innerHTML = `<div class="status">No preview for this file type.</div>` + downloadHint(f); return; }
+  v.className = "viewer"; v.innerHTML = `<pre class="text">${esc(new TextDecoder().decode(buf))}</pre>`;
+}
+
+/* Rewrite relative links and images inside rendered Markdown so they point to the right place. */
+function fixLinks(root, filePath) {
+  const base = filePath.includes("/") ? filePath.slice(0, filePath.lastIndexOf("/")) : "";
+  const resolve = rel => {
+    const parts = rel.startsWith("/") ? [] : (base ? base.split("/") : []);
+    for (const seg of rel.split("/")) { if (seg === "..") parts.pop(); else if (seg && seg !== ".") parts.push(seg); }
+    return parts.join("/");
+  };
+  const isExternal = u => /^([a-z][a-z0-9+.-]*:|\/\/)/i.test(u);
+  root.querySelectorAll("a[href]").forEach(a => {
+    const href = a.getAttribute("href");
+    if (href.startsWith("#")) return;
+    if (isExternal(href)) { a.target = "_blank"; a.rel = "noopener"; return; }
+    let p = href.split(/[?#]/)[0]; try { p = decodeURIComponent(p); } catch (e) { /* keep */ }
+    const target = resolve(p).replace(/\/$/, "");
+    if (FILES.has(target) || FOLDERS.has(target)) a.setAttribute("href", route(target));
+    else a.setAttribute("href", rawUrl(target));
+  });
+  root.querySelectorAll("img[src]").forEach(img => {
+    const src = img.getAttribute("src");
+    if (isExternal(src) || src.startsWith("data:")) return;
+    let p = src.split(/[?#]/)[0]; try { p = decodeURIComponent(p); } catch (e) { /* keep */ }
+    img.setAttribute("src", rawUrl(resolve(p)));
+  });
+}
+
+function highlightJson(s) {
+  return esc(s).replace(/(&quot;(?:\\.|[^&\\]|&(?!quot;))*?&quot;)(\s*:)?|\b(true|false|null)\b|-?\b\d+(?:\.\d+)?(?:[eE][+-]?\d+)?\b/g,
+    (m, str, colon, lit) => str ? (colon ? `<span class="j-key">${str}</span>${colon}` : `<span class="j-str">${str}</span>`)
+      : lit ? `<span class="j-bool">${m}</span>` : `<span class="j-num">${m}</span>`);
+}
+
+function parseCsv(text, sep) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === sep) { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); rows.push(row); row = []; cell = "";
+    } else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+
+/* ---------- events ---------- */
+$("#main").addEventListener("click", e => {
+  const chip = e.target.closest(".chip[data-q]");
+  if (chip) { $("#q").value = chip.dataset.q; render(); return; }
+  const tr = e.target.closest("tr[data-href]");
+  if (tr && !e.target.closest("a")) location.hash = tr.dataset.href;
+});
+$("#main").addEventListener("click", e => { if (e.target.closest("a[disabled]")) e.preventDefault(); });
+let searchTimer;
+$("#q").addEventListener("input", () => { clearTimeout(searchTimer); searchTimer = setTimeout(render, 120); });
+$("#q").addEventListener("keydown", e => { if (e.key === "Escape") { e.target.value = ""; render(); } });
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); $("#q").focus(); }
+});
+window.addEventListener("hashchange", () => { if ($("#q").value) $("#q").value = ""; render(); });
+$("#menuBtn").onclick = () => document.body.classList.toggle("nav-open");
+$("#backdrop").onclick = () => document.body.classList.remove("nav-open");
+
+/* ---------- start ---------- */
+let MANIFEST_DATE = "";
+fetch("manifest.json?t=" + Date.now())
+  .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+  .then(m => { MANIFEST_DATE = m.generated || ""; buildTree(m.files || []); render(); })
+  .catch(() => {
+    $("#main").innerHTML = `<div class="viewer pad"><h1 class="title">File list not found</h1>
+      <p>The site reads <code>manifest.json</code>. Create it by running <code>python3 build_manifest.py</code> in the repository root.</p>
+      <p>To preview locally, serve the folder over HTTP (browsers block file access from <code>file://</code>):
+      <code>python3 -m http.server</code>, then open <code>http://localhost:8000</code>.</p></div>`;
+  });
+})();
+</script>
+</body>
+</html>
