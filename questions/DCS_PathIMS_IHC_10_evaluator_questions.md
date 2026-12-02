@@ -16,7 +16,7 @@ Fill in the **Answer** lines (or use the .docx version of this file, which has a
 | EQ9 | §3.2 | Do the 75 cases have their original clinical ER/PR/HER2 reports (Allred or %, HER2 0–3+, ISH where done)? |
 | EQ10 | §3.2 | Ethics committee name, approval/waiver number and date, consent handling, and data-transfer agreements between BIACH&RI, TDC and KMIT/NGIT. |
 | EQ14 | §3.4 | Who are the three annotators (specialty, years, breast pathology)? | answered by vishnu
-| EQ15 | §3.4, §5.7(3) | Which nuclei were boxed: invasive tumour only, or also stroma, lymphocytes, normal ducts and DCIS? | confirm with devika mam (on hold EQ15)
+| EQ15 | §3.4, §5.7(3) | Which nuclei were boxed: invasive tumour only, or also stroma, lymphocytes, normal ducts and DCIS? confirm with devika mam (on hold EQ15) | confirm with devika mam (on hold EQ15)
 | EQ21 | §3.5, Table 3 | Splits were made at tile level, and augmented copies cross between train and test for ER and HER2. Why should we believe 0.98 mAP and 94% accuracy? |
 | EQ22 | §3.6, §3.10 | Was there a separate validation set? |
 | EQ31 | §3.6, §5.4 | There are no baselines. How does the detector compare with another detector (e.g. YOLOv8/11 or RT-DETR), with a classical DAB colour-deconvolution plus threshold method (e.g. QuPath positive cell detection), or with a published model? |
