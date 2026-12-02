@@ -15,3 +15,9 @@ Authoritative final-delivery folder. From v9 there are two DOCX layouts of the s
 | `DCS_PathIMS_IHC_10.docx` (journal layout) · `DCS_PathIMS_IHC_10.pdf` · `DCS_PathIMS_IHC_10_submission.docx` (submission layout) | `01_Drafts/DCS_PathIMS_IHC_10.md` (parent: v9) | 2026-10-27 | **Completed writing output — not author-verified, not submission-ready. Latest.** | Scripted QA check 0 problems; 90 references all cited, order unchanged from v9; AQ1–AQ40 unchanged; Word render 17 / 48 pages, §3.8 pages inspected | 45 author queries (19 Critical, 16 High, 10 Medium); new AQ41–AQ45 on the tiling, stitching and viewer pipeline. Blockers as v9 |
 
 Delivery of a file here does not mean journal submission or acceptance.
+
+## Review files
+
+| File | Reviews | Date | Contents |
+|---|---|---|---|
+| `DCS_PathIMS_IHC_10_evaluator_questions.md` · `.docx` · `.txt` | v10 | 2026-12-02 | 74 likely editor/reviewer questions (19 Critical, 38 Major, 17 Minor) in 12 areas, each linked to its manuscript location and to v10 AQ numbers; answer column for authors. Answers feed v11. |
