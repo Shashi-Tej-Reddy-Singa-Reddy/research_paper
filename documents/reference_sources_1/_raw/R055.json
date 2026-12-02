@@ -1,0 +1,825 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     17
+    ]
+   ],
+   "date-time": "2026-10-17T02:59:13Z",
+   "timestamp": 1792205953018,
+   "version": "4.4.0"
+  },
+  "reference-count": 43,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       14
+      ]
+     ],
+     "date-time": "2024-03-14T00:00:00Z",
+     "timestamp": 1710374400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       14
+      ]
+     ],
+     "date-time": "2024-03-14T00:00:00Z",
+     "timestamp": 1710374400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Data"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>In computational pathology, automatic nuclei instance segmentation plays an essential role in whole slide image analysis. While many computerized approaches have been proposed for this task, supervised deep learning (DL) methods have shown superior segmentation performances compared to classical machine learning and image processing techniques. However, these models need fully annotated datasets for training which is challenging to acquire, especially in the medical domain. In this work, we release one of the biggest fully manually annotated datasets of nuclei in Hematoxylin and Eosin (H&amp;E)-stained histological images, called NuInsSeg. This dataset contains 665 image patches with more than 30,000 manually segmented nuclei from 31 human and mouse organs. Moreover, for the first time, we provide additional ambiguous area masks for the entire dataset. These vague areas represent the parts of the images where precise and deterministic manual annotations are impossible, even for human experts. The dataset and detailed step-by-step instructions to generate related segmentation masks are publicly available on the respective repositories.</jats:p>",
+  "DOI": "10.1038/s41597-024-03117-2",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     14
+    ]
+   ],
+   "date-time": "2024-03-14T10:03:48Z",
+   "timestamp": 1710410628000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 63,
+  "title": [
+   "NuInsSeg: A fully annotated dataset for nuclei instance segmentation in H&amp;E-stained histological images"
+  ],
+  "prefix": "10.1038",
+  "volume": "11",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-5042-1442",
+    "authenticated-orcid": false,
+    "given": "Amirreza",
+    "family": "Mahbod",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christine",
+    "family": "Polak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Katharina",
+    "family": "Feldmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rumsha",
+    "family": "Khan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Katharina",
+    "family": "Gelles",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Georg",
+    "family": "Dorffner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ramona",
+    "family": "Woitek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sepideh",
+    "family": "Hatamikia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6335-076X",
+    "authenticated-orcid": false,
+    "given": "Isabella",
+    "family": "Ellinger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     14
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "3117_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "412",
+    "DOI": "10.1038/s41374-020-00514-0",
+    "volume": "101",
+    "author": "M Cui",
+    "year": "2021",
+    "unstructured": "Cui, M. & Zhang, D. Y. Artificial intelligence and computational pathology. Lab. Invest. 101, 412\u2013422, https://doi.org/10.1038/s41374-020-00514-0 (2021).",
+    "journal-title": "Lab. Invest."
+   },
+   {
+    "key": "3117_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "195",
+    "DOI": "10.1007/s00412-016-0614-5",
+    "volume": "126",
+    "author": "BM Skinner",
+    "year": "2017",
+    "unstructured": "Skinner, B. M. & Johnson, E. E. Nuclear morphologies: their diversity and functional relevance. Chromosoma 126, 195\u2013212, https://doi.org/10.1007/s00412-016-0614-5 (2017).",
+    "journal-title": "Chromosoma"
+   },
+   {
+    "key": "3117_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "12",
+    "DOI": "10.1177/1066896913517939",
+    "volume": "22",
+    "author": "JKC Chan",
+    "year": "2014",
+    "unstructured": "Chan, J. K. C. The wonderful colors of the hematoxylin-eosin stain in diagnostic surgical pathology. International Journal of Surgical Pathology 22, 12\u201332, https://doi.org/10.1177/1066896913517939 (2014).",
+    "journal-title": "International Journal of Surgical Pathology"
+   },
+   {
+    "key": "3117_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "1550",
+    "DOI": "10.1109/TMI.2017.2677499",
+    "volume": "36",
+    "author": "N Kumar",
+    "year": "2017",
+    "unstructured": "Kumar, N. et al. A dataset and a technique for generalized nuclear segmentation for computational pathology. IEEE Trans. Med. Imag. 36, 1550\u20131560, https://doi.org/10.1109/TMI.2017.2677499 (2017).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "3117_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "104349",
+    "DOI": "10.1016/j.compbiomed.2021.104349",
+    "volume": "132",
+    "author": "A Mahbod",
+    "year": "2021",
+    "unstructured": "Mahbod, A. et al. CryoNuSeg: A dataset for nuclei instance segmentation of cryosectioned H&E-stained histological images. Comput. Biol. Med. 132, 104349, https://doi.org/10.1016/j.compbiomed.2021.104349 (2021).",
+    "journal-title": "Comput. Biol. Med."
+   },
+   {
+    "key": "3117_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "101563",
+    "DOI": "10.1016/j.media.2019.101563",
+    "volume": "58",
+    "author": "S Graham",
+    "year": "2019",
+    "unstructured": "Graham, S. et al. Hover-Net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images. Med. Image Anal. 58, 101563, https://doi.org/10.1016/j.media.2019.101563 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "3117_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "volume": "39",
+    "author": "N Kumar",
+    "year": "2020",
+    "unstructured": "Kumar, N. et al. A multi-organ nucleus segmentation challenge. IEEE Trans. Med. Imag. 39, 1380\u20131391, https://doi.org/10.1109/TMI.2019.2947628 (2020).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "3117_CR8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Gkioxari, G., Doll\u00e1r, P. & Girshick, R. Mask R-CNN. In International Conference on Computer Vision, 2980\u20132988 (2017).",
+    "DOI": "10.1109/ICCV.2017.322"
+   },
+   {
+    "key": "3117_CR9",
+    "first-page": "20",
+    "volume": "156",
+    "author": "B Bancher",
+    "year": "2021",
+    "unstructured": "Bancher, B., Mahbod, A., Ellinger, I., Ecker, R. & Dorffner, G. Improving Mask R-CNN for nuclei instance segmentation in hematoxylin & eosin-stained histological images. MICCAI Workshop on Computational Pathology 156, 20\u201335 (2021).",
+    "journal-title": "MICCAI Workshop on Computational Pathology"
+   },
+   {
+    "key": "3117_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "448",
+    "DOI": "10.1109/TMI.2018.2865709",
+    "volume": "38",
+    "author": "P Naylor",
+    "year": "2019",
+    "unstructured": "Naylor, P., La\u00e9, M., Reyal, F. & Walter, T. Segmentation of nuclei in histopathology images by deep regression of the distance map. IEEE Trans. Med. Imag. 38, 448\u2013459, https://doi.org/10.1109/TMI.2018.2865709 (2019).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "3117_CR11",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Naylor, P., La\u00e9, M., Reyal, F. & Walter, T. Nuclei segmentation in histopathology images using deep neural networks. In IEEE International Symposium on Biomedical Imaging, 933\u2013936, https://doi.org/10.1109/ISBI.2017.7950669 (2017).",
+    "DOI": "10.1109/ISBI.2017.7950669"
+   },
+   {
+    "key": "3117_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "101786",
+    "DOI": "10.1016/j.media.2020.101786",
+    "volume": "65",
+    "author": "B Zhao",
+    "year": "2020",
+    "unstructured": "Zhao, B. et al. Triple U-net: Hematoxylin-aware nuclei segmentation with progressive dense feature aggregation. Med. Image Anal. 65, 101786, https://doi.org/10.1016/j.media.2020.101786 (2020).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "3117_CR13",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Mahbod, A. et al. A dual decoder u-net-based model for nuclei instance segmentation in hematoxylin and eosin-stained histological images. Frontiers in Medicine 9, https://doi.org/10.3389/fmed.2022.978146 (2022).",
+    "DOI": "10.3389/fmed.2022.978146"
+   },
+   {
+    "key": "3117_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "2572",
+    "DOI": "10.1109/TMI.2018.2842767",
+    "volume": "37",
+    "author": "F Mahmood",
+    "year": "2018",
+    "unstructured": "Mahmood, F., Chen, R. & Durr, N. J. Unsupervised reverse domain adaptation for synthetic medical images via adversarial training. IEEE Trans. Med. Imag. 37, 2572\u20132581, https://doi.org/10.1109/TMI.2018.2842767 (2018).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "3117_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41597-020-00608-w",
+    "volume": "7",
+    "author": "F Kromp",
+    "year": "2020",
+    "unstructured": "Kromp, F. et al. An annotated fluorescence image dataset for training nuclear segmentation methods. Sci. Data 7, 1\u20138, https://doi.org/10.1038/s41597-020-00608-w (2020).",
+    "journal-title": "Sci. Data"
+   },
+   {
+    "key": "3117_CR16",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Mahbod, A. et al. Investigating the impact of the bit depth of fluorescence-stained images on the performance of deep learning-based nuclei instance segmentation. Diagnostics 11, https://doi.org/10.3390/diagnostics11060967 (2021).",
+    "DOI": "10.3390/diagnostics11060967"
+   },
+   {
+    "key": "3117_CR17",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Verma, R. et al. MoNuSAC2020: A multi-organ nuclei segmentation and classification challenge. IEEE Trans. Med. Imag. 1\u20131, https://doi.org/10.1109/TMI.2021.3085712 (2021).",
+    "DOI": "10.1109/TMI.2021.3085712"
+   },
+   {
+    "key": "3117_CR18",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Gamper, J., Alemi Koohbanani, N., Benet, K., Khuram, A. & Rajpoot, N. PanNuke: An open pan-cancer histology dataset for nuclei instance segmentation and classification. In Reyes-Aldasoro, C. C., Janowczyk, A., Veta, M., Bankhead, P. & Sirinukunwattana, K. (eds.) Digital Pathology, 11\u201319, https://doi.org/10.1007/978-3-030-23937-4_2 (2019).",
+    "DOI": "10.1007/978-3-030-23937-4_2"
+   },
+   {
+    "key": "3117_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Graham, S. et al. Lizard: A large-scale dataset for colonic nuclear instance segmentation and classification. In Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops, 684\u2013693 (2021).",
+    "DOI": "10.1109/ICCVW54120.2021.00082"
+   },
+   {
+    "key": "3117_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "103047",
+    "DOI": "10.1016/j.media.2023.103047",
+    "volume": "92",
+    "author": "S Graham",
+    "year": "2024",
+    "unstructured": "Graham, S. et al. CoNIC challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting. Med. Image Anal. 92, 103047, https://doi.org/10.1016/j.media.2023.103047 (2024).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "3117_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41597-020-0528-1",
+    "volume": "7",
+    "author": "L Hou",
+    "year": "2020",
+    "unstructured": "Hou, L. et al. Dataset of segmented nuclei in hematoxylin and eosin stained histopathology images of ten cancer types. Sci. Data 7, 1\u201312, https://doi.org/10.1038/s41597-020-0528-1 (2020).",
+    "journal-title": "Sci. Data"
+   },
+   {
+    "key": "3117_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "102933",
+    "DOI": "10.1016/j.media.2023.102933",
+    "volume": "89",
+    "author": "Y Lin",
+    "year": "2023",
+    "unstructured": "Lin, Y. et al. Nuclei segmentation with point annotations from pathology images via self-supervised learning and co-training. Med. Image Anal. 89, 102933, https://doi.org/10.1016/j.media.2023.102933 (2023).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "3117_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "101771",
+    "DOI": "10.1016/j.media.2020.101771",
+    "volume": "65",
+    "author": "N Alemi Koohbanani",
+    "year": "2020",
+    "unstructured": "Alemi Koohbanani, N., Jahanifar, M., Zamani Tajadin, N. & Rajpoot, N. NuClick: A deep learning framework for interactive segmentation of microscopic images. Med. Image Anal. 65, 101771, https://doi.org/10.1016/j.media.2020.101771 (2020).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "3117_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ryu, J. et al. OCELOT: Overlapped cell on tissue dataset for histopathology. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 23902\u201323912 (2023).",
+    "DOI": "10.1109/CVPR52729.2023.02289"
+   },
+   {
+    "key": "3117_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "102485",
+    "DOI": "10.1016/j.media.2022.102485",
+    "volume": "80",
+    "author": "Q Da",
+    "year": "2022",
+    "unstructured": "Da, Q. et al. DigestPath: A benchmark dataset with challenge review for the pathological detection and segmentation of digestive-system. Med. Image Anal. 80, 102485, https://doi.org/10.1016/j.media.2022.102485 (2022).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "3117_CR26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5281/zenodo.10518968",
+    "author": "A Mahbod",
+    "year": "2024",
+    "unstructured": "Mahbod, A. et al. NuInsSeg: A fully annotated dataset for nuclei instance segmentation in H&E-stained histological images. Zenodo https://doi.org/10.5281/zenodo.10518968 (2024)."
+   },
+   {
+    "key": "3117_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "669",
+    "DOI": "10.1016/j.csbj.2023.12.042",
+    "volume": "23",
+    "author": "A Mahbod",
+    "year": "2024",
+    "unstructured": "Mahbod, A., Dorffner, G., Ellinger, I., Woitek, R. & Hatamikia, S. Improving generalization capability of deep learning-based nuclei instance segmentation by non-deterministic train time and deterministic test time stain normalization. Comput. Struct. Biotechnol. J. 23, 669\u2013678, https://doi.org/10.1016/j.csbj.2023.12.042 (2024).",
+    "journal-title": "Comput. Struct. Biotechnol. J."
+   },
+   {
+    "key": "3117_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "676",
+    "DOI": "10.1038/nmeth.2019",
+    "volume": "9",
+    "author": "J Schindelin",
+    "year": "2012",
+    "unstructured": "Schindelin, J. et al. Fiji: an open-source platform for biological-image analysis. Nat. Methods 9, 676, https://doi.org/10.1038/nmeth.2019 (2012).",
+    "journal-title": "Nat. Methods"
+   },
+   {
+    "key": "3117_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "2179",
+    "DOI": "10.1091/mbc.E20-02-0156",
+    "volume": "31",
+    "author": "R Hollandi",
+    "year": "2020",
+    "unstructured": "Hollandi, R., Di\u00f3sdi, A., Hollandi, G., Moshkov, N. & Horv\u00e1th, P. AnnotatorJ: an imagej plugin to ease hand annotation of cellular compartments. Mol. Biol. Cell 31, 2179\u20132186, https://doi.org/10.1091/mbc.E20-02-0156 (2020).",
+    "journal-title": "Mol. Biol. Cell"
+   },
+   {
+    "key": "3117_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "1000",
+    "DOI": "10.1109/TMI.2022.3157048",
+    "volume": "41",
+    "author": "R Verma",
+    "year": "2022",
+    "unstructured": "Verma, R. et al. Author\u2019s reply to \u201cMoNuSAC2020: A multi-organ nuclei segmentation and classification challenge\u201d. IEEE Trans. Med. Imag. 41, 1000\u20131003, https://doi.org/10.1109/TMI.2022.3157048 (2022).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "3117_CR31",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Ronneberger, O., Fischer, P. & Brox, T. U-Net: Convolutional networks for biomedical image segmentation. In International Conference on Medical Image Computing and Computer-Assisted Intervention, 234\u2013241, https://doi.org/10.1007/978-3-319-24574-4_28 (2015).",
+    "DOI": "10.1007/978-3-319-24574-4_28"
+   },
+   {
+    "key": "3117_CR32",
+    "unstructured": "Oktay, O. et al. Attention U-Net: Learning where to look for the pancreas. arXiv preprint arXiv:1804.03999 (2018)."
+   },
+   {
+    "key": "3117_CR33",
+    "doi-asserted-by": "publisher",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. In IEEE Conference on Computer Vision and Pattern Recognition, 770\u2013778, https://doi.org/10.1109/CVPR.2016.90 (2016).",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "key": "3117_CR34",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Mahbod, A. et al. A two-stage U-Net algorithm for segmentation of nuclei in H&E-stained tissues. In European Congress on Digital Pathology, 75\u201382, https://doi.org/10.1007/978-3-030-23937-4_9 (2019).",
+    "DOI": "10.1007/978-3-030-23937-4_9"
+   },
+   {
+    "key": "3117_CR35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kirillov, A., He, K., Girshick, R., Rother, C. & Dollar, P. Panoptic segmentation. In Conference on Computer Vision and Pattern Recognition, 9404\u20139413 (2019).",
+    "DOI": "10.1109/CVPR.2019.00963"
+   },
+   {
+    "key": "3117_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "997",
+    "DOI": "10.1109/TMI.2022.3156023",
+    "volume": "41",
+    "author": "A Foucart",
+    "year": "2022",
+    "unstructured": "Foucart, A., Debeir, O. & Decaestecker, C. Comments on \u201cMoNuSAC2020: A multi-organ nuclei segmentation and classification challenge\u201d. IEEE Trans. Med. Imag. 41, 997\u2013999, https://doi.org/10.1109/TMI.2022.3156023 (2022).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "3117_CR37",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Mahbod, A., Schaefer, G., Ecker, R. & Ellinger, I. Pollen grain microscopic image classification using an ensemble of fine-tuned deep convolutional neural networks. In International Conference on Pattern Recognition, 344\u2013356, https://doi.org/10.1007/978-3-030-68763-2_26 (2021).",
+    "DOI": "10.1007/978-3-030-68763-2_26"
+   },
+   {
+    "key": "3117_CR38",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Li, F., Hu, Z., Chen, W. & Kak, A. A laplacian pyramid based generative h&e stain augmentation network. IEEE Trans. Med. Imag. 1\u20131, https://doi.org/10.1109/TMI.2023.3317239 (2023).",
+    "DOI": "10.1109/TMI.2023.3317239"
+   },
+   {
+    "key": "3117_CR39",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Wang, C. et al. FUSeg: The foot ulcer segmentation challenge. Information 15(3), 140, https://doi.org/10.3390/info15030140 (2024).",
+    "DOI": "10.3390/info15030140"
+   },
+   {
+    "key": "3117_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "53",
+    "DOI": "10.3389/fbioe.2019.00053",
+    "volume": "7",
+    "author": "QD Vu",
+    "year": "2019",
+    "unstructured": "Vu, Q. D. et al. Methods for segmentation and classification of digital microscopy tissue images. Front. Bioeng. Biotechnol. 7, 53, https://doi.org/10.3389/fbioe.2019.00053 (2019).",
+    "journal-title": "Front. Bioeng. Biotechnol."
+   },
+   {
+    "key": "3117_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "1196",
+    "DOI": "10.1109/TMI.2016.2525803",
+    "volume": "35",
+    "author": "K Sirin",
+    "year": "2016",
+    "unstructured": "Sirin, K. et al. Locality sensitive deep learning for detection and classification of nuclei in routine colon cancer histology images. IEEE Transaction on Medical Imaging 35, 1196\u20131206, https://doi.org/10.1109/TMI.2016.2525803 (2016).",
+    "journal-title": "IEEE Transaction on Medical Imaging"
+   },
+   {
+    "key": "3117_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "29",
+    "DOI": "10.4103/2153-3539.186902",
+    "volume": "7",
+    "author": "A Janowczyk",
+    "year": "2016",
+    "unstructured": "Janowczyk, A. & Madabhushi, A. Deep learning for digital pathology image analysis: A comprehensive tutorial with selected use cases. Journal of Pathology Informatics 7, 29, https://doi.org/10.4103/2153-3539.186902 (2016).",
+    "journal-title": "Journal of Pathology Informatics"
+   },
+   {
+    "key": "3117_CR43",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Irshad, H. et al. Crowdsourcing image annotation for nucleus detection and segmentation in computational pathology: evaluating experts, automated methods, and the crowd. In Pacific symposium on biocomputing Co-chairs, 294\u2013305, https://doi.org/10.1142/9789814644730_0029 (2014).",
+    "DOI": "10.1142/9789814644730_0029"
+   }
+  ],
+  "container-title": [
+   "Scientific Data"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41597-024-03117-2.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41597-024-03117-2",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41597-024-03117-2.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     14
+    ]
+   ],
+   "date-time": "2024-03-14T10:12:21Z",
+   "timestamp": 1710411141000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41597-024-03117-2"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     14
+    ]
+   ]
+  },
+  "references-count": 43,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "3117"
+  ],
+  "URL": "https://doi.org/10.1038/s41597-024-03117-2",
+  "relation": {
+   "references": [
+    {
+     "id-type": "doi",
+     "id": "10.5281/zenodo.10518968",
+     "asserted-by": "subject"
+    }
+   ]
+  },
+  "ISSN": [
+   "2052-4463"
+  ],
+  "issn-type": [
+   {
+    "value": "2052-4463",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     14
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "10 August 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "4 March 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "14 March 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "295"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4392817990",
+  "title": "NuInsSeg: A fully annotated dataset for nuclei instance segmentation in H&E-stained histological images",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41597-024-03117-2.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41597-024-03117-2",
+   "doi": "https://doi.org/10.1038/s41597-024-03117-2",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41597-024-03117-2",
+   "pdf_url": "https://www.nature.com/articles/s41597-024-03117-2.pdf",
+   "source": {
+    "id": "https://openalex.org/S2607323502",
+    "display_name": "Scientific Data",
+    "issn_l": "2052-4463",
+    "issn": [
+     "2052-4463"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Data",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4392817990",
+   "doi": "https://doi.org/10.1038/s41597-024-03117-2",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38486039"
+  },
+  "type": "data-paper",
+  "cited_by_count": 58
+ },
+ "europepmc": {
+  "pmid": "38486039",
+  "pmcid": "PMC10940572",
+  "title": "NuInsSeg: A fully annotated dataset for nuclei instance segmentation in H&amp;E-stained histological images.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "11",
+   "journalIssueId": 3732534,
+   "dateOfPublication": "2024 Mar",
+   "monthOfPublication": 3,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Sci Data",
+    "title": "Scientific data",
+    "essn": "2052-4463",
+    "issn": "2052-4463",
+    "isoabbreviation": "Sci Data",
+    "nlmid": "101640192"
+   },
+   "printPublicationDate": "2024-03-01"
+  }
+ }
+}

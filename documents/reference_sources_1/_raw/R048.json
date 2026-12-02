@@ -1,0 +1,719 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     21
+    ]
+   ],
+   "date-time": "2026-08-21T13:57:57Z",
+   "timestamp": 1787320677565,
+   "version": "build-2736575974"
+  },
+  "reference-count": 30,
+  "publisher": "PeerJ",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2024-10-23T00:00:00Z",
+     "timestamp": 1729641600000
+    },
+    "content-version": "unspecified",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Fundamental Research Grant Scheme (FRGS), Malaysia",
+    "award": [
+     "FRGS/1/2020/ICT02/MMU/02/10"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "FRGS/1/2020/ICT02/MMU/02/10"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "abstract": "<jats:p>\n                    The human epidermal growth factor receptor 2 (HER2) gene is a critical biomarker for determining amplification status and targeting clinical therapies in breast cancer treatment. This study introduces a computer-aided method that automatically measures and scores HER2 gene status from invasive tissue regions of breast cancer using whole slide images (WSI) through silver\n                    <jats:italic>in situ</jats:italic>\n                    hybridization (SISH) staining. Image processing and deep learning techniques are employed to isolate untruncated and non-overlapping single nuclei from cancer regions. The Stardist deep learning model is fine-tuned on our HER2-SISH data to identify nuclei regions, followed by post-processing based on identified HER2 and CEP17 signals. Conventional thresholding techniques are used to segment HER2 and CEP17 signals. HER2 amplification status is determined by calculating the HER2-to-CEP17 signal ratio, in accordance with ASCO/CAP 2018 standards. The proposed method significantly reduces the effort and time required for quantification. Experimental results demonstrate a 0.91% correlation coefficient between pathologists manual enumeration and the proposed automatic SISH quantification approach. A one-sided paired t-test confirmed that the differences between the outcomes of the proposed method and the reference standard are statistically insignificant, with p-values exceeding 0.05. This study illustrates how deep learning can effectively automate HER2 status determination, demonstrating improvements over current manual methods and offering a robust, reproducible alternative for clinical practice.\n                  </jats:p>",
+  "DOI": "10.7717/peerj-cs.2373",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2024-10-23T03:15:06Z",
+   "timestamp": 1729653306000
+  },
+  "page": "e2373",
+  "source": "Crossref",
+  "is-referenced-by-count": 5,
+  "title": [
+   "Computational approach for counting of SISH amplification signals for HER2 status assessment"
+  ],
+  "prefix": "10.7717",
+  "volume": "10",
+  "author": [
+   {
+    "given": "Zaka Ur",
+    "family": "Rehman",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Selangor, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohammad Faizal",
+    "family": "Ahmad Fauzi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Selangor, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wan Siti Halimatul Munirah",
+    "family": "Wan Ahmad",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Engineering, Multimedia University, Cyberjaya, Selangor, Malaysia"
+     },
+     {
+      "name": "Institute for Research, Development and Innovation, International Medical University, Bukit Jalil, Kuala Lumpur, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fazly Salleh",
+    "family": "Abas",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Engineering and Technology, Multimedia University, Ayer Keroh, Malacca, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Phaik Leng",
+    "family": "Cheah",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seow Fan",
+    "family": "Chiew",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lai-Meng",
+    "family": "Looi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, University Malaya Medical Center, Kuala Lumpur, Malaysia"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "4443",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "10.7717/peerj-cs.2373/ref-1",
+    "first-page": "1",
+    "article-title": "Deep learning approach for bone marrow cell detection and classification on whole-slide images",
+    "author": "Abbas",
+    "year": "2023"
+   },
+   {
+    "issue": "8",
+    "key": "10.7717/peerj-cs.2373/ref-2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1139",
+    "DOI": "10.1016/S1470-2045(21)00288-6",
+    "article-title": "Trastuzumab for early-stage, HER2-positive breast cancer: a meta-analysis of 13 864 women in seven randomised trials",
+    "volume": "22",
+    "author": "Bradley",
+    "year": "2021",
+    "journal-title": "The Lancet Oncology"
+   },
+   {
+    "issue": "2",
+    "key": "10.7717/peerj-cs.2373/ref-3",
+    "doi-asserted-by": "publisher",
+    "first-page": "191",
+    "DOI": "10.1111/j.1365-2818.1987.tb01340.x",
+    "article-title": "Two-dimensional top hat filter for extracting spots and spheres from digital images",
+    "volume": "146",
+    "author": "Bright",
+    "year": "1987",
+    "journal-title": "Journal of Microscopy"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-4",
+    "doi-asserted-by": "publisher",
+    "first-page": "177",
+    "DOI": "10.1126/science.3798106",
+    "article-title": "Human breast cancer: correlation of relapse and survival with amplification of the HER-2/neu oncogene",
+    "volume": "235",
+    "author": "Dj",
+    "year": "1987",
+    "journal-title": "Science"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-5",
+    "doi-asserted-by": "publisher",
+    "first-page": "1279",
+    "DOI": "10.12688/f1000research.27019.1",
+    "article-title": "Automated cell tracking using StarDist and TrackMate",
+    "volume": "9",
+    "author": "Fazeli",
+    "year": "2020",
+    "journal-title": "F1000Research"
+   },
+   {
+    "issue": "2",
+    "key": "10.7717/peerj-cs.2373/ref-6",
+    "doi-asserted-by": "publisher",
+    "first-page": "141",
+    "DOI": "10.11613/BM.2015.015",
+    "article-title": "Understanding bland altman analysis",
+    "volume": "25",
+    "author": "Giavarina",
+    "year": "2015",
+    "journal-title": "Biochemia Medica"
+   },
+   {
+    "issue": "1",
+    "key": "10.7717/peerj-cs.2373/ref-7",
+    "doi-asserted-by": "publisher",
+    "first-page": "27",
+    "DOI": "10.4103/2153-3539.119005",
+    "article-title": "OpenSlide: a vendor-neutral software foundation for digital pathology",
+    "volume": "4",
+    "author": "Goode",
+    "year": "2013",
+    "journal-title": "Journal of Pathology Informatics"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-8",
+    "doi-asserted-by": "publisher",
+    "first-page": "57",
+    "DOI": "10.1101/sqb.2017.82.033761",
+    "article-title": "SpotLearn: convolutional neural network for detection of fluorescence in situ hybridization (FISH) signals in high-throughput imaging approaches",
+    "volume": "82",
+    "author": "Gudla",
+    "year": "2017",
+    "journal-title": "Cold Spring Harbor Symposia on Quantitative Biology"
+   },
+   {
+    "issue": "1",
+    "key": "10.7717/peerj-cs.2373/ref-9",
+    "doi-asserted-by": "publisher",
+    "first-page": "55",
+    "DOI": "10.5858/2010-0454-RAR.1",
+    "article-title": "HER2: biology, detection, and clinical implications",
+    "volume": "135",
+    "author": "Gutierrez",
+    "year": "2011",
+    "journal-title": "Archives of Pathology & Laboratory Medicine"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-10",
+    "doi-asserted-by": "publisher",
+    "first-page": "S12",
+    "DOI": "10.1016/j.breast.2022.01.006",
+    "article-title": "Neoadjuvant and adjuvant treatment of patients with HER2-positive early breast cancer",
+    "volume": "62",
+    "author": "Harbeck",
+    "year": "2022",
+    "journal-title": "The Breast"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-11",
+    "doi-asserted-by": "publisher",
+    "first-page": "77",
+    "DOI": "10.1016/j.cmpb.2019.03.006",
+    "article-title": "Automated density-based counting of FISH amplification signals for HER2 status assessment",
+    "volume": "173",
+    "author": "H\u00f6fener",
+    "year": "2019",
+    "journal-title": "Computer Methods and Programs in Biomedicine"
+   },
+   {
+    "issue": "4",
+    "key": "10.7717/peerj-cs.2373/ref-12",
+    "doi-asserted-by": "publisher",
+    "first-page": "047501",
+    "DOI": "10.1117/1.JMI.6.4.047501",
+    "article-title": "Automatic quantification of HER2 gene amplification in invasive breast cancer from chromogenic in situ hybridization whole slide images",
+    "volume": "6",
+    "author": "Hossain",
+    "year": "2019",
+    "journal-title": "Journal of Medical Imaging"
+   },
+   {
+    "issue": "2",
+    "key": "10.7717/peerj-cs.2373/ref-13",
+    "first-page": "69",
+    "article-title": "Global cancer statistics",
+    "volume": "61",
+    "author": "Jemal",
+    "year": "2011",
+    "journal-title": "CA: A Cancer Journal for Clinicians"
+   },
+   {
+    "issue": "6",
+    "key": "10.7717/peerj-cs.2373/ref-14",
+    "doi-asserted-by": "publisher",
+    "first-page": "797",
+    "DOI": "10.1161/CIRCULATIONAHA.108.802314",
+    "article-title": "Comparison of early surgery versus conventional treatment in asymptomatic severe mitral regurgitation",
+    "volume": "119",
+    "author": "Kang",
+    "year": "2009",
+    "journal-title": "Circulation"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-15",
+    "article-title": "Imagenet classification with deep convolutional neural networks",
+    "volume-title": "Advances in Neural Information Processing Systems, vol 25",
+    "author": "Krizhevsky",
+    "year": "2012"
+   },
+   {
+    "issue": "7553",
+    "key": "10.7717/peerj-cs.2373/ref-16",
+    "doi-asserted-by": "publisher",
+    "first-page": "436",
+    "DOI": "10.1038/nature14539",
+    "article-title": "Deep learning",
+    "volume": "521",
+    "author": "LeCun",
+    "year": "2015",
+    "journal-title": "Nature"
+   },
+   {
+    "issue": "10087",
+    "key": "10.7717/peerj-cs.2373/ref-17",
+    "doi-asserted-by": "publisher",
+    "first-page": "2415",
+    "DOI": "10.1016/S0140-6736(16)32417-5",
+    "article-title": "HER2-positive breast cancer",
+    "volume": "389",
+    "author": "Loibl",
+    "year": "2017",
+    "journal-title": "The Lancet"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-18",
+    "doi-asserted-by": "publisher",
+    "first-page": "100045",
+    "DOI": "10.1016/j.gloepi.2020.100045",
+    "article-title": "Bland-Altman methods for comparing methods of measurement and response to criticisms",
+    "volume": "3",
+    "author": "Mansournia",
+    "year": "2021",
+    "journal-title": "Global Epidemiology"
+   },
+   {
+    "issue": "6",
+    "key": "10.7717/peerj-cs.2373/ref-19",
+    "doi-asserted-by": "publisher",
+    "first-page": "916",
+    "DOI": "10.1109/TMI.2009.2012901",
+    "article-title": "Automated quantitative assessment of HER-2/neu immunohistochemical expression in breast cancer",
+    "volume": "28",
+    "author": "Masmoudi",
+    "year": "2009",
+    "journal-title": "IEEE Transactions on Medical Imaging"
+   },
+   {
+    "issue": "4",
+    "key": "10.7717/peerj-cs.2373/ref-20",
+    "doi-asserted-by": "publisher",
+    "first-page": "417",
+    "DOI": "10.1586/14737159.8.4.417",
+    "article-title": "Egfr/her2 in breast cancer: a biological approach for molecular diagnosis and therapy",
+    "volume": "8",
+    "author": "Milanezi",
+    "year": "2008",
+    "journal-title": "Expert Review of Molecular Diagnostics"
+   },
+   {
+    "issue": "9",
+    "key": "10.7717/peerj-cs.2373/ref-21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1989",
+    "DOI": "10.1016/S0031-3203(01)00127-3",
+    "article-title": "Extraction of spots in biological images using multiscale products",
+    "volume": "35",
+    "author": "Olivo-Marin",
+    "year": "2002",
+    "journal-title": "Pattern Recognition"
+   },
+   {
+    "issue": "6",
+    "key": "10.7717/peerj-cs.2373/ref-22",
+    "doi-asserted-by": "publisher",
+    "first-page": "620",
+    "DOI": "10.1002/cyto.a.23375",
+    "article-title": "Semantic segmentation of mFISH images using convolutional networks",
+    "volume": "93",
+    "author": "Pardo",
+    "year": "2018",
+    "journal-title": "Cytometry Part A"
+   },
+   {
+    "issue": "1",
+    "key": "10.7717/peerj-cs.2373/ref-23",
+    "doi-asserted-by": "publisher",
+    "first-page": "012050",
+    "DOI": "10.1088/1742-6596/762/1/012050",
+    "article-title": "Segmentation of HER2 protein overexpression in immunohistochemically stained breast cancer images using support vector machines",
+    "volume": "762",
+    "author": "Pezoa",
+    "year": "2016",
+    "journal-title": "Journal of Physics: Conference Series"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-24",
+    "doi-asserted-by": "publisher",
+    "first-page": "299",
+    "DOI": "10.1007/s00428-010-0952-2",
+    "article-title": "HER2 diagnostics in gastric cancer\u2014guideline validation and development of standardized immunohistochemical testing",
+    "volume": "457",
+    "author": "R\u00fcschoff",
+    "year": "2010",
+    "journal-title": "Virchows Archiv"
+   },
+   {
+    "issue": "5",
+    "key": "10.7717/peerj-cs.2373/ref-25",
+    "doi-asserted-by": "publisher",
+    "first-page": "2189",
+    "DOI": "10.1109/TIP.2018.2795742",
+    "article-title": "Her2Net: a deep framework for semantic segmentation and classification of cell membranes and nuclei in breast cancer evaluation",
+    "volume": "27",
+    "author": "Saha",
+    "year": "2018",
+    "journal-title": "IEEE Transactions on Image Processing"
+   },
+   {
+    "issue": "5",
+    "key": "10.7717/peerj-cs.2373/ref-26",
+    "doi-asserted-by": "publisher",
+    "first-page": "1327",
+    "DOI": "10.1109/JBHI.2016.2602823",
+    "article-title": "Histopathological image classification with color pattern random binary hashing-based PCANet and matrix-form classifier",
+    "volume": "21",
+    "author": "Shi",
+    "year": "2016",
+    "journal-title": "IEEE Journal of Biomedical and Health Informatics"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-27",
+    "doi-asserted-by": "publisher",
+    "first-page": "102270",
+    "DOI": "10.1016/j.media.2021.102270",
+    "article-title": "Deep learning for bone marrow cell detection and classification on whole-slide images",
+    "volume": "75",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "Medical Image Analysis"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-28",
+    "doi-asserted-by": "publisher",
+    "first-page": "102568",
+    "DOI": "10.1016/j.artmed.2023.102568",
+    "article-title": "Detection of erbb2 and cen17 signals in fluorescent in situ hybridization and dual in situ hybridization for guiding breast cancer her2 target therapy",
+    "volume": "141",
+    "author": "Wang",
+    "year": "2023",
+    "journal-title": "Artificial Intelligence in Medicine"
+   },
+   {
+    "key": "10.7717/peerj-cs.2373/ref-29",
+    "first-page": "1626",
+    "article-title": "Deep learning of feature representation with multiple instance learning for medical image analysis",
+    "author": "Xu",
+    "year": "2014"
+   },
+   {
+    "issue": "2",
+    "key": "10.7717/peerj-cs.2373/ref-30",
+    "doi-asserted-by": "publisher",
+    "first-page": "251",
+    "DOI": "10.1016/j.prp.2018.10.035",
+    "article-title": "Impact of the 2018 ASCO/CAP HER2 guidelines update for HER2 testing by FISH in breast cancer",
+    "volume": "215",
+    "author": "Xu",
+    "year": "2019",
+    "journal-title": "Pathology-Research and Practice"
+   }
+  ],
+  "container-title": [
+   "PeerJ Computer Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://peerj.com/articles/cs-2373.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://peerj.com/articles/cs-2373.xml",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://peerj.com/articles/cs-2373.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://peerj.com/articles/cs-2373.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2024-10-23T03:15:18Z",
+   "timestamp": 1729653318000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://peerj.com/articles/cs-2373"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     23
+    ]
+   ]
+  },
+  "references-count": 30,
+  "alternative-id": [
+   "10.7717/peerj-cs.2373"
+  ],
+  "URL": "https://doi.org/10.7717/peerj-cs.2373",
+  "archive": [
+   "CLOCKSS",
+   "LOCKSS",
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "2376-5992"
+  ],
+  "issn-type": [
+   {
+    "value": "2376-5992",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     23
+    ]
+   ]
+  },
+  "article-number": "e2373"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4403694986",
+  "title": "Computational approach for counting of SISH amplification signals for HER2 status assessment",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.7717/peerj-cs.2373",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.7717/peerj-cs.2373",
+   "doi": "https://doi.org/10.7717/peerj-cs.2373",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.7717/peerj-cs.2373",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210178049",
+    "display_name": "PeerJ Computer Science",
+    "issn_l": "2376-5992",
+    "issn": [
+     "2376-5992"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320104",
+    "host_organization_name": "PeerJ, Inc.",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320104"
+    ],
+    "host_organization_lineage_names": [
+     "PeerJ, Inc."
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "PeerJ Computer Science",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4403694986",
+   "doi": "https://doi.org/10.7717/peerj-cs.2373",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39650490"
+  },
+  "type": "article",
+  "cited_by_count": 4
+ },
+ "europepmc": {
+  "pmid": "39650490",
+  "pmcid": "PMC11623010",
+  "title": "Computational approach for counting of SISH amplification signals for HER2 status assessment.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "volume": "10",
+   "journalIssueId": 3694295,
+   "dateOfPublication": "2024 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "PeerJ Comput Sci",
+    "title": "PeerJ. Computer science",
+    "essn": "2376-5992",
+    "issn": "2167-9843",
+    "isoabbreviation": "PeerJ Comput Sci",
+    "nlmid": "101660598"
+   },
+   "printPublicationDate": "2024-01-01"
+  }
+ }
+}

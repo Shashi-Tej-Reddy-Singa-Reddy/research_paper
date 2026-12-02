@@ -1,0 +1,672 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     25
+    ]
+   ],
+   "date-time": "2026-06-25T21:06:17Z",
+   "timestamp": 1782421577155,
+   "version": "3.54.5"
+  },
+  "reference-count": 35,
+  "publisher": "SAGE Publications",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2026-04-01T00:00:00Z",
+     "timestamp": 1775001600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2026-04-01T00:00:00Z",
+     "timestamp": 1775001600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "journals.sagepub.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Technol Cancer Res Treat"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Introduction</jats:title>\n                    <jats:p>Immunohistochemistry (IHC) plays a crucial role in breast cancer diagnosis, treatment selection, and research. However, manual scoring of IHC whole slide images (WSIs) is time-consuming and suffers from inter- and intra-observer variability.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>To help address these challenges, we present and publicly release a fully automated, compartment-specific (ie, tumor and stroma) H-scoring framework for IHC analysis. The framework consists of three deep learning modules: tumor\u2013stroma segmentation, nuclei segmentation, and H-score estimation for tumor and stroma. It processes WSIs in minutes, delivering consistent and reproducible H-scores with accuracy comparable to expert pathologists. The modular design also allows flexibility for use in other IHC tasks such as cellularity quantification, and supports configuration options to balance accuracy and computational efficiency.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      Fine-tuned on 87 expert-annotated patches, the framework achieved a Spearman's rank correlation (\n                      <jats:italic toggle=\"yes\">\u03c1</jats:italic>\n                      ) in internal validation of 0.84 (95% confidence interval [CI]: 0.77\u20130.89) across 100 expert-annotated WSIs, outperforming state-of-the-art (\n                      <jats:italic toggle=\"yes\">\u03c1</jats:italic>\n                      \u2009=\u20090.78, 95% CI: 0.68\u20130.85) and matching the inter-observer variability between two expert pathologists (\n                      <jats:italic toggle=\"yes\">\u03c1</jats:italic>\n                      \u2009=\u20090.84, 95% CI: 0.63\u20130.94). In external validation, it achieved 86% accuracy in HER2 classification (0\u20133+) and a mean absolute error of 21\u2009\u00b1\u200910 (range: [5\u201346]) in CD73 scoring, where ground truth H-scores were all 0.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    <jats:p>\n                      The framework achieves agreement comparable to that of expert pathologists, underscoring its clinical utility in providing reproducible IHC scores that can reduce diagnostic variability and support consistent treatment decisions. The code is available at\n                      <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://github.com/YinTuo/AutoIHC\">https://github.com/YinTuo/AutoIHC</jats:ext-link>\n                      .\n                    </jats:p>\n                  </jats:sec>",
+  "DOI": "10.1177/15330338251407734",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     3
+    ]
+   ],
+   "date-time": "2026-04-03T11:02:01Z",
+   "timestamp": 1775214121000
+  },
+  "update-policy": "https://doi.org/10.1177/sage-journals-update-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Fully Automated Stain Quantification Framework for IHC Whole Slide Images in Breast Cancer"
+  ],
+  "prefix": "10.1177",
+  "volume": "25",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-8778-480X",
+    "authenticated-orcid": false,
+    "given": "Tuo",
+    "family": "Yin",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Libre de Bruxelles (ULB)"
+     },
+     {
+      "name": "H\u00f4pital Universitaire de Bruxelles (H.U.B)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fr\u00e9d\u00e9ric",
+    "family": "Lifrange",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Lausanne University Hospital and Lausanne University"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zo\u00eb",
+    "family": "Denis",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Libre de Bruxelles (ULB)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alex",
+    "family": "de Caluw\u00e9",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Libre de Bruxelles (ULB)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Laurence",
+    "family": "Buisseret",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Libre de Bruxelles (ULB)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xavier",
+    "family": "Catteau",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Laboratoire CurePath (CHIREC, CHU Tivoli)"
+     },
+     {
+      "name": "H\u00f4pital Universitaire de Bruxelles (HUB)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Clara",
+    "family": "Legros",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Laboratoire CurePath (CHIREC, CHU Tivoli)"
+     },
+     {
+      "name": "H\u00f4pital Universitaire de Bruxelles (HUB)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nick",
+    "family": "Reynaert",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Libre de Bruxelles (ULB)"
+     },
+     {
+      "name": "H\u00f4pital Universitaire de Bruxelles (H.U.B)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1296-4627",
+    "authenticated-orcid": false,
+    "given": "Jennifer",
+    "family": "Dhont",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Libre de Bruxelles (ULB)"
+     },
+     {
+      "name": "H\u00f4pital Universitaire de Bruxelles (H.U.B)"
+     },
+     {
+      "name": "Laboratory of Image Synthesis and Analysis, Universit\u00e9 Libre de Bruxelles (ULB), Brussels, Belgium"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "179",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     3
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_3_3_2_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1354/vp.42-4-405"
+   },
+   {
+    "key": "e_1_3_3_3_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/s12885-021-08601-1"
+   },
+   {
+    "key": "e_1_3_3_4_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1136/jcp.48.9.876"
+   },
+   {
+    "key": "e_1_3_3_5_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pone.0245638"
+   },
+   {
+    "key": "e_1_3_3_6_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/cancers14051199"
+   },
+   {
+    "key": "e_1_3_3_7_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Bareja R Carrillo-Perez F Zheng Y et al. Evaluating vision and pathology foundation models for computational pathology: A comprehensive benchmark study. medRxiv. doi:10.1101/2025.05.08.25327250",
+    "DOI": "10.1101/2025.05.08.25327250"
+   },
+   {
+    "key": "e_1_3_3_8_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-025-58796-1"
+   },
+   {
+    "key": "e_1_3_3_9_2",
+    "unstructured": "Neidlinger P Lenz T Foersch S et al. A deep learning framework for efficient pathology image analysis. arXiv preprint. 2025; arXiv:2502.13027."
+   },
+   {
+    "key": "e_1_3_3_10_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/informatics10040090"
+   },
+   {
+    "key": "e_1_3_3_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.patcog.2020.107200"
+   },
+   {
+    "key": "e_1_3_3_12_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2023.100398"
+   },
+   {
+    "key": "e_1_3_3_13_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s42256-022-00471-x"
+   },
+   {
+    "key": "e_1_3_3_14_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2018.2868333"
+   },
+   {
+    "key": "e_1_3_3_15_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-024-02857-3"
+   },
+   {
+    "key": "e_1_3_3_16_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-025-03953-8"
+   },
+   {
+    "key": "e_1_3_3_17_2",
+    "unstructured": "Ruifrok AC Johnston DA. Quantification of histochemical staining by color deconvolution. Anal Quant Cytol Histol. 2001;23(4):291-299."
+   },
+   {
+    "key": "e_1_3_3_18_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/his.13333"
+   },
+   {
+    "key": "e_1_3_3_19_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-017-17204-5"
+   },
+   {
+    "key": "e_1_3_3_20_2",
+    "unstructured": "Chen X Fan H Girshick R He K. Improved baselines with momentum contrastive learning. arXiv preprint. 2020; arXiv:2003.04297."
+   },
+   {
+    "key": "e_1_3_3_21_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2020.101786"
+   },
+   {
+    "key": "e_1_3_3_22_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pone.0096801"
+   },
+   {
+    "key": "e_1_3_3_23_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Howard A Sandler M Chu G et al. Searching for mobilenetv3. In: 2019 IEEE/CVF International Conference on Computer Vision. 2019:1314-1324. doi:10.1109/ICCV.2019.00140.",
+    "DOI": "10.1109/ICCV.2019.00140"
+   },
+   {
+    "key": "e_1_3_3_24_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Ronneberger O Fischer P Brox T. U-net: Convolutional networks for biomedical image segmentation. In: 18th International Conference on Medical Image Computing and Computer-Assisted Intervention. 2015:234-241. doi:10.1007/978-3-319-24574-4_28",
+    "DOI": "10.1007/978-3-319-24574-4_28"
+   },
+   {
+    "key": "e_1_3_3_25_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Zhou Z Siddiquee MMR Tajbakhsh N Liang J . UNet++: A nested u-net architecture for medical image segmentation. In: Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support. 2018:3-11. doi:10.1007/978-3-030-00889-5_1",
+    "DOI": "10.1007/978-3-030-00889-5_1"
+   },
+   {
+    "key": "e_1_3_3_26_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Chen LC Zhu Y Papandreou G Schroff F Adam H . Encoder-decoder with atrous separable convolution for semantic image segmentation. In: 15th European Conference on Computer Vision. 2018:833-851. doi:10.1007/978-3-030-01234-2_49",
+    "DOI": "10.1007/978-3-030-01234-2_49"
+   },
+   {
+    "key": "e_1_3_3_27_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-024-02856-4"
+   },
+   {
+    "key": "e_1_3_3_28_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kirillov A Mintun E Ravi N et al. Segment anything. In: 2023 IEEE/CVF International Conference on Computer Vision. 2023:3992-4003. doi:10.1109/ICCV51070.2023.00371",
+    "DOI": "10.1109/ICCV51070.2023.00371"
+   },
+   {
+    "key": "e_1_3_3_29_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2019.101563"
+   },
+   {
+    "key": "e_1_3_3_30_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "He K Zhang X Ren S Sun J. Deep residual learning for image recognition. In: 2016 IEEE Conference on Computer Vision and Pattern Recognition. 2016:770-778. doi:10.1109/CVPR.2016.90",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "key": "e_1_3_3_31_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5507/bp.2011.041"
+   },
+   {
+    "key": "e_1_3_3_32_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/s13000-025-01624-3"
+   },
+   {
+    "key": "e_1_3_3_33_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/15330338231169603"
+   },
+   {
+    "key": "e_1_3_3_34_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Foucart A Debeir O Decaestecker C. Snow supervision in digital pathology: Managing imperfect annotations for segmentation in deep learning. Preprint. 2020. doi:10.21203/rs.3.rs-116512/v1",
+    "DOI": "10.21203/rs.3.rs-116512/v1"
+   },
+   {
+    "key": "e_1_3_3_35_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/cyto.a.23035"
+   },
+   {
+    "key": "e_1_3_3_36_2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Khan AM Mohammed AF Al-Hajri SA et al. A novel system for scoring of hormone receptors in breast cancer histopathology slides. In: 2nd Middle East Conference on Biomedical Engineering. 2014:155-158. doi:10.1109/MECBME.2014.6783229",
+    "DOI": "10.1109/MECBME.2014.6783229"
+   }
+  ],
+  "container-title": [
+   "Technology in Cancer Research &amp; Treatment"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/15330338251407734",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/full-xml/10.1177/15330338251407734",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://journals.sagepub.com/doi/pdf/10.1177/15330338251407734",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     2
+    ]
+   ],
+   "date-time": "2026-05-02T06:17:25Z",
+   "timestamp": 1777702645000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://journals.sagepub.com/doi/10.1177/15330338251407734"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "references-count": 35,
+  "alternative-id": [
+   "10.1177/15330338251407734"
+  ],
+  "URL": "https://doi.org/10.1177/15330338251407734",
+  "relation": {
+   "has-review": [
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v2/response1",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v1/decision1",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v3/decision1",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v2/review2",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v1/review1",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v1/review2",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v3/response1",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v2/decision1",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.1177/15330338251407734/v2/review1",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "1533-0346",
+   "1533-0338"
+  ],
+  "issn-type": [
+   {
+    "value": "1533-0346",
+    "type": "print"
+   },
+   {
+    "value": "1533-0338",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "article-number": "15330338251407734"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W7148881279",
+  "title": "Fully Automated Stain Quantification Framework for IHC Whole Slide Images in Breast Cancer",
+  "publication_year": 2026,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1177/15330338251407734",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1177/15330338251407734",
+   "doi": "https://doi.org/10.1177/15330338251407734",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1177/15330338251407734",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2955411",
+    "display_name": "Technology in Cancer Research & Treatment",
+    "issn_l": "1533-0338",
+    "issn": [
+     "1533-0338",
+     "1533-0346"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-3",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Technology in Cancer Research &amp; Treatment",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7148881279",
+   "doi": "https://doi.org/10.1177/15330338251407734",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/41930704"
+  },
+  "type": "article",
+  "cited_by_count": 1
+ },
+ "europepmc": {
+  "pmid": "41930704",
+  "pmcid": "PMC13051182",
+  "title": "Fully Automated Stain Quantification Framework for IHC Whole Slide Images in Breast Cancer.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2026",
+  "journalInfo": {
+   "volume": "25",
+   "journalIssueId": 4088375,
+   "dateOfPublication": "2026 Jan-Dec",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "Technol Cancer Res Treat",
+    "title": "Technology in cancer research & treatment",
+    "essn": "1533-0338",
+    "issn": "1533-0346",
+    "nlmid": "101140941",
+    "isoabbreviation": "Technol Cancer Res Treat"
+   },
+   "printPublicationDate": "2026-01-01"
+  }
+ }
+}

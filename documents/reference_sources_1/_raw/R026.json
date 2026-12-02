@@ -1,0 +1,1360 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     27
+    ]
+   ],
+   "date-time": "2026-06-27T07:17:06Z",
+   "timestamp": 1782544626495,
+   "version": "3.54.5"
+  },
+  "reference-count": 53,
+  "publisher": "Elsevier BV",
+  "issue": "13",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2024-07-01T00:00:00Z",
+     "timestamp": 1719792000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       1
+      ]
+     ],
+     "date-time": "2024-07-01T00:00:00Z",
+     "timestamp": 1719792000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       5
+      ]
+     ],
+     "date-time": "2024-06-05T00:00:00Z",
+     "timestamp": 1717545600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "cell.com",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Heliyon"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.heliyon.2024.e32529",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     13
+    ]
+   ],
+   "date-time": "2024-06-13T20:47:26Z",
+   "timestamp": 1718311646000
+  },
+  "page": "e32529",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "Deep learning for automated scoring of immunohistochemically stained tumour tissue sections \u2013 Validation across tumour types based on patient outcomes"
+  ],
+  "prefix": "10.1016",
+  "volume": "10",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-9639-6868",
+    "authenticated-orcid": false,
+    "given": "Wanja",
+    "family": "Kildal",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6743-0724",
+    "authenticated-orcid": false,
+    "given": "Karolina",
+    "family": "Cyll",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joakim",
+    "family": "Kalsnes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rakibul",
+    "family": "Islam",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Frida M.",
+    "family": "Julb\u00f8",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1984-9760",
+    "authenticated-orcid": false,
+    "given": "Manohar",
+    "family": "Pradhan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elin",
+    "family": "Ersv\u00e6r",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4228-6580",
+    "authenticated-orcid": false,
+    "given": "Neil",
+    "family": "Shepherd",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ljiljana",
+    "family": "Vlatkovic",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xavier",
+    "family": "Tekpli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "\u00d8ystein",
+    "family": "Garred",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6231-7247",
+    "authenticated-orcid": false,
+    "given": "Gunnar B.",
+    "family": "Kristensen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hanne A.",
+    "family": "Askautrud",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tarjei S.",
+    "family": "Hveem",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "H\u00e5vard E.",
+    "family": "Danielsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tone F.",
+    "family": "Bathen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elin",
+    "family": "Borgen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anne-Lise",
+    "family": "B\u00f8rresen-Dale",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Olav",
+    "family": "Engebr\u00e5ten",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Britt",
+    "family": "Fritzman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Olaf Johan",
+    "family": "Hartman-Johnsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "\u00d8ystein",
+    "family": "Garred",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J\u00fcrgen",
+    "family": "Geisler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gry Aarum",
+    "family": "Geitvik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Solveig",
+    "family": "Hofvind",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rolf",
+    "family": "K\u00e5resen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anita",
+    "family": "Langer\u00f8d",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ole Christian",
+    "family": "Lingj\u00e6rde",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gunhild M.",
+    "family": "M\u00e6landsmo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bj\u00f8rn",
+    "family": "Naume",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hege G.",
+    "family": "Russnes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kristine Kleivi",
+    "family": "Sahlberg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Torill",
+    "family": "Sauer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Helle Kristine",
+    "family": "Skjerven",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ellen",
+    "family": "Schlichting",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Therese",
+    "family": "S\u00f8rlie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "7",
+    "key": "10.1016/j.heliyon.2024.e32529_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "787",
+    "DOI": "10.1111/j.1365-2559.2006.02412.x",
+    "article-title": "Observer variation in immunohistochemical analysis of protein expression, time for a change?",
+    "volume": "48",
+    "author": "Kirkegaard",
+    "year": "2006",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.heliyon.2024.e32529_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "219",
+    "DOI": "10.1007/s00428-019-02663-0",
+    "article-title": "Interobserver, intraobserver, and interlaboratory variability in reporting pT4a colon cancer",
+    "volume": "476",
+    "author": "Klaver",
+    "year": "2020",
+    "journal-title": "Virchows Arch."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.heliyon.2024.e32529_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "808",
+    "DOI": "10.1093/jnci/djaa201",
+    "article-title": "Assessment of Ki67 in breast cancer: updated recommendations from the international Ki67 in breast cancer working group",
+    "volume": "113",
+    "author": "Nielsen",
+    "year": "2021",
+    "journal-title": "J. Natl. Cancer Inst."
+   },
+   {
+    "issue": "16",
+    "key": "10.1016/j.heliyon.2024.e32529_bib4",
+    "doi-asserted-by": "crossref",
+    "first-page": "3651",
+    "DOI": "10.1158/1078-0432.CCR-14-1283",
+    "article-title": "Standardized Ki67 diagnostics using automated scoring--clinical validation in the GeparTrio breast cancer study",
+    "volume": "21",
+    "author": "Klauschen",
+    "year": "2015",
+    "journal-title": "Clin. Cancer Res."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib5",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1111/joim.13030",
+    "article-title": "Artificial intelligence as the next step towards precision pathology",
+    "volume": "288",
+    "author": "Acs",
+    "year": "2020",
+    "journal-title": "J. Intern. Med."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "59",
+    "DOI": "10.1016/j.ymeth.2014.06.015",
+    "article-title": "Digital pathology and image analysis in tissue biomarker research",
+    "volume": "70",
+    "author": "Hamilton",
+    "year": "2014",
+    "journal-title": "Methods"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.heliyon.2024.e32529_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "2111",
+    "DOI": "10.3390/diagnostics11112111",
+    "article-title": "Digital pathology workflow implementation at IPATIMUP",
+    "volume": "11",
+    "author": "Eloy",
+    "year": "2021",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.heliyon.2024.e32529_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "685",
+    "DOI": "10.1002/path.5388",
+    "article-title": "Software-assisted decision support in digital histopathology",
+    "volume": "250",
+    "author": "Huss",
+    "year": "2020",
+    "journal-title": "J. Pathol."
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "18",
+    "DOI": "10.1016/j.media.2016.05.004",
+    "article-title": "Brain tumor segmentation with deep neural networks",
+    "volume": "35",
+    "author": "Havaei",
+    "year": "2017",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "154",
+    "DOI": "10.1038/s41591-021-01620-2",
+    "article-title": "Artificial intelligence for diagnosis and Gleason grading of prostate cancer: the PANDA challenge",
+    "volume": "28",
+    "author": "Bulten",
+    "year": "2022",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "107",
+    "DOI": "10.1038/s41374-018-0123-7",
+    "article-title": "Ki67 reproducibility using digital image analysis: an inter-platform and inter-operator study",
+    "volume": "99",
+    "author": "Acs",
+    "year": "2019",
+    "journal-title": "Lab. Invest."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.heliyon.2024.e32529_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "617",
+    "DOI": "10.1109/TMI.2018.2868333",
+    "article-title": "An end-to-end deep learning histochemical scoring system for breast cancer TMA",
+    "volume": "38",
+    "author": "Liu",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.heliyon.2024.e32529_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "534",
+    "DOI": "10.1109/TMI.2019.2933656",
+    "article-title": "Cytokeratin-supervised deep learning for automatic recognition of epithelial cells in breast cancers stained for ER, PR, and Ki-67",
+    "volume": "39",
+    "author": "Valkonen",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "issue": "10221",
+    "key": "10.1016/j.heliyon.2024.e32529_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "350",
+    "DOI": "10.1016/S0140-6736(19)32998-8",
+    "article-title": "Deep learning for prediction of colorectal cancer outcome: a discovery and validation study",
+    "volume": "395",
+    "author": "Skrede",
+    "year": "2020",
+    "journal-title": "Lancet"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.heliyon.2024.e32529_bib15",
+    "doi-asserted-by": "crossref",
+    "first-page": "199",
+    "DOI": "10.1038/s41568-020-00327-9",
+    "article-title": "Designing deep learning studies in cancer diagnostics",
+    "volume": "21",
+    "author": "Kleppe",
+    "year": "2021",
+    "journal-title": "Nat. Rev. Cancer"
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib16",
+    "article-title": "Multi-channel auto-encoders for learning domain invariant representations enabling superior classification of histopathology images",
+    "volume": "83",
+    "author": "Moyes",
+    "year": "2022",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.heliyon.2024.e32529_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "775",
+    "DOI": "10.1038/s41591-021-01343-4",
+    "article-title": "Deep learning in histopathology: the path to the clinic",
+    "volume": "27",
+    "author": "van der Laak",
+    "year": "2021",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.heliyon.2024.e32529_bib18",
+    "first-page": "209",
+    "article-title": "Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries",
+    "volume": "71",
+    "author": "Sung",
+    "year": "2021",
+    "journal-title": "CA A Cancer J. Clin."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.heliyon.2024.e32529_bib19",
+    "first-page": "397",
+    "article-title": "Mismatch repair protein expression in colorectal cancer",
+    "volume": "4",
+    "author": "Kheirelseid",
+    "year": "2013",
+    "journal-title": "J. Gastrointest. Oncol."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.heliyon.2024.e32529_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "1342",
+    "DOI": "10.1038/nm.4191",
+    "article-title": "Classification and characterization of microsatellite instability across 18 cancer types",
+    "volume": "22",
+    "author": "Hause",
+    "year": "2016",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.heliyon.2024.e32529_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "201",
+    "DOI": "10.1053/ejso.2002.1399",
+    "article-title": "The clinical importance and prognostic implications of microsatellite instability in sporadic cancer",
+    "volume": "29",
+    "author": "Lawes",
+    "year": "2003",
+    "journal-title": "Eur. J. Surg. Oncol."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "101",
+    "DOI": "10.1038/s41523-021-00308-7",
+    "article-title": "Impact of estrogen receptor levels on outcome in non-metastatic triple negative breast cancer patients treated with neoadjuvant/adjuvant chemotherapy",
+    "volume": "7",
+    "author": "Dieci",
+    "year": "2021",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "issue": "13",
+    "key": "10.1016/j.heliyon.2024.e32529_bib23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1474",
+    "DOI": "10.1200/JCO.19.02768",
+    "article-title": "Molecular biomarkers in localized prostate cancer: ASCO guideline",
+    "volume": "38",
+    "author": "Eggener",
+    "year": "2020",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.heliyon.2024.e32529_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "174",
+    "DOI": "10.1016/S1470-2045(09)70262-1",
+    "article-title": "Ki67 in breast cancer: prognostic and predictive potential",
+    "volume": "11",
+    "author": "Yerushalmi",
+    "year": "2010",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.heliyon.2024.e32529_bib25",
+    "doi-asserted-by": "crossref",
+    "first-page": "271",
+    "DOI": "10.1038/bjc.2012.598",
+    "article-title": "Prognostic value of Ki-67 for prostate cancer death in a conservatively managed cohort",
+    "volume": "108",
+    "author": "Fisher",
+    "year": "2013",
+    "journal-title": "Br. J. Cancer"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "123",
+    "DOI": "10.1186/s12885-019-5324-y",
+    "article-title": "Increased expression of Ki-67 is a poor prognostic marker for colorectal cancer patients: a meta analysis",
+    "volume": "19",
+    "author": "Luo",
+    "year": "2019",
+    "journal-title": "BMC Cancer"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.heliyon.2024.e32529_bib27",
+    "first-page": "1111",
+    "article-title": "The microtubule-associated protein MAPRE2 is involved in perineural invasion of pancreatic cancer cells",
+    "volume": "35",
+    "author": "Abiatari",
+    "year": "2009",
+    "journal-title": "Int. J. Oncol."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.heliyon.2024.e32529_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "905",
+    "DOI": "10.1038/s41379-019-0418-2",
+    "article-title": "Prognostic value of mitotic checkpoint protein BUB3, cyclin B1, and pituitary tumor-transforming 1 expression in prostate cancer",
+    "volume": "33",
+    "author": "Ersv\u00e6r",
+    "year": "2020",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.heliyon.2024.e32529_bib29",
+    "doi-asserted-by": "crossref",
+    "first-page": "222",
+    "DOI": "10.1038/nrurol.2018.9",
+    "article-title": "Clinical implications of PTEN loss in prostate cancer",
+    "volume": "15",
+    "author": "Jamaspishvili",
+    "year": "2018",
+    "journal-title": "Nat. Rev. Urol."
+   },
+   {
+    "issue": "17",
+    "key": "10.1016/j.heliyon.2024.e32529_bib30",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/cancers13174291",
+    "article-title": "PTEN and DNA ploidy status by machine learning in prostate cancer",
+    "volume": "13",
+    "author": "Cyll",
+    "year": "2021",
+    "journal-title": "Cancers"
+   },
+   {
+    "issue": "24",
+    "key": "10.1016/j.heliyon.2024.e32529_bib31",
+    "doi-asserted-by": "crossref",
+    "first-page": "3286",
+    "DOI": "10.1101/gad.11.24.3286",
+    "article-title": "Wnt signaling: a common theme in animal development",
+    "volume": "11",
+    "author": "Cadigan",
+    "year": "1997",
+    "journal-title": "Genes Dev."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.heliyon.2024.e32529_bib32",
+    "doi-asserted-by": "crossref",
+    "first-page": "1192",
+    "DOI": "10.1016/j.cell.2012.05.012",
+    "article-title": "Wnt/beta-catenin signaling and disease",
+    "volume": "149",
+    "author": "Clevers",
+    "year": "2012",
+    "journal-title": "Cell"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.heliyon.2024.e32529_bib33",
+    "doi-asserted-by": "crossref",
+    "first-page": "527",
+    "DOI": "10.1080/10408360290795574",
+    "article-title": "CD44 in cancer",
+    "volume": "39",
+    "author": "Naor",
+    "year": "2002",
+    "journal-title": "Crit. Rev. Clin. Lab Sci."
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib34",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.7717/peerj.13901",
+    "article-title": "Flotillin-1 promotes EMT of gastric cancer via stabilizing Snail",
+    "volume": "10",
+    "author": "Huang",
+    "year": "2022",
+    "journal-title": "PeerJ"
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.heliyon.2024.e32529_bib35",
+    "doi-asserted-by": "crossref",
+    "first-page": "1127",
+    "DOI": "10.1016/j.ejca.2005.01.022",
+    "article-title": "beta-catenin expression, DNA ploidy and clinicopathological features in ovarian cancer: a study in 253 patients",
+    "volume": "41",
+    "author": "Kildal",
+    "year": "2005",
+    "journal-title": "Eur. J. Cancer"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib36",
+    "doi-asserted-by": "crossref",
+    "first-page": "65",
+    "DOI": "10.1136/gut.51.1.65",
+    "article-title": "Identification of objective pathological prognostic determinants and models of prognosis in Dukes' B colon cancer",
+    "volume": "51",
+    "author": "Petersen",
+    "year": "2002",
+    "journal-title": "Gut"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.heliyon.2024.e32529_bib37",
+    "doi-asserted-by": "crossref",
+    "first-page": "123",
+    "DOI": "10.3109/21681805.2013.817483",
+    "article-title": "Fifteen-year mortality after radical prostatectomy: which factors are available for patient counselling?",
+    "volume": "48",
+    "author": "W\u00e6hre",
+    "year": "2014",
+    "journal-title": "Scand J Urol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib38",
+    "doi-asserted-by": "crossref",
+    "first-page": "21",
+    "DOI": "10.1186/s13073-015-0135-5",
+    "article-title": "Integrated analysis reveals microRNA networks coordinately expressed with key proteins in breast cancer",
+    "volume": "7",
+    "author": "Aure",
+    "year": "2015",
+    "journal-title": "Genome Med."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib39",
+    "doi-asserted-by": "crossref",
+    "first-page": "5499",
+    "DOI": "10.1038/s41467-019-13329-5",
+    "article-title": "An independent poor-prognosis subtype of breast cancer defined by a distinct tumor immune microenvironment",
+    "volume": "10",
+    "author": "Tekpli",
+    "year": "2019",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib40",
+    "series-title": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "article-title": "You only look once: unified, real-time object detection",
+    "author": "Redmon",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib41",
+    "article-title": "YOLOv3: an incremental improvement",
+    "author": "Redmon",
+    "year": "2018",
+    "journal-title": "ArXiv, abs/1804.02767"
+   },
+   {
+    "issue": "13",
+    "key": "10.1016/j.heliyon.2024.e32529_bib42",
+    "doi-asserted-by": "crossref",
+    "first-page": "998",
+    "DOI": "10.1093/jnci/djm024",
+    "article-title": "Endpoints in adjuvant treatment trials: a systematic review of the literature in colon cancer and proposed definitions for future trials",
+    "volume": "99",
+    "author": "Punt",
+    "year": "2007",
+    "journal-title": "J. Natl. Cancer Inst."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.heliyon.2024.e32529_bib43",
+    "doi-asserted-by": "crossref",
+    "first-page": "499",
+    "DOI": "10.1016/j.urolonc.2017.05.004",
+    "article-title": "Prognostic role of Ki-67 score in localized prostate cancer: a systematic review and meta-analysis",
+    "volume": "35",
+    "author": "Berlin",
+    "year": "2017",
+    "journal-title": "Urol. Oncol."
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.heliyon.2024.e32529_bib44",
+    "doi-asserted-by": "crossref",
+    "first-page": "843",
+    "DOI": "10.2217/fon-2016-0420",
+    "article-title": "The predictive value of Ki-67 before neoadjuvant chemotherapy for breast cancer: a systematic review and meta-analysis",
+    "volume": "13",
+    "author": "Chen",
+    "year": "2017",
+    "journal-title": "Future Oncol."
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.heliyon.2024.e32529_bib45",
+    "doi-asserted-by": "crossref",
+    "first-page": "1891",
+    "DOI": "10.1038/s41379-018-0058-y",
+    "article-title": "Two-stain immunohistochemical screening for Lynch syndrome in colorectal cancer may fail to detect mismatch repair deficiency",
+    "volume": "31",
+    "author": "Pearlman",
+    "year": "2018",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib46",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "article-title": "QuPath: open source software for digital pathology image analysis",
+    "volume": "7",
+    "author": "Bankhead",
+    "year": "2017",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.heliyon.2024.e32529_bib47",
+    "doi-asserted-by": "crossref",
+    "first-page": "264",
+    "DOI": "10.1038/pcan.2016.12",
+    "article-title": "Prognostic value of Ki67 in localized prostate carcinoma: a multi-institutional study of >1000 prostatectomies",
+    "volume": "19",
+    "author": "Tretiakova",
+    "year": "2016",
+    "journal-title": "Prostate Cancer Prostatic Dis."
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib48",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.neo.2024.100976",
+    "article-title": "A deep learning based holistic diagnosis system for immunohistochemistry interpretation and molecular subtyping",
+    "volume": "50",
+    "author": "Fan",
+    "year": "2024",
+    "journal-title": "Neoplasia"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib49",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/cancers13010011",
+    "article-title": "piNET-an automated proliferation index calculator framework for Ki67 breast cancer images",
+    "volume": "13",
+    "author": "Geread",
+    "year": "2020",
+    "journal-title": "Cancers"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.heliyon.2024.e32529_bib50",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/s41598-019-49139-4",
+    "article-title": "Proliferation Tumour Marker Network (PTM-NET) for the identification of tumour region in Ki67 stained breast cancer whole slide images",
+    "volume": "9",
+    "author": "Joseph",
+    "year": "2019",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib51",
+    "doi-asserted-by": "crossref",
+    "first-page": "666",
+    "DOI": "10.1200/CCI.19.00108",
+    "article-title": "Generative adversarial domain adaptation for nucleus quantification in images of tissue immunohistochemically stained for Ki-67",
+    "volume": "4",
+    "author": "Zhang",
+    "year": "2020",
+    "journal-title": "JCO Clin Cancer Inform"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.heliyon.2024.e32529_bib52",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1001/jamanetworkopen.2019.4337",
+    "article-title": "Trends in the US and Canadian pathologist workforces from 2007 to 2017",
+    "volume": "2",
+    "author": "Metter",
+    "year": "2019",
+    "journal-title": "JAMA Netw. Open"
+   },
+   {
+    "key": "10.1016/j.heliyon.2024.e32529_bib53",
+    "series-title": "Mask R-CNN IEEE International Conference Computer Visison",
+    "author": "He",
+    "year": "2017"
+   }
+  ],
+  "container-title": [
+   "Heliyon"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405844024085608?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2405844024085608?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     15
+    ]
+   ],
+   "date-time": "2026-05-15T22:39:53Z",
+   "timestamp": 1778884793000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2405844024085608"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     7
+    ]
+   ]
+  },
+  "references-count": 53,
+  "journal-issue": {
+   "issue": "13",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      7
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S2405844024085608"
+  ],
+  "URL": "https://doi.org/10.1016/j.heliyon.2024.e32529",
+  "relation": {},
+  "ISSN": [
+   "2405-8440"
+  ],
+  "issn-type": [
+   {
+    "value": "2405-8440",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     7
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Deep learning for automated scoring of immunohistochemically stained tumour tissue sections \u2013 Validation across tumour types based on patient outcomes",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Heliyon",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.heliyon.2024.e32529",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2024 The Author(s). Published by Elsevier Ltd.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "e32529"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4399693628",
+  "title": "Deep learning for automated scoring of immunohistochemically stained tumour tissue sections \u2013 Validation across tumour types based on patient outcomes",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1016/j.heliyon.2024.e32529",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.heliyon.2024.e32529",
+   "doi": "https://doi.org/10.1016/j.heliyon.2024.e32529",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.heliyon.2024.e32529",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898612692",
+    "display_name": "Heliyon",
+    "issn_l": "2405-8440",
+    "issn": [
+     "2405-8440"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "ki-jl-1",
+     "norway-1",
+     "poland-40",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Heliyon",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399693628",
+   "doi": "https://doi.org/10.1016/j.heliyon.2024.e32529",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39040241"
+  },
+  "type": "article",
+  "cited_by_count": 6
+ },
+ "europepmc": {
+  "pmid": "39040241",
+  "pmcid": "PMC11261074",
+  "title": "Deep learning for automated scoring of immunohistochemically stained tumour tissue sections - Validation across tumour types based on patient outcomes.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "13",
+   "volume": "10",
+   "journalIssueId": 3802494,
+   "dateOfPublication": "2024 Jul",
+   "monthOfPublication": 7,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Heliyon",
+    "title": "Heliyon",
+    "essn": "2405-8440",
+    "issn": "2405-8440",
+    "nlmid": "101672560",
+    "isoabbreviation": "Heliyon"
+   },
+   "printPublicationDate": "2024-07-01"
+  }
+ }
+}

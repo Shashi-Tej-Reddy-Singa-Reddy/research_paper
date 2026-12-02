@@ -1,0 +1,1223 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     25
+    ]
+   ],
+   "date-time": "2026-10-25T02:05:05Z",
+   "timestamp": 1792893905789,
+   "version": "4.5.0"
+  },
+  "reference-count": 90,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2024-03-01T00:00:00Z",
+     "timestamp": 1709251200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2024-03-01T00:00:00Z",
+     "timestamp": 1709251200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Nat Med"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1038/s41591-024-02856-4",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     19
+    ]
+   ],
+   "date-time": "2024-03-19T13:03:05Z",
+   "timestamp": 1710853385000
+  },
+  "page": "863-874",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1062,
+  "title": [
+   "A visual-language foundation model for computational pathology"
+  ],
+  "prefix": "10.1038",
+  "volume": "30",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-0009-9699",
+    "authenticated-orcid": false,
+    "given": "Ming Y.",
+    "family": "Lu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bowen",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1745-8846",
+    "authenticated-orcid": false,
+    "given": "Drew F. K.",
+    "family": "Williamson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0389-1331",
+    "authenticated-orcid": false,
+    "given": "Richard J.",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ivy",
+    "family": "Liang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tong",
+    "family": "Ding",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guillaume",
+    "family": "Jaume",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Igor",
+    "family": "Odintsov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Long Phi",
+    "family": "Le",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9149-5509",
+    "authenticated-orcid": false,
+    "given": "Georg",
+    "family": "Gerber",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anil V.",
+    "family": "Parwani",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9432-2793",
+    "authenticated-orcid": false,
+    "given": "Andrew",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7587-1562",
+    "authenticated-orcid": false,
+    "given": "Faisal",
+    "family": "Mahmood",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2856_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "930",
+    "DOI": "10.1038/s44222-023-00096-8",
+    "volume": "1",
+    "author": "AH Song",
+    "year": "2023",
+    "unstructured": "Song, A. H. et al. Artificial intelligence for digital and computational pathology. Nat. Rev. Bioeng. 1, 930\u2013949 (2023).",
+    "journal-title": "Nat. Rev. Bioeng."
+   },
+   {
+    "key": "2856_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "703",
+    "DOI": "10.1038/s41571-019-0252-y",
+    "volume": "16",
+    "author": "K Bera",
+    "year": "2019",
+    "unstructured": "Bera, K., Schalper, K. A., Rimm, D. L., Velcheti, V. & Madabhushi, A. Artificial intelligence in digital pathology\u2014new tools for diagnosis and precision oncology. Nat. Rev. Clin. Oncol. 16, 703\u2013715 (2019).",
+    "journal-title": "Nat. Rev. Clin. Oncol."
+   },
+   {
+    "key": "2856_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "1026",
+    "DOI": "10.1038/s43018-022-00436-4",
+    "volume": "3",
+    "author": "A Shmatko",
+    "year": "2022",
+    "unstructured": "Shmatko, A., Ghaffari Laleh, N., Gerstung, M. & Kather, J. N. Artificial intelligence in histopathology: enhancing cancer research and clinical oncology. Nat. Cancer 3, 1026\u20131038 (2022).",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "2856_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "1095",
+    "DOI": "10.1016/j.ccell.2022.09.012",
+    "volume": "40",
+    "author": "J Lipkova",
+    "year": "2022",
+    "unstructured": "Lipkova, J. et al. Artificial intelligence for multimodal data integration in oncology. Cancer Cell 40, 1095\u20131110 (2022).",
+    "journal-title": "Cancer Cell"
+   },
+   {
+    "key": "2856_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "volume": "318",
+    "author": "BE Bejnordi",
+    "year": "2017",
+    "unstructured": "Bejnordi, B. E. et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA 318, 2199\u20132210 (2017).",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "2856_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "1559",
+    "DOI": "10.1038/s41591-018-0177-5",
+    "volume": "24",
+    "author": "N Coudray",
+    "year": "2018",
+    "unstructured": "Coudray, N. et al. Classification and mutation prediction from non-small cell lung cancer histopathology images using deep learning. Nat. Med. 24, 1559\u20131567 (2018).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2856_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "volume": "5",
+    "author": "MY Lu",
+    "year": "2021",
+    "unstructured": "Lu, M. Y. et al. Data-efficient and weakly supervised computational pathology on whole-slide images. Nat. Biomed. Eng. 5, 555\u2013570 (2021).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "2856_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "350",
+    "DOI": "10.1016/S0140-6736(19)32998-8",
+    "volume": "395",
+    "author": "O-J Skrede",
+    "year": "2020",
+    "unstructured": "Skrede, O.-J. et al. Deep learning for prediction of colorectal cancer outcome: a discovery and validation study. Lancet 395, 350\u2013360 (2020).",
+    "journal-title": "Lancet"
+   },
+   {
+    "key": "2856_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "865",
+    "DOI": "10.1016/j.ccell.2022.07.004",
+    "volume": "40",
+    "author": "RJ Chen",
+    "year": "2022",
+    "unstructured": "Chen, R. J. et al. Pan-cancer integrative histology\u2013genomic analysis via multimodal deep learning. Cancer Cell 40, 865\u2013878 (2022).",
+    "journal-title": "Cancer Cell"
+   },
+   {
+    "key": "2856_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "1519",
+    "DOI": "10.1038/s41591-019-0583-3",
+    "volume": "25",
+    "author": "P Courtiol",
+    "year": "2019",
+    "unstructured": "Courtiol, P. et al. Deep learning-based classification of mesothelioma improves prediction of patient outcome. Nat. Med. 25, 1519\u20131525 (2019).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2856_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "106",
+    "DOI": "10.1038/s41586-021-03512-4",
+    "volume": "594",
+    "author": "MY Lu",
+    "year": "2021",
+    "unstructured": "Lu, M. Y. et al. AI-based pathology predicts origins for cancers of unknown primary. Nature 594, 106\u2013110 (2021).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "2856_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "104426",
+    "DOI": "10.1016/j.ebiom.2022.104426",
+    "volume": "87",
+    "author": "L Zhu",
+    "year": "2023",
+    "unstructured": "Zhu, L. et al. An accurate prediction of the origin for bone metastatic cancer using deep learning on digital pathological images. EBioMedicine 87, 104426 (2023).",
+    "journal-title": "EBioMedicine"
+   },
+   {
+    "key": "2856_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "101757",
+    "DOI": "10.1016/j.media.2020.101757",
+    "volume": "65",
+    "author": "S Kalra",
+    "year": "2020",
+    "unstructured": "Kalra, S. et al. Yottixel\u2014an image search engine for large archives of histopathology whole slide images. Med. Image Anal. 65, 101757 (2020).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "2856_CR14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41746-019-0131-z",
+    "volume": "2",
+    "author": "N Hegde",
+    "year": "2019",
+    "unstructured": "Hegde, N. et al. Similar image search for histopathology: SMILY. NPJ Digit. Med. 2, 56 (2019).",
+    "journal-title": "NPJ Digit. Med."
+   },
+   {
+    "key": "2856_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "102645",
+    "DOI": "10.1016/j.media.2022.102645",
+    "volume": "83",
+    "author": "X Wang",
+    "year": "2023",
+    "unstructured": "Wang, X. et al. RetCCL: clustering-guided contrastive learning for whole-slide image retrieval. Med. Image Anal. 83, 102645 (2023).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "2856_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "1420",
+    "DOI": "10.1038/s41551-022-00929-8",
+    "volume": "6",
+    "author": "C Chen",
+    "year": "2022",
+    "unstructured": "Chen, C. et al. Fast and scalable search of whole-slide images via self-supervised deep learning. Nat. Biomed. Eng. 6, 1420\u20131434 (2022).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "2856_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "789",
+    "DOI": "10.1038/s43018-020-0087-6",
+    "volume": "1",
+    "author": "JN Kather",
+    "year": "2020",
+    "unstructured": "Kather, J. N. et al. Pan-cancer image-based detection of clinically actionable genetic alterations. Nat. Cancer 1, 789\u2013799 (2020).",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "2856_CR18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41698-023-00365-0",
+    "volume": "7",
+    "author": "OL Saldanha",
+    "year": "2023",
+    "unstructured": "Saldanha, O. L. et al. Self-supervised attention-based deep learning for pan-cancer mutation prediction from histopathology. NPJ Precis. Oncol. 7, 35 (2023).",
+    "journal-title": "NPJ Precis. Oncol."
+   },
+   {
+    "key": "2856_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "101563",
+    "DOI": "10.1016/j.media.2019.101563",
+    "volume": "58",
+    "author": "S Graham",
+    "year": "2019",
+    "unstructured": "Graham, S. et al. Hover-Net: simultaneous segmentation and classification of nuclei in multi-tissue histology images. Med. Image Anal. 58, 101563 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "2856_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "1301",
+    "DOI": "10.1038/s41591-019-0508-1",
+    "volume": "25",
+    "author": "G Campanella",
+    "year": "2019",
+    "unstructured": "Campanella, G. et al. Clinical-grade computational pathology using weakly supervised deep learning on whole slide images. Nat. Med. 25, 1301\u20131309 (2019).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2856_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "233",
+    "DOI": "10.1016/S1470-2045(19)30739-9",
+    "volume": "21",
+    "author": "W Bulten",
+    "year": "2020",
+    "unstructured": "Bulten, W. et al. Automated deep-learning system for Gleason grading of prostate cancer using biopsies: a diagnostic study. Lancet Oncol. 21, 233\u2013241 (2020).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "2856_CR22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41746-019-0112-2",
+    "volume": "2",
+    "author": "K Nagpal",
+    "year": "2019",
+    "unstructured": "Nagpal, K. et al. Development and validation of a deep learning algorithm for improving Gleason scoring of prostate cancer. NPJ Digit. Med. 2, 48 (2019).",
+    "journal-title": "NPJ Digit. Med."
+   },
+   {
+    "key": "2856_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "E2970",
+    "DOI": "10.1073/pnas.1717139115",
+    "volume": "115",
+    "author": "P Mobadersany",
+    "year": "2018",
+    "unstructured": "Mobadersany, P. et al. Predicting cancer outcomes from histology and genomics using convolutional networks. Proc. Natl Acad. Sci. USA 115, E2970\u2013E2979 (2018).",
+    "journal-title": "Proc. Natl Acad. Sci. USA"
+   },
+   {
+    "key": "2856_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, R. J. et al. Multimodal co-attention transformer for survival prediction in gigapixel whole slide images. In Proc. IEEE/CVF International Conference on Computer Vision 4015\u20134025 (IEEE, 2021).",
+    "DOI": "10.1109/ICCV48922.2021.00398"
+   },
+   {
+    "key": "2856_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "800",
+    "DOI": "10.1038/s43018-020-0085-8",
+    "volume": "1",
+    "author": "Y Fu",
+    "year": "2020",
+    "unstructured": "Fu, Y. et al. Pan-cancer computational histopathology reveals mutations, tumor composition and prognosis. Nat. Cancer 1, 800\u2013810 (2020).",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "2856_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "623",
+    "DOI": "10.1038/s41586-021-04278-5",
+    "volume": "601",
+    "author": "S-J Sammut",
+    "year": "2022",
+    "unstructured": "Sammut, S.-J. et al. Multi-omic machine learning predictor of breast cancer therapy response. Nature 601, 623\u2013629 (2022).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "2856_CR27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41698-023-00352-5",
+    "volume": "7",
+    "author": "Z Huang",
+    "year": "2023",
+    "unstructured": "Huang, Z. et al. Artificial intelligence reveals features associated with breast cancer neoadjuvant chemotherapy responses from multi-stain histopathologic images. NPJ Precis. Oncol. 7, 14 (2023).",
+    "journal-title": "NPJ Precis. Oncol."
+   },
+   {
+    "key": "2856_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "430",
+    "DOI": "10.1038/s41591-022-02134-1",
+    "volume": "29",
+    "author": "S Foersch",
+    "year": "2023",
+    "unstructured": "Foersch, S. et al. Multistain deep learning for prediction of prognosis and therapy response in colorectal cancer. Nat. Med. 29, 430\u2013439 (2023).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2856_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "1151",
+    "DOI": "10.1038/s43018-022-00416-8",
+    "volume": "3",
+    "author": "RS Vanguri",
+    "year": "2022",
+    "unstructured": "Vanguri, R. S. et al. Multimodal integration of radiology, pathology and genomics for prediction of response to PD-(L)1 blockade in patients with non-small cell lung cancer. Nat. Cancer 3, 1151\u20131164 (2022).",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "2856_CR30",
+    "unstructured": "Radford, A. et al. Learning transferable visual models from natural language supervision. In International Conference on Machine Learning (eds Meila, M. & Zhang, T.) 8748\u20138763 (PMLR, 2021)."
+   },
+   {
+    "key": "2856_CR31",
+    "unstructured": "Jia, C. et al. Scaling up visual and vision-language representation learning with noisy text supervision. In International Conference on Machine Learning (eds Meila, M. & Zhang, T.) 4904\u20134916 (PMLR, 2021)."
+   },
+   {
+    "key": "2856_CR32",
+    "unstructured": "Yu, J. et al. CoCa: contrastive captioners are image\u2013text foundation models. Trans. Mach. Learn. Artif. Intell. https://openreview.net/forum?id=Ee277P3AYC (2022)."
+   },
+   {
+    "key": "2856_CR33",
+    "unstructured": "Li, J., Li, D., Xiong, C. & Hoi, S. BLIP: bootstrapping language\u2013image pre-training for unified vision-language understanding and generation. In International Conference on Machine Learning (eds Chaudhur, K. et al.) 12888\u201312900 (PMLR, 2022)."
+   },
+   {
+    "key": "2856_CR34",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Singh, A. et al. FLAVA: a foundational language and vision alignment model. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 15638\u201315650 (IEEE, 2022).",
+    "DOI": "10.1109/CVPR52688.2022.01519"
+   },
+   {
+    "key": "2856_CR35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li, H. et al. Uni-Perceiver v2: a generalist model for large-scale vision and vision-language tasks. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 2691\u20132700 (IEEE, 2023).",
+    "DOI": "10.1109/CVPR52729.2023.00264"
+   },
+   {
+    "key": "2856_CR36",
+    "first-page": "23716",
+    "volume": "35",
+    "author": "J-B Alayrac",
+    "year": "2022",
+    "unstructured": "Alayrac, J.-B. et al. Flamingo: a visual language model for few-shot learning. Adv. Neural Inf. Process. Syst. 35, 23716\u201323736 (2022).",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "key": "2856_CR37",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li, Y., Fan, H., Hu, R., Feichtenhofer, C. & He, K. Scaling language\u2013image pre-training via masking. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 23390\u201323400 (IEEE, 2023).",
+    "DOI": "10.1109/CVPR52729.2023.02240"
+   },
+   {
+    "key": "2856_CR38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wang, W. et al. Image as a foreign language: BEiT pretraining for vision and vision-language tasks. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 19175\u201319186 (IEEE, 2023).",
+    "DOI": "10.1109/CVPR52729.2023.01838"
+   },
+   {
+    "key": "2856_CR39",
+    "first-page": "25278",
+    "volume": "35",
+    "author": "C Schuhmann",
+    "year": "2022",
+    "unstructured": "Schuhmann, C. et al. LAION-5B: an open large-scale dataset for training next generation image-text models. Adv. Neural Inf. Process. Syst. 35, 25278\u201325294 (2022).",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "key": "2856_CR40",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, Z., Song, Y., Chang, T.-H. & Wan, X. Generating radiology reports via memory-driven transformer. In Proc. 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP) (eds Webber, B. et al.) 1439\u20131449 (Association for Computational Linguistics, 2020); https://aclanthology.org/2020.emnlp-main.112",
+    "DOI": "10.18653/v1/2020.emnlp-main.112"
+   },
+   {
+    "key": "2856_CR41",
+    "unstructured": "Liu, G. et al. Clinically accurate chest X-ray report generation. In Proc. 4th Machine Learning for Healthcare Conference (eds Doshi-Velez, F. et al.), Vol. 106, 249\u2013269 (PMLR, 2019)."
+   },
+   {
+    "key": "2856_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "1399",
+    "DOI": "10.1038/s41551-022-00936-9",
+    "volume": "6",
+    "author": "E Tiu",
+    "year": "2022",
+    "unstructured": "Tiu, E. et al. Expert-level detection of pathologies from unannotated chest X-ray images via self-supervised learning. Nat. Biomed. Eng. 6, 1399\u20131406 (2022).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "2856_CR43",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang, S.-C., Shen, L., Lungren, M. P. & Yeung, S. GLoRIA: a multimodal global\u2013local representation learning framework for label-efficient medical image recognition. In Proc. IEEE/CVF International Conference on Computer Vision 3942\u20133951 (IEEE, 2021).",
+    "DOI": "10.1109/ICCV48922.2021.00391"
+   },
+   {
+    "key": "2856_CR44",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Zhang, S. et al. BiomedCLIP: a multimodal biomedical foundation model pretrained from fifteen million scientific image\u2013text pairs. Preprint at https://doi.org/10.48550/arXiv.2303.00915 (2023).",
+    "DOI": "10.48550/arXiv.2303.00915"
+   },
+   {
+    "key": "2856_CR45",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wang, Z., Wu, Z., Agarwal, D. & Sun, J. MedCLIP: contrastive learning from unpaired medical images and text. In Proc. 2022 Conference on Empirical Methods in Natural Language Processing (eds Che, W. & Shutova, E.) 3876\u20133887 (Association for Computational Linguistics, 2022).",
+    "DOI": "10.18653/v1/2022.emnlp-main.256"
+   },
+   {
+    "key": "2856_CR46",
+    "doi-asserted-by": "publisher",
+    "first-page": "2169",
+    "DOI": "10.1038/s41379-020-0540-1",
+    "volume": "33",
+    "author": "AJ Schaumberg",
+    "year": "2020",
+    "unstructured": "Schaumberg, A. J. et al. Interpretable multimodal deep learning for real-time pan-tissue pan-disease pathology search on social media. Mod. Pathol. 33, 2169\u20132185 (2020).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "2856_CR47",
+    "unstructured": "Maleki, D. & Tizhoosh, H. R. LILE: look in-depth before looking elsewhere\u2014a dual attention network using transformers for cross-modal information retrieval in histopathology archives. In International Conference on Medical Imaging with Deep Learning (eds Konukoglu, E. et al.) 879\u2013894 (PMLR, 2022)."
+   },
+   {
+    "key": "2856_CR48",
+    "unstructured": "Zhang, Y., Jiang, H., Miura, Y., Manning, C. D. & Langlotz, C. P. Contrastive learning of medical visual representations from paired images and text. In Machine Learning for Healthcare Conference (eds Lipton, Z. et al.) 2\u201325 (PMLR, 2022)."
+   },
+   {
+    "key": "2856_CR49",
+    "doi-asserted-by": "publisher",
+    "first-page": "1070072",
+    "DOI": "10.3389/fmed.2022.1070072",
+    "volume": "9",
+    "author": "H Zhang",
+    "year": "2023",
+    "unstructured": "Zhang, H. et al. PathNarratives: data annotation for pathological human\u2013AI collaborative diagnosis. Front. Med. 9, 1070072 (2023).",
+    "journal-title": "Front. Med."
+   },
+   {
+    "key": "2856_CR50",
+    "unstructured": "Tsuneki, M. & Kanavati, F. Inference of captions from histopathological patches. In International Conference on Medical Imaging with Deep Learning (eds Konukoglu, E. et al.) 1235\u20131250 (PMLR, 2022)."
+   },
+   {
+    "key": "2856_CR51",
+    "unstructured": "Zhang, R., Weber, C., Grossman, R. & Khan, A. A. Evaluating and interpreting caption prediction for histopathology images. In Machine Learning for Healthcare Conference (eds Doshi-Velez, F. et al.) 418\u2013435 (PMLR, 2020)."
+   },
+   {
+    "key": "2856_CR52",
+    "doi-asserted-by": "publisher",
+    "first-page": "1681",
+    "DOI": "10.1109/JBHI.2022.3163751",
+    "volume": "27",
+    "author": "U Naseem",
+    "year": "2022",
+    "unstructured": "Naseem, U., Khushi, M. & Kim, J. Vision-language transformer for interpretable pathology visual question answering. IEEE J. Biomed. Health Inform. 27, 1681\u20131690 (2022).",
+    "journal-title": "IEEE J. Biomed. Health Inform."
+   },
+   {
+    "key": "2856_CR53",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, X. Towards visual question answering on pathology images. In Proc. 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 2: Short Papers) (eds Zong, C. et al.) 708\u2013718 (Association for Computational Linguistics, 2021).",
+    "DOI": "10.18653/v1/2021.acl-short.90"
+   },
+   {
+    "key": "2856_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "2307",
+    "DOI": "10.1038/s41591-023-02504-3",
+    "volume": "29",
+    "author": "Z Huang",
+    "year": "2023",
+    "unstructured": "Huang, Z., Bianchi, F., Yuksekgonul, M., Montine, T. J. & Zou, J. A visual-language foundation model for pathology image analysis using medical Twitter. Nat. Med. 29, 2307\u20132316 (2023).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2856_CR55",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Gamper, J. & Rajpoot, N. Multiple instance captioning: learning representations from histopathology textbooks and articles. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 16549\u201316559 (IEEE, 2021).",
+    "DOI": "10.1109/CVPR46437.2021.01628"
+   },
+   {
+    "key": "2856_CR56",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lu, M. Y. et al. Visual language pretrained multiple instance zero-shot transfer for histopathology images. In Proc. of the IEEE/CVF Conference on Computer Vision and Pattern Recognition 19764\u201319775 (IEEE, 2023).",
+    "DOI": "10.1109/CVPR52729.2023.01893"
+   },
+   {
+    "key": "2856_CR57",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lin, W. et al. PMC-CLIP: contrastive language\u2013image pre-training using biomedical documents. In Medical Image Computing and Computer Assisted Intervention\u2014MICCAI 2023 (ed. Greenspan, H. et al.) 525\u2013536 (Springer Nature, 2023).",
+    "DOI": "10.1007/978-3-031-43993-3_51"
+   },
+   {
+    "key": "2856_CR58",
+    "unstructured": "Ikezogwo, W. O. et al. Quilt-1M: one million image\u2013text pairs for histopathology. In Advances in Neural Information Processing Systems (eds Oh, A. et al.) 37995\u201338017 (Curran Associates, Inc., 2023)."
+   },
+   {
+    "key": "2856_CR59",
+    "unstructured": "Ilse, M., Tomczak, J. & Welling, M. Attention-based deep multiple instance learning. In International Conference on Machine Learning (eds Dy, J. & Krause, A.) 2127\u20132136 (PMLR, 2018)."
+   },
+   {
+    "key": "2856_CR60",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. In Proc. IEEE Conference on Computer Vision and Pattern Recognition 770\u2013778 (IEEE, 2016).",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "key": "2856_CR61",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Deng, J. et al. ImageNet: a large-scale hierarchical image database. In 2009 IEEE Conference on Computer Vision and Pattern Recognition 248\u2013255 (IEEE, 2009).",
+    "DOI": "10.1109/CVPR.2009.5206848"
+   },
+   {
+    "key": "2856_CR62",
+    "doi-asserted-by": "publisher",
+    "first-page": "102559",
+    "DOI": "10.1016/j.media.2022.102559",
+    "volume": "81",
+    "author": "X Wang",
+    "year": "2022",
+    "unstructured": "Wang, X. et al. Transformer-based unsupervised contrastive learning for histopathological image classification. Med. Image Anal. 81, 102559 (2022).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "2856_CR63",
+    "doi-asserted-by": "publisher",
+    "first-page": "1022",
+    "DOI": "10.1016/S1470-2045(17)30445-X",
+    "volume": "18",
+    "author": "G Gatta",
+    "year": "2017",
+    "unstructured": "Gatta, G. et al. Burden and centralised treatment in Europe of rare tumours: results of RARECAREnet\u2014a population-based study. Lancet Oncol. 18, 1022\u20131039 (2017).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "2856_CR64",
+    "doi-asserted-by": "publisher",
+    "first-page": "102032",
+    "DOI": "10.1016/j.media.2021.102032",
+    "volume": "70",
+    "author": "A Riasatian",
+    "year": "2021",
+    "unstructured": "Riasatian, A. et al. Fine-tuning and training of densenet for histopathology image representation using TCGA diagnostic slides. Med. Image Anal. 70, 102032 (2021).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "2856_CR65",
+    "doi-asserted-by": "publisher",
+    "first-page": "221",
+    "DOI": "10.1200/CCI.20.00108",
+    "volume": "5",
+    "author": "R Kundra",
+    "year": "2021",
+    "unstructured": "Kundra, R. et al. OncoTree: a cancer classification system for precision oncology. JCO Clin. Cancer Inform. 5, 221\u2013230 (2021).",
+    "journal-title": "JCO Clin. Cancer Inform."
+   },
+   {
+    "key": "2856_CR66",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Alfasly, S. et al. When is a foundation model a foundation model. Preprint at https://doi.org/10.48550/arXiv.2309.11510 (2023).",
+    "DOI": "10.48550/arXiv.2309.11510"
+   },
+   {
+    "key": "2856_CR67",
+    "doi-asserted-by": "publisher",
+    "first-page": "2337",
+    "DOI": "10.1007/s11263-022-01653-1",
+    "volume": "130",
+    "author": "K Zhou",
+    "year": "2022",
+    "unstructured": "Zhou, K., Yang, J., Loy, C. C. & Liu, Z. Learning to prompt for vision-language models. Int. J. Comput. Vis. 130, 2337\u20132348 (2022).",
+    "journal-title": "Int. J. Comput. Vis."
+   },
+   {
+    "key": "2856_CR68",
+    "doi-asserted-by": "publisher",
+    "first-page": "581",
+    "DOI": "10.1007/s11263-023-01891-x",
+    "volume": "132",
+    "author": "P Gao",
+    "year": "2024",
+    "unstructured": "Gao, P. et al. CLIP-Adapter: better vision-language models with feature adapters. Int. J. Comput. Vis. 132, 581\u2013595 (2024).",
+    "journal-title": "Int. J. Comput. Vis."
+   },
+   {
+    "key": "2856_CR69",
+    "first-page": "11054",
+    "volume": "34",
+    "author": "E Perez",
+    "year": "2021",
+    "unstructured": "Perez, E., Kiela, D. & Cho, K. True few-shot learning with language models. Adv. Neural Inf. Process. Syst. 34, 11054\u201311070 (2021).",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "key": "2856_CR70",
+    "unstructured": "Sanh, V. et al. Multitask prompted training enables zero-shot task generalization. In 10th International Conference on Learning Representations https://openreview.net/forum?id=9Vrb9D0WI4 (OpenReview.net 2021)."
+   },
+   {
+    "key": "2856_CR71",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Redmon, J., Divvala, S., Girshick, R. & Farhadi, A. You Only Look Once: unified, real-time object detection. In Proc. IEEE Conference on Computer Vision and Pattern Recognition 779\u2013788 (IEEE, 2016).",
+    "DOI": "10.1109/CVPR.2016.91"
+   },
+   {
+    "key": "2856_CR72",
+    "doi-asserted-by": "publisher",
+    "first-page": "bbac409",
+    "DOI": "10.1093/bib/bbac409",
+    "volume": "23",
+    "author": "R Luo",
+    "year": "2022",
+    "unstructured": "Luo, R. et al. BioGPT: generative pre-trained transformer for biomedical text generation and mining. Brief. Bioinform. 23, bbac409 (2022).",
+    "journal-title": "Brief. Bioinform."
+   },
+   {
+    "key": "2856_CR73",
+    "unstructured": "Dosovitskiy, A. et al. An image is worth 16\u00d716 words: transformers for image recognition at scale. In 9th International Conference on Learning Representations https://openreview.net/forum?id=YicbFdNTTy (OpenReview.net, 2021)."
+   },
+   {
+    "key": "2856_CR74",
+    "unstructured": "Zhou, J. et al. Image BERT pre-training with online tokenizer. In 10th International Conference on Learning Representations https://openreview.net/forum?id=ydopy-e6Dg (OpenReview.net, 2022)."
+   },
+   {
+    "key": "2856_CR75",
+    "doi-asserted-by": "publisher",
+    "first-page": "3094",
+    "DOI": "10.1109/JBHI.2021.3061457",
+    "volume": "25",
+    "author": "J Silva-Rodriguez",
+    "year": "2021",
+    "unstructured": "Silva-Rodriguez, J., Colomer, A., Dolz, J. & Naranjo, V. Self-learning for weakly supervised Gleason grading of local patterns. IEEE J. Biomed. Health Inform. 25, 3094\u20133104 (2021).",
+    "journal-title": "IEEE J. Biomed. Health Inform."
+   },
+   {
+    "key": "2856_CR76",
+    "doi-asserted-by": "publisher",
+    "first-page": "297",
+    "DOI": "10.2307/1932409",
+    "volume": "26",
+    "author": "LR Dice",
+    "year": "1945",
+    "unstructured": "Dice, L. R. Measures of the amount of ecologic association between species. Ecology 26, 297\u2013302 (1945).",
+    "journal-title": "Ecology"
+   },
+   {
+    "key": "2856_CR77",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kolesnikov, A., Zhai, X. & Beyer, L. Revisiting self-supervised visual representation learning. In Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition 1920\u20131929 (IEEE, 2019).",
+    "DOI": "10.1109/CVPR.2019.00202"
+   },
+   {
+    "key": "2856_CR78",
+    "unstructured": "Wang, J. et al. GIT: a generative image-to-text transformer for vision and language. Trans. Mach. Learn. Res. https://openreview.net/forum?id=b4tMhpN0JC (2022)."
+   },
+   {
+    "key": "2856_CR79",
+    "unstructured": "Li, J., Li, D., Savarese, S. & Hoi, S. BLIP-2: bootstrapping language\u2013image pre-training with frozen image encoders and large language models. In Proc. 40th International Conference on Machine Learning (eds Krause, A. et al.) 19730\u201319742 (PMLR, 2023)."
+   },
+   {
+    "key": "2856_CR80",
+    "unstructured": "Banerjee, S. & Lavie, A. METEOR: an automatic metric for MT evaluation with improved correlation with human judgments. In Proc. ACL Workshop on Intrinsic and Extrinsic Evaluation Measures for Machine Translation and/or Summarization 65\u201372 (Association for Computational Linguistics, 2005)."
+   },
+   {
+    "key": "2856_CR81",
+    "unstructured": "Lin, C.-Y. ROUGE: a package for automatic evaluation of summaries. In Text Summarization Branches Out 74\u201381 (Association for Computational Linguistics, 2004)."
+   },
+   {
+    "key": "2856_CR82",
+    "unstructured": "Lewis, M., Dauphin, Y. & Fan, A. Hierarchical neural story generation. In Proc. 56th Annual Meeting of the Association for Computational Linguistics (eds Gurevych, I. & Miyao, Y.) 889\u2013898 (Association for Computational Linguistics, 2018)."
+   },
+   {
+    "key": "2856_CR83",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-019-40041-7",
+    "volume": "9",
+    "author": "JW Wei",
+    "year": "2019",
+    "unstructured": "Wei, J. W. et al. Pathologist-level classification of histologic patterns on resected lung adenocarcinoma slides with deep neural networks. Sci. Rep. 9, 3358 (2019).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "2856_CR84",
+    "doi-asserted-by": "publisher",
+    "first-page": "e1002730",
+    "DOI": "10.1371/journal.pmed.1002730",
+    "volume": "16",
+    "author": "JN Kather",
+    "year": "2019",
+    "unstructured": "Kather, J. N. et al. Predicting survival from colorectal cancer histology slides using deep learning: a retrospective multicenter study. PLoS Med. 16, e1002730 (2019).",
+    "journal-title": "PLoS Med."
+   },
+   {
+    "key": "2856_CR85",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Han, C. et al. WSSS4LUAD: Grand Challenge on weakly-supervised tissue semantic segmentation for lung adenocarcinoma. Preprint at https://doi.org/10.48550/arXiv.2204.06455 (2022).",
+    "DOI": "10.48550/arXiv.2204.06455"
+   },
+   {
+    "key": "2856_CR86",
+    "doi-asserted-by": "publisher",
+    "first-page": "102485",
+    "DOI": "10.1016/j.media.2022.102485",
+    "volume": "80",
+    "author": "Q Da",
+    "year": "2022",
+    "unstructured": "Da, Q. et al. DigestPath: a benchmark dataset with challenge review for the pathological detection and segmentation of digestive-system. Med. Image Anal. 80, 102485 (2022).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "2856_CR87",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41597-022-01157-0",
+    "volume": "9",
+    "author": "T Roetzer-Pejrimovsky",
+    "year": "2022",
+    "unstructured": "Roetzer-Pejrimovsky, T. et al. The Digital Brain Tumour Atlas, an open histopathology resource. Sci. Data 9, 55 (2022).",
+    "journal-title": "Sci. Data"
+   },
+   {
+    "key": "2856_CR88",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Roetzer-Pejrimovsky, T. et al. The Digital Brain Tumour Atlas, an open histopathology resource [Data set]. EBRAINS https://doi.org/10.25493/WQ48-ZGX (2022).",
+    "DOI": "10.25493/WQ48-ZGX"
+   },
+   {
+    "key": "2856_CR89",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Huo, X. et al. Comprehensive AI model development for Gleason grading: from scanning, cloud-based annotation to pathologist\u2013AI interaction. Preprint at SSRN https://doi.org/10.2139/ssrn.4172090 (2022).",
+    "DOI": "10.2139/ssrn.4172090"
+   },
+   {
+    "key": "2856_CR90",
+    "doi-asserted-by": "publisher",
+    "first-page": "154",
+    "DOI": "10.1038/s41591-021-01620-2",
+    "volume": "28",
+    "author": "W Bulten",
+    "year": "2022",
+    "unstructured": "Bulten, W. et al. Artificial intelligence for diagnosis and Gleason grading of prostate cancer: the PANDA challenge. Nat. Med. 28, 154\u2013163 (2022).",
+    "journal-title": "Nat. Med."
+   }
+  ],
+  "container-title": [
+   "Nature Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41591-024-02856-4.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41591-024-02856-4",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41591-024-02856-4.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     2
+    ]
+   ],
+   "date-time": "2024-10-02T12:06:22Z",
+   "timestamp": 1727870782000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41591-024-02856-4"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "references-count": 90,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "2856"
+  ],
+  "URL": "https://doi.org/10.1038/s41591-024-02856-4",
+  "relation": {},
+  "ISSN": [
+   "1078-8956",
+   "1546-170X"
+  ],
+  "issn-type": [
+   {
+    "value": "1078-8956",
+    "type": "print"
+   },
+   {
+    "value": "1546-170X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2 August 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "5 February 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "19 March 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "M.Y.L., B.C., R.J.C. and F.M. are inventors on a provisional US patent (application number 63/610,645) filed corresponding to the methodological aspects of this work.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4392947532",
+  "title": "A visual-language foundation model for computational pathology",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11384335",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:pubmedcentral.nih.gov:11384335",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11384335",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Nat Med",
+   "raw_type": "Text"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4392947532",
+   "doi": "https://doi.org/10.1038/s41591-024-02856-4",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38504017"
+  },
+  "type": "article",
+  "cited_by_count": 959
+ },
+ "europepmc": {
+  "pmid": "38504017",
+  "pmcid": "PMC11384335",
+  "title": "A visual-language foundation model for computational pathology.",
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "3",
+   "volume": "30",
+   "journalIssueId": 3743671,
+   "dateOfPublication": "2024 Mar",
+   "monthOfPublication": 3,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Nat Med",
+    "title": "Nature medicine",
+    "essn": "1546-170X",
+    "issn": "1078-8956",
+    "isoabbreviation": "Nat Med",
+    "nlmid": "9502015"
+   },
+   "printPublicationDate": "2024-03-01"
+  }
+ }
+}

@@ -1,0 +1,556 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2026-10-13T17:33:42Z",
+   "timestamp": 1791912822136,
+   "version": "4.3.4"
+  },
+  "reference-count": 44,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       16
+      ]
+     ],
+     "date-time": "2024-06-16T00:00:00Z",
+     "timestamp": 1718496000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       6,
+       16
+      ]
+     ],
+     "date-time": "2024-06-16T00:00:00Z",
+     "timestamp": 1718496000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     16
+    ]
+   ]
+  },
+  "DOI": "10.1109/cvpr52733.2024.01070",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     16
+    ]
+   ],
+   "date-time": "2024-09-16T17:34:53Z",
+   "timestamp": 1726508093000
+  },
+  "page": "11259-11268",
+  "source": "Crossref",
+  "is-referenced-by-count": 22,
+  "title": [
+   "Virtual Immunohistochemistry Staining for Histological Images Assisted by Weakly-supervised Learning"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Jiahan",
+    "family": "Li",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Harbin Institute of Technology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiuyang",
+    "family": "Dong",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harbin Institute of Technology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shenjin",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harbin Institute of Technology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xi",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Peking University Shenzhen Hospital,Department of Gastroenterology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Junjun",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harbin Institute of Technology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaopeng",
+    "family": "Fan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harbin Institute of Technology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yongbing",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Harbin Institute of Technology,Shenzhen"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41377-023-01104-7"
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-022-14042-y"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-031-16434-7_35"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-019-0508-1"
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1088/2632-2153/ad1f77"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR52688.2022.01567"
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.knosys.2016.01.007"
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-021-25221-2"
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cmpbup.2023.100092"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1117/1.JMI.9.1.014004"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICPR.2010.579"
+   },
+   {
+    "key": "ref12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR52729.2023.01949"
+   },
+   {
+    "key": "ref13",
+    "first-page": "2127",
+    "article-title": "Attention-based deep multiple instance learning",
+    "volume-title": "International conference on machine learning",
+    "author": "Ilse"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2017.632"
+   },
+   {
+    "key": "ref15",
+    "article-title": "U-gat-it: Unsupervised generative attentional networks with adaptive layer-instance normalization for image-to-image translation",
+    "author": "Kim",
+    "year": "2019",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR46437.2021.01409"
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR52729.2023.00194"
+   },
+   {
+    "key": "ref18",
+    "article-title": "Adaptive supervised patchnce loss for learning h&e-to-ihc stain translation with inconsistent groundtruth image pairs",
+    "author": "Li",
+    "year": "2023",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-32239-7_59"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR52729.2023.01899"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/WACV56688.2023.00196"
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR52729.2023.00327"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2021.3069874"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPRW56347.2022.00198"
+   },
+   {
+    "issue": "2",
+    "key": "ref25",
+    "doi-asserted-by": "crossref",
+    "first-page": "145",
+    "DOI": "10.1111/j.1466-8238.2007.00358.x",
+    "article-title": "Auc: a misleading measure of the performance of predictive distribution models",
+    "volume": "17",
+    "author": "Jorge",
+    "year": "2008",
+    "journal-title": "Global ecology and Biogeogra-phy"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41551-020-00682-w"
+   },
+   {
+    "key": "ref27",
+    "first-page": "11913",
+    "article-title": "High-fidelity generative image compression",
+    "volume": "33",
+    "author": "Mentzer",
+    "year": "2020",
+    "journal-title": "Advances in Neural Information Processing Systems"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0749-3797(97)00019-6"
+   },
+   {
+    "key": "ref29",
+    "first-page": "15368",
+    "article-title": "Bi-directional weakly supervised knowledge distillation for whole slide image classification",
+    "volume": "35",
+    "author": "Qu",
+    "year": "2022",
+    "journal-title": "Advances in Neural Infor-mation Processing Systems"
+   },
+   {
+    "key": "ref30",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cmpb.2023.107528"
+   },
+   {
+    "key": "ref31",
+    "first-page": "2136",
+    "article-title": "Transmil: Transformer based correlated multiple instance learning for whole slide image classification",
+    "volume": "34",
+    "author": "Shao",
+    "year": "2021",
+    "journal-title": "Advances in neural information processing systems"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCV51070.2023.01965"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISBI53787.2023.10230731"
+   },
+   {
+    "key": "ref34",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCV51070.2023.00377"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41597-023-02065-7"
+   },
+   {
+    "key": "ref36",
+    "first-page": "8798",
+    "article-title": "High-resolution image syn-thesis and semantic manipulation with conditional gans",
+    "volume-title": "Proceedings of the IEEE conference on computer vision and pattern recognition",
+    "author": "Wang"
+   },
+   {
+    "key": "ref37",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cmpb.2020.105799"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/WACV56688.2023.00497"
+   },
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.neucom.2021.12.093"
+   },
+   {
+    "key": "ref40",
+    "article-title": "Gan-based virtual re-staining: a promising solution for whole slide image analysis",
+    "author": "Xu",
+    "year": "2019",
+    "journal-title": "arXiv preprint"
+   },
+   {
+    "key": "ref41",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-031-16434-7_23"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2022.102520"
+   },
+   {
+    "key": "ref43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.34133/2022/9818965"
+   },
+   {
+    "key": "ref44",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCV.2017.244"
+   }
+  ],
+  "event": {
+   "name": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "location": "Seattle, WA, USA",
+   "start": {
+    "date-parts": [
+     [
+      2024,
+      6,
+      16
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2024,
+      6,
+      22
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx8/10654794/10654797/10657017.pdf?arnumber=10657017",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     20
+    ]
+   ],
+   "date-time": "2024-09-20T06:11:27Z",
+   "timestamp": 1726812687000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/10657017/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     16
+    ]
+   ]
+  },
+  "references-count": 44,
+  "URL": "https://doi.org/10.1109/cvpr52733.2024.01070",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     16
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4402727082",
+  "title": "Virtual Immunohistochemistry Staining for Histological Images Assisted by Weakly-supervised Learning",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4402727082",
+   "doi": "https://doi.org/10.1109/cvpr52733.2024.01070"
+  },
+  "type": "conference-paper",
+  "cited_by_count": 20
+ },
+ "europepmc": {
+  "pmid": null,
+  "pmcid": null,
+  "title": null,
+  "isOpenAccess": null,
+  "inEPMC": null,
+  "pubYear": null,
+  "journalInfo": null
+ }
+}

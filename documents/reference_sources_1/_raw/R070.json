@@ -1,0 +1,841 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     24
+    ]
+   ],
+   "date-time": "2026-09-24T13:38:25Z",
+   "timestamp": 1790257105185,
+   "version": "4.1.0"
+  },
+  "reference-count": 23,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2023-08-24T00:00:00Z",
+     "timestamp": 1692835200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2023-08-24T00:00:00Z",
+     "timestamp": 1692835200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100004359",
+    "name": "Vetenskapsr\u00e5det",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100004359",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100002794",
+    "name": "Cancerfonden",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100002794",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001858",
+    "name": "VINNOVA",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001858",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "ERA PerMed, MedTechLabs, Swedish e-science Research Centre, SweLife"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Data"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>The analysis of FFPE tissue sections stained with haematoxylin and eosin (H&amp;E) or immunohistochemistry (IHC) is essential for the pathologic assessment of surgically resected breast cancer specimens. IHC staining has been broadly adopted into diagnostic guidelines and routine workflows to assess the status of several established biomarkers, including ER, PGR, HER2 and KI67. Biomarker assessment can also be facilitated by computational pathology image analysis methods, which have made numerous substantial advances recently, often based on publicly available whole slide image (WSI) data sets. However, the field is still considerably limited by the sparsity of public data sets. In particular, there are no large, high quality publicly available data sets with WSIs of matching IHC and H&amp;E-stained tissue sections from the same tumour. Here, we publish the currently largest publicly available data set of WSIs of tissue sections from surgical resection specimens from female primary breast cancer patients with matched WSIs of corresponding H&amp;E and IHC-stained tissue, consisting of 4,212 WSIs from 1,153 patients.</jats:p>",
+  "DOI": "10.1038/s41597-023-02422-6",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     24
+    ]
+   ],
+   "date-time": "2023-08-24T09:03:10Z",
+   "timestamp": 1692867790000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 25,
+  "title": [
+   "A Multi-Stain Breast Cancer Histological Whole-Slide-Image Data Set from Routine Diagnostics"
+  ],
+  "prefix": "10.1038",
+  "volume": "10",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1788-0716",
+    "authenticated-orcid": false,
+    "given": "Philippe",
+    "family": "Weitz",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3091-2484",
+    "authenticated-orcid": false,
+    "given": "Masi",
+    "family": "Valkonen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Leslie",
+    "family": "Solorzano",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Circe",
+    "family": "Carr",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9470-4783",
+    "authenticated-orcid": false,
+    "given": "Kimmo",
+    "family": "Kartasalo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Constance",
+    "family": "Boissin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4909-3522",
+    "authenticated-orcid": false,
+    "given": "Sonja",
+    "family": "Koivukoski",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aino",
+    "family": "Kuusela",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4610-5265",
+    "authenticated-orcid": false,
+    "given": "Dusan",
+    "family": "Rasic",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanbo",
+    "family": "Feng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2625-7440",
+    "authenticated-orcid": false,
+    "given": "Sandra",
+    "family": "Sinius Pouplier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abhinav",
+    "family": "Sharma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kajsa",
+    "family": "Ledesma Eriksson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4502-2193",
+    "authenticated-orcid": false,
+    "given": "Leena",
+    "family": "Latonen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anne-Vibeke",
+    "family": "Laenkholm",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6500-8527",
+    "authenticated-orcid": false,
+    "given": "Johan",
+    "family": "Hartman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pekka",
+    "family": "Ruusuvuori",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mattias",
+    "family": "Rantalainen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     24
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2422_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "209",
+    "DOI": "10.3322/caac.21660",
+    "volume": "71",
+    "author": "H Sung",
+    "year": "2021",
+    "unstructured": "Sung, H. et al. Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries. CA Cancer J. Clin. 71, 209\u2013249 (2021).",
+    "journal-title": "CA Cancer J. Clin."
+   },
+   {
+    "key": "2422_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1346",
+    "DOI": "10.1200/JCO.19.02309",
+    "volume": "38",
+    "author": "KH Allison",
+    "year": "2020",
+    "unstructured": "Allison, K. H. et al. Estrogen and Progesterone Receptor Testing in Breast Cancer: ASCO/CAP Guideline Update. J. Clin. Oncol. 38, 1346\u20131366 (2020).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "2422_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "3997",
+    "DOI": "10.1200/JCO.2013.50.9984",
+    "volume": "31",
+    "author": "AC Wolff",
+    "year": "2013",
+    "unstructured": "Wolff, A. C. et al. Recommendations for human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline update. J. Clin. Oncol. 31, 3997\u20134013 (2013).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "2422_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "808",
+    "DOI": "10.1093/jnci/djaa201",
+    "volume": "113",
+    "author": "TO Nielsen",
+    "year": "2021",
+    "unstructured": "Nielsen, T. O. et al. Assessment of Ki67 in Breast Cancer: Updated Recommendations from the International Ki67 in Breast Cancer Working Group. J. Natl. Cancer Inst. 113, 808\u2013819 (2021).",
+    "journal-title": "J. Natl. Cancer Inst."
+   },
+   {
+    "key": "2422_CR5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "volume": "7",
+    "author": "P Bankhead",
+    "year": "2017",
+    "unstructured": "Bankhead, P. et al. QuPath: Open source software for digital pathology image analysis. Sci. Rep. 7, 16878 (2017).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "2422_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "107",
+    "DOI": "10.1038/s41374-018-0123-7",
+    "volume": "99",
+    "author": "B Acs",
+    "year": "2019",
+    "unstructured": "Acs, B. et al. Ki67 reproducibility using digital image analysis: an inter-platform and inter-operator study. Lab. Invest. 99, 107\u2013117 (2019).",
+    "journal-title": "Lab. Invest."
+   },
+   {
+    "key": "2422_CR7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41698-022-00252-0",
+    "volume": "6",
+    "author": "A Su",
+    "year": "2022",
+    "unstructured": "Su, A. et al. A deep learning model for molecular label transfer that enables cancer cell identification from histopathology images. NPJ Precis Oncol 6, 14 (2022).",
+    "journal-title": "NPJ Precis Oncol"
+   },
+   {
+    "key": "2422_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "38",
+    "DOI": "10.4103/2153-3539.189703",
+    "volume": "7",
+    "author": "R Turkki",
+    "year": "2016",
+    "unstructured": "Turkki, R., Linder, N., Kovanen, P. E., Pellinen, T. & Lundin, J. Antibody-supervised deep learning for quantification of tumor-infiltrating immune cells in hematoxylin and eosin stained breast cancer samples. J. Pathol. Inform. 7, 38 (2016).",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "2422_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "534",
+    "DOI": "10.1109/TMI.2019.2933656",
+    "volume": "39",
+    "author": "M Valkonen",
+    "year": "2020",
+    "unstructured": "Valkonen, M. et al. Cytokeratin-Supervised Deep Learning for Automatic Recognition of Epithelial Cells in Breast Cancers Stained for ER, PR, and Ki-67. IEEE Trans. Med. Imaging 39, 534\u2013542 (2020).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "2422_CR10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-020-74500-3",
+    "volume": "10",
+    "author": "EA Burlingame",
+    "year": "2020",
+    "unstructured": "Burlingame, E. A. et al. SHIFT: speedy histological-to-immunofluorescent translation of a tumor signature enabled by deep learning. Sci. Rep. 10, 17507 (2020).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "2422_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "e0258546",
+    "DOI": "10.1371/journal.pone.0258546",
+    "volume": "16",
+    "author": "H Wieslander",
+    "year": "2021",
+    "unstructured": "Wieslander, H., Gupta, A., Bergman, E., Hallstr\u00f6m, E. & Harrison, P. J. Learning to see colours: Biologically relevant virtual staining for adipocyte cell images. PLoS One 16, e0258546 (2021).",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "2422_CR12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-021-25221-2",
+    "volume": "12",
+    "author": "K de Haan",
+    "year": "2021",
+    "unstructured": "de Haan, K. et al. Deep learning-based transformation of H&E stained tissues into special stains. Nat. Commun. 12, 4884 (2021).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "2422_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "3013",
+    "DOI": "10.1093/bioinformatics/bty210",
+    "volume": "34",
+    "author": "K Kartasalo",
+    "year": "2018",
+    "unstructured": "Kartasalo, K. et al. Comparative analysis of tissue reconstruction algorithms for 3D histology. Bioinformatics 34, 3013\u20133021 (2018).",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "key": "2422_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "S7",
+    "DOI": "10.4103/2153-3539.109864",
+    "volume": "4",
+    "author": "Y Song",
+    "year": "2013",
+    "unstructured": "Song, Y., Treanor, D., Bulpitt, A. J. & Magee, D. R. 3D reconstruction of multiple stained histology images. J. Pathol. Inform. 4, S7 (2013).",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "2422_CR15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.48723/w728-p041",
+    "author": "M Rantalainen",
+    "year": "2023",
+    "unstructured": "Rantalainen, M. & Hartman, J. ACROBAT - a multi-stain breast cancer histological whole-slide-image data set from routine diagnostics for computational pathology. Swedish National Data Service (SND) https://doi.org/10.48723/w728-p041 (2023)."
+   },
+   {
+    "key": "2422_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "II",
+    "DOI": "10.1109/ICIP.2005.1530120",
+    "volume": "2",
+    "author": "K Martinez",
+    "year": "2005",
+    "unstructured": "Martinez, K. & Cupitt, J. VIPS - a highly tuned image processing software architecture. IEEE International Conference on Image Processing 2005 2, II\u2013574 (2005).",
+    "journal-title": "IEEE International Conference on Image Processing 2005"
+   },
+   {
+    "key": "2422_CR17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lotz, J., Weiss, N., van der Laak, J. & Heldmann, S. Comparison of Consecutive and Re-stained Sections for Image Registration in Histopathology. Preprint at https://arxiv.org/abs/2106.13150 (2022).",
+    "DOI": "10.1117/1.JMI.10.6.067501"
+   },
+   {
+    "key": "2422_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "4363",
+    "DOI": "10.1093/bioinformatics/btaa541",
+    "volume": "36",
+    "author": "L Solorzano",
+    "year": "2020",
+    "unstructured": "Solorzano, L., Partel, G. & W\u00e4hlby, C. TissUUmaps: interactive visualization of large-scale spatial gene expression and tissue morphology data. Bioinformatics 36, 4363\u20134365 (2020).",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "key": "2422_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "89",
+    "DOI": "10.1016/j.annonc.2021.09.007",
+    "volume": "33",
+    "author": "Y Wang",
+    "year": "2022",
+    "unstructured": "Wang, Y. et al. Improved breast cancer histological grading using deep learning. Ann. Oncol. 33, 89\u201398 (2022).",
+    "journal-title": "Ann. Oncol."
+   },
+   {
+    "key": "2422_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "5115",
+    "DOI": "10.1158/0008-5472.CAN-21-0482",
+    "volume": "81",
+    "author": "Y Wang",
+    "year": "2021",
+    "unstructured": "Wang, Y. et al. Predicting Molecular Phenotypes from Histopathology Images: A Transcriptome-Wide Expression-Morphology Analysis in Breast Cancer. Cancer Res. 81, 5115\u20135126 (2021).",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "2422_CR21",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Weitz, P., Wang, Y., Hartman, J. & Rantalainen, M. An investigation of attention mechanisms in histopathology whole-slide-image analysis for regression objectives. in 2021 IEEE/CVF International Conference on Computer Vision Workshops (ICCVW). https://doi.org/10.1109/iccvw54120.2021.00074 (IEEE, 2021).",
+    "DOI": "10.1109/iccvw54120.2021.00074"
+   },
+   {
+    "key": "2422_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "104663",
+    "DOI": "10.1016/j.isci.2022.104663",
+    "volume": "25",
+    "author": "B Liu",
+    "year": "2022",
+    "unstructured": "Liu, B. et al. Using deep learning to detect patients at risk for prostate cancer despite benign biopsies. iScience 25, 104663 (2022).",
+    "journal-title": "iScience"
+   },
+   {
+    "key": "2422_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "27",
+    "DOI": "10.4103/2153-3539.119005",
+    "volume": "4",
+    "author": "A Goode",
+    "year": "2013",
+    "unstructured": "Goode, A., Gilbert, B., Harkes, J., Jukic, D. & Satyanarayanan, M. OpenSlide: A vendor-neutral software foundation for digital pathology. J. Pathol. Inform. 4, 27 (2013).",
+    "journal-title": "J. Pathol. Inform."
+   }
+  ],
+  "container-title": [
+   "Scientific Data"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41597-023-02422-6.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41597-023-02422-6",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41597-023-02422-6.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     19
+    ]
+   ],
+   "date-time": "2023-12-19T20:59:11Z",
+   "timestamp": 1703019551000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41597-023-02422-6"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     24
+    ]
+   ]
+  },
+  "references-count": 23,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "2422"
+  ],
+  "URL": "https://doi.org/10.1038/s41597-023-02422-6",
+  "relation": {
+   "references": [
+    {
+     "id-type": "doi",
+     "id": "10.48723/w728-p041",
+     "asserted-by": "subject"
+    }
+   ]
+  },
+  "ISSN": [
+   "2052-4463"
+  ],
+  "issn-type": [
+   {
+    "value": "2052-4463",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     24
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "16 January 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "27 July 2023",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "24 August 2023",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "M.R., J.H. are co-founders and shareholders of Stratipath.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "562"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4386121230",
+  "title": "A Multi-Stain Breast Cancer Histological Whole-Slide-Image Data Set from Routine Diagnostics",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41597-023-02422-6.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41597-023-02422-6",
+   "doi": "https://doi.org/10.1038/s41597-023-02422-6",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41597-023-02422-6",
+   "pdf_url": "https://www.nature.com/articles/s41597-023-02422-6.pdf",
+   "source": {
+    "id": "https://openalex.org/S2607323502",
+    "display_name": "Scientific Data",
+    "issn_l": "2052-4463",
+    "issn": [
+     "2052-4463"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Data",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4386121230",
+   "doi": "https://doi.org/10.1038/s41597-023-02422-6",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37620357"
+  },
+  "type": "data-paper",
+  "cited_by_count": 23
+ },
+ "europepmc": {
+  "pmid": "37620357",
+  "pmcid": "PMC10449765",
+  "title": "A Multi-Stain Breast Cancer Histological Whole-Slide-Image Data Set from Routine Diagnostics.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2023",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "10",
+   "journalIssueId": 3609009,
+   "dateOfPublication": "2023 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "Sci Data",
+    "title": "Scientific data",
+    "essn": "2052-4463",
+    "issn": "2052-4463",
+    "isoabbreviation": "Sci Data",
+    "nlmid": "101640192"
+   },
+   "printPublicationDate": "2023-08-01"
+  }
+ }
+}

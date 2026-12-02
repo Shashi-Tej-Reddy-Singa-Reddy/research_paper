@@ -1,0 +1,858 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:06Z",
+   "timestamp": 1791220446009,
+   "version": "4.1.0"
+  },
+  "reference-count": 23,
+  "publisher": "Elsevier BV",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       1
+      ]
+     ],
+     "date-time": "2025-02-01T00:00:00Z",
+     "timestamp": 1738368000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       2,
+       1
+      ]
+     ],
+     "date-time": "2025-02-01T00:00:00Z",
+     "timestamp": 1738368000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2024-12-30T00:00:00Z",
+     "timestamp": 1735516800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "esmoopen.com",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "ESMO Open"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.esmoop.2024.104127",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     31
+    ]
+   ],
+   "date-time": "2025-01-31T15:30:56Z",
+   "timestamp": 1738337456000
+  },
+  "page": "104127",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 30,
+  "title": [
+   "Interobserver consistency and diagnostic challenges in HER2-ultralow breast cancer: a multicenter study"
+  ],
+  "prefix": "10.1016",
+  "volume": "10",
+  "author": [
+   {
+    "given": "S.",
+    "family": "Wu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.",
+    "family": "Shang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Z.",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "H.",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "X.",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Z.",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Y.",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Zhao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Yue",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.",
+    "family": "He",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.",
+    "family": "Miao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Y.",
+    "family": "Sang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J.",
+    "family": "Yan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "W.",
+    "family": "Pang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Q.",
+    "family": "Shao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Y.",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Zhao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "X.",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "P.",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Cai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "B.",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "X.",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Y.",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "17",
+    "key": "10.1016/j.esmoop.2024.104127_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1887",
+    "DOI": "10.1200/JCO.19.02318",
+    "article-title": "Antitumor activity and safety of trastuzumab deruxtecan in patients with HER2-low-expressing advanced breast cancer: results from a phase Ib study",
+    "volume": "38",
+    "author": "Modi",
+    "year": "2020",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.esmoop.2024.104127_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N\u00a0Engl J Med"
+   },
+   {
+    "issue": "suppl 17",
+    "key": "10.1016/j.esmoop.2024.104127_bib4",
+    "volume": "42",
+    "author": "Curigliano",
+    "year": "2024",
+    "journal-title": "J\u00a0Clinl Oncol"
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.esmoop.2024.104127_bib5",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: ASCO-College of American Pathologists Guideline Update",
+    "volume": "41",
+    "author": "Wolff",
+    "year": "2023",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.esmoop.2024.104127_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.1016/j.breast.2023.06.005",
+    "article-title": "Concordance of HER2-low scoring in breast carcinoma among expert pathologists in the United Kingdom and the republic of Ireland - on behalf of the UK national coordinating committee for breast pathology",
+    "volume": "70",
+    "author": "Zaakouk",
+    "year": "2023",
+    "journal-title": "Breast"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.esmoop.2024.104127_bib7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2022.100032",
+    "article-title": "Multi-institutional assessment of pathologist scoring HER2 immunohistochemistry",
+    "volume": "36",
+    "author": "Robbins",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.esmoop.2024.104127_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "159",
+    "DOI": "10.2307/2529310",
+    "article-title": "The measurement of observer agreement for categorical data",
+    "volume": "33",
+    "author": "Landis",
+    "year": "1977",
+    "journal-title": "Biometrics"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.esmoop.2024.104127_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "article-title": "Examination of low ERBB2 protein expression in breast cancer tissue",
+    "volume": "8",
+    "author": "Fernandez",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.esmoop.2024.104127_bib10",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.esmoop.2023.101615",
+    "article-title": "Retrospective study to estimate the prevalence and describe the clinicopathological characteristics, treatments received, and outcomes of HER2-low breast cancer",
+    "volume": "8",
+    "author": "Viale",
+    "year": "2023",
+    "journal-title": "ESMO Open"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.esmoop.2024.104127_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.1186/s13000-018-0696-x",
+    "article-title": "Physical basis of the \u2018magnification rule\u2019 for standardized immunohistochemical scoring of HER2 in breast and gastric cancer",
+    "volume": "13",
+    "author": "Scheel",
+    "year": "2018",
+    "journal-title": "Diagn Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.esmoop.2024.104127_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "31",
+    "DOI": "10.1186/s13058-024-01784-y",
+    "article-title": "Augmented interpretation of HER2, ER, and PR in breast cancer by artificial intelligence analyzer: enhancing interobserver agreement through a reader study of 201 cases",
+    "volume": "26",
+    "author": "Jung",
+    "year": "2024",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.esmoop.2024.104127_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "367",
+    "DOI": "10.1007/s10549-015-3475-3",
+    "article-title": "Optimizing HER2 assessment in breast cancer: application of automated image analysis",
+    "volume": "152",
+    "author": "Holten-Rossing",
+    "year": "2015",
+    "journal-title": "Breast Cancer Res Treat"
+   },
+   {
+    "key": "10.1016/j.esmoop.2024.104127_bib14",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/srep45938",
+    "article-title": "Relevance of deep learning to facilitate the diagnosis of HER2 status in breast cancer",
+    "volume": "7",
+    "author": "Vandenberghe",
+    "year": "2017",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.esmoop.2024.104127_bib15",
+    "first-page": "35",
+    "article-title": "Analysis of image feature characteristics for automated scoring of HER2 in histology slides",
+    "volume": "5",
+    "author": "Mukundan",
+    "year": "2019",
+    "journal-title": "J\u00a0Imag"
+   },
+   {
+    "issue": "14",
+    "key": "10.1016/j.esmoop.2024.104127_bib16",
+    "first-page": "147",
+    "article-title": "Weakly-supervised classification of HER2 expression in breast cancer haematoxylin and eosin stained slides",
+    "volume": "10",
+    "author": "Oliveira",
+    "year": "2020",
+    "journal-title": "Appl Sci (Basel)"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.esmoop.2024.104127_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "899",
+    "DOI": "10.1093/ajcp/aqab206",
+    "article-title": "Quantitative image analysis as an adjunct to manual scoring of ER, PgR, and HER2 in invasive breast carcinoma",
+    "volume": "157",
+    "author": "Yousif",
+    "year": "2022",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.esmoop.2024.104127_bib18",
+    "doi-asserted-by": "crossref",
+    "first-page": "168",
+    "DOI": "10.3390/diagnostics13010168",
+    "article-title": "Determining HER2 status by artificial intelligence: an investigation of primary, metastatic, and HER2 low breast tumors",
+    "volume": "13",
+    "author": "Palm",
+    "year": "2023",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.esmoop.2024.104127_bib19",
+    "doi-asserted-by": "crossref",
+    "first-page": "912",
+    "DOI": "10.1111/his.14877",
+    "article-title": "Digital image analysis and assisted reading of the HER2 score display reduced concordance: pitfalls in the categorisation of HER2-low breast cancer",
+    "volume": "82",
+    "author": "Sode",
+    "year": "2023",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.esmoop.2024.104127_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "705",
+    "DOI": "10.1007/s12282-024-01585-3",
+    "article-title": "Concordance of HER2 status between core needle biopsy and surgical resection specimens of breast cancer: an analysis focusing on the HER2-low status",
+    "volume": "31",
+    "author": "Na",
+    "year": "2024",
+    "journal-title": "Breast Cancer"
+   },
+   {
+    "issue": "suppl 16",
+    "key": "10.1016/j.esmoop.2024.104127_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1005",
+    "DOI": "10.1200/JCO.2023.41.16_suppl.1005",
+    "article-title": "Dynamic HER2-low status among patients with triple negative breast cancer (TNBC): the impact of repeat biopsies",
+    "volume": "41",
+    "author": "Bar",
+    "year": "2023",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.esmoop.2024.104127_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "685",
+    "DOI": "10.1007/s00428-022-03378-5",
+    "article-title": "Comparison of HercepTest\u2122 mAb pharmDx (Dako Omnis, GE001) with Ventana PATHWAY anti-HER-2/neu (4B5) in breast cancer: correlation with HER2 amplification and HER2 low status",
+    "volume": "481",
+    "author": "R\u00fcschoff",
+    "year": "2022",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.esmoop.2024.104127_bib23",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2023.100408",
+    "article-title": "Correlation of HER2 protein level with mRNA level quantified by RNAscope in breast cancer",
+    "volume": "37",
+    "author": "Li",
+    "year": "2024",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "suppl 16",
+    "key": "10.1016/j.esmoop.2024.104127_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "1115",
+    "DOI": "10.1200/JCO.2024.42.16_suppl.1115",
+    "article-title": "Identification of HER2 ultra-low based on an artificial intelligence (AI)-powered HER2 subcellular quantification from HER2 immunohistochemistry images",
+    "volume": "42",
+    "author": "Jung",
+    "year": "2024",
+    "journal-title": "J\u00a0Clin Oncol"
+   }
+  ],
+  "container-title": [
+   "ESMO Open"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2059702924018982?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2059702924018982?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     21
+    ]
+   ],
+   "date-time": "2025-02-21T07:46:47Z",
+   "timestamp": 1740124007000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2059702924018982"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2
+    ]
+   ]
+  },
+  "references-count": 23,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S2059702924018982"
+  ],
+  "URL": "https://doi.org/10.1016/j.esmoop.2024.104127",
+  "relation": {},
+  "ISSN": [
+   "2059-7029"
+  ],
+  "issn-type": [
+   {
+    "value": "2059-7029",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     2
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Interobserver consistency and diagnostic challenges in HER2-ultralow breast cancer: a multicenter study",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "ESMO Open",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.esmoop.2024.104127",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2025 The Authors. Published by Elsevier Ltd on behalf of European Society for Medical Oncology.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "104127"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4407011370",
+  "title": "Interobserver consistency and diagnostic challenges in HER2-ultralow breast cancer: a multicenter study",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1016/j.esmoop.2024.104127",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.esmoop.2024.104127",
+   "doi": "https://doi.org/10.1016/j.esmoop.2024.104127",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.esmoop.2024.104127",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210217024",
+    "display_name": "ESMO Open",
+    "issn_l": "2059-7029",
+    "issn": [
+     "2059-7029"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "doyens",
+     "jufo-2",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-40",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ESMO Open",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4407011370",
+   "doi": "https://doi.org/10.1016/j.esmoop.2024.104127",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39891991"
+  },
+  "type": "article",
+  "cited_by_count": 29
+ },
+ "europepmc": {
+  "pmid": "39891991",
+  "pmcid": "PMC11841085",
+  "title": "Interobserver consistency and diagnostic challenges in HER2-ultralow breast cancer: a multicenter study.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "2",
+   "volume": "10",
+   "journalIssueId": 3897572,
+   "dateOfPublication": "2025 Feb",
+   "monthOfPublication": 2,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "ESMO Open",
+    "title": "ESMO open",
+    "essn": "2059-7029",
+    "issn": "2059-7029",
+    "isoabbreviation": "ESMO Open",
+    "nlmid": "101690685"
+   },
+   "printPublicationDate": "2025-02-01"
+  }
+ }
+}

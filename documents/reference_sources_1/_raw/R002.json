@@ -1,0 +1,477 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     25
+    ]
+   ],
+   "date-time": "2026-10-25T02:36:20Z",
+   "timestamp": 1792895780965,
+   "version": "4.5.0"
+  },
+  "reference-count": 16,
+  "publisher": "American Society of Clinical Oncology (ASCO)",
+  "issue": "22",
+  "content-domain": {
+   "domain": [
+    "ascopubs.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "JCO"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>PURPOSE</jats:title>\n                    <jats:p>To update ASCO\u2013College of American Pathologists (CAP) recommendations for human epidermal growth factor receptor 2 (HER2) testing in breast cancer. The Panel is aware that a new generation of antibody-drug conjugates (ADCs) targeting the HER2 protein is active against breast cancers that lack protein overexpression or gene amplification.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>METHODS</jats:title>\n                    <jats:p>An Update Panel conducted a systematic literature review to identify signals for updating recommendations.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>RESULTS</jats:title>\n                    <jats:p>The search identified 173 abstracts. Of five potential publications reviewed, none constituted a signal for revising existing recommendations.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>RECOMMENDATIONS</jats:title>\n                    <jats:p>The 2018 ASCO-CAP recommendations for HER2 testing are affirmed.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>DISCUSSION</jats:title>\n                    <jats:p>HER2 testing guidelines have focused on identifying HER2 protein overexpression or gene amplification in breast cancer to identify patients for therapies that disrupt HER2 signaling. This update acknowledges a new indication for trastuzumab deruxtecan when HER2 is not overexpressed or amplified but is immunohistochemistry (IHC) 1+ or 2+ without amplification by in situ hybridization. Clinical trial data on tumors that tested IHC 0 are limited (excluded from DESTINY-Breast04), and evidence is lacking that these cancers behave differently or do not respond similarly to newer HER2 ADCs. Although current data do not support a new IHC 0 versus 1+ prognostic or predictive threshold for response to trastuzumab deruxtecan, this threshold is now relevant because of the trial entry criteria that supported its new regulatory approval. Therefore, while it is premature to create new result categories of HER2 expression (eg, HER2-Low, HER2-Ultra-Low), best practices to distinguish IHC 0 from 1+ are now clinically relevant. This Update affirms prior HER2 reporting recommendations and offers a new HER2 testing reporting comment to highlight the current relevance of IHC 0 versus 1+ results and best practice recommendations to distinguish these often subtle differences. Additional information is available at www.asco.org/breast-cancer-guidelines .</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1200/jco.22.02864",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     7
+    ]
+   ],
+   "date-time": "2023-06-07T10:29:14Z",
+   "timestamp": 1686133754000
+  },
+  "page": "3867-3872",
+  "update-policy": "https://doi.org/10.1200/crossmark",
+  "source": "Crossref",
+  "is-referenced-by-count": 726,
+  "title": [
+   "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO\u2013College of American Pathologists Guideline Update"
+  ],
+  "prefix": "10.1200",
+  "volume": "41",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-3734-1063",
+    "authenticated-orcid": false,
+    "given": "Antonio C.",
+    "family": "Wolff",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Johns Hopkins Sidney Kimmel Comprehensive Cancer Center, Baltimore, MD"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5372-0085",
+    "authenticated-orcid": false,
+    "given": "Mark R.",
+    "family": "Somerfield",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "American Society of Clinical Oncology, Alexandria, VA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4122-744X",
+    "authenticated-orcid": false,
+    "given": "Mitchell",
+    "family": "Dowsett",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "The Royal Marsden NHS Foundation Trust, London, United Kingdom"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9676-3261",
+    "authenticated-orcid": false,
+    "given": "M. Elizabeth H.",
+    "family": "Hammond",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Intermountain Healthcare and University of Utah School of Medicine, Salt Lake City, UT"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3620-7575",
+    "authenticated-orcid": false,
+    "given": "Daniel F.",
+    "family": "Hayes",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Michigan, Ann Arbor, MI"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8195-3206",
+    "authenticated-orcid": false,
+    "given": "Lisa M.",
+    "family": "McShane",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "National Cancer Institute, Bethesda, MD"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4674-9039",
+    "authenticated-orcid": false,
+    "given": "Thomas J.",
+    "family": "Saphner",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Vince Lombardi Cancer Clinic, Two Rivers, WI"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patricia A.",
+    "family": "Spears",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of North Carolina, Chapel Hill, NC"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kimberly H.",
+    "family": "Allison",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Stanford University School of Medicine, Stanford, CA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "233",
+  "reference": [
+   {
+    "key": "b1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2006.09.2775"
+   },
+   {
+    "key": "b2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2013.50.9984"
+   },
+   {
+    "key": "b3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2018.77.8738"
+   },
+   {
+    "key": "b4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.7326/0003-4819-147-4-200708210-00179"
+   },
+   {
+    "key": "b5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2203690"
+   },
+   {
+    "key": "b7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1001/jamaoncol.2021.7239"
+   },
+   {
+    "key": "b8",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41523-021-00343-4"
+   },
+   {
+    "key": "b9",
+    "first-page": "1177",
+    "volume": "8",
+    "author": "Tarantino P",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "b10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMe2206661"
+   },
+   {
+    "key": "b11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41374-022-00804-9"
+   },
+   {
+    "key": "b12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.ejca.2021.06.033"
+   },
+   {
+    "key": "b13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41523-020-00208-2"
+   },
+   {
+    "key": "b14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1126/science.2470152"
+   },
+   {
+    "key": "b15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2016.70.1474"
+   },
+   {
+    "key": "b16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2017.75.2311"
+   },
+   {
+    "key": "b17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.22.01533"
+   }
+  ],
+  "container-title": [
+   "Journal of Clinical Oncology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO.22.02864",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     27
+    ]
+   ],
+   "date-time": "2023-07-27T18:02:05Z",
+   "timestamp": 1690480925000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ascopubs.org/doi/10.1200/JCO.22.02864"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     1
+    ]
+   ]
+  },
+  "references-count": 16,
+  "journal-issue": {
+   "issue": "22",
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      8,
+      1
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1200/JCO.22.02864"
+  ],
+  "URL": "https://doi.org/10.1200/jco.22.02864",
+  "relation": {},
+  "ISSN": [
+   "0732-183X",
+   "1527-7755"
+  ],
+  "issn-type": [
+   {
+    "value": "0732-183X",
+    "type": "print"
+   },
+   {
+    "value": "1527-7755",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     8,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2022-12-19",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2023-03-08",
+    "order": 1,
+    "name": "revised",
+    "label": "Revised",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2023-03-29",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2023-06-07",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4379600909",
+  "title": "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO\u2013College of American Pathologists Guideline Update",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4379600909",
+   "doi": "https://doi.org/10.1200/jco.22.02864",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37284804"
+  },
+  "type": "article",
+  "cited_by_count": 706
+ },
+ "europepmc": {
+  "pmid": "37284804",
+  "pmcid": null,
+  "title": "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO-College of American Pathologists Guideline Update.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2023",
+  "journalInfo": {
+   "issue": "22",
+   "volume": "41",
+   "journalIssueId": 3606929,
+   "dateOfPublication": "2023 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "J Clin Oncol",
+    "title": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+    "essn": "1527-7755",
+    "issn": "0732-183X",
+    "isoabbreviation": "J Clin Oncol",
+    "nlmid": "8309333"
+   },
+   "printPublicationDate": "2023-08-01"
+  }
+ }
+}

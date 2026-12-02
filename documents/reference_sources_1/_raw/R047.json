@@ -1,0 +1,515 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     25
+    ]
+   ],
+   "date-time": "2026-07-25T04:02:41Z",
+   "timestamp": 1784952161017,
+   "version": "3.55.0"
+  },
+  "reference-count": 26,
+  "publisher": "Wiley",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       6
+      ]
+     ],
+     "date-time": "2025-03-06T00:00:00Z",
+     "timestamp": 1741219200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 5,
+    "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "pathsocjournals.onlinelibrary.wiley.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "The Journal of Pathology CR"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>Breast cancer affects millions globally, necessitating precise biomarker testing for effective treatment. HER2 testing is crucial for guiding therapy, particularly with novel antibody\u2010drug conjugates (ADCs) like trastuzumab deruxtecan, which shows promise for breast cancers with low HER2 expression. Current HER2 testing methods, including immunohistochemistry (IHC) and <jats:italic>in situ</jats:italic> hybridization (ISH), have limitations. IHC, a semi\u2010quantitative assay, is prone to interobserver variability. While ISH provides higher precision than IHC, it remains more resource\u2010intensive in terms of cost and workflow. However, turnaround time is typically faster than that of other advanced molecular methods such as next\u2010generation sequencing. We adapted the clustering\u2010constrained\u2010attention multiple\u2010instance deep learning model to improve IHC testing and reduce dependence on reflex fluorescence ISH (FISH) tests. Using 5,731 HER2 IHC images, including 592 cases with FISH testing, we trained two models: one for predicting HER2 scores from IHC images and another for predicting FISH scores from equivocal cases. The HER2 IHC score prediction model achieved 91%\u2009\u00b1\u20090.01 overall accuracy and a receiver operating characteristic (ROC) area under the curve (AUC) of 0.98\u2009\u00b1\u20090.01. The FISH score prediction model had an ROC AUC of 0.84\u2009\u00b1\u20090.07, with sensitivity at 0.37\u2009\u00b1\u20090.13 and specificity at 0.96\u2009\u00b1\u20090.03. External validation on cases from 203 institutions showed similar performance. The HER2 IHC model maintained a 91%\u2009\u00b1\u20090.01 accuracy and an ROC AUC of 0.98\u2009\u00b1\u20090.01, while the FISH model had an ROC AUC of 0.75\u2009\u00b1\u20090.03, with sensitivity at 0.28\u2009\u00b1\u20090.04 and specificity at 0.93\u2009\u00b1\u20090.01. Our model advances HER2 scoring by reducing subjectivity and variability in current scoring methods. Despite lower accuracy and sensitivity in the FISH prediction model, it may be a beneficial option for settings where reflex FISH testing is unavailable or prohibitive. With high specificity, our model can serve as an effective screening tool, enhancing breast cancer diagnosis and treatment selection.</jats:p>",
+  "DOI": "10.1002/2056-4538.70024",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     12
+    ]
+   ],
+   "date-time": "2025-03-12T05:38:01Z",
+   "timestamp": 1741757881000
+  },
+  "update-policy": "https://doi.org/10.1002/crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "Enhancing <scp>HER2</scp> testing in breast cancer: predicting fluorescence <i>in situ</i> hybridization (<scp>FISH</scp>) scores from immunohistochemistry images via deep learning"
+  ],
+  "prefix": "10.1002",
+  "volume": "11",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0006-2181-9084",
+    "authenticated-orcid": false,
+    "given": "Daniel O",
+    "family": "Macaulay",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Division of Computational Pathology and AI, Department of Laboratory Medicine and Pathology Mayo Clinic  Rochester MN USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wenchao",
+    "family": "Han",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Computational Pathology and AI, Department of Laboratory Medicine and Pathology Mayo Clinic  Rochester MN USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mark D",
+    "family": "Zarella",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Computational Pathology and AI, Department of Laboratory Medicine and Pathology Mayo Clinic  Rochester MN USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chris A",
+    "family": "Garcia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Computational Pathology and AI, Department of Laboratory Medicine and Pathology Mayo Clinic  Rochester MN USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas E",
+    "family": "Tavolara",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Computational Pathology and AI, Department of Laboratory Medicine and Pathology Mayo Clinic  Rochester MN USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "311",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     6
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_2_7_2_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5858/arpa.2023-0950-SA"
+   },
+   {
+    "key": "e_1_2_7_3_1",
+    "first-page": "139",
+    "article-title": "Targeting HER2 in breast cancer: new drugs and paradigms on the horizon",
+    "volume": "2",
+    "author": "Tarantino P",
+    "year": "2021",
+    "journal-title": "Explor Target Anti\u2010Tumor Ther"
+   },
+   {
+    "key": "e_1_2_7_4_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2203690"
+   },
+   {
+    "key": "e_1_2_7_5_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1177/17588359231152842"
+   },
+   {
+    "key": "e_1_2_7_6_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.19.02318"
+   },
+   {
+    "key": "e_1_2_7_7_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/cncr.28710"
+   },
+   {
+    "key": "e_1_2_7_8_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1309/AJCP4A7KTAYHZSOE"
+   },
+   {
+    "key": "e_1_2_7_9_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1600-0463.2011.02871.x"
+   },
+   {
+    "key": "e_1_2_7_10_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/path.6163"
+   },
+   {
+    "key": "e_1_2_7_11_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41416-020-01122-x"
+   },
+   {
+    "key": "e_1_2_7_12_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/s13058-020-1248-3"
+   },
+   {
+    "key": "e_1_2_7_13_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.jpi.2023.100343"
+   },
+   {
+    "key": "e_1_2_7_14_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.SABCS23-PO2-07-05"
+   },
+   {
+    "key": "e_1_2_7_15_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1097/PAI.0000000000001079"
+   },
+   {
+    "key": "e_1_2_7_16_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41551-020-00682-w"
+   },
+   {
+    "key": "e_1_2_7_17_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10549-015-3475-3"
+   },
+   {
+    "key": "e_1_2_7_18_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2022.100009"
+   },
+   {
+    "key": "e_1_2_7_19_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2022.100032"
+   },
+   {
+    "key": "e_1_2_7_20_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "FiliotA GhermiR OlivierA et al.Scaling self\u2010supervised learning for histopathology with masked image modeling. medRxiv 2023.https://doi.org/10.1101/2023.07.21.23292757.",
+    "DOI": "10.1101/2023.07.21.23292757"
+   },
+   {
+    "key": "e_1_2_7_21_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/app10144728"
+   },
+   {
+    "key": "e_1_2_7_22_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-023-36811-z"
+   },
+   {
+    "key": "e_1_2_7_23_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-019-0508-1"
+   },
+   {
+    "key": "e_1_2_7_24_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-024-02857-3"
+   },
+   {
+    "key": "e_1_2_7_25_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.compmedimag.2011.02.006"
+   },
+   {
+    "key": "e_1_2_7_26_1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/jimaging8080213"
+   },
+   {
+    "key": "e_1_2_7_27_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "TavolaraTE NiaziMKK TozbikianG et al.Predicting HER2 scores from registered HER2 and H&E images. InProceedings of SPIE 12039 Medical Imaging 2022: Digital and Computational Pathology 2022; 120390C.https://doi.org/10.1117/12.2612878.",
+    "DOI": "10.1117/12.2612878"
+   }
+  ],
+  "container-title": [
+   "The Journal of Pathology: Clinical Research"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://pathsocjournals.onlinelibrary.wiley.com/doi/pdf/10.1002/2056-4538.70024",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2025-10-12T17:58:41Z",
+   "timestamp": 1760291921000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://pathsocjournals.onlinelibrary.wiley.com/doi/10.1002/2056-4538.70024"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1002/2056-4538.70024"
+  ],
+  "URL": "https://doi.org/10.1002/2056-4538.70024",
+  "archive": [
+   "Portico"
+  ],
+  "relation": {},
+  "ISSN": [
+   "2056-4538",
+   "2056-4538"
+  ],
+  "issn-type": [
+   {
+    "value": "2056-4538",
+    "type": "print"
+   },
+   {
+    "value": "2056-4538",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2024-07-23",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-02-18",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-03-06",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ],
+  "article-number": "e70024"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4408245038",
+  "title": "Enhancing HER2 testing in breast cancer: predicting fluorescence in situ hybridization ( FISH ) scores from immunohistochemistry images via deep learning",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1002/2056-4538.70024",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1002/2056-4538.70024",
+   "doi": "https://doi.org/10.1002/2056-4538.70024",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/2056-4538.70024",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210226208",
+    "display_name": "The Journal of Pathology Clinical Research",
+    "issn_l": "2056-4538",
+    "issn": [
+     "2056-4538"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "The Journal of Pathology: Clinical Research",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408245038",
+   "doi": "https://doi.org/10.1002/2056-4538.70024",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40050230"
+  },
+  "type": "article",
+  "cited_by_count": 6
+ },
+ "europepmc": {
+  "pmid": "40050230",
+  "pmcid": "PMC11884934",
+  "title": "Enhancing HER2 testing in breast cancer: predicting fluorescence in situ hybridization (FISH) scores from immunohistochemistry images via deep learning.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "2",
+   "volume": "11",
+   "journalIssueId": 3903152,
+   "dateOfPublication": "2025 Mar",
+   "monthOfPublication": 3,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "J Pathol Clin Res",
+    "title": "The journal of pathology. Clinical research",
+    "essn": "2056-4538",
+    "issn": "2056-4538",
+    "isoabbreviation": "J Pathol Clin Res",
+    "nlmid": "101658534"
+   },
+   "printPublicationDate": "2025-03-01"
+  }
+ }
+}

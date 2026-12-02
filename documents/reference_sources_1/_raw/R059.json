@@ -1,0 +1,837 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     17
+    ]
+   ],
+   "date-time": "2026-09-17T06:26:45Z",
+   "timestamp": 1789626405918,
+   "version": "build-2803163510"
+  },
+  "reference-count": 34,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2022-01-01T00:00:00Z",
+     "timestamp": 1640995200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2022-01-01T00:00:00Z",
+     "timestamp": 1640995200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       9,
+       22
+      ]
+     ],
+     "date-time": "2022-09-22T00:00:00Z",
+     "timestamp": 1663804800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 264,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Pathology Informatics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jpi.2022.100145",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     9,
+     24
+    ]
+   ],
+   "date-time": "2022-09-24T11:46:20Z",
+   "timestamp": 1664019980000
+  },
+  "page": "100145",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 42,
+  "special_numbering": "C",
+  "title": [
+   "Stain normalization in digital pathology: Clinical multi-center evaluation of image quality"
+  ],
+  "prefix": "10.1016",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Nicola",
+    "family": "Michielli",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alessandro",
+    "family": "Caputo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Manuela",
+    "family": "Scotto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alessandro",
+    "family": "Mogetta",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Orazio Antonino Maria",
+    "family": "Pennisi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Filippo",
+    "family": "Molinari",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Davide",
+    "family": "Balmativola",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martino",
+    "family": "Bosco",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alessandro",
+    "family": "Gambella",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jasna",
+    "family": "Metovic",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniele",
+    "family": "Tota",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Laura",
+    "family": "Carpenito",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paolo",
+    "family": "Gasparri",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Massimo",
+    "family": "Salvi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "11",
+    "key": "10.1016/j.jpi.2022.100145_bb0005",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/diagnostics11112167",
+    "article-title": "Best practice recommendations for the implementation of a digital pathology workflow in the anatomic pathology laboratory by the European Society of Digital and Integrative Pathology (ESDIP)",
+    "volume": "11",
+    "author": "Fraggetta",
+    "year": "2021",
+    "journal-title": "Diagnostics."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2022.100145_bb0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "777",
+    "DOI": "10.1111/his.13673",
+    "article-title": "Validation of a whole-slide image-based teleconsultation network",
+    "volume": "73",
+    "author": "Baidoshvili",
+    "year": "2018",
+    "journal-title": "Histopathology."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2022.100145_bb0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.5858/arpa.2018-0541-OA",
+    "article-title": "Complete digital pathology for routine histopathology diagnosis in a multicenter hospital network",
+    "volume": "144",
+    "author": "Retamero",
+    "year": "2020",
+    "journal-title": "Arch Pathol Lab Med."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2022.100145_bb0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "e253",
+    "DOI": "10.1016/S1470-2045(19)30154-8",
+    "article-title": "Digital pathology and artificial intelligence",
+    "volume": "20",
+    "author": "Niazi",
+    "year": "2019",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "100138",
+    "DOI": "10.1016/j.jpi.2022.100138",
+    "article-title": "Artificial intelligence as a tool for diagnosis in digital pathology whole slide images: a systematic review",
+    "author": "Rodriguez",
+    "year": "2022",
+    "journal-title": "J Pathol Inform."
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.jpi.2022.100145_bb0030",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/diagnostics11101916",
+    "article-title": "A survival guide for the rapid transition to a fully digital workflow: the \u201ccaltagirone example.\u201d",
+    "volume": "11",
+    "author": "Fraggetta",
+    "year": "2021",
+    "journal-title": "Diagnostics."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0035",
+    "series-title": "2020 International Conference on Machine Vision and Image Processing (MVIP)",
+    "first-page": "1",
+    "article-title": "Pix2pix-based stain-to-stain translation: a solution for robust stain normalization in histopathology images analysis",
+    "author": "Salehi",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0040",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jpi.2022.100127",
+    "article-title": "Impact of scanner variability on lymph node segmentation in computational pathology",
+    "volume": "13",
+    "author": "Khan",
+    "year": "2022",
+    "journal-title": "J Pathol Inform."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2022.100145_bb0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "14398",
+    "DOI": "10.1038/s41598-020-71420-0",
+    "article-title": "Impact of rescanning and normalization on convolutional neural network performance in multi-center, whole-slide classification of prostate cancer",
+    "volume": "10",
+    "author": "Swiderska-Chadaj",
+    "year": "2020",
+    "journal-title": "Sci Rep."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0050",
+    "series-title": "Pre-Analytics of Pathological Specimens in Oncology",
+    "first-page": "65",
+    "article-title": "Current projects in pre-analytics: where to go?",
+    "author": "Sapino",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0055",
+    "first-page": "104",
+    "article-title": "Tissues under-vacuum to overcome suboptimal preservation",
+    "volume": "52",
+    "author": "Annaratone",
+    "year": "2019",
+    "journal-title": "Nat Biotechnol."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.jpi.2022.100145_bb0060",
+    "doi-asserted-by": "crossref",
+    "first-page": "1962",
+    "DOI": "10.1109/TMI.2016.2529665",
+    "article-title": "Structure-preserving color normalization and sparse stain separation for histological images",
+    "volume": "35",
+    "author": "Vahadane",
+    "year": "2016",
+    "journal-title": "IEEE Trans Med Imaging."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0065",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cmpb.2020.105506",
+    "article-title": "Stain Color Adaptive Normalization (SCAN) algorithm: separation and standardization of histological stains in digital pathology",
+    "volume": "193",
+    "author": "Salvi",
+    "year": "2020",
+    "journal-title": "Comput Methods Programs Biomed."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0070",
+    "series-title": "Machine Learning for Medical Image Reconstruction",
+    "first-page": "153",
+    "article-title": "Stain style transfer of histopathology images via structure-preserved generative learning",
+    "author": "Liang",
+    "year": "2020"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.jpi.2022.100145_bb0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "7735",
+    "DOI": "10.1007/s10489-021-02231-7",
+    "article-title": "A new complete color normalization method for H&E stained histopatholgical images",
+    "volume": "51",
+    "author": "Vijh",
+    "year": "2021",
+    "journal-title": "Appl Intell."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2022.100145_bb0080",
+    "doi-asserted-by": "crossref",
+    "first-page": "15",
+    "DOI": "10.1002/path.5797",
+    "article-title": "The utility of color normalization for AI-based diagnosis of hematoxylin and eosin-stained pathology images",
+    "volume": "256",
+    "author": "Boschman",
+    "year": "2022",
+    "journal-title": "J Pathol."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0085",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.4103/jpi.jpi_52_18",
+    "article-title": "Validation of remote digital frozen sections for cancer and transplant intraoperative services",
+    "volume": "9",
+    "author": "Cima",
+    "year": "2018",
+    "journal-title": "J Pathol Inform."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jpi.2022.100145_bb0090",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.trre.2020.100562",
+    "article-title": "Digital pathology for second opinion consultation and donor assessment during organ procurement: review of the literature and guidance for deployment in transplant practice",
+    "volume": "34",
+    "author": "Eccher",
+    "year": "2020",
+    "journal-title": "Transplant Rev (Orlando)."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0095",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2020.104129",
+    "article-title": "The impact of pre- and post-image processing techniques on deep learning frameworks: a comprehensive review for digital pathology image analysis",
+    "volume": "128",
+    "author": "Salvi",
+    "year": "2021",
+    "journal-title": "Comput Biol Med."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0100",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2020.101938",
+    "article-title": "Single image super-resolution for whole slide image using convolutional neural networks and self-supervised color normalization",
+    "volume": "68",
+    "author": "Li",
+    "year": "2021",
+    "journal-title": "Med Image Anal."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0105",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fbioe.2019.00300",
+    "article-title": "Assessing the impact of color normalization in convolutional neural network-based nuclei segmentation frameworks",
+    "volume": "7",
+    "author": "Pontalba",
+    "year": "2019",
+    "journal-title": "Front Bioeng Biotechnol."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2022.100145_bb0110",
+    "doi-asserted-by": "crossref",
+    "first-page": "307",
+    "DOI": "10.1109/JBHI.2020.3046094",
+    "article-title": "The effect of quality control on accuracy of digital pathology image analysis",
+    "volume": "25",
+    "author": "Wright",
+    "year": "2021",
+    "journal-title": "IEEE J Biomed Heal Informatics."
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.jpi.2022.100145_bb0115",
+    "doi-asserted-by": "crossref",
+    "first-page": "2098",
+    "DOI": "10.1038/s41379-021-00859-x",
+    "article-title": "Quality control stress test for deep learning-based diagnostic model in digital pathology",
+    "volume": "34",
+    "author": "Sch\u00f6mig-Markiefka",
+    "year": "2021",
+    "journal-title": "Mod Pathol."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2022.100145_bb0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "404",
+    "DOI": "10.1109/TMI.2015.2476509",
+    "article-title": "Stain specific standardization of whole-slide histopathological images",
+    "volume": "35",
+    "author": "Bejnordi",
+    "year": "2016",
+    "journal-title": "IEEE Trans Med Imaging."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0125",
+    "doi-asserted-by": "crossref",
+    "first-page": "107",
+    "DOI": "10.1016/j.cmpb.2019.01.008",
+    "article-title": "Adaptive color deconvolution for histological WSI normalization",
+    "volume": "170",
+    "author": "Zheng",
+    "year": "2019",
+    "journal-title": "Comput Methods Programs Biomed."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2022.100145_bb0130",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/jimaging7020032",
+    "article-title": "Clinical utility of artificial intelligence algorithms to enhance wide-field optical coherence tomography angiography images",
+    "volume": "7",
+    "author": "Mc Grath",
+    "year": "2021",
+    "journal-title": "J Imaging"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2022.100145_bb0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "497",
+    "DOI": "10.1148/radiology.199.2.8668802",
+    "article-title": "Effect of exposure variation on the clinical utility of chest radiographs",
+    "volume": "199",
+    "author": "Slone",
+    "year": "1996",
+    "journal-title": "Radiology."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2022.100145_bb0140",
+    "doi-asserted-by": "crossref",
+    "first-page": "17",
+    "DOI": "10.1002/path.5864",
+    "article-title": "Computer-extracted features of nuclear morphology in hematoxylin and eosin images distinguish stage II and IV colon tumors",
+    "volume": "257",
+    "author": "Kumar",
+    "year": "2022",
+    "journal-title": "J Pathol."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpi.2022.100145_bb0145",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1177/1010428317694550",
+    "article-title": "Computer-aided prognosis on breast cancer with hematoxylin and eosin histopathology images: a review",
+    "volume": "39",
+    "author": "Chen",
+    "year": "2017",
+    "journal-title": "Tumour Biol J Int Soc Oncodevelopmental Biol Med."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2022.100145_bb0150",
+    "doi-asserted-by": "crossref",
+    "first-page": "17",
+    "DOI": "10.4103/2153-3539.179984",
+    "article-title": "Empirical comparison of color normalization methods for epithelial-stromal classification in H and E images",
+    "volume": "7",
+    "author": "Sethi",
+    "year": "2016",
+    "journal-title": "J Pathol Inform."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0155",
+    "doi-asserted-by": "crossref",
+    "first-page": "42",
+    "DOI": "10.1016/j.micron.2018.07.005",
+    "article-title": "A study about color normalization methods for histopathology images",
+    "volume": "114",
+    "author": "Roy",
+    "year": "2018",
+    "journal-title": "Micron."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0160",
+    "series-title": "2022 IEEE International Conference on Automatic Control and Intelligent Systems (I2CACIS)",
+    "first-page": "147",
+    "article-title": "Performance Analysis of Color Normalization Methods in Histopathology Images",
+    "author": "Yee",
+    "year": "2022"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jpi.2022.100145_bb0165",
+    "doi-asserted-by": "crossref",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "article-title": "A nonlinear mapping approach to stain normalization in digital histopathology images using image-specific color deconvolution",
+    "volume": "61",
+    "author": "Khan",
+    "year": "2014",
+    "journal-title": "IEEE Trans Biomed Eng."
+   },
+   {
+    "key": "10.1016/j.jpi.2022.100145_bb0170",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jpi.2022.100113",
+    "article-title": "Whole slide image data utilization informed by digital diagnosis patterns",
+    "volume": "13",
+    "author": "Ashman",
+    "year": "2022",
+    "journal-title": "J Pathol Inform."
+   }
+  ],
+  "container-title": [
+   "Journal of Pathology Informatics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2153353922007398?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2153353922007398?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     31
+    ]
+   ],
+   "date-time": "2025-10-31T00:46:24Z",
+   "timestamp": 1761871584000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2153353922007398"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "references-count": 34,
+  "alternative-id": [
+   "S2153353922007398"
+  ],
+  "URL": "https://doi.org/10.1016/j.jpi.2022.100145",
+  "relation": {},
+  "ISSN": [
+   "2153-3539"
+  ],
+  "issn-type": [
+   {
+    "value": "2153-3539",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Stain normalization in digital pathology: Clinical multi-center evaluation of image quality",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Pathology Informatics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jpi.2022.100145",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2022 The Author(s). Published by Elsevier Inc. on behalf of Association for Pathology Informatics.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "100145"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4297181163",
+  "title": "Stain normalization in digital pathology: Clinical multi-center evaluation of image quality",
+  "publication_year": 2022,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2153353922007398/pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.jpi.2022.100145",
+   "doi": "https://doi.org/10.1016/j.jpi.2022.100145",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.jpi.2022.100145",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2153353922007398/pdf",
+   "source": {
+    "id": "https://openalex.org/S4210177785",
+    "display_name": "Journal of Pathology Informatics",
+    "issn_l": "2153-3539",
+    "issn": [
+     "2153-3539",
+     "2229-5089"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-70"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Pathology Informatics",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4297181163",
+   "doi": "https://doi.org/10.1016/j.jpi.2022.100145",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/36268060"
+  },
+  "type": "article",
+  "cited_by_count": 45
+ },
+ "europepmc": {
+  "pmid": "36268060",
+  "pmcid": "PMC9577129",
+  "title": "Stain normalization in digital pathology: Clinical multi-center evaluation of image quality.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2022",
+  "journalInfo": {
+   "volume": "13",
+   "journalIssueId": 3307014,
+   "dateOfPublication": "2022 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2022,
+   "journal": {
+    "medlineAbbreviation": "J Pathol Inform",
+    "title": "Journal of pathology informatics",
+    "essn": "2153-3539",
+    "issn": "2229-5089",
+    "isoabbreviation": "J Pathol Inform",
+    "nlmid": "101528849"
+   },
+   "printPublicationDate": "2022-01-01"
+  }
+ }
+}

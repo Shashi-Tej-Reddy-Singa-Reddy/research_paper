@@ -1,0 +1,926 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     9
+    ]
+   ],
+   "date-time": "2025-10-09T00:43:09Z",
+   "timestamp": 1759970589628,
+   "version": "build-2065373602"
+  },
+  "reference-count": 36,
+  "publisher": "MDPI AG",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       23
+      ]
+     ],
+     "date-time": "2025-01-23T00:00:00Z",
+     "timestamp": 1737590400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100009619",
+    "name": "Japan Agency for Medical Research and Development (AMED)",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "21he0422008j0002"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "21he0422008j0002"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100009619",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Cancers"
+  ],
+  "abstract": "<jats:p>Background: Immunohistochemistry (IHC) is crucial for determining cancer treatments. We previously developed a rapid IHC method and have now developed a fully automated rapid IHC stainer (R-Auto). This study aimed to evaluate the clinical reliability of the R-Auto protocol for staining estrogen receptors (ERs) in breast cancer specimens and evaluate the staining performance. Methods: Between January 2015 and June 2020, 188 surgical specimens collected from breast cancer patients treated at our hospital were evaluated via ER staining using R-Auto, conventional manual IHC, and a commercial autostainer. The specimens were scored using Allred scores, after which the staining results were compared between R-Auto and conventional IHC or the commercial autostainer. Weighted kappa coefficients and AC1 statistics were used to assess the agreement between the methods. Results: The AC1 statistic for comparison between R-Auto and conventional IHC was 0.9490 (0.9139\u20130.9841), with a 95.7% agreement rate, and that for comparison between R-Auto and the commercial autostainer was 0.9095 (0.8620\u20130.9570), with a 92.6% agreement. There was, thus, substantial agreement between R-Auto and both conventional IHC and the commercial autostainer. However, R-Auto shortened the time required for IHC from 209 min with conventional IHC to 121 min. Conclusions: R-Auto enables a good staining performance in a shorter time with less effort.</jats:p>",
+  "DOI": "10.3390/cancers17030363",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     23
+    ]
+   ],
+   "date-time": "2025-01-23T05:49:54Z",
+   "timestamp": 1737611394000
+  },
+  "page": "363",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Evaluation of Grading Estrogen Receptors in Breast Cancer Using Fully Automated Rapid Immunohistochemistry Based on Alternating-Current Electric Field Technology"
+  ],
+  "prefix": "10.3390",
+  "volume": "17",
+  "author": [
+   {
+    "given": "Chiaki",
+    "family": "Kudo",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Breast and Endocrine Surgery, Akita University Hospital, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Thoracic and Breast Surgery, Akita Kousei Medical Center, Akita 011-0948, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Kaori",
+    "family": "Terata",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Breast and Endocrine Surgery, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Hiroshi",
+    "family": "Nanjo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Kyoko",
+    "family": "Nomura",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Environmental Health Science and Public Health, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yuko",
+    "family": "Hiroshima",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Eriko",
+    "family": "Takahashi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Breast and Endocrine Surgery, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Ayuko",
+    "family": "Yamaguchi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Breast and Endocrine Surgery, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Hikari",
+    "family": "Konno",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Breast and Endocrine Surgery, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Masaaki",
+    "family": "Onji",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     },
+     {
+      "name": "Department of Breast and Endocrine Surgery, Akita University Hospital, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yuki",
+    "family": "Wakamatsu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yoshihiko",
+    "family": "Kimura",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic and Breast Surgery, Akita Kousei Medical Center, Akita 011-0948, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Shinogu",
+    "family": "Takashima",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Akiyuki",
+    "family": "Wakita",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2729-7284",
+    "authenticated-orcid": false,
+    "given": "Yusuke",
+    "family": "Sato",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yoshihiro",
+    "family": "Minamiya",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4490-7862",
+    "authenticated-orcid": false,
+    "given": "Kazuhiro",
+    "family": "Imai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Thoracic Surgery, Akita University Graduate School of Medicine, Akita 010-8543, Japan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "929",
+    "DOI": "10.1177/14.12.929",
+    "article-title": "Enzyme-labeled antibodies: Preparation and application for the localization of antigens",
+    "volume": "14",
+    "author": "Nakane",
+    "year": "1966",
+    "journal-title": "J. Histochem. Cytochem."
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "577",
+    "DOI": "10.1177/29.4.6166661",
+    "article-title": "Use of avidin-biotin-peroxidase complex (ABC) in immunoperoxidase techniques: A comparison between ABC and unlabeled antibody (PAP) procedures",
+    "volume": "29",
+    "author": "Hsu",
+    "year": "1981",
+    "journal-title": "J. Histochem. Cytochem."
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "first-page": "219",
+    "DOI": "10.1177/32.2.6198355",
+    "article-title": "Immunoenzymatic labeling of monoclonal antibodies using immune complexes of alkaline phosphatase and monoclonal anti-alkaline phosphatase (APAAP complexes)",
+    "volume": "32",
+    "author": "Cordell",
+    "year": "1984",
+    "journal-title": "J. Histochem. Cytochem."
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "first-page": "133",
+    "DOI": "10.1267/ahc.11006",
+    "article-title": "A Novel Immunohistochemical Staining Method Allows Ultrarapid Detection of Lymph Node Micrometastases While Conserving Antibody",
+    "volume": "44",
+    "author": "Toda",
+    "year": "2011",
+    "journal-title": "Acta Histochem Cytochem."
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "first-page": "12",
+    "DOI": "10.1007/s10014-014-0188-y",
+    "article-title": "Erratum to: Rapid immunohistochemistry based on alternating current electric field for intraoperative diagnosis of brain tumors",
+    "volume": "32",
+    "author": "Tanino",
+    "year": "2015",
+    "journal-title": "Brain Tumor Pathol."
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "383",
+    "DOI": "10.1159/000539640",
+    "article-title": "Multiplex Intraoperative Rapid Immunohistochemistry with Noncontact Antibody Mixing for Distinguishing the Histologic Phenotype of Lung Cancer",
+    "volume": "91",
+    "author": "Kuriyama",
+    "year": "2024",
+    "journal-title": "Pathobiology"
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Terata, K., Saito, H., Nanjo, H., Hiroshima, Y., Ito, S., Narita, K., Akagami, Y., Nakamura, R., Konno, H., and Ito, A. (2017). Novel rapid-immunohistochemistry using an alternating current electric field for intraoperative diagnosis of sentinel lymph nodes in breast cancer. Sci. Rep., 7.",
+    "DOI": "10.1038/s41598-017-02883-x"
+   },
+   {
+    "key": "ref_8",
+    "doi-asserted-by": "crossref",
+    "first-page": "25",
+    "DOI": "10.1136/jclinpath-2018-205325",
+    "article-title": "Reagent-saving immunohistochemistry for HER2 using non-contact alternating current electric field mixing",
+    "volume": "72",
+    "author": "Hoshino",
+    "year": "2019",
+    "journal-title": "J. Clin. Pathol."
+   },
+   {
+    "key": "ref_9",
+    "doi-asserted-by": "crossref",
+    "first-page": "1141",
+    "DOI": "10.1038/modpathol.3800165",
+    "article-title": "Improved 1-h rapid immunostaining method using intermittent microwave irradiation: Practicability based on 5 years application in Toyama Medical and Pharmaceutical University Hospital",
+    "volume": "17",
+    "author": "Kumada",
+    "year": "2004",
+    "journal-title": "Modern Pathol."
+   },
+   {
+    "key": "ref_10",
+    "unstructured": "Global Burden of Disease Cancer Collaboration (2019). Global, Regional, and National Cancer Incidence, Mortality, Years of Life Lost, Years Lived with Disability, and Disability-Adjusted Life-Years for 29 Cancer Groups, 1990 to 2017: A Systematic Analysis for the Global Burden of Disease Study. JAMA Oncol., 5, 1749\u20131768."
+   },
+   {
+    "key": "ref_11",
+    "doi-asserted-by": "crossref",
+    "first-page": "30034",
+    "DOI": "10.1038/srep30034",
+    "article-title": "Novel method for rapid in-situ hybridization of HER2 using noncontact alternating-current electric field mixing",
+    "volume": "6",
+    "author": "Saito",
+    "year": "2016",
+    "journal-title": "Sci Rep."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1474",
+    "DOI": "10.1200/JCO.1999.17.5.1474",
+    "article-title": "Estrogen receptor status by immunohistochemistry is superior to the ligand-binding assay for predicting response to adjuvant endocrine therapy in breast cancer",
+    "volume": "17",
+    "author": "Harvey",
+    "year": "1999",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref_13",
+    "unstructured": "Toyama, T., and Yoshimoto, N. (2025, January 15). New treatment strategy for triple-negative breast cancer targeting micro RNA. Grants-in-Aid for Scientific Research. Japan Society for the Promotion of Science; 2012\u20132015. Available online: https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-24591916/24591916seika.pdf."
+   },
+   {
+    "key": "ref_14",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.1348/000711006X126600",
+    "article-title": "Computing Inter-rater Reliability and Its Variance in the Presence of High Agreement",
+    "volume": "61",
+    "author": "Gwet",
+    "year": "2008",
+    "journal-title": "Br. J. Math. Stat. Psychol."
+   },
+   {
+    "key": "ref_15",
+    "doi-asserted-by": "crossref",
+    "first-page": "159",
+    "DOI": "10.2307/2529310",
+    "article-title": "The measurement of observer agreement for categorical data",
+    "volume": "33",
+    "author": "Landis",
+    "year": "1977",
+    "journal-title": "Biometrics"
+   },
+   {
+    "key": "ref_16",
+    "doi-asserted-by": "crossref",
+    "first-page": "988",
+    "DOI": "10.1136/jclinpath-2017-204387",
+    "article-title": "Immunohistochemistry on old archival paraffin blocks: Is there an expiry date?",
+    "volume": "70",
+    "author": "Grillo",
+    "year": "2017",
+    "journal-title": "J. Clin. Pathol."
+   },
+   {
+    "key": "ref_17",
+    "doi-asserted-by": "crossref",
+    "first-page": "93",
+    "DOI": "10.1007/s00418-015-1316-4",
+    "article-title": "Factors affecting immunoreactivity in long-term storage of formalin-fixed paraffin-embedded tissue sections",
+    "volume": "144",
+    "author": "Grillo",
+    "year": "2015",
+    "journal-title": "Histochem Cell Biol."
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "first-page": "219",
+    "DOI": "10.1016/j.ejca.2017.07.041",
+    "article-title": "Interlaboratory variability of Ki67 staining in breast cancer",
+    "volume": "84",
+    "author": "Focke",
+    "year": "2017",
+    "journal-title": "Eur. J. Cancer"
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "first-page": "S123",
+    "DOI": "10.1097/PGP.0000000000000488",
+    "article-title": "Interpretation of p53 immunohistochemistry in endometrial carcinomas: Toward increased reproducibility",
+    "volume": "38",
+    "author": "Ronnett",
+    "year": "2019",
+    "journal-title": "Int. J. Gynecol. Pathol."
+   },
+   {
+    "key": "ref_20",
+    "doi-asserted-by": "crossref",
+    "first-page": "385",
+    "DOI": "10.1007/s00210-009-0395-y",
+    "article-title": "How reliable are G-protein-coupled receptor antibodies?",
+    "volume": "379",
+    "author": "Michel",
+    "year": "2009",
+    "journal-title": "Naunyn Schmiedebergs Arch. Pharmacol."
+   },
+   {
+    "key": "ref_21",
+    "doi-asserted-by": "crossref",
+    "first-page": "747",
+    "DOI": "10.1038/35021093",
+    "article-title": "Molecular portraits of human breast tumors",
+    "volume": "406",
+    "author": "Perou",
+    "year": "2000",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "ref_22",
+    "doi-asserted-by": "crossref",
+    "first-page": "10869",
+    "DOI": "10.1073/pnas.191367098",
+    "article-title": "Gene expression patterns of breast carcinomas distinguish tumor subclasses with clinical implications",
+    "volume": "98",
+    "author": "Perou",
+    "year": "2001",
+    "journal-title": "Proc. Natl. Acad. Sci. USA"
+   },
+   {
+    "key": "ref_23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1736",
+    "DOI": "10.1093/annonc/mdr304",
+    "article-title": "Strategies for subtypes\u2014Dealing with the diversity of breast cancer: Highlights of the St. Gallen International Expert Consensus on the Primary Therapy of Early Breast Cancer 2011",
+    "volume": "22",
+    "author": "Goldhirsch",
+    "year": "2011",
+    "journal-title": "Ann. Oncol."
+   },
+   {
+    "key": "ref_24",
+    "doi-asserted-by": "crossref",
+    "first-page": "2206",
+    "DOI": "10.1093/annonc/mdt303",
+    "article-title": "Personalizing the treatment of women with early breast cancer: Highlights of the St. Gallen International Expert Consensus on the Primary Therapy of Early Breast Cancer 2013",
+    "volume": "24",
+    "author": "Goldhirsch",
+    "year": "2013",
+    "journal-title": "Ann. Oncol."
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "1533",
+    "DOI": "10.1093/annonc/mdv221",
+    "article-title": "Tailoring therapies\u2014Improving the management of early breast cancer: St. Gallen International Expert Consensus on the Primary Therapy of Early Breast Cancer 2015",
+    "volume": "26",
+    "author": "Coates",
+    "year": "2015",
+    "journal-title": "Ann. Oncol."
+   },
+   {
+    "key": "ref_26",
+    "doi-asserted-by": "crossref",
+    "first-page": "2336",
+    "DOI": "10.1056/NEJMoa2108873",
+    "article-title": "21-Gene Assay to Inform Chemotherapy Benefit in Node-Positive Breast Cancer",
+    "volume": "385",
+    "author": "Kalinsky",
+    "year": "2021",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "ref_27",
+    "doi-asserted-by": "crossref",
+    "first-page": "749",
+    "DOI": "10.1634/theoncologist.2019-0744",
+    "article-title": "Impact of Delayed Neoadjuvant Systemic Chemotherapy on Overall Survival Among Patients with Breast Cancer",
+    "volume": "25",
+    "author": "Lei",
+    "year": "2020",
+    "journal-title": "Oncologist"
+   },
+   {
+    "key": "ref_28",
+    "doi-asserted-by": "crossref",
+    "first-page": "1143",
+    "DOI": "10.1056/NEJMoa2115022",
+    "article-title": "Trastuzumab Deruxtecan versus Trastuzumab Emtansine for Breast Cancer",
+    "volume": "386",
+    "author": "Kim",
+    "year": "2022",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "ref_29",
+    "doi-asserted-by": "crossref",
+    "first-page": "1925",
+    "DOI": "10.1056/NEJMoa1607303",
+    "article-title": "Palbociclib and letrozole in advanced breast cancer",
+    "volume": "375",
+    "author": "Finn",
+    "year": "2016",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "ref_30",
+    "doi-asserted-by": "crossref",
+    "first-page": "719",
+    "DOI": "10.1007/s10549-018-05125-4",
+    "article-title": "Palbociclib plus letrozole as first-line therapy in estrogen receptor-positive/human epidermal growth factor receptor 2-negative advanced breast cancer with extended follow-up",
+    "volume": "174",
+    "author": "Rugo",
+    "year": "2019",
+    "journal-title": "Breast Cancer Res. Treat."
+   },
+   {
+    "key": "ref_31",
+    "doi-asserted-by": "crossref",
+    "first-page": "425",
+    "DOI": "10.1016/S1470-2045(15)00613-0",
+    "article-title": "Fulvestrant plus palbociclib versus fulvestrant plus placebo for treatment of hormone-receptor-positive, HER2-negative metastatic breast cancer that progressed on previous endocrine therapy (PALOMA-3): Final analysis of the multicentre, double-blind, phase 3 randomised controlled trial",
+    "volume": "17",
+    "author": "Cristofanilli",
+    "year": "2016",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "ref_32",
+    "doi-asserted-by": "crossref",
+    "first-page": "2875",
+    "DOI": "10.1200/JCO.2017.73.7585",
+    "article-title": "MONARCH 2: Abemaciclib in combination with fulvestrant in women with HR+/HER2- advanced breast cancer who had progressed while receiving endocrine therapy",
+    "volume": "35",
+    "author": "Sledge",
+    "year": "2017",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref_33",
+    "doi-asserted-by": "crossref",
+    "first-page": "1080",
+    "DOI": "10.1056/NEJMoa2305488",
+    "article-title": "Ribociclib plus Endocrine Therapy in Early Breast Cancer",
+    "volume": "390",
+    "author": "Slamon",
+    "year": "2024",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "ref_34",
+    "doi-asserted-by": "crossref",
+    "first-page": "3987",
+    "DOI": "10.1200/JCO.20.02514",
+    "article-title": "Abemaciclib combined with endocrine therapy for the adjuvant treatment of HR+, HER2-, node-positive, high-risk, early breast cancer (monarchE)",
+    "volume": "38",
+    "author": "Johnston",
+    "year": "2020",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref_35",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.4161/19420862.2015.989042",
+    "article-title": "The therapeutic monoclonal antibody market",
+    "volume": "7",
+    "author": "Ecker",
+    "year": "2015",
+    "journal-title": "MAbs"
+   },
+   {
+    "key": "ref_36",
+    "doi-asserted-by": "crossref",
+    "first-page": "339",
+    "DOI": "10.1177/030089168407000408",
+    "article-title": "Variations in estrogen and progesterone receptor content in premenopausal breast cancer patients throughout the menstrual cycle",
+    "volume": "70",
+    "author": "Coradini",
+    "year": "1984",
+    "journal-title": "Tumori J."
+   }
+  ],
+  "container-title": [
+   "Cancers"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2072-6694/17/3/363/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     8
+    ]
+   ],
+   "date-time": "2025-10-08T10:34:16Z",
+   "timestamp": 1759919656000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/2072-6694/17/3/363"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     23
+    ]
+   ]
+  },
+  "references-count": 36,
+  "journal-issue": {
+   "issue": "3",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "cancers17030363"
+  ],
+  "URL": "https://doi.org/10.3390/cancers17030363",
+  "relation": {},
+  "ISSN": [
+   "2072-6694"
+  ],
+  "issn-type": [
+   {
+    "type": "electronic",
+    "value": "2072-6694"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     23
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4406766454",
+  "title": "Evaluation of Grading Estrogen Receptors in Breast Cancer Using Fully Automated Rapid Immunohistochemistry Based on Alternating-Current Electric Field Technology",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2072-6694/17/3/363/pdf?version=1737621477",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.3390/cancers17030363",
+   "doi": "https://doi.org/10.3390/cancers17030363",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/cancers17030363",
+   "pdf_url": "https://www.mdpi.com/2072-6694/17/3/363/pdf?version=1737621477",
+   "source": {
+    "id": "https://openalex.org/S168415115",
+    "display_name": "Cancers",
+    "issn_l": "2072-6694",
+    "issn": [
+     "2072-6694"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Cancers",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4406766454",
+   "doi": "https://doi.org/10.3390/cancers17030363",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39941732"
+  },
+  "type": "article",
+  "cited_by_count": 0
+ },
+ "europepmc": {
+  "pmid": "39941732",
+  "pmcid": "PMC11816054",
+  "title": "Evaluation of Grading Estrogen Receptors in Breast Cancer Using Fully Automated Rapid Immunohistochemistry Based on Alternating-Current Electric Field Technology.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "3",
+   "volume": "17",
+   "journalIssueId": 3894729,
+   "dateOfPublication": "2025 Jan",
+   "monthOfPublication": 1,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Cancers (Basel)",
+    "title": "Cancers",
+    "essn": "2072-6694",
+    "issn": "2072-6694",
+    "isoabbreviation": "Cancers (Basel)",
+    "nlmid": "101526829"
+   },
+   "printPublicationDate": "2025-01-01"
+  }
+ }
+}

@@ -1,0 +1,1274 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     5
+    ]
+   ],
+   "date-time": "2026-08-05T10:50:24Z",
+   "timestamp": 1785927024207,
+   "version": "3.56.0"
+  },
+  "reference-count": 75,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       3
+      ]
+     ],
+     "date-time": "2024-12-03T00:00:00Z",
+     "timestamp": 1733184000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       3
+      ]
+     ],
+     "date-time": "2024-12-03T00:00:00Z",
+     "timestamp": 1733184000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100003725",
+    "name": "National Research Foundation of Korea",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2022R1C1C1007289"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2022R1C1C1007289"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003725",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "npj Precis. Onc."
+  ],
+  "DOI": "10.1038/s41698-024-00770-z",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     3
+    ]
+   ],
+   "date-time": "2024-12-03T02:49:35Z",
+   "timestamp": 1733194175000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 21,
+  "title": [
+   "A universal immunohistochemistry analyzer for generalizing AI-driven assessment of immunohistochemistry across immunostains and cancer types"
+  ],
+  "prefix": "10.1038",
+  "volume": "8",
+  "author": [
+   {
+    "given": "Biagio",
+    "family": "Brattoli",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohammad",
+    "family": "Mostafavi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Taebum",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wonkyung",
+    "family": "Jung",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jeongun",
+    "family": "Ryu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7992-3876",
+    "authenticated-orcid": false,
+    "given": "Seonwook",
+    "family": "Park",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jongchan",
+    "family": "Park",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sergio",
+    "family": "Pereira",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seunghwan",
+    "family": "Shin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sangjoon",
+    "family": "Choi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hyojin",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Donggeun",
+    "family": "Yoo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Siraj M.",
+    "family": "Ali",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kyunghyun",
+    "family": "Paeng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chan-Young",
+    "family": "Ock",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3414-9869",
+    "authenticated-orcid": false,
+    "given": "Soo Ick",
+    "family": "Cho",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7646-5064",
+    "authenticated-orcid": false,
+    "given": "Seokhwi",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     3
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "770_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "46",
+    "DOI": "10.1016/j.ymeth.2014.08.016",
+    "volume": "70",
+    "author": "EC Stack",
+    "year": "2014",
+    "unstructured": "Stack, E. C., Wang, C., Roman, K. A. & Hoyt, C. C. Multiplexed immunohistochemistry, imaging, and quantitation: a review, with an assessment of Tyramide signal amplification, multispectral imaging and multiplex analysis. Methods 70, 46\u201358 (2014).",
+    "journal-title": "Methods"
+   },
+   {
+    "key": "770_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1026",
+    "DOI": "10.5858/2006-130-1026-IAQAOP",
+    "volume": "130",
+    "author": "M Cregger",
+    "year": "2006",
+    "unstructured": "Cregger, M., Berger, A. J. & Rimm, D. L. Immunohistochemistry and quantitative analysis of protein expression. Arch. Pathol. Lab. Med. 130, 1026\u20131030 (2006).",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "770_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "783",
+    "DOI": "10.1056/NEJM200103153441101",
+    "volume": "344",
+    "author": "DJ Slamon",
+    "year": "2001",
+    "unstructured": "Slamon, D. J. et al. Use of Chemotherapy plus a Monoclonal Antibody against HER2 for Metastatic Breast Cancer That Overexpresses HER2. N. Engl. J. Med. 344, 783\u2013792 (2001).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "770_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "2018",
+    "DOI": "10.1056/NEJMoa1501824",
+    "volume": "372",
+    "author": "EB Garon",
+    "year": "2015",
+    "unstructured": "Garon, E. B. et al. Pembrolizumab for the Treatment of Non\u2013Small-Cell Lung Cancer. N. Engl. J. Med. 372, 2018\u20132028 (2015).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "770_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Fuentes-Antr\u00e1s, J., Genta S., Vijenthira, A. & Siu, L. L. Antibody\u2013drug conjugates: In search of partners of choice. Trends Cancer 9, 339\u2013354 (2023).",
+    "DOI": "10.1016/j.trecan.2023.01.003"
+   },
+   {
+    "key": "770_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "7782",
+    "DOI": "10.1021/acs.chemrev.2c00915",
+    "volume": "123",
+    "author": "L Qian",
+    "year": "2023",
+    "unstructured": "Qian, L. et al. The Dawn of a New Era: Targeting the \u201cUndruggables\u201d with Antibody-Based Therapeutics. Chem. Rev. 123, 7782\u20137853 (2023).",
+    "journal-title": "Chem. Rev."
+   },
+   {
+    "key": "770_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "847",
+    "DOI": "10.1158/1535-7163.MCT-14-0983",
+    "volume": "14",
+    "author": "SP Patel",
+    "year": "2015",
+    "unstructured": "Patel, S. P. & Kurzrock, R. PD-L1 expression as a predictive biomarker in cancer immunotherapy. Mol. Cancer Ther. 14, 847\u2013856 (2015).",
+    "journal-title": "Mol. Cancer Ther."
+   },
+   {
+    "key": "770_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "23",
+    "DOI": "10.1038/s41379-021-00919-2",
+    "volume": "35",
+    "author": "V Baxi",
+    "year": "2022",
+    "unstructured": "Baxi, V., Edwards, R., Montalto, M. & Saha, S. Digital pathology and artificial intelligence in translational medicine and clinical practice. Mod. Pathol. 35, 23\u201332 (2022).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "770_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "267",
+    "DOI": "10.1016/j.breast.2019.12.007",
+    "volume": "49",
+    "author": "A Ibrahim",
+    "year": "2020",
+    "unstructured": "Ibrahim, A. et al. Artificial intelligence in digital breast pathology: techniques and applications. Breast 49, 267\u2013273 (2020).",
+    "journal-title": "Breast"
+   },
+   {
+    "key": "770_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "17",
+    "DOI": "10.1016/j.ejca.2022.04.011",
+    "volume": "170",
+    "author": "S Choi",
+    "year": "2022",
+    "unstructured": "Choi, S. et al. Artificial intelligence\u2013powered programmed death ligand 1 analyser reduces interobserver variation in tumour proportion score for non\u2013small cell lung cancer with better prediction of immunotherapy response. Eur. J. Cancer 170, 17\u201326 (2022).",
+    "journal-title": "Eur. J. Cancer"
+   },
+   {
+    "key": "770_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "100054",
+    "DOI": "10.1016/j.modpat.2022.100054",
+    "volume": "36",
+    "author": "S Wu",
+    "year": "2023",
+    "unstructured": "Wu, S. et al. The role of artificial intelligence in accurate interpretation of HER2 immunohistochemical scores 0 and 1+ in breast cancer. Mod. Pathol. 36, 100054 (2023).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "770_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "102341",
+    "DOI": "10.1016/j.artmed.2022.102341",
+    "volume": "132",
+    "author": "Z Wang",
+    "year": "2022",
+    "unstructured": "Wang, Z. et al. Global and local attentional feature alignment for domain adaptive nuclei detection in histopathology images. Artif. Intell. Med. 132, 102341 (2022).",
+    "journal-title": "Artif. Intell. Med."
+   },
+   {
+    "key": "770_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "101547",
+    "DOI": "10.1016/j.media.2019.101547",
+    "volume": "58",
+    "author": "Z Swiderska-Chadaj",
+    "year": "2019",
+    "unstructured": "Swiderska-Chadaj, Z. et al. Learning to detect lymphocytes in immunohistochemistry with deep learning. Med. Image Anal. 58, 101547 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "770_CR14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhou, K., Liu, Z., Qiao, Y., Xiang, T. & Loy, C. C. Domain generalization: A survey. IEEE Trans. Pattern Anal. Mach. Intell. 45, 4396\u20134415 (2022).",
+    "DOI": "10.1109/TPAMI.2022.3195549"
+   },
+   {
+    "key": "770_CR15",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/s13058-024-01784-y",
+    "volume": "26",
+    "author": "M Jung",
+    "year": "2024",
+    "unstructured": "Jung, M. et al. Augmented interpretation of HER2, ER, and PR in breast cancer by artificial intelligence analyzer: enhancing interobserver agreement through a reader study of 201 cases. Breast Cancer Res. 26, 31 (2024).",
+    "journal-title": "Breast Cancer Res."
+   },
+   {
+    "key": "770_CR16",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lee, K. S. et al. An artificial intelligence\u2010powered PD\u2010L1 combined positive score (CPS) analyser in urothelial carcinoma alleviating interobserver and intersite variability. Histopathology, 85, 81\u201391 (2024).",
+    "DOI": "10.1111/his.15176"
+   },
+   {
+    "key": "770_CR17",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-019-08987-4",
+    "volume": "10",
+    "author": "S Lapuschkin",
+    "year": "2019",
+    "unstructured": "Lapuschkin, S. et al. Unmasking Clever Hans predictors and assessing what machines really learn. Nat. Commun. 10, 1096 (2019).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "770_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "4",
+    "DOI": "10.1016/j.jmoldx.2016.10.002",
+    "volume": "19",
+    "author": "MM Li",
+    "year": "2017",
+    "unstructured": "Li, M. M. et al. Standards and guidelines for the interpretation and reporting of sequence variants in cancer: a joint consensus recommendation of the Association for Molecular Pathology, American Society of Clinical Oncology, and College of American Pathologists. J. Mol. Diagn. 19, 4\u201323 (2017).",
+    "journal-title": "J. Mol. Diagn."
+   },
+   {
+    "key": "770_CR19",
+    "first-page": "00516",
+    "volume": "20",
+    "author": "MA Socinski",
+    "year": "2021",
+    "unstructured": "Socinski, M. A. et al. MET Exon 14 Skipping Mutations in Non\u2013Small-Cell Lung Cancer: An Overview of Biology, Clinical Outcomes, and Testing Considerations. JCO Precis. Oncology 20, 00516 (2021).",
+    "journal-title": "Oncology"
+   },
+   {
+    "key": "770_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s12276-018-0191-1",
+    "volume": "50",
+    "author": "P Darvin",
+    "year": "2018",
+    "unstructured": "Darvin, P., Toor, S. M., Sasidharan Nair, V. & Elkord, E. Immune checkpoint inhibitors: recent progress and potential biomarkers. Exp. Mol. Med. 50, 1\u201311 (2018).",
+    "journal-title": "Exp. Mol. Med."
+   },
+   {
+    "key": "770_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "e12446",
+    "DOI": "10.1111/ecc.12446",
+    "volume": "26",
+    "author": "C-C Liu",
+    "year": "2017",
+    "unstructured": "Liu, C.-C., Yang, H., Zhang, R., Zhao, J.-J. & Hao, D.-J. Tumour-associated antigens and their anti-cancer applications. Eur. J. Cancer Care 26, e12446 (2017).",
+    "journal-title": "Eur. J. Cancer Care"
+   },
+   {
+    "key": "770_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "252",
+    "DOI": "10.1038/nrc3239",
+    "volume": "12",
+    "author": "DM Pardoll",
+    "year": "2012",
+    "unstructured": "Pardoll, D. M. The blockade of immune checkpoints in cancer immunotherapy. Nat. Rev. Cancer 12, 252\u2013264 (2012).",
+    "journal-title": "Nat. Rev. Cancer"
+   },
+   {
+    "key": "770_CR23",
+    "first-page": "89",
+    "volume": "24",
+    "author": "BC Cho",
+    "year": "2023",
+    "unstructured": "Cho, B. C. et al. Amivantamab, an epidermal growth factor receptor (EGFR) and mesenchymal-epithelial transition factor (MET) bispecific antibody, designed to enable multiple mechanisms of action and broad clinical applications. Clin. Lung Cancer 24, 89\u201397 (2023).",
+    "journal-title": "Lung Cancer"
+   },
+   {
+    "key": "770_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "2063",
+    "DOI": "10.1056/NEJMoa2307980",
+    "volume": "389",
+    "author": "M-J Ahn",
+    "year": "2023",
+    "unstructured": "Ahn, M.-J. et al. Tarlatamab for Patients with Previously Treated Small-Cell Lung Cancer. N. Engl. J. Med. 389, 2063\u20132075 (2023).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "770_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "1143",
+    "DOI": "10.1056/NEJMoa2115022",
+    "volume": "386",
+    "author": "J Cort\u00e9s",
+    "year": "2022",
+    "unstructured": "Cort\u00e9s, J. et al. Trastuzumab Deruxtecan versus Trastuzumab Emtansine for Breast Cancer. N. Engl. J. Med. 386, 1143\u20131154 (2022).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "770_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "1267",
+    "DOI": "10.5858/arpa.2016-0386-RA",
+    "volume": "141",
+    "author": "F Aeffner",
+    "year": "2017",
+    "unstructured": "Aeffner, F. et al. The gold standard paradox in digital image analysis: manual versus automated scoring as ground truth. Arch. Pathol. Lab. Med. 141, 1267\u20131275 (2017).",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "770_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "56",
+    "DOI": "10.1126/science.aaa8172",
+    "volume": "348",
+    "author": "P Sharma",
+    "year": "2015",
+    "unstructured": "Sharma, P. & Allison, J. P. The future of immune checkpoint therapy. Science 348, 56\u201361 (2015).",
+    "journal-title": "Science"
+   },
+   {
+    "key": "770_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.3389/fonc.2012.00062",
+    "volume": "2",
+    "author": "T Vu",
+    "year": "2012",
+    "unstructured": "Vu, T. & Claret, F. X. Trastuzumab: updated mechanisms of action and resistance in breast cancer. Front. Oncol. 2, 62 (2012).",
+    "journal-title": "Front. Oncol."
+   },
+   {
+    "key": "770_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "64",
+    "DOI": "10.1016/j.tranon.2016.01.003",
+    "volume": "9",
+    "author": "SF Sorensen",
+    "year": "2016",
+    "unstructured": "Sorensen, S. F. et al. PD-L1 expression and survival among patients with advanced non\u2013small cell lung cancer treated with chemotherapy. Transl. Oncol. 9, 64\u201369 (2016).",
+    "journal-title": "Transl. Oncol."
+   },
+   {
+    "key": "770_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "413",
+    "DOI": "10.21037/tlcr.2019.08.09",
+    "volume": "8",
+    "author": "Y Xu",
+    "year": "2019",
+    "unstructured": "Xu, Y. et al. The association of PD-L1 expression with the efficacy of anti-PD-1/PD-L1 immunotherapy and survival of non-small cell lung cancer patients: a meta-analysis of randomized controlled trials. Transl. Lung Cancer Res. 8, 413 (2019).",
+    "journal-title": "Transl. Lung Cancer Res."
+   },
+   {
+    "key": "770_CR31",
+    "doi-asserted-by": "publisher",
+    "first-page": "1411",
+    "DOI": "10.1038/modpathol.2017.59",
+    "volume": "30",
+    "author": "H Brunnstr\u00f6m",
+    "year": "2017",
+    "unstructured": "Brunnstr\u00f6m, H. et al. PD-L1 immunohistochemistry in clinical diagnostics of lung cancer: inter-pathologist variability is higher than assay variability. Mod. Pathol. 30, 1411\u20131421 (2017).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "770_CR32",
+    "doi-asserted-by": "publisher",
+    "first-page": "100154",
+    "DOI": "10.1016/j.modpat.2023.100154",
+    "volume": "36",
+    "author": "ME Robert",
+    "year": "2023",
+    "unstructured": "Robert, M. E. et al. High interobserver variability among pathologists using combined positive score to evaluate PD-L1 expression in gastric, gastroesophageal junction, and esophageal adenocarcinoma. Mod. Pathol. 36, 100154 (2023).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "770_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "375",
+    "DOI": "10.1007/s00428-009-0833-8",
+    "volume": "455",
+    "author": "S Jonmarker Jaraj",
+    "year": "2009",
+    "unstructured": "Jonmarker Jaraj, S. et al. Intra- and interobserver reproducibility of interpretation of immunohistochemical stains of prostate cancer. Virchows Arch 455, 375\u2013381 (2009).",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "key": "770_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "1132",
+    "DOI": "10.5858/arpa.2020-0451-OA",
+    "volume": "145",
+    "author": "RS Hoda",
+    "year": "2021",
+    "unstructured": "Hoda, R. S. et al. Interobserver variation of PD-L1 SP142 immunohistochemistry interpretation in breast carcinoma: a study of 79 cases using whole slide imaging. Arch. Pathol. Lab. Med. 145, 1132\u20131137 (2021).",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "770_CR35",
+    "doi-asserted-by": "publisher",
+    "first-page": "775",
+    "DOI": "10.1038/s41591-021-01343-4",
+    "volume": "27",
+    "author": "J Van der Laak",
+    "year": "2021",
+    "unstructured": "Van der Laak, J., Litjens, G. & Ciompi, F. Deep learning in histopathology: the path to the clinic. Nat. Med. 27, 775\u2013784 (2021).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "770_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "334",
+    "DOI": "10.1159/000521149",
+    "volume": "89",
+    "author": "EA Rakha",
+    "year": "2022",
+    "unstructured": "Rakha, E. A., Vougas, K. & Tan, P. H. Digital technology in diagnostic breast pathology and immunohistochemistry. Pathobiology 89, 334\u2013342 (2022).",
+    "journal-title": "Pathobiology"
+   },
+   {
+    "key": "770_CR37",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sun, C., Shrivastava, A., Singh, S. & Gupta, A. Revisiting unreasonable effectiveness of data in deep learning era. In Proceedings of the IEEE International Conference on Computer Vision 843\u2013852 (IEEE, 2017).",
+    "DOI": "10.1109/ICCV.2017.97"
+   },
+   {
+    "key": "770_CR38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Mahajan, D. et al. Exploring the limits of weakly supervised pretraining. In Proceedings of the European Conference on Computer Vision (ECCV) 181\u2013196 (ECCV, 2018).",
+    "DOI": "10.1007/978-3-030-01216-8_12"
+   },
+   {
+    "key": "770_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "916",
+    "DOI": "10.1016/j.ccell.2021.04.002",
+    "volume": "39",
+    "author": "BH Kann",
+    "year": "2021",
+    "unstructured": "Kann, B. H., Hosny, A. & Aerts, H. J. Artificial intelligence for clinical oncology. Cancer Cell 39, 916\u2013927 (2021).",
+    "journal-title": "Cancer Cell"
+   },
+   {
+    "key": "770_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "38",
+    "DOI": "10.4103/jpi.jpi_53_18",
+    "volume": "9",
+    "author": "HR Tizhoosh",
+    "year": "2018",
+    "unstructured": "Tizhoosh, H. R. & Pantanowitz, L. Artificial intelligence and digital pathology: challenges and opportunities. J. Pathol. Inform. 9, 38 (2018).",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "770_CR41",
+    "doi-asserted-by": "publisher",
+    "first-page": "865",
+    "DOI": "10.1309/AJCPNFLSMWWPP8DR",
+    "volume": "143",
+    "author": "YS Park",
+    "year": "2015",
+    "unstructured": "Park, Y. S. et al. FGFR2 assessment in gastric cancer using quantitative real-time polymerase chain reaction, fluorescent in situ hybridization, and immunohistochemistry. Am. J. Clin. Pathol. 143, 865\u2013872 (2015).",
+    "journal-title": "Am. J. Clin. Pathol."
+   },
+   {
+    "key": "770_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "e0264011",
+    "DOI": "10.1371/journal.pone.0264011",
+    "volume": "17",
+    "author": "T Schrumpf",
+    "year": "2022",
+    "unstructured": "Schrumpf, T., Behrens, H.-M., Haag, J., Kr\u00fcger, S. & R\u00f6cken, C. FGFR2 overexpression and compromised survival in diffuse-type gastric cancer in a large central European cohort. PLoS One 17, e0264011 (2022).",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "770_CR43",
+    "first-page": "10158",
+    "volume": "2303",
+    "author": "D Zha",
+    "year": "2023",
+    "unstructured": "Zha, D. et al. Data-centric Artificial Intelligence: A Survey. arXiv 2303, 10158 (2023).",
+    "journal-title": "arXiv"
+   },
+   {
+    "key": "770_CR44",
+    "doi-asserted-by": "publisher",
+    "first-page": "850",
+    "DOI": "10.1038/s41591-024-02857-3",
+    "volume": "30",
+    "author": "RJ Chen",
+    "year": "2024",
+    "unstructured": "Chen, R. J. et al. Towards a general-purpose foundation model for computational pathology. Nat. Med. 30, 850\u2013862 (2024).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "770_CR45",
+    "doi-asserted-by": "publisher",
+    "first-page": "7402",
+    "DOI": "10.1158/1538-7445.AM2024-7402",
+    "volume": "84",
+    "author": "Y Gerardin",
+    "year": "2024",
+    "unstructured": "Gerardin, Y. et al. Foundation AI models predict molecular measurements of tumor purity. Cancer Res. 84, 7402\u20137402 (2024).",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "770_CR46",
+    "unstructured": "Campanella, G., Vanderbilt, C. & Fuchs, T. Computational Pathology at Health System Scale\u2013Self-Supervised Foundation Models from Billions of Images. In AAAI 2024 Spring Symposium on Clinical Foundation Models (AAAI, 2024)."
+   },
+   {
+    "key": "770_CR47",
+    "doi-asserted-by": "publisher",
+    "first-page": "259",
+    "DOI": "10.1038/s41586-023-05881-4",
+    "volume": "616",
+    "author": "M Moor",
+    "year": "2023",
+    "unstructured": "Moor, M. et al. Foundation models for generalist medical artificial intelligence. Nature 616, 259\u2013265 (2023).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "770_CR48",
+    "doi-asserted-by": "publisher",
+    "first-page": "721",
+    "DOI": "10.1200/JCO.2015.63.4600",
+    "volume": "34",
+    "author": "MM Awad",
+    "year": "2016",
+    "unstructured": "Awad, M. M. et al. MET exon 14 mutations in non\u2013small-cell lung cancer are associated with advanced age and stage-dependent MET genomic amplification and c-Met overexpression. J. Clin. Oncol. 34, 721\u2013730 (2016).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "770_CR49",
+    "doi-asserted-by": "publisher",
+    "first-page": "3048",
+    "DOI": "10.1158/1078-0432.CCR-15-2061",
+    "volume": "22",
+    "author": "JH Tong",
+    "year": "2016",
+    "unstructured": "Tong, J. H. et al. MET amplification and exon 14 splice site mutation define unique molecular subgroups of non\u2013small cell lung carcinoma with poor prognosis. Clin. Cancer Res. 22, 3048\u20133056 (2016).",
+    "journal-title": "Clin. Cancer Res."
+   },
+   {
+    "key": "770_CR50",
+    "doi-asserted-by": "publisher",
+    "first-page": "841",
+    "DOI": "10.1016/j.jmoldx.2022.04.005",
+    "volume": "24",
+    "author": "KD Davies",
+    "year": "2022",
+    "unstructured": "Davies, K. D., Ritterhouse, L. L., Snow, A. N. & Sidiropoulos, N. MET exon 14 skipping mutations: essential considerations for current management of non\u2013small-cell lung cancer. J. Mol. Diagn. 24, 841\u2013843 (2022).",
+    "journal-title": "J. Mol. Diagn."
+   },
+   {
+    "key": "770_CR51",
+    "doi-asserted-by": "publisher",
+    "first-page": "1632",
+    "DOI": "10.1038/modpathol.2013.108",
+    "volume": "26",
+    "author": "SY Ha",
+    "year": "2013",
+    "unstructured": "Ha, S. Y. et al. MET overexpression assessed by new interpretation method predicts gene amplification and poor survival in advanced gastric carcinomas. Mod. Pathol. 26, 1632\u20131641 (2013).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "770_CR52",
+    "doi-asserted-by": "publisher",
+    "first-page": "3",
+    "DOI": "10.1007/s00428-023-03656-w",
+    "volume": "484",
+    "author": "M Ivanova",
+    "year": "2024",
+    "unstructured": "Ivanova, M. et al. Standardized pathology report for HER2 testing in compliance with 2023 ASCO/CAP updates and 2023 ESMO consensus statements on HER2-low breast cancer. Virchows Arch. 484, 3\u201314 (2024).",
+    "journal-title": "Virchows Arch."
+   },
+   {
+    "key": "770_CR53",
+    "doi-asserted-by": "publisher",
+    "first-page": "304",
+    "DOI": "10.1097/PAI.0000000000001014",
+    "volume": "30",
+    "author": "H-L Ke",
+    "year": "2022",
+    "unstructured": "Ke, H.-L. et al. High Ubiquitin-Specific Protease 2a Expression Level Predicts Poor Prognosis in Upper Tract Urothelial Carcinoma. Appl. Immunohistochem. Mol. Morphol. 30, 304\u2013310 (2022).",
+    "journal-title": "Appl. Immunohistochem. Mol. Morphol."
+   },
+   {
+    "key": "770_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "2252",
+    "DOI": "10.18632/aging.203933",
+    "volume": "14",
+    "author": "P-Y Chu",
+    "year": "2022",
+    "unstructured": "Chu, P.-Y., Tzeng, Y.-D. T., Tsui, K.-H., Chu, C.-Y. & Li, C.-J. Downregulation of ATP binding cassette subfamily a member 10 acts as a prognostic factor associated with immune infiltration in breast cancer. Aging 14, 2252 (2022).",
+    "journal-title": "Aging"
+   },
+   {
+    "key": "770_CR55",
+    "doi-asserted-by": "publisher",
+    "first-page": "e157302",
+    "DOI": "10.1172/JCI157302",
+    "volume": "132",
+    "author": "KM Choi",
+    "year": "2022",
+    "unstructured": "Choi, K. M. et al. The interferon-inducible protein viperin controls cancer metabolic reprogramming to enhance cancer progression. J. Clin. Invest. 132, e157302 (2022).",
+    "journal-title": "J. Clin. Invest."
+   },
+   {
+    "key": "770_CR56",
+    "doi-asserted-by": "publisher",
+    "first-page": "4007",
+    "DOI": "10.1111/jcmm.17436",
+    "volume": "26",
+    "author": "YT Tzeng",
+    "year": "2022",
+    "unstructured": "Tzeng, Y. T. et al. Integrated analysis of pivotal biomarker of LSM1, immune cell infiltration and therapeutic drugs in breast cancer. J. Cell. Mol. Med. 26, 4007\u20134020 (2022).",
+    "journal-title": "J. Cell. Mol. Med."
+   },
+   {
+    "key": "770_CR57",
+    "doi-asserted-by": "publisher",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "volume": "41",
+    "author": "AC Wolff",
+    "year": "2023",
+    "unstructured": "Wolff, A. C. et al. Human epidermal growth factor receptor 2 testing in breast cancer: ASCO\u2013College of American Pathologists Guideline Update. J. Clin. Oncol. 41, 3867\u20133872 (2023).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "770_CR58",
+    "doi-asserted-by": "publisher",
+    "first-page": "141",
+    "DOI": "10.1016/j.pathol.2020.10.007",
+    "volume": "53",
+    "author": "EC Paver",
+    "year": "2021",
+    "unstructured": "Paver, E. C. et al. Programmed death ligand-1 (PD-L1) as a predictive marker for immunotherapy in solid tumours: a guide to immunohistochemistry implementation and interpretation. Pathology 53, 141\u2013156 (2021).",
+    "journal-title": "Pathology"
+   },
+   {
+    "key": "770_CR59",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-021-88494-z",
+    "volume": "11",
+    "author": "O Ciga",
+    "year": "2021",
+    "unstructured": "Ciga, O. et al. Overcoming the limitations of patch-based learning to detect cancer in whole slide images. Sci. Rep. 11, 8894 (2021).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "770_CR60",
+    "doi-asserted-by": "publisher",
+    "first-page": "4982",
+    "DOI": "10.21037/jtd.2019.12.24",
+    "volume": "11",
+    "author": "Y Saito",
+    "year": "2019",
+    "unstructured": "Saito, Y. et al. Inter-tumor heterogeneity of PD-L1 expression in non-small cell lung cancer. J. Thorac. Dis. 11, 4982 (2019).",
+    "journal-title": "J. Thorac. Dis."
+   },
+   {
+    "key": "770_CR61",
+    "doi-asserted-by": "publisher",
+    "first-page": "1823",
+    "DOI": "10.1056/NEJMoa1606774",
+    "volume": "375",
+    "author": "M Reck",
+    "year": "2016",
+    "unstructured": "Reck, M. et al. Pembrolizumab versus Chemotherapy for PD-L1\u2013Positive Non\u2013Small-Cell Lung Cancer. N. Engl. J. Med. 375, 1823\u20131833 (2016).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "770_CR62",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ryu, J. et al. OCELOT: Overlapped Cell on Tissue Dataset for Histopathology. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition 23902\u201323912 (IEEE, 2023).",
+    "DOI": "10.1109/CVPR52729.2023.02289"
+   },
+   {
+    "key": "770_CR63",
+    "doi-asserted-by": "publisher",
+    "first-page": "e453",
+    "DOI": "10.7717/peerj.453",
+    "volume": "2",
+    "author": "S Van der Walt",
+    "year": "2014",
+    "unstructured": "Van der Walt, S. et al. scikit-image: image processing in Python. PeerJ 2, e453 (2014).",
+    "journal-title": "PeerJ"
+   },
+   {
+    "key": "770_CR64",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, L.-C., Zhu, Y., Papandreou, G., Schroff, F. & Adam, H. Encoder-decoder with atrous separable convolution for semantic image segmentation. In Proceedings of the European Conference on Computer Vision (ECCV) 801\u2013818 (ECCV, 2018).",
+    "DOI": "10.1007/978-3-030-01234-2_49"
+   },
+   {
+    "key": "770_CR65",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition 770\u2013778 (IEEE, 2016).",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "key": "770_CR66",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Delving deep into rectifiers: Surpassing human-level performance on imagenet classification. In Proceedings of the IEEE International Conference on Computer Vision 1026\u20131034 (IEEE, 2015).",
+    "DOI": "10.1109/ICCV.2015.123"
+   },
+   {
+    "key": "770_CR67",
+    "unstructured": "Kingma, D. P. & Ba, J. Adam: A Method for Stochastic Optimization. arXiv https://arxiv.org/abs/1412.6980 (2017)."
+   },
+   {
+    "key": "770_CR68",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sudre, C. H., Li, W., Vercauteren, T., Ourselin, S. & Jorge Cardoso, M. Generalised Dice Overlap as a Deep Learning Loss Function for Highly Unbalanced Segmentations. In Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support 240\u2013248 (Springer, 2017).",
+    "DOI": "10.1007/978-3-319-67558-9_28"
+   },
+   {
+    "key": "770_CR69",
+    "unstructured": "Loshchilov, I. & Hutter, F. SGDR: Stochastic Gradient Descent with Warm Restarts. arXiv, https://arxiv.org/abs/1608.03983 (2017)."
+   },
+   {
+    "key": "770_CR70",
+    "unstructured": "Gal, Y. & Ghahramani, Z. Dropout as a bayesian approximation: Representing model uncertainty in deep learning. In International conference on machine learning (PMLR) 1050\u20131059 (PMLR, 2016)."
+   },
+   {
+    "key": "770_CR71",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wilcoxon, F. Individual Comparisons by Ranking Methods. In Breakthroughs in Statistics, 96\u2013202 (Springer, 1992).",
+    "DOI": "10.1007/978-1-4612-4380-9_16"
+   },
+   {
+    "key": "770_CR72",
+    "doi-asserted-by": "publisher",
+    "first-page": "261",
+    "DOI": "10.1038/s41592-019-0686-2",
+    "volume": "17",
+    "author": "P Virtanen",
+    "year": "2020",
+    "unstructured": "Virtanen, P. et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat. Methods 17, 261\u2013272 (2020).",
+    "journal-title": "Nat. Methods"
+   },
+   {
+    "key": "770_CR73",
+    "unstructured": "McInnes, L., Healy, J. & Melville, J. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. arXiv, https://arxiv.org/abs/1802.03426 (2020)."
+   },
+   {
+    "key": "770_CR74",
+    "unstructured": "Zbontar, J., Jing, L., Misra, I., LeCun, Y. & Deny, S. Barlow twins: Self-supervised learning via redundancy reduction. In International Conference on Machine Learning (PMLR) 12310\u201312320 (PMLR, 2021)."
+   },
+   {
+    "key": "770_CR75",
+    "unstructured": "Dolezal, J. M. et al. Slideflow: Deep Learning for Digital Histopathology with Real-Time Whole-Slide Visualization. arXiv, https://arxiv.org/abs/2304.04142 (2023)."
+   }
+  ],
+  "container-title": [
+   "npj Precision Oncology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41698-024-00770-z.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41698-024-00770-z",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41698-024-00770-z.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     3
+    ]
+   ],
+   "date-time": "2024-12-03T04:08:14Z",
+   "timestamp": 1733198894000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41698-024-00770-z"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     3
+    ]
+   ]
+  },
+  "references-count": 75,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "770"
+  ],
+  "URL": "https://doi.org/10.1038/s41698-024-00770-z",
+  "relation": {
+   "has-preprint": [
+    {
+     "id-type": "doi",
+     "id": "10.1101/2024.07.16.24310406",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2397-768X"
+  ],
+  "issn-type": [
+   {
+    "value": "2397-768X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "27 June 2024",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "22 November 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "3 December 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "B.B., T.L., J.R., J.P., S.P., S.S., D.Y., S.M.A., K.P., C.-Y.O., and S.I.C. are employees of Lunit and/or have stock/stock options in Lunit. M.M. and S.P. were employees of Lunit.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "277"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4404974881",
+  "title": "A universal immunohistochemistry analyzer for generalizing AI-driven assessment of immunohistochemistry across immunostains and cancer types",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41698-024-00770-z.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41698-024-00770-z",
+   "doi": "https://doi.org/10.1038/s41698-024-00770-z",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41698-024-00770-z",
+   "pdf_url": "https://www.nature.com/articles/s41698-024-00770-z.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210211538",
+    "display_name": "npj Precision Oncology",
+    "issn_l": "2397-768X",
+    "issn": [
+     "2397-768X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj Precision Oncology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4404974881",
+   "doi": "https://doi.org/10.1038/s41698-024-00770-z",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39627299"
+  },
+  "type": "article",
+  "cited_by_count": 19
+ },
+ "europepmc": {
+  "pmid": "39627299",
+  "pmcid": "PMC11615360",
+  "title": "A universal immunohistochemistry analyzer for generalizing AI-driven assessment of immunohistochemistry across immunostains and cancer types.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "8",
+   "journalIssueId": 3863160,
+   "dateOfPublication": "2024 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "NPJ Precis Oncol",
+    "title": "NPJ precision oncology",
+    "essn": "2397-768X",
+    "issn": "2397-768X",
+    "isoabbreviation": "NPJ Precis Oncol",
+    "nlmid": "101708166"
+   },
+   "printPublicationDate": "2024-12-01"
+  }
+ }
+}

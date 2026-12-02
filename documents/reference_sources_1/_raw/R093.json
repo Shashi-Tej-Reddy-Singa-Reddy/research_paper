@@ -1,0 +1,762 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     22
+    ]
+   ],
+   "date-time": "2026-09-22T21:49:00Z",
+   "timestamp": 1790113740874,
+   "version": "4.0.1"
+  },
+  "reference-count": 30,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       3
+      ]
+     ],
+     "date-time": "2025-01-03T00:00:00Z",
+     "timestamp": 1735862400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "the Master's Scholarship Study Support Award received from the African Development Bank under the Uganda Cancer Institute, Kampala, Uganda"
+   },
+   {
+    "name": "The World Academy of Sciences",
+    "award": [
+     "18-184 RG/BIO/AF/AC G FR3240303657"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "18-184 RG/BIO/AF/AC G FR3240303657"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "The World Academy of Sciences",
+    "award": [
+     "18-184 RG/BIO/AF/AC G FR3240303657"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "18-184 RG/BIO/AF/AC G FR3240303657"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "www.plosone.org"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "PLoS ONE"
+  ],
+  "abstract": "<jats:p>The detection of Estrogen Receptor (ER), Progesterone Receptor (PR), and Human epidermal growth factor receptor 2 (HER-2) is important for the stratification of breast cancer and the selection of therapeutic modalities. This study aimed to determine the quantitative expression of ER, PR and HER-2 using Immunohistochemistry and their correlation with quantitative baseline Ct values measured using Quantitative Polymerase Chain Reaction (PCR). This study also assessed the use of fresh breast tissue biopsies preserved in RNAlater solution in the quantitative detection of these receptors using PCR technique. The study evaluated 20 matched formalin fixed paraffin embedded and RNAlater preserved samples for ER, PR, and HER-2 using IHC and quantitative PCR technique. One portion of the breast tissue biopsy was fixed immediately in 10% neutral buffered formalin and another was preserved in RNAlater. After the histological confirmation of breast cancer by the H&amp;E technique, formalin fixed paraffin embedded tissues (FFPE)\u2014positive cases were matched with their corresponding RNAlater samples for IHC and qPCR. The extracted RNA was quantified using Nanodrop technology, resulting into complementary DNA. ER and PR using IHC were expressed in 60% (n = 12) of the study samples and were negative in 40% (n = 8) of samples. HER-2 was negative in 70% (n = 14) of study samples, 25% (n = 5) positive, and 5% (n = 1) equivocal. With the quantitative expression of ER, PR, and HER-2 being reported in the IHC triple\u2014negative breast cancer cases. The mean Ct values for the hormonal receptors correlated with what has been previously studied with ER at 19.631, PR at 25.410 and HER-2 at 25.695. There was no statistically significant difference between the mean Ct values of RNAlater and FFPE with their P-values being 0.9919, 0.0896 and &lt; 0.0001 for ER, PR, and HER-2 respectively. P-values; 0.9919 and 0.0896 for ER and PR respectively being greater than 0.05 it\u2019s a borderline significance although HER-2 had a statistical significance. With a concordance in the detection of these breast cancer hormonal receptors, qPCR can be used in our setting considering the delays that may be associated in following the samples through IHC processing.</jats:p>",
+  "DOI": "10.1371/journal.pone.0311185",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     3
+    ]
+   ],
+   "date-time": "2025-01-03T18:38:58Z",
+   "timestamp": 1735929538000
+  },
+  "page": "e0311185",
+  "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Quantitative expression of estrogen, progesterone and human epidermal growth factor receptor-2 and their correlation with immunohistochemistry in breast cancer at Uganda Cancer Institute"
+  ],
+  "prefix": "10.1371",
+  "volume": "20",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0004-8313-203X",
+    "authenticated-orcid": true,
+    "given": "Henry",
+    "family": "Wannume",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nixon",
+    "family": "Niyonzima",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sam",
+    "family": "Kalungi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6361-7356",
+    "authenticated-orcid": true,
+    "given": "Julius Boniface",
+    "family": "Okuni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tonny",
+    "family": "Okecha",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6212-1006",
+    "authenticated-orcid": true,
+    "given": "Edward",
+    "family": "Kakungulu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Steven Mpungu",
+    "family": "Kiwuwa",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Geoffrey",
+    "family": "Waiswa",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sylvester",
+    "family": "Kadhumbula",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Monica",
+    "family": "Namayanja",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Nabwana",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jackson",
+    "family": "Orem",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "340",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     3
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "6",
+    "key": "pone.0311185.ref001",
+    "first-page": "394",
+    "article-title": "Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries.",
+    "volume": "68",
+    "author": "F Bray",
+    "year": "2018",
+    "journal-title": "CA: a cancer journal for clinicians."
+   },
+   {
+    "key": "pone.0311185.ref002",
+    "doi-asserted-by": "crossref",
+    "first-page": "2469",
+    "DOI": "10.1002/cncr.32890",
+    "article-title": "Breast cancer early detection and diagnostic capacity in Uganda",
+    "volume": "126",
+    "author": "JR Scheel",
+    "year": "2020",
+    "journal-title": "Cancer"
+   },
+   {
+    "key": "pone.0311185.ref003",
+    "doi-asserted-by": "crossref",
+    "first-page": "S3",
+    "DOI": "10.1016/j.breast.2022.02.003",
+    "article-title": "Global challenges in breast cancer detection and treatment.",
+    "volume": "62",
+    "author": "CH Barrios",
+    "year": "2022",
+    "journal-title": "The Breast."
+   },
+   {
+    "issue": "5",
+    "key": "pone.0311185.ref004",
+    "doi-asserted-by": "crossref",
+    "first-page": "591",
+    "DOI": "10.1016/j.breast.2014.06.006",
+    "article-title": "Is breast cancer from Sub Saharan Africa truly receptor poor? Prevalence of ER/PR/HER2 in breast cancer from Kenya",
+    "volume": "23",
+    "author": "S Sayed",
+    "year": "2014",
+    "journal-title": "The Breast."
+   },
+   {
+    "issue": "6",
+    "key": "pone.0311185.ref005",
+    "doi-asserted-by": "crossref",
+    "first-page": "1254",
+    "DOI": "10.1093/annonc/mdp427",
+    "article-title": "Quantitative analysis of changes in ER, PR and HER2 expression in primary breast cancer and paired nodal metastases",
+    "volume": "21",
+    "author": "S Aitken",
+    "year": "2009",
+    "journal-title": "Annals of Oncology"
+   },
+   {
+    "key": "pone.0311185.ref006",
+    "first-page": "17",
+    "article-title": "Molecular breast cancer subtypes prevalence in an indigenous Sub Saharan African population",
+    "author": "M Galukande",
+    "year": "2014",
+    "journal-title": "The Pan African Medical Journal"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref007",
+    "doi-asserted-by": "crossref",
+    "first-page": "55",
+    "DOI": "10.1038/s41523-023-00554-x",
+    "article-title": "Rare subtypes of triple negative breast cancer: Current understanding and future directions.",
+    "volume": "9",
+    "author": "A Thomas",
+    "year": "2023",
+    "journal-title": "npj Breast Cancer"
+   },
+   {
+    "issue": "18",
+    "key": "pone.0311185.ref008",
+    "doi-asserted-by": "crossref",
+    "first-page": "2799",
+    "DOI": "10.1016/j.ejca.2008.09.034",
+    "article-title": "What is triple-negative breast cancer?",
+    "volume": "44",
+    "author": "WJ Irvin",
+    "year": "2008",
+    "journal-title": "European journal of cancer"
+   },
+   {
+    "issue": "3",
+    "key": "pone.0311185.ref009",
+    "doi-asserted-by": "crossref",
+    "first-page": "209",
+    "DOI": "10.1016/j.molonc.2010.04.006",
+    "article-title": "Triple-negative breast cancer: present challenges and new perspectives.",
+    "volume": "4",
+    "author": "F Podo",
+    "year": "2010",
+    "journal-title": "Molecular oncology"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref010",
+    "first-page": "1",
+    "article-title": "Simultaneous VENTANA IHC and RT-PCR testing of ALK status in Chinese non-small cell lung cancer patients and response to crizotinib",
+    "volume": "16",
+    "author": "C-w Xu",
+    "year": "2018",
+    "journal-title": "Journal of Translational Medicine"
+   },
+   {
+    "key": "pone.0311185.ref011",
+    "author": "M Menon",
+    "year": "2020"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref012",
+    "doi-asserted-by": "crossref",
+    "first-page": "124",
+    "DOI": "10.1186/s12885-017-3111-1",
+    "article-title": "Comparison of immunohistochemistry with PCR for assessment of ER, PR, and Ki-67 and prediction of pathological complete response in breast cancer",
+    "volume": "17",
+    "author": "H-P Sinn",
+    "year": "2017",
+    "journal-title": "BMC cancer"
+   },
+   {
+    "key": "pone.0311185.ref013",
+    "first-page": "73",
+    "volume-title": "Designing clinical research: an epidemiologic approach",
+    "author": "SR Cummings",
+    "year": "2013",
+    "edition": "4"
+   },
+   {
+    "key": "pone.0311185.ref014",
+    "author": "Z. Research",
+    "year": "2020",
+    "journal-title": "Quick-DNA/RNA FFPE Kit"
+   },
+   {
+    "key": "pone.0311185.ref015",
+    "author": "QIAGEN",
+    "year": "2021",
+    "journal-title": "RNeasy Midi/Maxi Handbook (4th ed.)"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0311185.ref016",
+    "doi-asserted-by": "crossref",
+    "first-page": "117",
+    "DOI": "10.2353/jmoldx.2009.080070",
+    "article-title": "A single-tube quantitative assay for mRNA levels of hormonal and growth factor receptors in breast cancer specimens",
+    "volume": "11",
+    "author": "AA Iverson",
+    "year": "2009",
+    "journal-title": "The Journal of Molecular Diagnostics"
+   },
+   {
+    "issue": "6",
+    "key": "pone.0311185.ref017",
+    "doi-asserted-by": "crossref",
+    "first-page": "R250",
+    "DOI": "10.1186/bcr657",
+    "article-title": "Quantitative determination, by real-time reverse transcription polymerase chain reaction, of aromatase mRNA in invasive ductal carcinoma of the breast",
+    "volume": "5",
+    "author": "Z Zhang",
+    "year": "2003",
+    "journal-title": "Breast Cancer Research"
+   },
+   {
+    "key": "pone.0311185.ref018",
+    "author": "Roche",
+    "journal-title": "Interpretation Guide for VENTANA anti-HER2/neu (4B5): Rabbit Monoclonal Primary Antibody Staining of Breast and Gastric Carcinoma2011."
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref019",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1186/1471-2105-8-131",
+    "article-title": "Statistical significance of quantitative PCR",
+    "volume": "8",
+    "author": "Y Karlen",
+    "year": "2007",
+    "journal-title": "BMC bioinformatics"
+   },
+   {
+    "issue": "1\u20132",
+    "key": "pone.0311185.ref020",
+    "doi-asserted-by": "crossref",
+    "first-page": "4",
+    "DOI": "10.3121/cmr.2008.825",
+    "article-title": "Breast cancer subtypes based on ER/PR and Her2 expression: comparison of clinicopathologic features and survival.",
+    "volume": "7",
+    "author": "AA Onitilo",
+    "year": "2009",
+    "journal-title": "Clinical medicine & research."
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref021",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.4132/jptm.2019.11.03",
+    "article-title": "HER2 status in breast cancer: changes in guidelines and complicating factors for interpretation",
+    "volume": "54",
+    "author": "S Ahn",
+    "year": "2020",
+    "journal-title": "Journal of pathology and translational medicine"
+   },
+   {
+    "key": "pone.0311185.ref022",
+    "doi-asserted-by": "crossref",
+    "first-page": "101615",
+    "DOI": "10.1016/j.bbrep.2023.101615",
+    "article-title": "Advanced breast cancer diagnosis: Multiplex RT-qPCR for precise typing and angiogenesis profiling",
+    "volume": "37",
+    "author": "HA Awrahman",
+    "year": "2024",
+    "journal-title": "Biochemistry and Biophysics Reports"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref023",
+    "first-page": "53",
+    "article-title": "Accuracy of fine needle aspiration biopsy with and without the use of tumor markers in cytologically indeterminate thyroid lesions",
+    "volume": "34",
+    "author": "N Mate\u0161a",
+    "year": "2010",
+    "journal-title": "Collegium antropologicum"
+   },
+   {
+    "issue": "10",
+    "key": "pone.0311185.ref024",
+    "first-page": "6752",
+    "article-title": "Quantitative RT-PCR assay of HER2 mRNA expression in formalin-fixed and paraffin-embedded breast cancer tissues",
+    "volume": "7",
+    "author": "S Park",
+    "year": "2014",
+    "journal-title": "International journal of clinical and experimental pathology"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref025",
+    "doi-asserted-by": "crossref",
+    "first-page": "BSR20211706",
+    "DOI": "10.1042/BSR20211706",
+    "article-title": "Correlation of ER, PR, and HER2 at the protein and mRNA levels in Asian patients with operable breast cancer",
+    "volume": "42",
+    "author": "C-J Chen",
+    "year": "2022",
+    "journal-title": "Bioscience Reports"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0311185.ref026",
+    "doi-asserted-by": "crossref",
+    "first-page": "BMT10",
+    "DOI": "10.2217/bmt-2017-0018",
+    "article-title": "ESR1 gene amplification in an Iranian population with early onset invasive ductal breast carcinoma",
+    "volume": "7",
+    "author": "A Azarnezhad",
+    "year": "2018",
+    "journal-title": "Breast Cancer Management"
+   },
+   {
+    "issue": "5",
+    "key": "pone.0311185.ref027",
+    "doi-asserted-by": "crossref",
+    "first-page": "123",
+    "DOI": "10.4103/IJPM.IJPM_136_19",
+    "article-title": "Quantitative real-time PCR assay with immunohistochemical evaluation of HER2/neu oncogene in breast cancer patients and its correlation with clinicopathological findings",
+    "volume": "63",
+    "author": "N Gheni",
+    "year": "2020",
+    "journal-title": "Indian Journal of Pathology and Microbiology"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0311185.ref028",
+    "doi-asserted-by": "crossref",
+    "first-page": "327",
+    "DOI": "10.1007/s10549-018-4889-5",
+    "article-title": "Comparison of central laboratory assessments of ER, PR, HER2, and Ki67 by IHC/FISH and the corresponding mRNAs (ESR1, PGR, ERBB2, and MKi67) by RT-qPCR on an automated, broadly deployed diagnostic platform.",
+    "volume": "172",
+    "author": "NC Wu",
+    "year": "2018",
+    "journal-title": "Breast cancer research and treatment"
+   },
+   {
+    "key": "pone.0311185.ref029",
+    "doi-asserted-by": "crossref",
+    "first-page": "310",
+    "DOI": "10.3389/fonc.2020.00310",
+    "article-title": "Comparison of fresh frozen tissue with formalin-fixed paraffin-embedded tissue for mutation analysis using a multi-gene panel in patients with colorectal cancer",
+    "volume": "10",
+    "author": "XH Gao",
+    "year": "2020",
+    "journal-title": "Frontiers in oncology"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0311185.ref030",
+    "doi-asserted-by": "crossref",
+    "first-page": "23",
+    "DOI": "10.1016/j.bdq.2014.08.002",
+    "article-title": "A survey of tools for the analysis of quantitative PCR (qPCR) data.",
+    "volume": "1",
+    "author": "S Pabinger",
+    "year": "2014",
+    "journal-title": "Biomolecular Detection and Quantification"
+   }
+  ],
+  "container-title": [
+   "PLOS ONE"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0311185",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     3
+    ]
+   ],
+   "date-time": "2025-01-03T18:39:12Z",
+   "timestamp": 1735929552000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0311185"
+   }
+  },
+  "subtitle": [],
+  "editor": [
+   {
+    "given": "Kenji",
+    "family": "Fujiwara",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "editor"
+     }
+    ]
+   }
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     3
+    ]
+   ]
+  },
+  "references-count": 30,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      1,
+      3
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1371/journal.pone.0311185",
+  "relation": {},
+  "ISSN": [
+   "1932-6203"
+  ],
+  "issn-type": [
+   {
+    "value": "1932-6203",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     3
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4406027693",
+  "title": "Quantitative expression of estrogen, progesterone and human epidermal growth factor receptor-2 and their correlation with immunohistochemistry in breast cancer at Uganda Cancer Institute",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1371/journal.pone.0311185",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1371/journal.pone.0311185",
+   "doi": "https://doi.org/10.1371/journal.pone.0311185",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1371/journal.pone.0311185",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S202381698",
+    "display_name": "PLoS ONE",
+    "issn_l": "1932-6203",
+    "issn": [
+     "1932-6203"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "erih-plus",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315706",
+    "host_organization_name": "Public Library of Science",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315706"
+    ],
+    "host_organization_lineage_names": [
+     "Public Library of Science"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "PLOS ONE",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4406027693",
+   "doi": "https://doi.org/10.1371/journal.pone.0311185",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39752420"
+  },
+  "type": "article",
+  "cited_by_count": 1
+ },
+ "europepmc": {
+  "pmid": "39752420",
+  "pmcid": "PMC11698450",
+  "title": "Quantitative expression of estrogen, progesterone and human epidermal growth factor receptor-2 and their correlation with immunohistochemistry in breast cancer at Uganda Cancer Institute.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "20",
+   "journalIssueId": 3878274,
+   "dateOfPublication": "2025 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "PLoS One",
+    "title": "PloS one",
+    "essn": "1932-6203",
+    "issn": "1932-6203",
+    "isoabbreviation": "PLoS One",
+    "nlmid": "101285081"
+   },
+   "printPublicationDate": "2025-01-01"
+  }
+ }
+}

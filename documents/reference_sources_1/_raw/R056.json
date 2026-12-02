@@ -1,0 +1,863 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     10
+    ]
+   ],
+   "date-time": "2026-10-10T20:24:10Z",
+   "timestamp": 1791663850915,
+   "version": "4.3.4"
+  },
+  "reference-count": 42,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62072110"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62072110"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62005049"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62005049"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "U21A20471"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U21A20471"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "U21A20472"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U21A20472"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "clinicalkey.fr",
+    "clinicalkey.jp",
+    "clinicalkey.com.au",
+    "clinicalkey.es",
+    "clinicalkey.com",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Computers in Biology and Medicine"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.compbiomed.2024.108667",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     1
+    ]
+   ],
+   "date-time": "2024-06-01T14:57:34Z",
+   "timestamp": 1717253854000
+  },
+  "page": "108667",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "special_numbering": "C",
+  "title": [
+   "Contrastive and uncertainty-aware nuclei segmentation and classification"
+  ],
+  "prefix": "10.1016",
+  "volume": "178",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-3630-6322",
+    "authenticated-orcid": false,
+    "given": "Wenxi",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0003-6636-8094",
+    "authenticated-orcid": false,
+    "given": "Qing",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0000-7890-9220",
+    "authenticated-orcid": false,
+    "given": "Qi",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0829-5694",
+    "authenticated-orcid": false,
+    "given": "Shu",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "1",
+    "key": "10.1016/j.compbiomed.2024.108667_b1",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.4103/2153-3539.186902",
+    "article-title": "Deep learning for digital pathology image analysis: A comprehensive tutorial with selected use cases",
+    "volume": "7",
+    "author": "Janowczyk",
+    "year": "2016",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.compbiomed.2024.108667_b2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1526",
+    "DOI": "10.1158/1078-0432.CCR-18-2013",
+    "article-title": "Spatial architecture and arrangement of tumor-infiltrating lymphocytes for predicting likelihood of recurrence in early-stage non\u2013small cell lung cancer",
+    "volume": "25",
+    "author": "Corredor",
+    "year": "2019",
+    "journal-title": "Clin. Cancer Res."
+   },
+   {
+    "issue": "285\u2013296",
+    "key": "10.1016/j.compbiomed.2024.108667_b3",
+    "first-page": "23",
+    "article-title": "A threshold selection method from gray-level histograms",
+    "volume": "11",
+    "author": "Otsu",
+    "year": "1975",
+    "journal-title": "Automatica"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b4",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1155/2008/384346",
+    "article-title": "Image segmentation using gray-scale morphology and marker-controlled watershed transformation",
+    "volume": "2008",
+    "author": "Parvati",
+    "year": "2008",
+    "journal-title": "Discrete Dyn. Nat. Soc."
+   },
+   {
+    "issue": "18",
+    "key": "10.1016/j.compbiomed.2024.108667_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "2644",
+    "DOI": "10.1093/bioinformatics/btu302",
+    "article-title": "Accurate cell segmentation in microscopy images using membrane patterns",
+    "volume": "30",
+    "author": "Dimopoulos",
+    "year": "2014",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.compbiomed.2024.108667_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1261",
+    "DOI": "10.1109/TIP.2015.2389619",
+    "article-title": "An improved joint optimization of multiple level set functions for the segmentation of overlapping cervical cells",
+    "volume": "24",
+    "author": "Lu",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Image Process."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b7",
+    "series-title": "Segmentation of subcellular compartments combining superpixel representation with voronoi diagrams",
+    "author": "Ushizima",
+    "year": "2014"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b8",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2020: 23rd International Conference, Lima, Peru, October 4\u20138, 2020, Proceedings, Part I. Vol. 23",
+    "first-page": "521",
+    "article-title": "Deep semi-supervised knowledge distillation for overlapping cervical cell instance segmentation",
+    "author": "Zhou",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b9",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2019: 22nd International Conference, Shenzhen, China, October 13\u201317, 2019, Proceedings, Part I. Vol. 22",
+    "first-page": "640",
+    "article-title": "Irnet: Instance relation network for overlapping cervical cell segmentation",
+    "author": "Zhou",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "K. He, G. Gkioxari, P. Doll\u00e1r, R. Girshick, Mask R-CNN, in: Proceedings of the IEEE International Conference on Computer Vision, 2017, pp. 2961\u20132969.",
+    "DOI": "10.1109/ICCV.2017.322"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "H. Chen, X. Qi, L. Yu, P.-A. Heng, DCAN: deep contour-aware networks for accurate gland segmentation, in: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, 2016, pp. 2487\u20132496.",
+    "DOI": "10.1109/CVPR.2016.273"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b12",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2020.101786",
+    "article-title": "Triple U-net: Hematoxylin-aware nuclei segmentation with progressive dense feature aggregation",
+    "volume": "65",
+    "author": "Zhao",
+    "year": "2020",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b13",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2019.101563",
+    "article-title": "Hover-net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "volume": "58",
+    "author": "Graham",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b14",
+    "series-title": "Digital Pathology: 15th European Congress, ECDP 2019, Warwick, UK, April 10\u201313, 2019, Proceedings. Vol. 15",
+    "first-page": "11",
+    "article-title": "PanNuke: an open pan-cancer histology dataset for nuclei instance segmentation and classification",
+    "author": "Gamper",
+    "year": "2019"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.compbiomed.2024.108667_b15",
+    "doi-asserted-by": "crossref",
+    "first-page": "3218",
+    "DOI": "10.1109/JBHI.2022.3149936",
+    "article-title": "SONNET: A self-guided ordinal regression neural network for segmentation and classification of nuclei in large-scale multi-tissue histology images",
+    "volume": "26",
+    "author": "Doan",
+    "year": "2022",
+    "journal-title": "IEEE J. Biomed. Health Inf."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.compbiomed.2024.108667_b16",
+    "doi-asserted-by": "crossref",
+    "first-page": "2405",
+    "DOI": "10.1109/TCSI.2006.884469",
+    "article-title": "Nuclei segmentation using marker-controlled watershed, tracking using mean-shift, and Kalman filter in time-lapse microscopy",
+    "volume": "53",
+    "author": "Yang",
+    "year": "2006",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Regul. Pap."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.compbiomed.2024.108667_b17",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1371/journal.pone.0070221",
+    "article-title": "Automatic nuclei segmentation in H&E stained breast cancer histopathology images",
+    "volume": "8",
+    "author": "Veta",
+    "year": "2013",
+    "journal-title": "PLoS One"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.compbiomed.2024.108667_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "741",
+    "DOI": "10.1109/TBME.2008.2008635",
+    "article-title": "Segmentation of clustered nuclei with shape markers and marking function",
+    "volume": "56",
+    "author": "Cheng",
+    "year": "2008",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.compbiomed.2024.108667_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "85",
+    "DOI": "10.34768/amcs-2021-0007",
+    "article-title": "Breast cancer nuclei segmentation and classification based on a deep learning approach",
+    "volume": "31",
+    "author": "Kowal",
+    "year": "2021",
+    "journal-title": "Int. J. Appl. Math. Comput. Sci."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b20",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2023.102867",
+    "article-title": "SMILE: Cost-sensitive multi-task learning for nuclear segmentation and classification with imbalanced annotations",
+    "author": "Pan",
+    "year": "2023",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b21",
+    "doi-asserted-by": "crossref",
+    "first-page": "652",
+    "DOI": "10.1016/j.asoc.2016.02.030",
+    "article-title": "Effective segmentation and classification of thyroid histopathology images",
+    "volume": "46",
+    "author": "Jothi",
+    "year": "2016",
+    "journal-title": "Appl. Soft Comput."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.compbiomed.2024.108667_b22",
+    "doi-asserted-by": "crossref",
+    "first-page": "1469",
+    "DOI": "10.1109/JBHI.2018.2878945",
+    "article-title": "Simultaneous cell detection and classification in bone marrow histology images",
+    "volume": "23",
+    "author": "Song",
+    "year": "2018",
+    "journal-title": "IEEE J. Biomed. Health Inform."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b23",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2020: 23rd International Conference, Lima, Peru, October 4\u20138, 2020, Proceedings, Part I. Vol. 23",
+    "first-page": "263",
+    "article-title": "NAS-SCAM: Neural architecture search-based spatial and channel joint attention module for nuclei semantic segmentation and classification",
+    "author": "Liu",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b24",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.artmed.2020.101897",
+    "article-title": "A shape context fully convolutional neural network for segmentation and classification of cervical nuclei in pap smear images",
+    "volume": "107",
+    "author": "Hussain",
+    "year": "2020",
+    "journal-title": "Artif. Intell. Med."
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b25",
+    "series-title": "Medical Image Computing and Computer-Assisted Intervention\u2013MICCAI 2015: 18th International Conference, Munich, Germany, October 5-9, 2015, Proceedings, Part III. Vol. 18",
+    "first-page": "234",
+    "article-title": "U-net: Convolutional networks for biomedical image segmentation",
+    "author": "Ronneberger",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b26",
+    "series-title": "2019 IEEE 16th International Symposium on Biomedical Imaging",
+    "first-page": "900",
+    "article-title": "Joint segmentation and fine-grained classification of nuclei in histopathology images",
+    "author": "Qu",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "M. Ye, X. Zhang, P.C. Yuen, S.-F. Chang, Unsupervised embedding learning via invariant and spreading instance feature, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2019, pp. 6210\u20136219.",
+    "DOI": "10.1109/CVPR.2019.00637"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b28",
+    "series-title": "Contrastive learning with hard negative samples",
+    "author": "Robinson",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b29",
+    "series-title": "International Conference on Machine Learning",
+    "first-page": "1597",
+    "article-title": "A simple framework for contrastive learning of visual representations",
+    "author": "Chen",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b30",
+    "doi-asserted-by": "crossref",
+    "unstructured": "K. He, H. Fan, Y. Wu, S. Xie, R. Girshick, Momentum contrast for unsupervised visual representation learning, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2020, pp. 9729\u20139738.",
+    "DOI": "10.1109/CVPR42600.2020.00975"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Z. Wu, Y. Xiong, S.X. Yu, D. Lin, Unsupervised feature learning via non-parametric instance discrimination, in: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition, 2018, pp. 3733\u20133742.",
+    "DOI": "10.1109/CVPR.2018.00393"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.compbiomed.2024.108667_b32",
+    "doi-asserted-by": "crossref",
+    "first-page": "448",
+    "DOI": "10.1109/TMI.2018.2865709",
+    "article-title": "Segmentation of nuclei in histopathology images by deep regression of the distance map",
+    "volume": "38",
+    "author": "Naylor",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b33",
+    "series-title": "Computer Vision\u2013ECCV 2020: 16th European Conference, Glasgow, UK, August 23\u201328, 2020, Proceedings, Part I. Vol. 16",
+    "first-page": "213",
+    "article-title": "End-to-end object detection with transformers",
+    "author": "Carion",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b34",
+    "series-title": "Very deep convolutional networks for large-scale image recognition",
+    "author": "Simonyan",
+    "year": "2014"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b35",
+    "series-title": "Adam: A method for stochastic optimization",
+    "author": "Kingma",
+    "year": "2014"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b36",
+    "series-title": "Parsenet: Looking wider to see better",
+    "author": "Liu",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b37",
+    "doi-asserted-by": "crossref",
+    "first-page": "53",
+    "DOI": "10.3389/fbioe.2019.00053",
+    "article-title": "Methods for segmentation and classification of digital microscopy tissue images",
+    "author": "Vu",
+    "year": "2019",
+    "journal-title": "Front. Bioeng. Biotechnol."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.compbiomed.2024.108667_b38",
+    "doi-asserted-by": "crossref",
+    "first-page": "1550",
+    "DOI": "10.1109/TMI.2017.2677499",
+    "article-title": "A dataset and a technique for generalized nuclear segmentation for computational pathology",
+    "volume": "36",
+    "author": "Kumar",
+    "year": "2017",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b39",
+    "doi-asserted-by": "crossref",
+    "unstructured": "A. Kirillov, K. He, R. Girshick, C. Rother, P. Doll\u00e1r, Panoptic segmentation, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2019, pp. 9404\u20139413.",
+    "DOI": "10.1109/CVPR.2019.00963"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b40",
+    "doi-asserted-by": "crossref",
+    "first-page": "160",
+    "DOI": "10.1016/j.media.2018.12.003",
+    "article-title": "Micro-Net: A unified model for segmentation of various objects in microscopy images",
+    "volume": "52",
+    "author": "Raza",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.compbiomed.2024.108667_b41",
+    "doi-asserted-by": "crossref",
+    "first-page": "4124",
+    "DOI": "10.1109/TMI.2020.3013246",
+    "article-title": "Dense steerable filter CNNS for exploiting rotational symmetry in histology images",
+    "volume": "39",
+    "author": "Graham",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.compbiomed.2024.108667_b42",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2020.104075",
+    "article-title": "NucleiSegNet: robust deep learning architecture for the nuclei segmentation of liver cancer histopathology images",
+    "volume": "128",
+    "author": "Lal",
+    "year": "2021",
+    "journal-title": "Comput. Biol. Med."
+   }
+  ],
+  "container-title": [
+   "Computers in Biology and Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0010482524007522?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0010482524007522?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     2
+    ]
+   ],
+   "date-time": "2024-09-02T17:01:30Z",
+   "timestamp": 1725296490000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0010482524007522"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "references-count": 42,
+  "alternative-id": [
+   "S0010482524007522"
+  ],
+  "URL": "https://doi.org/10.1016/j.compbiomed.2024.108667",
+  "relation": {},
+  "ISSN": [
+   "0010-4825"
+  ],
+  "issn-type": [
+   {
+    "value": "0010-4825",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Contrastive and uncertainty-aware nuclei segmentation and classification",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Computers in Biology and Medicine",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.compbiomed.2024.108667",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2024 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "108667"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4399250906",
+  "title": "Contrastive and uncertainty-aware nuclei segmentation and classification",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4399250906",
+   "doi": "https://doi.org/10.1016/j.compbiomed.2024.108667",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38850962"
+  },
+  "type": "article",
+  "cited_by_count": 2
+ },
+ "europepmc": {
+  "pmid": "38850962",
+  "pmcid": null,
+  "title": "Contrastive and uncertainty-aware nuclei segmentation and classification.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "volume": "178",
+   "journalIssueId": 3803515,
+   "dateOfPublication": "2024 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Comput Biol Med",
+    "title": "Computers in biology and medicine",
+    "essn": "1879-0534",
+    "issn": "0010-4825",
+    "isoabbreviation": "Comput Biol Med",
+    "nlmid": "1250250"
+   },
+   "printPublicationDate": "2024-08-01"
+  }
+ }
+}

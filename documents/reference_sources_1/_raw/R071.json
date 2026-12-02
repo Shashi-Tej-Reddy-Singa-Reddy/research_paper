@@ -1,0 +1,1215 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     24
+    ]
+   ],
+   "date-time": "2026-10-24T01:31:56Z",
+   "timestamp": 1792805516183,
+   "version": "4.5.0"
+  },
+  "reference-count": 87,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       26
+      ]
+     ],
+     "date-time": "2025-05-26T00:00:00Z",
+     "timestamp": 1748217600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       5,
+       26
+      ]
+     ],
+     "date-time": "2025-05-26T00:00:00Z",
+     "timestamp": 1748217600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001659",
+    "name": "Deutsche Forschungsgemeinschaft",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "TRR 305"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "TRR 305"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001659",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Bavarian Funding Programme for the Initiation of International Projects",
+    "award": [
+     "BayIntAn_FAU_2024_19"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "BayIntAn_FAU_2024_19"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "European Union\u2014NextGenerationEU through the Italian Ministry of University and Research under PNRR\u2014M4C2-I1.3",
+    "award": [
+     "3 Project PE_00000019 \u201cHEAL ITALIA\u201d CUP: B33C22001030006"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "3 Project PE_00000019 \u201cHEAL ITALIA\u201d CUP: B33C22001030006"
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100018935",
+    "name": "Universit\u00e4tsklinikum Erlangen",
+    "doi-asserted-by": "crossref",
+    "id": [
+     {
+      "id": "10.13039/501100018935",
+      "id-type": "DOI",
+      "asserted-by": "crossref"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Genome Med"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n          <jats:sec>\n            <jats:title>Background</jats:title>\n            <jats:p>Digital pathology (DP) has revolutionized cancer diagnostics and enabled the development of deep-learning (DL) models aimed at supporting pathologists in their daily work and improving patient care. However, the clinical adoption of such models remains challenging. Here, we describe a proof-of-concept framework that, leveraging Health Level 7 (HL7) standard and open-source DP resources, allows a seamless integration of both publicly available and custom developed DL models in the clinical workflow.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Methods</jats:title>\n            <jats:p>Development and testing of the framework were carried out in a fully digitized Italian pathology department. A Python-based server-client architecture was implemented to interconnect through HL7 messaging the anatomic pathology laboratory information system (AP-LIS) with an external artificial intelligence-based decision support system (AI-DSS) containing 16 pre-trained DL models. Open-source toolboxes for DL model deployment were used to run DL model inference, and QuPath was used to provide an intuitive visualization of model predictions as colored heatmaps.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Results</jats:title>\n            <jats:p>A default deployment mode runs continuously in the background as each new slide is digitized, choosing the correct DL model(s) on the basis of the tissue type and staining. In addition, pathologists can initiate the analysis on-demand by selecting a specific DL model from the virtual slide tray. In both cases, the AP-LIS transmits an HL7 message to the AI-DSS, which processes the message, runs DL model inference, and creates the appropriate visualization style for the employed classification model. The AI-DSS transmits model inference results to the AP-LIS, where pathologists can visualize the output in QuPath and/or directly as slide description in the virtual slide tray.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Conclusions</jats:title>\n            <jats:p>Taken together, the developed integration framework through the use of the HL7 standard and freely available DP resources offers a standardized, portable, and open-source solution that lays the groundwork for the future widespread adoption of DL models in pathology diagnostics.</jats:p>\n          </jats:sec>",
+  "DOI": "10.1186/s13073-025-01484-y",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     26
+    ]
+   ],
+   "date-time": "2025-05-26T12:09:56Z",
+   "timestamp": 1748261396000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 14,
+  "title": [
+   "Closing the gap in the clinical adoption of computational pathology: a standardized, open-source framework to integrate deep-learning models into the laboratory information system"
+  ],
+  "prefix": "10.1186",
+  "volume": "17",
+  "author": [
+   {
+    "given": "Miriam",
+    "family": "Angeloni",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Davide",
+    "family": "Rizzi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon",
+    "family": "Schoen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alessandro",
+    "family": "Caputo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Francesco",
+    "family": "Merolla",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Arndt",
+    "family": "Hartmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fulvia",
+    "family": "Ferrazzi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Filippo",
+    "family": "Fraggetta",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     26
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "1484_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kiran N, Sapna F, Kiran F, Kumar D, Raja F, Shiwlani S, et al. Digital pathology: transforming diagnosis in the digital age. Cureus. 2023;15(9).",
+    "DOI": "10.7759/cureus.44620"
+   },
+   {
+    "issue": "2",
+    "key": "1484_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "99",
+    "DOI": "10.1016/j.mpdhp.2009.01.006",
+    "volume": "15",
+    "author": "D Treanor",
+    "year": "2009",
+    "unstructured": "Treanor D. Virtual slides: an introduction. Diagn Histopathol. 2009;15(2):99\u2013103.",
+    "journal-title": "Diagn Histopathol"
+   },
+   {
+    "issue": "48",
+    "key": "1484_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "3545",
+    "DOI": "10.1038/s41388-023-02857-6",
+    "volume": "42",
+    "author": "A Geaney",
+    "year": "2023",
+    "unstructured": "Geaney A, O\u2019Reilly P, Maxwell P, James JA, McArt D, Salto-Tellez M. Translation of tissue-based artificial intelligence into clinical practice: from discovery to adoption. Oncogene. 2023;42(48):3545\u201355.",
+    "journal-title": "Oncogene"
+   },
+   {
+    "issue": "5",
+    "key": "1484_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "564",
+    "DOI": "10.1002/path.6168",
+    "volume": "260",
+    "author": "A Asif",
+    "year": "2023",
+    "unstructured": "Asif A, Rajpoot K, Graham S, Snead D, Minhas F, Rajpoot N. Unleashing the potential of AI for pathology: challenges and recommendations. J Pathol. 2023;260(5):564\u201377.",
+    "journal-title": "J Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "54",
+    "DOI": "10.1038/s41698-024-00553-6",
+    "volume": "8",
+    "author": "F Markowetz",
+    "year": "2024",
+    "unstructured": "Markowetz F. All models are wrong and yours are useless: making clinical prediction models impactful for patients. NPJ Precis Oncol. 2024;8(1):54.",
+    "journal-title": "NPJ Precis Oncol"
+   },
+   {
+    "issue": "6",
+    "key": "1484_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "608",
+    "DOI": "10.1093/jnci/djad048",
+    "volume": "115",
+    "author": "JS Reis-Filho",
+    "year": "2023",
+    "unstructured": "Reis-Filho JS, Kather JN. Overcoming the challenges to implementation of artificial intelligence in pathology. J Natl Cancer Inst. 2023;115(6):608\u201312.",
+    "journal-title": "J Natl Cancer Inst"
+   },
+   {
+    "issue": "5",
+    "key": "1484_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "551",
+    "DOI": "10.1002/path.6163",
+    "volume": "260",
+    "author": "G Verghese",
+    "year": "2023",
+    "unstructured": "Verghese G, Lennerz JK, Ruta D, Ng W, Thavaraj S, Siziopikou KP, et al. Computational pathology in cancer diagnosis, prognosis, and prediction\u2013present day and prospects. J Pathol. 2023;260(5):551\u201363.",
+    "journal-title": "J Pathol"
+   },
+   {
+    "issue": "6",
+    "key": "1484_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "924",
+    "DOI": "10.1111/his.15153",
+    "volume": "84",
+    "author": "PJ van Diest",
+    "year": "2024",
+    "unstructured": "van Diest PJ, Flach RN, van Dooijeweert C, Makineli S, Breimer GE, Stathonikos N, et al. Pros and cons of artificial intelligence implementation in diagnostic pathology. Histopathology. 2024;84(6):924\u201334.",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "100350",
+    "DOI": "10.1016/j.modpat.2023.100350",
+    "volume": "37",
+    "author": "SJ Wagner",
+    "year": "2024",
+    "unstructured": "Wagner SJ, Matek C, Boushehri SS, Boxberg M, Lamm L, Sadafi A, et al. Built to last? Reproducibility and reusability of deep learning algorithms in computational pathology. Mod Pathol. 2024;37(1):100350.",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1038/s41698-024-00499-9",
+    "volume": "8",
+    "author": "JR Kaczmarzyk",
+    "year": "2024",
+    "unstructured": "Kaczmarzyk JR, O\u2019Callaghan A, Inglis F, Gat S, Kurc T, Gupta R, et al. Open and reusable deep learning for pathology with WSInfer and QuPath. NPJ Precis Oncol. 2024;8(1):9.",
+    "journal-title": "NPJ Precis Oncol"
+   },
+   {
+    "key": "1484_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "107787",
+    "DOI": "10.1016/j.cmpb.2023.107787",
+    "volume": "242",
+    "author": "R Jesus",
+    "year": "2023",
+    "unstructured": "Jesus R, Silva LB, Sousa V, Carvalho L, Gonzalez DG, Carias J, et al. Personalizable AI platform for universal access to research and diagnosis in digital pathology. Comput Methods Programs Biomed. 2023;242:107787.",
+    "journal-title": "Comput Methods Programs Biomed"
+   },
+   {
+    "issue": "12",
+    "key": "1484_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "e0278542",
+    "DOI": "10.1371/journal.pone.0278542",
+    "volume": "17",
+    "author": "YS Ko",
+    "year": "2022",
+    "unstructured": "Ko YS, Choi YM, Kim M, Park Y, Ashraf M, Qui\u00f1ones Robles WR, et al. Improving quality control in the routine practice for histopathological interpretation of gastrointestinal endoscopic biopsies using artificial intelligence. PLoS One. 2022;17(12):e0278542.",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "1484_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "100181",
+    "DOI": "10.1016/j.jpi.2022.100181",
+    "volume": "14",
+    "author": "FG Mayall",
+    "year": "2023",
+    "unstructured": "Mayall FG, Goodhead MD, de Mendon\u00e7a L, Brownlie SE, Anees A, Perring S. Artificial intelligence-based triage of large bowel biopsies can improve workflow. J Pathol Inform. 2023;14:100181.",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "key": "1484_CR14",
+    "first-page": "129330Z",
+    "volume": "12933",
+    "author": "S Mimar",
+    "year": "2024",
+    "unstructured": "Mimar S, Paul AS, Lucarelli N, Border S, Naglah A, Barisoni L, et al. ComPRePS: an automated cloud-based image analysis tool to democratize AI in digital pathology. Proc SPIE Int Soc Opt Eng. 2024;12933:129330Z.",
+    "journal-title": "Proc SPIE Int Soc Opt Eng"
+   },
+   {
+    "issue": "23",
+    "key": "1484_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "5659",
+    "DOI": "10.3390/cancers15235659",
+    "volume": "15",
+    "author": "A Singh",
+    "year": "2023",
+    "unstructured": "Singh A, Randive S, Breggia A, Ahmad B, Christman R, Amal S. Enhancing prostate cancer diagnosis with a novel artificial intelligence-based web application: synergizing deep learning models, multimodal data, and insights from usability study with pathologists. Cancers (Basel). 2023;15(23):5659.",
+    "journal-title": "Cancers (Basel)"
+   },
+   {
+    "issue": "5",
+    "key": "1484_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "375",
+    "DOI": "10.2345/i0899-8205-40-5-375.1",
+    "volume": "40",
+    "author": "J Kabachinski",
+    "year": "2006",
+    "unstructured": "Kabachinski J. What is health level 7? Biomed Instrum Technol. 2006;40(5):375\u20139.",
+    "journal-title": "Biomed Instrum Technol"
+   },
+   {
+    "issue": "10",
+    "key": "1484_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "1916",
+    "DOI": "10.3390/diagnostics11101916",
+    "volume": "11",
+    "author": "F Fraggetta",
+    "year": "2021",
+    "unstructured": "Fraggetta F, Caputo A, Guglielmino R, Pellegrino MG, Runza G, L\u2019Imperio V. A survival guide for the rapid transition to a fully digital workflow: the \u201cCaltagirone example.\u201d Diagnostics. 2021;11(10):1916.",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "volume": "7",
+    "author": "P Bankhead",
+    "year": "2017",
+    "unstructured": "Bankhead P, Loughrey MB, Fern\u00e1ndez JA, Dombrowski Y, McArt DG, Dunne PD, et al. QuPath: open source software for digital pathology image analysis. Sci Rep. 2017;7(1):1\u20137.",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "1484_CR19",
+    "unstructured": "Paszke A, Gross S, Massa F, Lerer A, Bradbury J, Chanan G, et al. Pytorch: An imperative style, high-performance deep learning library. In: Wallach HM, Larochelle H, Beygelzimer A, d'Alch\u00e9-Buc F, Fox EB, editors. Proceedings of the 33rd International Conference on Neural Information Processing Systems (NIPS) 2019 Dec 8\u201314. Vancouver, Canada. p. 8026\u201337."
+   },
+   {
+    "key": "1484_CR20",
+    "unstructured": "TorchVision maintainers and contributors (2016). TorchVision: PyTorch\u2019s Computer Vision library [Source code]. https://github.com/pytorch/vision."
+   },
+   {
+    "key": "1484_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "104117",
+    "DOI": "10.1016/j.ebiom.2022.104117",
+    "volume": "81",
+    "author": "TN Augustine",
+    "year": "2022",
+    "unstructured": "Augustine TN. Weakly-supervised deep learning models in computational pathology. Ebiomedicine. 2022;81:104117.",
+    "journal-title": "Ebiomedicine."
+   },
+   {
+    "key": "1484_CR22",
+    "first-page": "2127",
+    "volume": "80",
+    "author": "M Ilse",
+    "year": "2018",
+    "unstructured": "Ilse M, Tomczak J, Welling M. Attention-based deep multiple instance learning. arXiv. 2018;80:2127\u201336 preprint.",
+    "journal-title": "arXiv."
+   },
+   {
+    "key": "1484_CR23",
+    "unstructured": "Kaczmarzyk J. WSInfer: deep learning inference on whole slide images [Source code]. https://github.com/SBU-BMI/wsinfer. Accessed April 2024."
+   },
+   {
+    "key": "1484_CR24",
+    "unstructured": "Kaczmarzyk J. WSInfer: blazingly fast inference on whole slide images [Documentation]. https://wsinfer.readthedocs.io/en/latest/installing.html. Accessed April 2024."
+   },
+   {
+    "key": "1484_CR25",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kaczmarzyk J. SBU-BMI/wsinfer-zoo: Version 0.6.2 for Zenodo DOI (v0.6.2). Zenodo. 2024. https://doi.org/10.5281/zenodo.12680690.",
+    "DOI": "10.5281/zenodo.12680690"
+   },
+   {
+    "key": "1484_CR26",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kaczmarzyk J. SBU-BMI/wsinfer-mil: Version 0.1.0 (v0.1.0). Zenodo. 2024. https://doi.org/10.5281/zenodo.12680704.",
+    "DOI": "10.5281/zenodo.12680704"
+   },
+   {
+    "key": "1484_CR27",
+    "unstructured": "Kaczmarzyk J. kaczmarj/pancancer-tp53-mut.tcga: Pancancer TP53 classifier from H&E resections. Hugging Face. 2024. https://huggingface.co/kaczmarj/pancancer-tp53-mut.tcga."
+   },
+   {
+    "issue": "8",
+    "key": "1484_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "865",
+    "DOI": "10.1016/j.ccell.2022.07.004",
+    "volume": "40",
+    "author": "RJ Chen",
+    "year": "2022",
+    "unstructured": "Chen RJ, Lu MY, Williamson DF, Chen TY, Lipkova J, Noor Z, et al. Pan-cancer integrative histology-genomic analysis via multimodal deep learning. Cancer Cell. 2022;40(8):865\u201378 e6.",
+    "journal-title": "Cancer Cell."
+   },
+   {
+    "key": "1484_CR29",
+    "unstructured": "Kaczmarzyk J. kaczmarj/gbmlgg-survival-porpoise.tcga: Survival prediction using PORPOISE (TCGA GBMLGG). Hugging Face. 2024. https://huggingface.co/kaczmarj/gbmlgg-survival-porpoise.tcga."
+   },
+   {
+    "key": "1484_CR30",
+    "unstructured": "Kaczmarzyk J. kaczmarj/kirp-survival-porpoise.tcga: Survival prediction using PORPOISE (TCGA KIRP). Hugging Face. 2024. https://huggingface.co/kaczmarj/kirp-survival-porpoise.tcga."
+   },
+   {
+    "key": "1484_CR31",
+    "unstructured": "KatherLab. marugoto - a toolbox for building deep learning workflows [Source code]. https://github.com/KatherLab/marugoto. Accessed May 2024."
+   },
+   {
+    "key": "1484_CR32",
+    "unstructured": "KatherLab. crc-models-2022/Quasar_models. https://github.com/KatherLab/crc-models-2022/tree/main/Quasar_models. Accessed May 2024."
+   },
+   {
+    "issue": "4",
+    "key": "1484_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "100980",
+    "DOI": "10.1016/j.xcrm.2023.100980",
+    "volume": "4",
+    "author": "JM Niehues",
+    "year": "2023",
+    "unstructured": "Niehues JM, Quirke P, West NP, Grabsch HI, van Treeck M, Schirris Y, et al. Generalizable biomarker prediction from cancer pathology slides with self-supervised deep learning: a retrospective multi-centric study. Cell Rep Med. 2023;4(4):100980.",
+    "journal-title": "Cell Rep Med."
+   },
+   {
+    "key": "1484_CR34",
+    "unstructured": "KatherLab. Marugoto installation and recommended project setup [Documentation]. https://github.com/KatherLab/marugoto/blob/main/Documentation.md. Accessed May 2024."
+   },
+   {
+    "key": "1484_CR35",
+    "unstructured": "Poehlmann A, Villalba S. PAQUO: pathological QUpath obsession [Source code]. https://github.com/Bayer-Group/paquo. Accessed April 2024."
+   },
+   {
+    "key": "1484_CR36",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Meloni V, Sulis A, Ghironi D, Cabras F, Del Rio M, Monni S, et al. HL7apy: a Python library to parse, create and handle HL7 v2. x messages. EJBI. 2015;11(2).",
+    "DOI": "10.24105/ejbi.2015.11.2.6"
+   },
+   {
+    "key": "1484_CR37",
+    "unstructured": "R Core Team. R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. 2022. https://www.R-project.org/."
+   },
+   {
+    "key": "1484_CR38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wickham H. ggplot2: elegant graphics for data analysis. New York: Springer-Verlag; 2016.",
+    "DOI": "10.1007/978-3-319-24277-4_9"
+   },
+   {
+    "key": "1484_CR39",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Angeloni M, Rizzi D, Schoen S, Caputo A, Merolla F, Hartmann A, et al. Closing the gap in the clinical adoption of computational pathology: a standardized, open-source framework to integrate deep-learning models into the laboratory information system; GitHub. 2025. https://github.com/MiriamAng/IntegrationFramework_APLIS.",
+    "DOI": "10.1101/2024.07.11.603091"
+   },
+   {
+    "key": "1484_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "806603",
+    "DOI": "10.3389/fonc.2021.806603",
+    "volume": "11",
+    "author": "S Abousamra",
+    "year": "2022",
+    "unstructured": "Abousamra S, Gupta R, Hou L, Batiste R, Zhao T, Shankar A, et al. Deep learning-based mapping of tumor infiltrating lymphocytes in whole slide images of 23 types of cancer. Front Oncol. 2022;11:806603.",
+    "journal-title": "Front Oncol"
+   },
+   {
+    "key": "1484_CR41",
+    "unstructured": "Abousamra S. Deep learning-based mapping of tumor infiltrating lymphocytes in whole slide images of 23 types of cancer [Source code]. https://github.com/ShahiraAbousamra/til_classification."
+   },
+   {
+    "key": "1484_CR42",
+    "unstructured": "Kaczmarzyk J. kaczmarj/pancancer-lymphocytes-inceptionv4.tcga: a lymphocyte classification model. Hugging Face. 2024. https://huggingface.co/kaczmarj/pancancer-lymphocytes-inceptionv4.tcga."
+   },
+   {
+    "issue": "7",
+    "key": "1484_CR43",
+    "doi-asserted-by": "publisher",
+    "first-page": "1491",
+    "DOI": "10.1016/j.ajpath.2020.03.012",
+    "volume": "190",
+    "author": "H Le",
+    "year": "2020",
+    "unstructured": "Le H, Gupta R, Hou L, Abousamra S, Fassler D, Torre-Healy L, et al. Utilizing automated breast cancer detection to identify spatial distributions of tumor-infiltrating lymphocytes in invasive breast cancer. Am J Pathol. 2020;190(7):1491\u2013504.",
+    "journal-title": "Am J Pathol"
+   },
+   {
+    "key": "1484_CR44",
+    "unstructured": "Kaczmarzyk J. (2023). kaczmarj/breast-tumor-resnet34.tcga-brca: a breast cancer tumor classification model. Hugging Face. https://huggingface.co/kaczmarj/breast-tumor-resnet34.tcga-brca."
+   },
+   {
+    "key": "1484_CR45",
+    "unstructured": "Le H. SBU-BMI/quip_cancer_segmentation [Source code]. https://github.com/SBU-BMI/quip_cancer_segmentation."
+   },
+   {
+    "key": "1484_CR46",
+    "unstructured": "Kaczmarzyk J. kaczmarj/lung-tumor-resnet34.tcga-luad: a lung cancer tumor classification model.; Hugging Face. 2023. https://huggingface.co/kaczmarj/lung-tumor-resnet34.tcga-luad."
+   },
+   {
+    "key": "1484_CR47",
+    "unstructured": "SBU-BMI/quip_lung_cancer_detection [Source code]. https://github.com/SBU-BMI/quip_lung_cancer_detection."
+   },
+   {
+    "key": "1484_CR48",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Le H, Samaras D, Kurc T, Gupta R, Shroyer K, Saltz J. Pancreatic cancer detection in whole slide images using noisy label annotations. In: Shen D, Liu T, Peter TM, Staib LH, Essert C, Zhou S, et al., editors. Medical image computing and computer assisted intervention \u2013 MICCAI 2019 2019. 11764: Springer, Cham. p. 541\u20139.",
+    "DOI": "10.1007/978-3-030-32239-7_60"
+   },
+   {
+    "key": "1484_CR49",
+    "unstructured": "Kaczmarzyk J. kaczmarj/pancreas-tumor-preactresnet34.tcga-paad. Hugging Face. 2023. https://huggingface.co/kaczmarj/pancreas-tumor-preactresnet34.tcga-paad."
+   },
+   {
+    "key": "1484_CR50",
+    "unstructured": "Kaczmarzyk J. kaczmarj/prostate-tumor-resnet34.tcga-prad: a prostate cancer tumor classification model. Hugging Face. 2023. https://huggingface.co/kaczmarj/prostate-tumor-resnet34.tcga-prad."
+   },
+   {
+    "key": "1484_CR51",
+    "unstructured": "SBU-BMI/Prostate Adenocarcinoma (PRAD) detection pipeline [Source code]. https://github.com/SBU-BMI/quip_prad_cancer_detection."
+   },
+   {
+    "issue": "22",
+    "key": "1484_CR52",
+    "doi-asserted-by": "publisher",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "volume": "318",
+    "author": "BE Bejnordi",
+    "year": "2017",
+    "unstructured": "Bejnordi BE, Veta M, Van Diest PJ, Van Ginneken B, Karssemeijer N, Litjens G, et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA. 2017;318(22):2199\u2013210.",
+    "journal-title": "JAMA"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR53",
+    "doi-asserted-by": "publisher",
+    "first-page": "120",
+    "DOI": "10.1038/s43856-022-00186-5",
+    "volume": "2",
+    "author": "J Pocock",
+    "year": "2022",
+    "unstructured": "Pocock J, Graham S, Vu QD, Jahanifar M, Deshpande S, Hadjigeorghiou G, et al. TIAToolbox as an end-to-end library for advanced tissue image analytics. Commun Med (Lond). 2022;2(1):120.",
+    "journal-title": "Commun Med (Lond)"
+   },
+   {
+    "key": "1484_CR54",
+    "unstructured": "Veeling BS, Linmans J, Winkens J, Cohen T, Welling M, editors. Rotation equivariant CNNs for digital pathology. Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2018: 21st International Conference, Granada, Spain, September 16\u201320, 2018, Proceedings, Part II 11; 2018: Springer."
+   },
+   {
+    "key": "1484_CR55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-00934-2_24",
+    "author": "BS Veeling",
+    "year": "2018",
+    "unstructured": "Veeling BS, Linmans J, Winkens J, Cohen T, Welling M. Rotation equivariant CNNs for digital pathology. 2018. Zenodo. https://doi.org/10.1007/978-3-030-00934-2_24."
+   },
+   {
+    "key": "1484_CR56",
+    "unstructured": "Veeling BS. PatchCamelyon (PCam) [Source code]. https://github.com/basveeling/pcam."
+   },
+   {
+    "key": "1484_CR57",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kather JN, Halama N, Marx A. 100,000 histological images of human colorectal cancer and healthy tissue (v0.1) . Zenodo. 2018. https://doi.org/10.5281/zenodo.1214456.",
+    "DOI": "10.5281/zenodo.1214456"
+   },
+   {
+    "key": "1484_CR58",
+    "unstructured": "Kaczmarzyk J. kaczmarj/colorectal-resnet34.penn: Model Card for colorectal-resnet34.penn. Hugging Face. 2024. https://huggingface.co/kaczmarj/colorectal-resnet34.penn."
+   },
+   {
+    "key": "1484_CR59",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Salto-Tellez M, Maxwell P, Hamilton PW. Artificial intelligence-the third revolution in pathology. Histopathology. 2018.",
+    "DOI": "10.1111/his.13760"
+   },
+   {
+    "issue": "4",
+    "key": "1484_CR60",
+    "doi-asserted-by": "publisher",
+    "first-page": "277",
+    "DOI": "10.1145/1118890.1118891",
+    "volume": "37",
+    "author": "M Eichelberg",
+    "year": "2005",
+    "unstructured": "Eichelberg M, Aden T, Riesmeier J, Dogac A, Laleci GB. A survey and analysis of electronic healthcare record standards. Acm Computing Surveys (Csur). 2005;37(4):277\u2013315.",
+    "journal-title": "Acm Computing Surveys (Csur)"
+   },
+   {
+    "key": "1484_CR61",
+    "unstructured": "Azizi S, Culp L, Freyberg J, Mustafa B, Baur S, Kornblith S, et al. Robust and efficient medical imaging with self-supervision. arXiv preprint arXiv:220509723. 2022."
+   },
+   {
+    "key": "1484_CR62",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen RJ, Chen C, Li Y, Chen TY, Trister AD, Krishnan RG, et al., editors. Scaling vision transformers to gigapixel images via hierarchical self-supervised learning. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition; 2022.",
+    "DOI": "10.1109/CVPR52688.2022.01567"
+   },
+   {
+    "issue": "3",
+    "key": "1484_CR63",
+    "doi-asserted-by": "publisher",
+    "first-page": "850",
+    "DOI": "10.1038/s41591-024-02857-3",
+    "volume": "30",
+    "author": "RJ Chen",
+    "year": "2024",
+    "unstructured": "Chen RJ, Ding T, Lu MY, Williamson DF, Jaume G, Song AH, et al. Towards a general-purpose foundation model for computational pathology. Nat Med. 2024;30(3):850\u201362.",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "1484_CR64",
+    "unstructured": "Nechaev D, Pchelnikov A, Ivanova E. Hibou: a family of foundational vision transformers for pathology. arXiv preprint arXiv:240605074. 2024."
+   },
+   {
+    "key": "1484_CR65",
+    "doi-asserted-by": "publisher",
+    "first-page": "102559",
+    "DOI": "10.1016/j.media.2022.102559",
+    "volume": "81",
+    "author": "X Wang",
+    "year": "2022",
+    "unstructured": "Wang X, Yang S, Zhang J, Wang M, Zhang J, Yang W, et al. Transformer-based unsupervised contrastive learning for histopathological image classification. Med Image Anal. 2022;81:102559.",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "1484_CR66",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41586-024-07441-w",
+    "volume": "630",
+    "author": "H Xu",
+    "year": "2024",
+    "unstructured": "Xu H, Usuyama N, Bagga J, Zhang S, Rao R, Naumann T, et al. A whole-slide foundation model for digital pathology from real-world data. Nature. 2024;630:1\u20138.",
+    "journal-title": "Nature."
+   },
+   {
+    "key": "1484_CR67",
+    "first-page": "23716",
+    "volume": "35",
+    "author": "J-B Alayrac",
+    "year": "2022",
+    "unstructured": "Alayrac J-B, Donahue J, Luc P, Miech A, Barr I, Hasson Y, et al. Flamingo: a visual language model for few-shot learning. Adv Neural Inf Process Syst. 2022;35:23716\u201336.",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "1484_CR68",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bannur S, Hyland S, Liu Q, Perez-Garcia F, Ilse M, Castro DC, et al., editors. Learning to exploit temporal structure for biomedical vision-language processing. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition; 2023.",
+    "DOI": "10.1109/CVPR52729.2023.01442"
+   },
+   {
+    "issue": "9",
+    "key": "1484_CR69",
+    "doi-asserted-by": "publisher",
+    "first-page": "2307",
+    "DOI": "10.1038/s41591-023-02504-3",
+    "volume": "29",
+    "author": "Z Huang",
+    "year": "2023",
+    "unstructured": "Huang Z, Bianchi F, Yuksekgonul M, Montine TJ, Zou J. A visual\u2013language foundation model for pathology image analysis using medical twitter. Nat Med. 2023;29(9):2307\u201316.",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "1484_CR70",
+    "unstructured": "Li J, Li D, Xiong C, Hoi S, editors. Blip: Bootstrapping language-image pre-training for unified vision-language understanding and generation. International conference on machine learning; 2022: PMLR."
+   },
+   {
+    "key": "1484_CR71",
+    "unstructured": "Radford A, Kim JW, Hallacy C, Ramesh A, Goh G, Agarwal S, et al., editors. Learning transferable visual models from natural language supervision. International conference on machine learning; 2021: PMLR."
+   },
+   {
+    "key": "1484_CR72",
+    "unstructured": "Alain G, Bengio Y. Understanding intermediate layers using linear classifier probes. 2018. arXiv preprint arXiv:161001644. 2018."
+   },
+   {
+    "key": "1484_CR73",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liang Y, Zhu L, Wang X, Yang Y, editors. A simple episodic linear probe improves visual recognition in the wild. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition; 2022.",
+    "DOI": "10.1109/CVPR52688.2022.00934"
+   },
+   {
+    "issue": "2",
+    "key": "1484_CR74",
+    "doi-asserted-by": "publisher",
+    "first-page": "327",
+    "DOI": "10.1111/his.13516",
+    "volume": "73",
+    "author": "MB Loughrey",
+    "year": "2018",
+    "unstructured": "Loughrey MB, Bankhead P, Coleman HG, Hagan RS, Craig S, McCorry AM, et al. Validation of the systematic scoring of immunohistochemically stained tumour tissue microarrays using QuPath digital image analysis. Histopathology. 2018;73(2):327\u201338.",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "1484_CR75",
+    "unstructured": "Hartman DJ. Applications of artificial intelligence in lung pathology. Surg Pathol Clin. 2023."
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR76",
+    "doi-asserted-by": "publisher",
+    "first-page": "6695",
+    "DOI": "10.1038/s41467-023-42453-6",
+    "volume": "14",
+    "author": "C Saillard",
+    "year": "2023",
+    "unstructured": "Saillard C, Dubois R, Tchita O, Loiseau N, Garcia T, Adriansen A, et al. Validation of MSIntuit as an AI-based pre-screening tool for MSI detection from colorectal cancer histology slides. Nat Commun. 2023;14(1):6695.",
+    "journal-title": "Nat Commun"
+   },
+   {
+    "issue": "3",
+    "key": "1484_CR77",
+    "doi-asserted-by": "publisher",
+    "first-page": "286",
+    "DOI": "10.1002/path.5331",
+    "volume": "249",
+    "author": "E Abels",
+    "year": "2019",
+    "unstructured": "Abels E, Pantanowitz L, Aeffner F, Zarella MD, Van der Laak J, Bui MM, et al. Computational pathology definitions, best practices, and recommendations for regulatory guidance: a white paper from the Digital Pathology Association. J Pathol. 2019;249(3):286\u201394.",
+    "journal-title": "J Pathol"
+   },
+   {
+    "key": "1484_CR78",
+    "doi-asserted-by": "publisher",
+    "first-page": "1305756",
+    "DOI": "10.3389/fmed.2023.1305756",
+    "volume": "10",
+    "author": "C Cestonaro",
+    "year": "2023",
+    "unstructured": "Cestonaro C, Delicati A, Marcante B, Caenazzo L, Tozzo P. Defining medical liability when artificial intelligence is applied on diagnostic algorithms: a systematic review. Front Med (Lausanne). 2023;10:1305756.",
+    "journal-title": "Front Med (Lausanne)"
+   },
+   {
+    "issue": "10",
+    "key": "1484_CR79",
+    "doi-asserted-by": "publisher",
+    "first-page": "1684",
+    "DOI": "10.1016/j.ajpath.2020.10.018",
+    "volume": "191",
+    "author": "JY Cheng",
+    "year": "2021",
+    "unstructured": "Cheng JY, Abel JT, Balis UG, McClintock DS, Pantanowitz L. Challenges in the development, deployment, and regulation of artificial intelligence in anatomic pathology. Am J Pathol. 2021;191(10):1684\u201392.",
+    "journal-title": "Am J Pathol"
+   },
+   {
+    "key": "1484_CR80",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hanna MG, Pantanowitz L, Dash R, Harrison JH, Deebajah M, Pantanowitz J, et al. Future of artificial intelligence (AI)-machine learning (ML) trends in pathology and medicine. Mod Pathol. 2025:100705.",
+    "DOI": "10.1016/j.modpat.2025.100705"
+   },
+   {
+    "key": "1484_CR81",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pantanowitz L, Hanna M, Pantanowitz J, Lennerz J, Henricks WH, Shen P, et al. Regulatory aspects of AI-ML. Mod Pathol. 2024:100609.",
+    "DOI": "10.1016/j.modpat.2024.100609"
+   },
+   {
+    "issue": "4",
+    "key": "1484_CR82",
+    "doi-asserted-by": "publisher",
+    "first-page": "278",
+    "DOI": "10.1136/medethics-2020-107024",
+    "volume": "48",
+    "author": "T Sorell",
+    "year": "2022",
+    "unstructured": "Sorell T, Rajpoot N, Verrill C. Ethical issues in computational pathology. J Med Ethics. 2022;48(4):278\u201384.",
+    "journal-title": "J Med Ethics"
+   },
+   {
+    "issue": "11",
+    "key": "1484_CR83",
+    "doi-asserted-by": "publisher",
+    "first-page": "2929",
+    "DOI": "10.1038/s41591-023-02608-w",
+    "volume": "29",
+    "author": "A Arora",
+    "year": "2023",
+    "unstructured": "Arora A, Alderman JE, Palmer J, Ganapathi S, Laws E, Mccradden MD, et al. The value of standards for health datasets in artificial intelligence-based applications. Nat Med. 2023;29(11):2929\u201338.",
+    "journal-title": "Nat Med"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR84",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41746-020-00323-1",
+    "volume": "3",
+    "author": "N Rieke",
+    "year": "2020",
+    "unstructured": "Rieke N, Hancox J, Li W, Milletari F, Roth HR, Albarqouni S, et al. The future of digital health with federated learning. NPJ digital medicine. 2020;3(1):1\u20137.",
+    "journal-title": "NPJ digital medicine"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR85",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1186/s13244-025-01905-x",
+    "volume": "16",
+    "author": "E Kotter",
+    "year": "2025",
+    "unstructured": "Kotter E, D\u2019Antonoli TA, Cuocolo R, Hierath M, Huisman M, Klontzas ME, et al. Guiding AI in radiology: ESR\u2019s recommendations for effective implementation of the European AI Act. Insights Imaging. 2025;16(1):1\u201311.",
+    "journal-title": "Insights Imaging"
+   },
+   {
+    "issue": "1",
+    "key": "1484_CR86",
+    "doi-asserted-by": "publisher",
+    "first-page": "41",
+    "DOI": "10.5858/arpa.2015-0093-SA",
+    "volume": "140",
+    "author": "DN Louis",
+    "year": "2016",
+    "unstructured": "Louis DN, Feldman M, Carter AB, Dighe AS, Pfeifer JD, Bry L, et al. Computational pathology: a path ahead. Arch Pathol Lab Med. 2016;140(1):41\u201350.",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "issue": "5",
+    "key": "1484_CR87",
+    "doi-asserted-by": "publisher",
+    "first-page": "775",
+    "DOI": "10.1038/s41591-021-01343-4",
+    "volume": "27",
+    "author": "J Van der Laak",
+    "year": "2021",
+    "unstructured": "Van der Laak J, Litjens G, Ciompi F. Deep learning in histopathology: the path to the clinic. Nat Med. 2021;27(5):775\u201384.",
+    "journal-title": "Nat Med"
+   }
+  ],
+  "container-title": [
+   "Genome Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13073-025-01484-y.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1186/s13073-025-01484-y/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13073-025-01484-y.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     26
+    ]
+   ],
+   "date-time": "2025-05-26T13:03:19Z",
+   "timestamp": 1748264599000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-025-01484-y"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     26
+    ]
+   ]
+  },
+  "references-count": 87,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "1484"
+  ],
+  "URL": "https://doi.org/10.1186/s13073-025-01484-y",
+  "relation": {
+   "references": [
+    {
+     "id-type": "doi",
+     "id": "10.1007/978-3-030-00934-2_24",
+     "asserted-by": "subject"
+    }
+   ]
+  },
+  "ISSN": [
+   "1756-994X"
+  ],
+  "issn-type": [
+   {
+    "value": "1756-994X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     26
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "25 October 2024",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "6 May 2025",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "26 May 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "Ethics approval was waived\u00a0by ASP Catania internal technical commission (ref. CIG 876560888C), as this study was exclusively about developing and testing a framework.\u00a0The patients\u2019 slides are not publicly available, and the output of the algorithms was not used to make any clinical decisions on patients\u2019 care.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Ethics approval and consent to participate"
+    }
+   },
+   {
+    "value": "Not applicable.",
+    "order": 3,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Consent for publication"
+    }
+   },
+   {
+    "value": "DR is full employee of TESI Group/GPI. AC, FM, and FiFr report ad hoc advisory board membership with Roche Diagnostics, Italia, unrelated to the current work. AH receives honoraria for lectures or consulting/advisory boards for Abbvie, Agilent, AstraZeneca, Biocartis, BMS, Boehringer Ingelheim, Cepheid, Diaceutics, Gilead, Illumina, Ipsen, Janssen, Lilly, Merck, MSD, Nanostring, Novartis, Pfizer, Qiagen, QUIP GmbH, Roche, Sanofi, 3DHistech and other research support from AstraZeneca, Biocartis, Cepheid, Gilead, Illumina, Janssen, Nanostring, Novartis, Owkin, Qiagen, QUIP GmbH, Roche, Sanofi. FiFr is one of the inventors of \u2018Sample imaging and imagery archiving for imagery comparison Merlo, P.T. et al. US patent 16/688/613 2020\u2019. The remaining authors have no conflicts of interest to declare.",
+    "order": 4,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "60"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4410744927",
+  "title": "Closing the gap in the clinical adoption of computational pathology: a standardized, open-source framework to integrate deep-learning models into the laboratory information system",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://genomemedicine.biomedcentral.com/counter/pdf/10.1186/s13073-025-01484-y",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1186/s13073-025-01484-y",
+   "doi": "https://doi.org/10.1186/s13073-025-01484-y",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1186/s13073-025-01484-y",
+   "pdf_url": "https://genomemedicine.biomedcentral.com/counter/pdf/10.1186/s13073-025-01484-y",
+   "source": {
+    "id": "https://openalex.org/S149201819",
+    "display_name": "Genome Medicine",
+    "issn_l": "1756-994X",
+    "issn": [
+     "1756-994X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "doyens",
+     "jufo-3",
+     "ki-jl-2",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320256",
+    "host_organization_name": "BioMed Central",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320256",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "BioMed Central",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Genome Medicine",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4410744927",
+   "doi": "https://doi.org/10.1186/s13073-025-01484-y",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40420213"
+  },
+  "type": "article",
+  "cited_by_count": 14
+ },
+ "europepmc": {
+  "pmid": "40420213",
+  "pmcid": "PMC12107920",
+  "title": "Closing the gap in the clinical adoption of computational pathology: a standardized, open-source framework to integrate deep-learning models into the laboratory information system.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "17",
+   "journalIssueId": 3939108,
+   "dateOfPublication": "2025 May",
+   "monthOfPublication": 5,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Genome Med",
+    "title": "Genome medicine",
+    "essn": "1756-994X",
+    "issn": "1756-994X",
+    "isoabbreviation": "Genome Med",
+    "nlmid": "101475844"
+   },
+   "printPublicationDate": "2025-05-01"
+  }
+ }
+}

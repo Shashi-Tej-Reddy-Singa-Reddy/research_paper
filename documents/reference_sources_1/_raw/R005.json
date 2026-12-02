@@ -1,0 +1,683 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     26
+    ]
+   ],
+   "date-time": "2026-10-26T03:36:37Z",
+   "timestamp": 1792985797293,
+   "version": "4.5.0"
+  },
+  "reference-count": 25,
+  "publisher": "Massachusetts Medical Society",
+  "issue": "22",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       5
+      ]
+     ],
+     "date-time": "2024-12-05T00:00:00Z",
+     "timestamp": 1733356800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://www.nejmgroup.org/legal/terms-of-use.htm"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100004325",
+    "name": "AstraZeneca and Daiichi Sankyo",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100004325",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "N Engl J Med"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     5
+    ]
+   ]
+  },
+  "DOI": "10.1056/nejmoa2407086",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2024-09-15T02:30:24Z",
+   "timestamp": 1726367424000
+  },
+  "page": "2110-2122",
+  "source": "Crossref",
+  "is-referenced-by-count": 516,
+  "title": [
+   "Trastuzumab Deruxtecan after Endocrine Therapy in Metastatic Breast Cancer"
+  ],
+  "prefix": "10.1056",
+  "volume": "391",
+  "author": [
+   {
+    "given": "Aditya",
+    "family": "Bardia",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xichun",
+    "family": "Hu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rebecca",
+    "family": "Dent",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kan",
+    "family": "Yonemori",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carlos H.",
+    "family": "Barrios",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joyce A.",
+    "family": "O\u2019Shaughnessy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hans",
+    "family": "Wildiers",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jean-Yves",
+    "family": "Pierga",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qingyuan",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cristina",
+    "family": "Saura",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Laura",
+    "family": "Biganzoli",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2303-2764",
+    "authenticated-orcid": false,
+    "given": "Joohyuk",
+    "family": "Sohn",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seock-Ah",
+    "family": "Im",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christelle",
+    "family": "L\u00e9vy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William",
+    "family": "Jacot",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Natasha",
+    "family": "Begbie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jun",
+    "family": "Ke",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gargi",
+    "family": "Patel",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1781-2518",
+    "authenticated-orcid": false,
+    "given": "Giuseppe",
+    "family": "Curigliano",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From Jonsson Comprehensive Cancer Center, University of California, Los Angeles, Los Angeles, and Massachusetts General Hospital, Boston, MA (A.B.); the Department of Medical Oncology, Fudan University Shanghai Cancer Center, and the Department of Oncology, Shanghai Medical College, Fudan University, Shanghai (X.H.), and Harbin Medical University Cancer Hospital, Harbin (Q.Z.) \u2014 all in China; the Division of Medical Oncology, National Cancer Center Singapore, Singapore (R.D.); National Cancer Center Hospital, Tokyo (K.Y.); the Latin American Cooperative Oncology Group, Porto Alegre, Brazil (C.H.B.); Texas Oncology and US Oncology, Baylor University Medical Center, Dallas (J.A.O.); the Department of General Medical Oncology, University Hospitals Leuven, Leuven, Belgium (H.W.); the Department of Medical Oncology, Institut Curie and Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.), Centre Fran\u00e7ois Baclesse, Caen (C.L.), and the Department of Medical Oncology, Institut du Cancer de Montpellier, Universit\u00e9 de Montpellier..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "150",
+  "reference": [
+   {
+    "key": "e_1_3_5_2_2",
+    "unstructured": "National Cancer Institute. Cancer stat facts: female breast cancer subtypes. 2024 (https://seer.cancer.gov/statfacts/html/breast-subtypes.html)."
+   },
+   {
+    "key": "e_1_3_5_3_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.22.02864"
+   },
+   {
+    "key": "e_1_3_5_4_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2023.05.008"
+   },
+   {
+    "key": "e_1_3_5_5_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.21.01392"
+   },
+   {
+    "key": "e_1_3_5_6_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2021.09.019"
+   },
+   {
+    "key": "e_1_3_5_7_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.24.00248"
+   },
+   {
+    "key": "e_1_3_5_8_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa1607303"
+   },
+   {
+    "key": "e_1_3_5_9_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/annonc/mdy155"
+   },
+   {
+    "key": "e_1_3_5_10_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41523-018-0097-z"
+   },
+   {
+    "key": "e_1_3_5_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.22.00338"
+   },
+   {
+    "key": "e_1_3_5_12_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2214131"
+   },
+   {
+    "key": "e_1_3_5_13_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2010.28.0982"
+   },
+   {
+    "key": "e_1_3_5_14_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.SABCS20-GS4-01"
+   },
+   {
+    "key": "e_1_3_5_15_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1001/jamanetworkopen.2021.4103"
+   },
+   {
+    "key": "e_1_3_5_16_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1078-0432.CCR-15-2822"
+   },
+   {
+    "key": "e_1_3_5_17_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1248/cpb.c18-00744"
+   },
+   {
+    "key": "e_1_3_5_18_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2203690"
+   },
+   {
+    "key": "e_1_3_5_19_2",
+    "unstructured": "Food and Drug Administration. Enhertu (fam-trastuzumab deruxtecan-nxki): highlights of prescribing information. April 2024 (https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761139s028lbl.pdf)."
+   },
+   {
+    "key": "e_1_3_5_20_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.22.01533"
+   },
+   {
+    "key": "e_1_3_5_21_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-023-02478-2"
+   },
+   {
+    "key": "e_1_3_5_22_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.ejca.2008.10.026"
+   },
+   {
+    "key": "e_1_3_5_23_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2115022"
+   },
+   {
+    "key": "e_1_3_5_24_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0140-6736(23)00725-0"
+   },
+   {
+    "key": "e_1_3_5_25_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.SABCS22-HER2-13"
+   },
+   {
+    "key": "e_1_3_5_26_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0140-6736(23)01245-X"
+   }
+  ],
+  "container-title": [
+   "New England Journal of Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.nejm.org/doi/pdf/10.1056/NEJMoa2407086",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     11
+    ]
+   ],
+   "date-time": "2025-06-11T18:35:48Z",
+   "timestamp": 1749666948000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.nejm.org/doi/10.1056/NEJMoa2407086"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     5
+    ]
+   ]
+  },
+  "references-count": 25,
+  "journal-issue": {
+   "issue": "22",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      12,
+      5
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1056/NEJMoa2407086"
+  ],
+  "URL": "https://doi.org/10.1056/nejmoa2407086",
+  "relation": {},
+  "ISSN": [
+   "0028-4793",
+   "1533-4406"
+  ],
+  "issn-type": [
+   {
+    "value": "0028-4793",
+    "type": "print"
+   },
+   {
+    "value": "1533-4406",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     5
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4402548585",
+  "title": "Trastuzumab Deruxtecan after Endocrine Therapy in Metastatic Breast Cancer",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://www.repository.cam.ac.uk/bitstreams/e3ec742e-4484-4e64-946e-0f0029b0c575/download",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:www.repository.cam.ac.uk:1810/373769",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://www.repository.cam.ac.uk/handle/1810/373769",
+   "pdf_url": "https://www.repository.cam.ac.uk/bitstreams/e3ec742e-4484-4e64-946e-0f0029b0c575/download",
+   "source": {
+    "id": "https://openalex.org/S4306401777",
+    "display_name": "Apollo (University of Cambridge)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I241749",
+    "host_organization_name": "University of Cambridge",
+    "host_organization_lineage": [
+     "https://openalex.org/I241749"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4402548585",
+   "doi": "https://doi.org/10.1056/nejmoa2407086",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39282896"
+  },
+  "type": "article",
+  "cited_by_count": 498
+ },
+ "europepmc": {
+  "pmid": "39282896",
+  "pmcid": null,
+  "title": "Trastuzumab Deruxtecan after Endocrine Therapy in Metastatic Breast Cancer.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "22",
+   "volume": "391",
+   "journalIssueId": 3882761,
+   "dateOfPublication": "2024 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "N Engl J Med",
+    "title": "The New England journal of medicine",
+    "essn": "1533-4406",
+    "issn": "0028-4793",
+    "isoabbreviation": "N Engl J Med",
+    "nlmid": "0255562"
+   },
+   "printPublicationDate": "2024-12-01"
+  }
+ }
+}

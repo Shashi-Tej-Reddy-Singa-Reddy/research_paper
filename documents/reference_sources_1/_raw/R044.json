@@ -1,0 +1,922 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:06Z",
+   "timestamp": 1791220446030,
+   "version": "4.1.0"
+  },
+  "reference-count": 40,
+  "publisher": "Elsevier BV",
+  "issue": "6",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2025-06-01T00:00:00Z",
+     "timestamp": 1748736000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2025-06-01T00:00:00Z",
+     "timestamp": 1748736000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "82373430"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "82373430"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003453",
+    "name": "Guangdong Provincial Natural Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2021A1515010760"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2021A1515010760"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003453",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "li.uscap.org",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Laboratory Investigation"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.labinv.2025.104134",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     23
+    ]
+   ],
+   "date-time": "2025-03-23T22:48:11Z",
+   "timestamp": 1742770091000
+  },
+  "page": "104134",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+   "Systematic Analysis of Factors Affecting Human Epidermal Growth Factor Receptor 2 Interpretation Consistency: Staining Protocols, Artificial Intelligence\u2013Based Image Standardization, and Classification Criteria"
+  ],
+  "prefix": "10.1016",
+  "volume": "105",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-0245-0828",
+    "authenticated-orcid": false,
+    "given": "Chen",
+    "family": "Jiang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mei",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chengyou",
+    "family": "Zheng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shumei",
+    "family": "Yan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lingzhi",
+    "family": "Kong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yu",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinhui",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xue",
+    "family": "Chao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xi",
+    "family": "Cai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wentai",
+    "family": "Feng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiehua",
+    "family": "He",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rongzhen",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shuoyu",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuanzhong",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6589-6827",
+    "authenticated-orcid": false,
+    "given": "Peng",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "123",
+    "DOI": "10.1016/j.semcancer.2020.02.016",
+    "article-title": "Evolving concepts in HER2 evaluation in breast cancer: Heterogeneity, HER2-low carcinomas and beyond",
+    "volume": "72",
+    "author": "Marchio",
+    "year": "2021",
+    "journal-title": "Semin Cancer Biol"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.labinv.2025.104134_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "371",
+    "DOI": "10.1111/his.15213",
+    "article-title": "Human epidermal growth factor receptor 2 (HER2) status in breast cancer: practice points and challenges",
+    "volume": "85",
+    "author": "Laokulrath",
+    "year": "2024",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N Eng J Med"
+   },
+   {
+    "issue": "10390",
+    "key": "10.1016/j.labinv.2025.104134_bib4",
+    "doi-asserted-by": "crossref",
+    "first-page": "1773",
+    "DOI": "10.1016/S0140-6736(23)00725-0",
+    "article-title": "Trastuzumab deruxtecan versus treatment of physician's choice in patients with HER2-positive metastatic breast cancer (DESTINY-Breast02): a randomised, open-label, multicentre, phase 3 trial",
+    "volume": "401",
+    "author": "Andre",
+    "year": "2023",
+    "journal-title": "Lancet"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.labinv.2025.104134_bib5",
+    "doi-asserted-by": "crossref",
+    "first-page": "1143",
+    "DOI": "10.1056/NEJMoa2115022",
+    "article-title": "Trastuzumab deruxtecan versus trastuzumab emtansine for breast cancer",
+    "volume": "386",
+    "author": "Cortes",
+    "year": "2022",
+    "journal-title": "N Eng J Med"
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.labinv.2025.104134_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "2110",
+    "DOI": "10.1056/NEJMoa2407086",
+    "article-title": "Trastuzumab deruxtecan after endocrine therapy in metastatic breast cancer",
+    "volume": "391",
+    "author": "Bardia",
+    "year": "2024",
+    "journal-title": "N Eng J Med"
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.labinv.2025.104134_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: ASCO-College of American Pathologists Guideline Update",
+    "volume": "41",
+    "author": "Wolff",
+    "year": "2023",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.labinv.2025.104134_bib8",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1001/jamaoncol.2022.4175",
+    "article-title": "An overview of clinical development of agents for metastatic or advanced breast cancer without ERBB2 amplification (HER2-Low)",
+    "volume": "8",
+    "author": "Prat",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib9",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2022.100032",
+    "article-title": "Multi-institutional assessment of pathologist scoring HER2 immunohistochemistry",
+    "volume": "36",
+    "author": "Robbins",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.labinv.2025.104134_bib10",
+    "first-page": "815",
+    "article-title": "Low interobserver agreement among subspecialised breast pathologists in evaluating HER2-low breast cancer",
+    "volume": "77",
+    "author": "Turashvili",
+    "year": "2024",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.labinv.2025.104134_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "484",
+    "DOI": "10.1093/ajcp/aqac184",
+    "article-title": "Interobserver and interantibody reproducibility of HER2 immunohistochemical scoring in an enriched HER2-low-expressing breast cancer cohort",
+    "volume": "159",
+    "author": "Karakas",
+    "year": "2023",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib12",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2022.100009",
+    "article-title": "Interobserver variation in the assessment of immunohistochemistry expression levels in HER2-negative breast cancer: can we improve the identification of low levels of HER2 expression by adjusting the criteria? An international interobserver study",
+    "volume": "36",
+    "author": "Baez-Navarro",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.labinv.2025.104134_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "1005",
+    "DOI": "10.1007/s00428-023-03671-x",
+    "article-title": "Analytical and clinical validation of PATHWAY Anti-HER-2/neu (4B5) antibody to assess HER2-low status for trastuzumab deruxtecan treatment in breast cancer",
+    "volume": "484",
+    "author": "Garrido",
+    "year": "2024",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.labinv.2025.104134_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "685",
+    "DOI": "10.1007/s00428-022-03378-5",
+    "article-title": "Comparison of HercepTest\u2122 mAb pharmDx (Dako Omnis, GE001) with Ventana PATHWAY anti-HER-2/neu (4B5) in breast cancer: correlation with HER2 amplification and HER2 low status",
+    "volume": "481",
+    "author": "Ruschoff",
+    "year": "2022",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib15",
+    "doi-asserted-by": "crossref",
+    "first-page": "137",
+    "DOI": "10.1038/s41523-021-00343-4",
+    "article-title": "Evolution of HER2-low expression from primary to recurrent breast cancer",
+    "volume": "7",
+    "author": "Miglietta",
+    "year": "2021",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib16",
+    "doi-asserted-by": "crossref",
+    "first-page": "122",
+    "DOI": "10.1038/s41416-023-02287-x",
+    "article-title": "Anticipating changes in the HER2 status of breast tumours with disease progression-towards better treatment decisions in the new era of HER2-low breast cancers",
+    "volume": "129",
+    "author": "Bergeron",
+    "year": "2023",
+    "journal-title": "Br J Cancer"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "32",
+    "DOI": "10.3390/jpm11010032",
+    "article-title": "How do machines learn? artificial intelligence as a new era in medicine",
+    "volume": "11",
+    "author": "Koteluk",
+    "year": "2021",
+    "journal-title": "J Pers Med"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib18",
+    "article-title": "Digital pathology world tour",
+    "volume": "9",
+    "author": "Rizzo",
+    "year": "2023",
+    "journal-title": "Digit Health"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.labinv.2025.104134_bib19",
+    "doi-asserted-by": "crossref",
+    "first-page": "526",
+    "DOI": "10.1093/ajcp/aqad182",
+    "article-title": "Artificial intelligence-based algorithms for the diagnosis of prostate cancer: a systematic review",
+    "volume": "161",
+    "author": "Marletta",
+    "year": "2024",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.labinv.2025.104134_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "222",
+    "DOI": "10.5858/arpa.2018-0343-RA",
+    "article-title": "A practical guide to whole slide imaging: a white paper from the digital pathology association",
+    "volume": "143",
+    "author": "Zarella",
+    "year": "2019",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib21",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fonc.2022.918580",
+    "article-title": "Technical and diagnostic issues in whole slide imaging published validation studies",
+    "volume": "12",
+    "author": "Rizzo",
+    "year": "2022",
+    "journal-title": "Front Oncol"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.labinv.2025.104134_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "478",
+    "DOI": "10.1111/his.15274",
+    "article-title": "Development of a deep-learning model tailored for HER2 detection in breast cancer to aid pathologists in interpreting HER2-low cases",
+    "volume": "85",
+    "author": "Bannier",
+    "year": "2024",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.labinv.2025.104134_bib23",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2022.100054",
+    "article-title": "The role of artificial intelligence in accurate interpretation of HER2 immunohistochemical scores 0 and 1+ in breast cancer",
+    "volume": "36",
+    "author": "Wu",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.labinv.2025.104134_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "443",
+    "DOI": "10.1007/s00428-021-03154-x",
+    "article-title": "Can AI-assisted microscope facilitate breast HER2 interpretation? A multi-institutional ring study",
+    "volume": "479",
+    "author": "Yue",
+    "year": "2021",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib25",
+    "doi-asserted-by": "crossref",
+    "first-page": "31",
+    "DOI": "10.1186/s13058-024-01784-y",
+    "article-title": "Augmented interpretation of HER2, ER, and PR in breast cancer by artificial intelligence analyzer: enhancing interobserver agreement through a reader study of 201 cases",
+    "volume": "26",
+    "author": "Jung",
+    "year": "2024",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "issue": "17_suppl",
+    "key": "10.1016/j.labinv.2025.104134_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "LBA1000",
+    "DOI": "10.1200/JCO.2024.42.17_suppl.LBA1000",
+    "volume": "42",
+    "author": "Curigliano",
+    "year": "2024",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.labinv.2025.104134_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "313",
+    "DOI": "10.1007/s10549-023-07079-8",
+    "article-title": "Is HER2 ultra-low breast cancer different from HER2 null or HER2 low breast cancer? A study of 1363 patients",
+    "volume": "202",
+    "author": "Chen",
+    "year": "2023",
+    "journal-title": "Breast Cancer Res Treat"
+   },
+   {
+    "issue": "20",
+    "key": "10.1016/j.labinv.2025.104134_bib29",
+    "doi-asserted-by": "crossref",
+    "first-page": "2105",
+    "DOI": "10.1200/JCO.2018.77.8738",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists Clinical Practice Guideline Focused Update",
+    "volume": "36",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib30",
+    "article-title": "Contrastive Learning for Unpaired Image-to-Image Translation",
+    "volume": "12354",
+    "author": "Park",
+    "year": "2020"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.labinv.2025.104134_bib31",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "article-title": "A threshold selection method from gray-level histograms",
+    "volume": "9",
+    "author": "Otsu",
+    "year": "1979",
+    "journal-title": "IEEE Trans Syst Man Cybern"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib32",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cmpb.2023.107511",
+    "article-title": "The role of unpaired image-to-image translation for stain color normalization in colorectal cancer histology classification",
+    "volume": "234",
+    "author": "Altini",
+    "year": "2023",
+    "journal-title": "Comput Methods Programs Biomed"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.labinv.2025.104134_bib33",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/app14041662",
+    "article-title": "A Virtual staining method based on self-supervised GAN for fourier ptychographic microscopy colorful imaging",
+    "volume": "14",
+    "author": "Wang",
+    "year": "2024",
+    "journal-title": "Appl Sci"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.labinv.2025.104134_bib34",
+    "doi-asserted-by": "crossref",
+    "first-page": "1407",
+    "DOI": "10.1038/s41551-022-00952-9",
+    "article-title": "A deep-learning model for transforming the style of tissue images from cryosectioned to formalin-fixed and paraffin-embedded",
+    "volume": "6",
+    "author": "Ozyoruk",
+    "year": "2022",
+    "journal-title": "Nat Biomed Eng"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib35",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.inffus.2023.101997",
+    "article-title": "Stain normalization methods for histopathology image analysis: a comprehensive review and experimental comparison",
+    "volume": "102",
+    "author": "Hoque",
+    "year": "2024",
+    "journal-title": "Inf Fusion"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.labinv.2025.104134_bib36",
+    "first-page": "291",
+    "article-title": "Quantification of histochemical staining by color deconvolution",
+    "volume": "23",
+    "author": "Ruifrok",
+    "year": "2001",
+    "journal-title": "Anal Quant Cytol Histol"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.labinv.2025.104134_bib37",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.1109/38.946629",
+    "article-title": "Color transfer between images",
+    "volume": "21",
+    "author": "Reinhard",
+    "year": "2001",
+    "journal-title": "IEEE Computer Graphics and Applications"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib38",
+    "series-title": "A method for normalizing histology slides for quantitative analysis",
+    "author": "Macenko",
+    "year": "2009"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib39",
+    "series-title": "Stain normalization of histopathology images using generative adversarial networks",
+    "author": "Zanjani",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib40",
+    "article-title": "StainNet: a fast and robust stain normalization network",
+    "volume": "8",
+    "author": "Kang",
+    "year": "2021",
+    "journal-title": "Front Med (Lausanne)"
+   },
+   {
+    "key": "10.1016/j.labinv.2025.104134_bib41",
+    "article-title": "Structure preserving Stain Normalization of Histopathology Images Using Self-supervised Semantic Guidance",
+    "volume": "12265",
+    "author": "Mahapatra",
+    "year": "2020"
+   }
+  ],
+  "container-title": [
+   "Laboratory Investigation"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0023683725000443?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0023683725000443?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     19
+    ]
+   ],
+   "date-time": "2025-06-19T20:14:37Z",
+   "timestamp": 1750364077000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0023683725000443"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "references-count": 40,
+  "journal-issue": {
+   "issue": "6",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0023683725000443"
+  ],
+  "URL": "https://doi.org/10.1016/j.labinv.2025.104134",
+  "relation": {},
+  "ISSN": [
+   "0023-6837"
+  ],
+  "issn-type": [
+   {
+    "value": "0023-6837",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Systematic Analysis of Factors Affecting Human Epidermal Growth Factor Receptor 2 Interpretation Consistency: Staining Protocols, Artificial Intelligence\u2013Based Image Standardization, and Classification Criteria",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Laboratory Investigation",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.labinv.2025.104134",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2025 United States & Canadian Academy of Pathology. Published by Elsevier Inc. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "104134"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4408760789",
+  "title": "Systematic Analysis of Factors Affecting Human Epidermal Growth Factor Receptor 2 Interpretation Consistency: Staining Protocols, Artificial Intelligence\u2013Based Image Standardization, and Classification Criteria",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4408760789",
+   "doi": "https://doi.org/10.1016/j.labinv.2025.104134",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40132671"
+  },
+  "type": "article",
+  "cited_by_count": 3
+ },
+ "europepmc": {
+  "pmid": "40132671",
+  "pmcid": null,
+  "title": "Systematic Analysis of Factors Affecting Human Epidermal Growth Factor Receptor 2 Interpretation Consistency: Staining Protocols, Artificial Intelligence-Based Image Standardization, and Classification Criteria.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "6",
+   "volume": "105",
+   "journalIssueId": 3963716,
+   "dateOfPublication": "2025 Jun",
+   "monthOfPublication": 6,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Lab Invest",
+    "title": "Laboratory investigation; a journal of technical methods and pathology",
+    "essn": "1530-0307",
+    "issn": "0023-6837",
+    "nlmid": "0376617",
+    "isoabbreviation": "Lab Invest"
+   },
+   "printPublicationDate": "2025-06-01"
+  }
+ }
+}

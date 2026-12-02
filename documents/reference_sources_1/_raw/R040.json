@@ -1,0 +1,820 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     24
+    ]
+   ],
+   "date-time": "2026-04-24T15:41:18Z",
+   "timestamp": 1777045278193,
+   "version": "3.51.4"
+  },
+  "reference-count": 50,
+  "publisher": "Public Library of Science (PLoS)",
+  "issue": "9",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       9,
+       15
+      ]
+     ],
+     "date-time": "2025-09-15T00:00:00Z",
+     "timestamp": 1757894400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "www.plosone.org"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "PLoS One"
+  ],
+  "abstract": "<jats:p>Human epidermal growth factor receptor 2 (HER2)-positive breast cancer is an aggressive cancer type that requires special diagnosis and treatment methods. Immunohistochemistry (IHC) staining effectively highlights relevant morphological structures within histopathological images yet can be expensive in terms of both labor and required laboratory equipment. Hematoxylin and eosin (H&amp;E) images are more readily available and less expensive than IHC images as they are routinely performed for all patient samples. Lightweight models are well-suited for deployment on resource-constrained devices such as mobile phones and embedded systems, making them ideal for real-time diagnosis in rural regions and developing countries. In this study, IHC images are compared to H&amp;E images for automatic HER2 scoring using lightweight deep models that incorporate several advanced techniques including network pruning, domain adaptation, and attention mechanisms. Two lightweight models are presented: PrunEff4 and ATHER2. PrunEff4 is a subset of EfficientNetV2B0 pruned to reduce the network parameters by ~80%. ATHER2 is a customized lightweight network that employs different sized convolutional filters along with a convolutional block attention module (CBAM). For PrunEff4 and ATHER2, transfer learning (pretraining on ImageNet) and domain-specific pretraining were employed, respectively. Different datasets were utilized in the development and final testing phases in order to effectively evaluate their generalization capability. In all experiments, both networks resulted in accuracies ranging from 97% to 100% for binary classifications and from 95.5% to 98.5% for multiclass classifications regardless of whether IHC or H&amp;E images were utilized. Network pruning significantly reduced the network parameters whilst maintaining reliable performance. Domain-specific pretraining significantly enhanced performance, particularly in complex classification tasks such as HER2 scoring using H&amp;E images and multiclass classifications. Both IHC and H&amp;E stained images were suitable for deep learning-based HER2 scoring, given that the deep networks are efficiently trained for the specified task.</jats:p>",
+  "DOI": "10.1371/journal.pone.0332362",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2025-09-15T17:32:56Z",
+   "timestamp": 1757957576000
+  },
+  "page": "e0332362",
+  "update-policy": "https://doi.org/10.1371/journal.pone.corrections_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Lightweight deep models based on domain adaptation and network pruning for breast cancer HER2 scoring: IHC vs. H&amp;E histopathological images"
+  ],
+  "prefix": "10.1371",
+  "volume": "20",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4066-6021",
+    "authenticated-orcid": true,
+    "given": "Lamiaa",
+    "family": "Abdel-Hamid",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Pratheepan",
+    "family": "Yogarajah",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Safy Hosny Ahmed",
+    "family": "Tealab",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "340",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     15
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "pone.0332362.ref001",
+    "volume-title": "Breast cancer: Global patterns of incidence, mortality, and trends",
+    "author": "ET Sedeta",
+    "year": "2023"
+   },
+   {
+    "key": "pone.0332362.ref002",
+    "doi-asserted-by": "crossref",
+    "first-page": "15",
+    "DOI": "10.1016/j.breast.2022.08.010",
+    "article-title": "Current and future burden of breast cancer: Global statistics for 2020 and 2040",
+    "volume": "66",
+    "author": "M Arnold",
+    "year": "2022",
+    "journal-title": "Breast"
+   },
+   {
+    "key": "pone.0332362.ref003",
+    "doi-asserted-by": "crossref",
+    "first-page": "852748",
+    "DOI": "10.1155/2014/852748",
+    "article-title": "Human epidermal growth factor receptor 2 (HER2) in cancers: overexpression and therapeutic implications",
+    "volume": "2014",
+    "author": "N Iqbal",
+    "year": "2014",
+    "journal-title": "Mol Biol Int"
+   },
+   {
+    "issue": "11",
+    "key": "pone.0332362.ref004",
+    "doi-asserted-by": "crossref",
+    "first-page": "2825",
+    "DOI": "10.3390/diagnostics12112825",
+    "article-title": "Strategies for enhancing the multi-stage classification performances of HER2 breast cancer from hematoxylin and eosin images",
+    "volume": "12",
+    "author": "MSH Shovon",
+    "year": "2022",
+    "journal-title": "Diagnostics (Basel)"
+   },
+   {
+    "key": "pone.0332362.ref005",
+    "doi-asserted-by": "crossref",
+    "first-page": "829041",
+    "DOI": "10.3389/fonc.2022.829041",
+    "article-title": "Predicting HER2 status in breast cancer on ultrasound images using deep learning method",
+    "volume": "12",
+    "author": "Z Xu",
+    "year": "2022",
+    "journal-title": "Front Oncol"
+   },
+   {
+    "issue": "10",
+    "key": "pone.0332362.ref006",
+    "doi-asserted-by": "crossref",
+    "first-page": "594",
+    "DOI": "10.1200/OP.21.00172",
+    "article-title": "Current and future management of HER2-positive metastatic breast cancer",
+    "volume": "17",
+    "author": "O Mart\u00ednez-S\u00e1ez",
+    "year": "2021",
+    "journal-title": "JCO Oncol Pract"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref007",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1186/s12859-023-05474-y",
+    "article-title": "HAHNet: a convolutional neural network for HER2 status classification of breast cancer",
+    "volume": "24",
+    "author": "J Wang",
+    "year": "2023",
+    "journal-title": "BMC Bioinformatics"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref008",
+    "doi-asserted-by": "crossref",
+    "first-page": "115",
+    "DOI": "10.1080/03007995.2024.2445142",
+    "article-title": "Insights into AI advances in immunohistochemistry for effective breast cancer treatment: a literature review of ER, PR, and HER2 scoring",
+    "volume": "41",
+    "author": "G Chyrmang",
+    "year": "2025",
+    "journal-title": "Curr Med Res Opin"
+   },
+   {
+    "issue": "4",
+    "key": "pone.0332362.ref009",
+    "doi-asserted-by": "crossref",
+    "first-page": "345",
+    "DOI": "10.1016/j.pathol.2019.02.004",
+    "article-title": "ASCO/CAP 2018 breast cancer HER2 testing guidelines: summary of pertinent recommendations for practice in Australia",
+    "volume": "51",
+    "author": "G Farshid",
+    "year": "2019",
+    "journal-title": "Pathology"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref010",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1007/s00428-023-03656-w",
+    "article-title": "Standardized pathology report for HER2 testing in compliance with 2023 ASCO/CAP updates and 2023 ESMO consensus statements on HER2-low breast cancer",
+    "volume": "484",
+    "author": "M Ivanova",
+    "year": "2024",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "3",
+    "key": "pone.0332362.ref011",
+    "doi-asserted-by": "crossref",
+    "first-page": "461",
+    "DOI": "10.1309/AJCP4VFKA5FCMZNA",
+    "article-title": "A multisite performance study comparing the reading of immunohistochemical slides on a computer monitor with conventional manual microscopy for estrogen and progesterone receptor analysis",
+    "volume": "135",
+    "author": "A Nassar",
+    "year": "2011",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "pone.0332362.ref012",
+    "doi-asserted-by": "crossref",
+    "first-page": "100410",
+    "DOI": "10.1016/j.jpi.2024.100410",
+    "article-title": "Deep learning-based classification of breast cancer molecular subtypes from H&E whole-slide images",
+    "volume": "16",
+    "author": "M Tafavvoghi",
+    "year": "2024",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "key": "pone.0332362.ref013",
+    "first-page": "1815",
+    "article-title": "Bci: Breast cancer immunohistochemical image generation through pyramid pix2pix",
+    "volume-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "author": "S Liu",
+    "year": "2022"
+   },
+   {
+    "key": "pone.0332362.ref014",
+    "article-title": "An automatic patch-based approach for her-2 scoring in immunohistochemical breast cancer images using color features",
+    "author": "CQ Cordeiro",
+    "year": "2018",
+    "journal-title": "arXiv preprint arXiv:180505392"
+   },
+   {
+    "key": "pone.0332362.ref015",
+    "doi-asserted-by": "crossref",
+    "first-page": "46",
+    "DOI": "10.1186/s40537-023-00727-2",
+    "article-title": "A survey on deep learning tools dealing with data scarcity: definitions, challenges, solutions, tips, and applications",
+    "volume": "10",
+    "author": "L Alzubaidi",
+    "year": "2023",
+    "journal-title": "J Big Data"
+   },
+   {
+    "issue": "3",
+    "key": "pone.0332362.ref016",
+    "doi-asserted-by": "crossref",
+    "first-page": "667",
+    "DOI": "10.1007/s10278-021-00442-5",
+    "article-title": "HER2 molecular marker scoring using transfer learning and decision level fusion",
+    "volume": "34",
+    "author": "S Tewary",
+    "year": "2021",
+    "journal-title": "J Digit Imaging"
+   },
+   {
+    "key": "pone.0332362.ref017",
+    "doi-asserted-by": "crossref",
+    "first-page": "215",
+    "DOI": "10.3233/THC-228020",
+    "article-title": "HER2-ResNet: A HER2 classification method based on deep residual network",
+    "volume": "30",
+    "author": "X Wang",
+    "year": "2022",
+    "journal-title": "Technol Health Care"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref018",
+    "doi-asserted-by": "crossref",
+    "first-page": "53",
+    "DOI": "10.1016/j.clbc.2023.09.014",
+    "article-title": "HER2GAN: Overcome the Scarcity of HER2 Breast Cancer Dataset Based on Transfer Learning and GAN Model",
+    "volume": "24",
+    "author": "MM Mirimoghaddam",
+    "year": "2024",
+    "journal-title": "Clin Breast Cancer"
+   },
+   {
+    "key": "pone.0332362.ref019",
+    "doi-asserted-by": "crossref",
+    "first-page": "122051",
+    "DOI": "10.1016/j.eswa.2023.122051",
+    "article-title": "The utility of a deep learning-based approach in Her-2/neu assessment in breast cancer",
+    "volume": "238",
+    "author": "S Kabir",
+    "year": "2024",
+    "journal-title": "Expt Syst Appl"
+   },
+   {
+    "key": "pone.0332362.ref020",
+    "doi-asserted-by": "crossref",
+    "first-page": "108572",
+    "DOI": "10.1016/j.asoc.2022.108572",
+    "article-title": "AutoIHCNet: CNN architecture and decision fusion for automated HER2 scoring",
+    "volume": "119",
+    "author": "S Tewary",
+    "year": "2022",
+    "journal-title": "Appl Soft Comput"
+   },
+   {
+    "key": "pone.0332362.ref021",
+    "doi-asserted-by": "crossref",
+    "first-page": "197",
+    "DOI": "10.1016/j.procs.2023.08.157",
+    "article-title": "LMBNet: Lightweight Multiple Branch Network for Recognition of HER2 Expression Levels",
+    "volume": "222",
+    "author": "Y Zheng",
+    "year": "2023",
+    "journal-title": "Procedia Comput Sci"
+   },
+   {
+    "key": "pone.0332362.ref022",
+    "doi-asserted-by": "crossref",
+    "first-page": "107016",
+    "DOI": "10.1016/j.bspc.2024.107016",
+    "article-title": "Improving the performance of multi-stage HER2 breast cancer detection in hematoxylin-eosin images based on ensemble deep learning",
+    "volume": "100",
+    "author": "P Gp",
+    "year": "2025",
+    "journal-title": "Biomed Signal Process Control"
+   },
+   {
+    "key": "pone.0332362.ref023",
+    "article-title": "convoHER2: A Deep Neural Network for Multi-Stage Classification of HER2 Breast Cancer",
+    "author": "MF Mridha",
+    "year": "2022",
+    "journal-title": "arXiv preprint arXiv:221110690"
+   },
+   {
+    "issue": "7",
+    "key": "pone.0332362.ref024",
+    "first-page": "966",
+    "article-title": "ConvNeXt for breast cancer HER2 scoring using different types of histopathological stained images",
+    "volume": "16",
+    "author": "L Abdel-Hamid",
+    "year": "2025",
+    "journal-title": "J Adv Inf Technol"
+   },
+   {
+    "key": "pone.0332362.ref025",
+    "first-page": "3059",
+    "article-title": "Rethinking ImageNet Pre-training for Computational Histopathology",
+    "volume-title": "2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC",
+    "author": "I Ray",
+    "year": "2022"
+   },
+   {
+    "key": "pone.0332362.ref026",
+    "first-page": "10096",
+    "article-title": "Efficientnetv2: Smaller models and faster training",
+    "volume-title": "International conference on machine learning. PMLR",
+    "author": "M Tan",
+    "year": "2021"
+   },
+   {
+    "key": "pone.0332362.ref027",
+    "doi-asserted-by": "crossref",
+    "first-page": "107555",
+    "DOI": "10.1016/j.compbiomed.2023.107555",
+    "article-title": "The enlightening role of explainable artificial intelligence in medical & healthcare domains: A systematic literature review",
+    "volume": "166",
+    "author": "S Ali",
+    "year": "2023",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "key": "pone.0332362.ref028",
+    "doi-asserted-by": "crossref",
+    "first-page": "3",
+    "DOI": "10.1007/978-3-030-01234-2_1",
+    "article-title": "CBAM: Convolutional Block Attention Module.",
+    "volume-title": "Computer Vision \u2013 ECCV 2018",
+    "author": "S Woo",
+    "year": "2018"
+   },
+   {
+    "key": "pone.0332362.ref029",
+    "first-page": "6105",
+    "volume-title": "Efficientnet: Rethinking model scaling for convolutional neural networks. International conference on machine learning.",
+    "author": "M Tan",
+    "year": "2019"
+   },
+   {
+    "key": "pone.0332362.ref030",
+    "first-page": "4510",
+    "article-title": "Mobilenetv2: Inverted residuals and linear bottlenecks.",
+    "volume-title": "Proceedings of the IEEE conference on computer vision and pattern recognition",
+    "author": "M Sandler",
+    "year": "2018"
+   },
+   {
+    "key": "pone.0332362.ref031",
+    "doi-asserted-by": "crossref",
+    "first-page": "7132",
+    "DOI": "10.1109/CVPR.2018.00745",
+    "article-title": "Squeeze-and-Excitation Networks",
+    "author": "J Hu",
+    "year": "2018",
+    "journal-title": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+   },
+   {
+    "issue": "12",
+    "key": "pone.0332362.ref032",
+    "doi-asserted-by": "crossref",
+    "first-page": "10558",
+    "DOI": "10.1109/TPAMI.2024.3447085",
+    "article-title": "A survey on deep neural network pruning: taxonomy, comparison, analysis, and recommendations",
+    "volume": "46",
+    "author": "H Cheng",
+    "year": "2024",
+    "journal-title": "IEEE Trans Pattern Anal Mach Intell"
+   },
+   {
+    "key": "pone.0332362.ref033",
+    "doi-asserted-by": "crossref",
+    "first-page": "248",
+    "DOI": "10.1109/CVPR.2009.5206848",
+    "article-title": "ImageNet: A large-scale hierarchical image database",
+    "author": "J Deng",
+    "year": "2009",
+    "journal-title": "2009 IEEE Conference on Computer Vision and Pattern Recognition"
+   },
+   {
+    "key": "pone.0332362.ref034",
+    "doi-asserted-by": "crossref",
+    "first-page": "246",
+    "DOI": "10.1007/978-3-031-44917-8_24",
+    "article-title": "To pretrain or not to pretrain? A case study of domain-specific pretraining for semantic segmentation in histopathology.",
+    "volume-title": "Medical image learning with limited and noisy data",
+    "author": "T Kataria",
+    "year": "2023"
+   },
+   {
+    "key": "pone.0332362.ref035",
+    "article-title": "Transfusion: Understanding transfer learning for medical imaging",
+    "volume": "32",
+    "author": "M Raghu",
+    "year": "2019",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "pone.0332362.ref036",
+    "first-page": "1",
+    "article-title": "Towards Evaluating Performance of Domain Specific Transfer Learning for Pneumonia Detection from X-Ray Images",
+    "author": "S Mahajan",
+    "year": "2019",
+    "journal-title": "2019 IEEE 5th International Conference for Convergence in Technology (I2CT)"
+   },
+   {
+    "key": "pone.0332362.ref037",
+    "doi-asserted-by": "crossref",
+    "first-page": "102032",
+    "DOI": "10.1016/j.media.2021.102032",
+    "article-title": "Fine-Tuning and training of densenet for histopathology image representation using TCGA diagnostic slides",
+    "volume": "70",
+    "author": "A Riasatian",
+    "year": "2021",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "pone.0332362.ref038",
+    "doi-asserted-by": "crossref",
+    "first-page": "618",
+    "DOI": "10.1109/ICCV.2017.74",
+    "article-title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+    "author": "RR Selvaraju",
+    "year": "2017",
+    "journal-title": "2017 IEEE International Conference on Computer Vision (ICCV)"
+   },
+   {
+    "key": "pone.0332362.ref039",
+    "doi-asserted-by": "crossref",
+    "first-page": "107161",
+    "DOI": "10.1016/j.cmpb.2022.107161",
+    "article-title": "Application of explainable artificial intelligence for healthcare: A systematic review of the last decade (2011-2022)",
+    "volume": "226",
+    "author": "HW Loh",
+    "year": "2022",
+    "journal-title": "Comput Methods Programs Biomed"
+   },
+   {
+    "key": "pone.0332362.ref040",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.4103/jpi.jpi_10_20",
+    "article-title": "Deep learning to estimate human epidermal growth factor receptor 2 status from hematoxylin and eosin-stained breast tissue images",
+    "volume": "11",
+    "author": "D Anand",
+    "year": "2020",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "issue": "8",
+    "key": "pone.0332362.ref041",
+    "doi-asserted-by": "crossref",
+    "first-page": "213",
+    "DOI": "10.3390/jimaging8080213",
+    "article-title": "HEROHE challenge: predicting HER2 status in breast cancer from hematoxylin-eosin whole-slide imaging",
+    "volume": "8",
+    "author": "E Conde-Sousa",
+    "year": "2022",
+    "journal-title": "J Imaging"
+   },
+   {
+    "issue": "2",
+    "key": "pone.0332362.ref042",
+    "doi-asserted-by": "crossref",
+    "first-page": "227",
+    "DOI": "10.1111/his.13333",
+    "article-title": "HER2 challenge contest: a detailed assessment of automated HER2 scoring algorithms in whole slide images of breast cancer tissues",
+    "volume": "72",
+    "author": "T Qaiser",
+    "year": "2018",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "7",
+    "key": "pone.0332362.ref043",
+    "doi-asserted-by": "crossref",
+    "first-page": "1455",
+    "DOI": "10.1109/TBME.2015.2496264",
+    "article-title": "A Dataset for Breast Cancer Histopathological Image Classification",
+    "volume": "63",
+    "author": "FA Spanhol",
+    "year": "2016",
+    "journal-title": "IEEE Trans Biomed Eng"
+   },
+   {
+    "key": "pone.0332362.ref044",
+    "unstructured": "TensorFlow. ImageDataGenerator. 2024 [cited 21 Jan 2024]. Available from: https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator"
+   },
+   {
+    "key": "pone.0332362.ref046",
+    "first-page": "1",
+    "article-title": "Computer-Aided Breast Cancer Diagnosis Using Deep Learning: Malignancy Detection and HER2 Scoring",
+    "author": "M El-Nakeeb",
+    "year": "2023",
+    "journal-title": "2023 International Mobile, Intelligent, and Ubiquitous Computing Conference (MIUCC)"
+   },
+   {
+    "key": "pone.0332362.ref047",
+    "doi-asserted-by": "crossref",
+    "first-page": "108325",
+    "DOI": "10.1016/j.compeleceng.2022.108325",
+    "article-title": "LMNet: Lightweight multi-scale convolutional neural network architecture for COVID-19 detection in IoMT environment",
+    "volume": "103",
+    "author": "V Dwivedy",
+    "year": "2022",
+    "journal-title": "Comput Electr Eng"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref048",
+    "doi-asserted-by": "crossref",
+    "first-page": "387",
+    "DOI": "10.1002/ima.22621",
+    "article-title": "TWEEC: Computer\u2010aided glaucoma diagnosis from retinal images using deep learning techniques",
+    "volume": "32",
+    "author": "L Abdel\u2010Hamid",
+    "year": "2021",
+    "journal-title": "Int J Imaging Syst Tech"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref049",
+    "doi-asserted-by": "crossref",
+    "first-page": "124",
+    "DOI": "10.1186/s13058-024-01863-0",
+    "article-title": "Weakly-supervised deep learning models enable HER2-low prediction from H &E stained slides",
+    "volume": "26",
+    "author": "R Valieris",
+    "year": "2024",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "issue": "22",
+    "key": "pone.0332362.ref050",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO-College of American Pathologists Guideline Update",
+    "volume": "41",
+    "author": "AC Wolff",
+    "year": "2023",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "pone.0332362.ref051",
+    "doi-asserted-by": "crossref",
+    "first-page": "6",
+    "DOI": "10.1186/s12864-019-6413-7",
+    "article-title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+    "volume": "21",
+    "author": "D Chicco",
+    "year": "2020",
+    "journal-title": "BMC Genomics"
+   }
+  ],
+  "container-title": [
+   "PLOS One"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0332362",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2025-09-15T17:33:09Z",
+   "timestamp": 1757957589000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0332362"
+   }
+  },
+  "subtitle": [],
+  "editor": [
+   {
+    "given": "Musa",
+    "family": "Aydin",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "editor",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     15
+    ]
+   ]
+  },
+  "references-count": 50,
+  "journal-issue": {
+   "issue": "9",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      15
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1371/journal.pone.0332362",
+  "relation": {},
+  "ISSN": [
+   "1932-6203"
+  ],
+  "issn-type": [
+   {
+    "value": "1932-6203",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     15
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4414199468",
+  "title": "Lightweight deep models based on domain adaptation and network pruning for breast cancer HER2 scoring: IHC vs. H&E histopathological images",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0332362&type=printable",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1371/journal.pone.0332362",
+   "doi": "https://doi.org/10.1371/journal.pone.0332362",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1371/journal.pone.0332362",
+   "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0332362&type=printable",
+   "source": {
+    "id": "https://openalex.org/S202381698",
+    "display_name": "PLoS ONE",
+    "issn_l": "1932-6203",
+    "issn": [
+     "1932-6203"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "erih-plus",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315706",
+    "host_organization_name": "Public Library of Science",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315706"
+    ],
+    "host_organization_lineage_names": [
+     "Public Library of Science"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "PLOS One",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4414199468",
+   "doi": "https://doi.org/10.1371/journal.pone.0332362",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40953092"
+  },
+  "type": "article",
+  "cited_by_count": 1
+ },
+ "europepmc": {
+  "pmid": "40953092",
+  "pmcid": "PMC12435681",
+  "title": "Lightweight deep models based on domain adaptation and network pruning for breast cancer HER2 scoring: IHC vs. H&E histopathological images.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "9",
+   "volume": "20",
+   "journalIssueId": 4008591,
+   "dateOfPublication": "2025 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "PLoS One",
+    "title": "PloS one",
+    "essn": "1932-6203",
+    "issn": "1932-6203",
+    "nlmid": "101285081",
+    "isoabbreviation": "PLoS One"
+   },
+   "printPublicationDate": "2025-01-01"
+  }
+ }
+}

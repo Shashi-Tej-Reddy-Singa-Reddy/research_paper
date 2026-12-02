@@ -1,0 +1,324 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2026-10-16T15:51:26Z",
+   "timestamp": 1792165886299,
+   "version": "4.4.0"
+  },
+  "reference-count": 0,
+  "publisher": "Knowledge Enterprise Journals",
+  "issue": "4",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       30
+      ]
+     ],
+     "date-time": "2025-04-30T00:00:00Z",
+     "timestamp": 1745971200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "MRAJ"
+  ],
+  "abstract": "<jats:p>Background: There is a critical global shortage of pathologists, with North America having 50-65 pathologists per million people, Europe 26 per million, Asia 6.8 per million, and Africa just 4 per million. This shortage slows disease severity assessment, prognostics, and therapy decisions, particularly for cancer, impacting survival rates. In South Asia, approximately 60% of breast cancer (BC) cases are diagnosed at stage III/IV, leading to poor outcomes. Delays in cancer care exceed 30.7 weeks due to patient and system-related issues. Global cancer cases are expected to rise from 2.26 million in 2020 to 2.74 million in 2030. Traditional histological grading by pathologists is manual, time-consuming, and prone to intra-observer (0.85) and inter-observer (0.43) variability. Methods: To address these challenges, DCS_PathIMS, an automated, AI-driven digital pathology platform is proposed. Whole Slide Imaging (WSI) scanners digitize entire biopsy slides into high-resolution pyramidal TIFF files, which are processed using AI-based deep learning models. DCS_PathIMS, has a specialized web-based imaging platform facilitates the storage, visualization, and annotation of WSI data, integrating AI to assist pathologists in diagnostic workflows. Results: The proposed DCS_PathIMS platform has been validated with an end-to-end breast cancer histology grading diagnostics workflow. Thus, automation enhances diagnostic accuracy, consistency, and efficiency by reducing human bias and workload. AI-powered analysis identifies known and novel biomarkers, improves reproducibility, and delivers fast, quantified assessments. Pathologists can engage, evaluate, and collaborate remotely, leading to faster and more accurate decisions. The clinician-friendly UI in the proposed platform, designed and validated by clinicians, streamlines workflows and reduces stress. Conclusion: AI-driven digital pathology addresses the shortage of pathologists and enhances diagnostic efficiency and accuracy. The proposed platform improves clinical decision-making, facilitates faster reporting, reduces false positives/negatives, and supports better patient outcomes through transparent and consistent evaluations. This approach minimizes medical-legal risks and lowers insurance costs, driving advancements in cancer care.</jats:p>",
+  "DOI": "10.18103/mra.v13i4.6481",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     3
+    ]
+   ],
+   "date-time": "2025-05-03T23:32:16Z",
+   "timestamp": 1746315136000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "DCS_PathIMS: AI-powered Digital Pathology Diagnostics Platform for Breast Cancer Histology Imaging Biomarker Discovery for Precision Oncology"
+  ],
+  "prefix": "10.18103",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Rajasekaran",
+    "family": "Subramanian",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Associate Professor, Neil Gogte Institute of Technology, Hyderabad, Telangana State, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "R. Devika",
+    "family": "Rubi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Associate Professor, Keshav Memorial Institute of Technology, Hyderabad, Telangana State, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rohit",
+    "family": "Tapadia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Director, Tapadia Diagnostics Center, Hyderabad, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Krishna Deep",
+    "family": "Yerramallu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Research Intern, Keshav Memorial Institute of Technology, Hyderabad, Telangana State, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohammed Arham",
+    "family": "Farooq",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Research Intern, Keshav Memorial Institute of Technology, Hyderabad, Telangana State, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shaistha",
+    "family": "Aara",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Research Intern, Keshav Memorial Institute of Technology, Hyderabad, Telangana State, India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "7483",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     30
+    ]
+   ]
+  },
+  "container-title": [
+   "Medical Research Archives"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://esmed.org/MRA/mra/article/download/6481/99193549097",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://esmed.org/MRA/mra/article/download/6481/99193549097",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2026-10-16T15:13:24Z",
+   "timestamp": 1792163604000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://esmed.org/MRA/mra/article/view/6481"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     30
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "4",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      5,
+      1
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.18103/mra.v13i4.6481",
+  "relation": {},
+  "ISSN": [
+   "2375-1924",
+   "2375-1916"
+  ],
+  "issn-type": [
+   {
+    "value": "2375-1924",
+    "type": "electronic"
+   },
+   {
+    "value": "2375-1916",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     30
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4410053261",
+  "title": "DCS_PathIMS: AI-powered Digital Pathology Diagnostics Platform for Breast Cancer Histology Imaging Biomarker Discovery for Precision Oncology",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://esmed.org/MRA/mra/article/download/6481/99193549097",
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": {
+   "id": "doi:10.18103/mra.v13i4.6481",
+   "doi": "https://doi.org/10.18103/mra.v13i4.6481",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.18103/mra.v13i4.6481",
+   "pdf_url": "https://esmed.org/MRA/mra/article/download/6481/99193549097",
+   "source": {
+    "id": "https://openalex.org/S2764661345",
+    "display_name": "Medical Research Archives",
+    "issn_l": "2375-1916",
+    "issn": [
+     "2375-1916",
+     "2375-1924"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4376882788",
+    "host_organization_name": "European Society of Medicine",
+    "host_organization_lineage": [
+     "https://openalex.org/P4376882788"
+    ],
+    "host_organization_lineage_names": [
+     "European Society of Medicine"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Medical Research Archives",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4410053261",
+   "doi": "https://doi.org/10.18103/mra.v13i4.6481"
+  },
+  "type": "article",
+  "cited_by_count": 0
+ },
+ "europepmc": {
+  "pmid": null,
+  "pmcid": null,
+  "title": null,
+  "isOpenAccess": null,
+  "inEPMC": null,
+  "pubYear": null,
+  "journalInfo": null
+ }
+}

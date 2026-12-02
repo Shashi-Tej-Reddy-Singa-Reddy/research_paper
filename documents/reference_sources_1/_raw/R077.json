@@ -1,0 +1,474 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     16
+    ]
+   ],
+   "date-time": "2026-09-16T16:32:55Z",
+   "timestamp": 1789576375814,
+   "version": "build-2803163510"
+  },
+  "reference-count": 18,
+  "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+  "issue": "3",
+  "content-domain": {
+   "domain": [
+    "lww.com",
+    "ovid.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     5
+    ]
+   ]
+  },
+  "abstract": "<jats:p>Despite improvements in machine learning algorithms applied to digital pathology, only moderate accuracy, to predict molecular information from histology alone, has been achieved so far. One of the obstacles is the lack of large data sets to properly train machine learning models. We therefore built a data set of 185,538 breast cancer (BC) including hematoxylin and eosin (H&amp;E) and associated immunohistochemistry (IHC) images of the proliferative marker Ki67, estrogen receptor (ER), progesterone receptor (PR), and the human epidermal growth factor receptor 2 (HER2). Optimal registration of H&amp;E and IHC pairs was achieved. Ki67, ER, and PR IHC labels, to be predicted, were extracted from IHC assays using image analysis. These labels were ordinaly classified with incremental thresholds (cumulative logit models with balanced and partial proportional odds). HER2 label was determined as follows: positive if tumor IHC 3+ pattern is identified and otherwise negative. Cases with IHC equivocal score (2+) were excluded. A vision transformer (ViT)-based pipeline, trained with this data set, achieved prediction performance of 90% in terms of area under the curve (AUC) of the receiver operating characteristic (ROC) curves. ViT outperformed the weakly supervised clustering-constrained attention multiple instance learning (CLAM) which was developed to automatically identify subregions of high diagnostic value in whole slide. As a first step to \u201dexplain\u201d artificial intelligence (AI), we evaluated the ability of both classifiers to localize these high diagnostic value subregions by inspecting their respective \u201cattention\u201d heat-maps. Despite high ViT AUC-ROC results, heat-maps do not obviously match areas of high diagnostic value subregions; it might however provide direction for future work to improve AI attention within whole slide images. Our proposed data set is publicly available.</jats:p>",
+  "DOI": "10.1097/pai.0000000000001258",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     30
+    ]
+   ],
+   "date-time": "2025-03-30T01:23:30Z",
+   "timestamp": 1743297810000
+  },
+  "page": "131-141",
+  "update-policy": "https://doi.org/10.1097/lww.0000000000001000",
+  "source": "Crossref",
+  "is-referenced-by-count": 18,
+  "title": [
+   "Toward Accurate Deep Learning-Based Prediction of Ki67, ER, PR, and HER2 Status From H&amp;E-Stained Breast Cancer Images"
+  ],
+  "prefix": "10.1097",
+  "volume": "33",
+  "author": [
+   {
+    "given": "Amir",
+    "family": "Akbarnejad",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Computing Sciences"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nilanjan",
+    "family": "Ray",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computing Sciences"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Penny J.",
+    "family": "Barnes",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Dalhousie University, Halifax, Canada"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gilbert",
+    "family": "Bigras",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Dalhousie University, Halifax, Canada"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "276",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     27
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "R1-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "27",
+    "DOI": "10.1097/PAP.0000000000000232",
+    "article-title": "Molecular classification of breast cancer",
+    "volume": "27",
+    "author": "Tsang",
+    "year": "2020",
+    "journal-title": "Adv Anat Pathol"
+   },
+   {
+    "key": "R2-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "430",
+    "DOI": "10.1002/path.5898",
+    "article-title": "Artificial intelligence to identify genetic alterations in conventional histopathology",
+    "volume": "257",
+    "author": "Cifci",
+    "year": "2022",
+    "journal-title": "J Pathol"
+   },
+   {
+    "key": "R3-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "e197700",
+    "DOI": "10.1001/jamanetworkopen.2019.7700",
+    "article-title": "Artificial intelligence algorithms to assess hormonal status from tissue microarrays in patients with breast cancer",
+    "volume": "2",
+    "author": "Shamai",
+    "year": "2019",
+    "journal-title": "JAMA Network Open"
+   },
+   {
+    "key": "R4-20250506",
+    "first-page": "64181",
+    "article-title": "GPEX, a framework for interpreting artificial neural networks",
+    "volume": "36",
+    "author": "Hosseini Akbarnejad",
+    "year": "2023",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "R5-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.4103/jpi.jpi_10_20",
+    "article-title": "Deep learning to estimate human epidermal growth factor receptor 2 status from hematoxylin and eosin-stained breast tissue images",
+    "volume": "11",
+    "author": "Anand",
+    "year": "2020",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "key": "R6-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "183",
+    "DOI": "10.3389/fmolb.2020.00183",
+    "article-title": "Predict Ki-67 positive cells in H&E-stained images using deep learning independently from IHC-stained images",
+    "volume": "7",
+    "author": "Liu",
+    "year": "2020",
+    "journal-title": "Front Mol Biosci"
+   },
+   {
+    "key": "R9-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "6753",
+    "DOI": "10.1038/s41467-022-34275-9",
+    "article-title": "Deep learning-based image analysis predicts PD-L1 status from H&E-stained histopathology images in breast cancer",
+    "volume": "13",
+    "author": "Shamai",
+    "year": "2022",
+    "journal-title": "Nat Commun"
+   },
+   {
+    "key": "R10-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "30",
+    "DOI": "10.1038/s41523-018-0079-1",
+    "article-title": "Image analysis with deep learning to predict breast cancer grade, ER status, histologic subtype, and intrinsic subtype",
+    "volume": "4",
+    "author": "Couture",
+    "year": "2018",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "key": "R11-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "7275",
+    "DOI": "10.1038/s41598-020-64156-4",
+    "article-title": "Deep learned tissue \u201cfingerprints\u201d classify breast cancers by ER/PR/Her2 status from H&E images",
+    "volume": "10",
+    "author": "Rawat",
+    "year": "2020",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "R14-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "1638",
+    "DOI": "10.1038/s41379-020-0526-z",
+    "article-title": "A machine learning algorithm for simulating immunohistochemistry: development of SOX10 virtual IHC and evaluation on primarily melanocytic neoplasms",
+    "volume": "33",
+    "author": "Jackson",
+    "year": "2020",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "R16-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41698-021-00225-9",
+    "article-title": "Genetic mutation and biological pathway prediction based on whole slide images in breast carcinoma using deep learning",
+    "volume": "5",
+    "author": "Qu",
+    "year": "2021",
+    "journal-title": "NPJ Precis Onc"
+   },
+   {
+    "key": "R18-20250506",
+    "first-page": "291",
+    "article-title": "Quantification of histochemical staining by color deconvolution",
+    "volume": "23",
+    "author": "Ruifrok",
+    "year": "2001",
+    "journal-title": "Anal Quant Cytol Histol"
+   },
+   {
+    "key": "R19-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "668",
+    "DOI": "10.1097/PAI.0000000000001079",
+    "article-title": "Using deep learning to predict final HER2 status in invasive breast cancers that are equivocal (2+) by immunohistochemistry",
+    "volume": "30",
+    "author": "Rasmussen",
+    "year": "2022",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "key": "R20-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "article-title": "Data-efficient and weakly supervised computational pathology on whole-slide images",
+    "volume": "5",
+    "author": "Lu",
+    "year": "2021",
+    "journal-title": "Nat Biomed Eng"
+   },
+   {
+    "key": "R29-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "808",
+    "DOI": "10.1093/jnci/djaa201",
+    "article-title": "Assessment of Ki67 in breast cancer: updated recommendations from the International Ki67 in Breast Cancer Working Group",
+    "volume": "113",
+    "author": "Nielsen",
+    "year": "2020",
+    "journal-title": "J Natl Cancer Inst"
+   },
+   {
+    "key": "R30-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "1980",
+    "DOI": "10.21037/tcr-23-248",
+    "article-title": "The assessment of Ki-67 for prognosis of gastroenteropancreatic neuroendocrine neoplasm patients: a systematic review and meta-analysis.",
+    "volume": "12",
+    "author": "Tao",
+    "year": "2023",
+    "journal-title": "Transl Cancer Res"
+   },
+   {
+    "key": "R31-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "1346",
+    "DOI": "10.1200/JCO.19.02309",
+    "article-title": "Estrogen and progesterone receptor testing in breast cancer: ASCO/CAP Guideline Update",
+    "volume": "38",
+    "author": "Allison",
+    "year": "2020",
+    "journal-title": "JCO"
+   },
+   {
+    "key": "R33-20250506",
+    "doi-asserted-by": "crossref",
+    "first-page": "102474",
+    "DOI": "10.1016/j.media.2022.102474",
+    "article-title": "Benchmarking weakly-supervised deep learning pipelines for whole slide classification in computational pathology",
+    "volume": "79",
+    "author": "Ghaffari Laleh",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   }
+  ],
+  "container-title": [
+   "Applied Immunohistochemistry &amp; Molecular Morphology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://journals.lww.com/10.1097/PAI.0000000000001258",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     6
+    ]
+   ],
+   "date-time": "2025-05-06T07:00:45Z",
+   "timestamp": 1746514845000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://journals.lww.com/10.1097/PAI.0000000000001258"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     27
+    ]
+   ]
+  },
+  "references-count": 18,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1097/pai.0000000000001258",
+  "relation": {},
+  "ISSN": [
+   "1541-2016",
+   "1533-4058"
+  ],
+  "issn-type": [
+   {
+    "value": "1541-2016",
+    "type": "print"
+   },
+   {
+    "value": "1533-4058",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     27
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2024-01-08",
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-03-04",
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4408921799",
+  "title": "Toward Accurate Deep Learning-Based Prediction of Ki67, ER, PR, and HER2 Status From H&E-Stained Breast Cancer Images",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4408921799",
+   "doi": "https://doi.org/10.1097/pai.0000000000001258",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40143808"
+  },
+  "type": "article",
+  "cited_by_count": 16
+ },
+ "europepmc": {
+  "pmid": "40143808",
+  "pmcid": null,
+  "title": "Toward Accurate Deep Learning-Based Prediction of Ki67, ER, PR, and HER2 Status From H&amp;E-Stained Breast Cancer Images.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "3",
+   "volume": "33",
+   "journalIssueId": 3938743,
+   "dateOfPublication": "2025 May",
+   "monthOfPublication": 5,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Appl Immunohistochem Mol Morphol",
+    "title": "Applied immunohistochemistry & molecular morphology : AIMM",
+    "essn": "1533-4058",
+    "issn": "1541-2016",
+    "nlmid": "100888796",
+    "isoabbreviation": "Appl Immunohistochem Mol Morphol"
+   },
+   "printPublicationDate": "2025-05-01"
+  }
+ }
+}

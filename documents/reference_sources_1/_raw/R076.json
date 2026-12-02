@@ -1,0 +1,954 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     15
+    ]
+   ],
+   "date-time": "2026-07-15T17:49:02Z",
+   "timestamp": 1784137742786,
+   "version": "3.55.0"
+  },
+  "reference-count": 38,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       23
+      ]
+     ],
+     "date-time": "2025-04-23T00:00:00Z",
+     "timestamp": 1745366400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       23
+      ]
+     ],
+     "date-time": "2025-04-23T00:00:00Z",
+     "timestamp": 1745366400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Wu Jieping Medical Fund",
+    "award": [
+     "No.320.6750.2022-20-3"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No.320.6750.2022-20-3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jiangmen Science and Technology Planning Project",
+    "award": [
+     "No. JZ202219"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. JZ202219"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Guangdong Medical Science and Technology Research Fund Project",
+    "award": [
+     "No. B2023436"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. B2023436"
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "crossref",
+    "award": [
+     "No. 82372143"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 82372143"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "crossref"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "crossref",
+    "award": [
+     "No. 82372143"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 82372143"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "crossref"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Breast Cancer Res"
+  ],
+  "DOI": "10.1186/s13058-025-02008-7",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     23
+    ]
+   ],
+   "date-time": "2025-04-23T11:57:23Z",
+   "timestamp": 1745409443000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Transfer learning drives automatic HER2 scoring on HE-stained WSIs for breast cancer: a multi-cohort study"
+  ],
+  "prefix": "10.1186",
+  "volume": "27",
+  "author": [
+   {
+    "given": "Xiaoping",
+    "family": "Li",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhiquan",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chaoran",
+    "family": "Qiu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yiwen",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chuqian",
+    "family": "Lei",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shaofei",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weibin",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chan",
+    "family": "Lai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weiwen",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hui",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tian",
+    "family": "Qiu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "2",
+    "key": "2008_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "241",
+    "DOI": "10.5858/arpa.2013-0953-SA",
+    "volume": "138",
+    "author": "AC Wolff",
+    "year": "2014",
+    "unstructured": "Wolff AC, Hammond MEH, Hicks DG, et al. Recommendations for human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline update. Arch Pathol Lab Med. 2014;138(2):241\u201356.",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "issue": "7",
+    "key": "2008_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1271",
+    "DOI": "10.1038/s41379-021-00738-5",
+    "volume": "34",
+    "author": "A Katayama",
+    "year": "2021",
+    "unstructured": "Katayama A, Miligy IM, Shiino S, et al. Predictors of pathological complete response to neoadjuvant treatment and changes to post-neoadjuvant HER2 status in HER2-positive invasive breast cancer. Mod Pathol. 2021;34(7):1271\u201381.",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "4",
+    "key": "2008_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "233",
+    "DOI": "10.1038/s41571-019-0299-9",
+    "volume": "17",
+    "author": "K Goutsouliak",
+    "year": "2020",
+    "unstructured": "Goutsouliak K, Veeraraghavan J, Sethunath V, et al. Towards personalized treatment for early stage HER2-positive breast cancer. Nat Rev Clin Oncol. 2020;17(4):233\u201350.",
+    "journal-title": "Nat Rev Clin Oncol"
+   },
+   {
+    "issue": "22",
+    "key": "2008_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "volume": "41",
+    "author": "AC Wolff",
+    "year": "2023",
+    "unstructured": "Wolff AC, Somerfield MR, Dowsett M, et al. Human epidermal growth factor receptor 2 testing in breast cancer: ASCO\u2013College of American Pathologists Guideline Update. J Clin Oncol. 2023;41(22):3867\u201372.",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2022.100009",
+    "volume": "36",
+    "author": "X Baez-Navarro",
+    "year": "2023",
+    "unstructured": "Baez-Navarro X, van Bockstal MR, Nawawi D, et al. Interobserver variation in the assessment of immunohistochemistry expression levels in HER2-negative breast cancer: can we improve the identification of low levels of HER2 expression by adjusting the criteria? An international interobserver study. Mod Pathol. 2023;36(1): 100009.",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "139",
+    "DOI": "10.1186/s13058-023-01739-9",
+    "volume": "25",
+    "author": "K Nielsen",
+    "year": "2023",
+    "unstructured": "Nielsen K, Sode M, Jensen MB, et al. High inter-laboratory variability in the assessment of HER2-low breast cancer: a national registry study on 50,714 Danish patients. Breast Cancer Res. 2023;25(1):139.",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "key": "2008_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "267",
+    "DOI": "10.1016/j.breast.2019.12.007",
+    "volume": "49",
+    "author": "A Ibrahim",
+    "year": "2020",
+    "unstructured": "Ibrahim A, Gamble P, Jaroensri R, et al. Artificial intelligence in digital breast pathology: techniques and applications. The Breast. 2020;49:267\u201373.",
+    "journal-title": "The Breast"
+   },
+   {
+    "issue": "11",
+    "key": "2008_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "2620",
+    "DOI": "10.1109/TMI.2019.2907049",
+    "volume": "38",
+    "author": "T Qaiser",
+    "year": "2019",
+    "unstructured": "Qaiser T, Rajpoot NM. Learning where to see: a novel attention model for automated immunohistochemical scoring. IEEE Trans Med Imaging. 2019;38(11):2620\u201331.",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "2008_CR9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.compbiomed.2020.104044",
+    "volume": "126",
+    "author": "E Alizadeh",
+    "year": "2020",
+    "unstructured": "Alizadeh E, Castle J, Quirk A, et al. Cellular morphological features are predictive markers of cancer cell state. Comput Biol Med. 2020;126: 104044.",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "issue": "3",
+    "key": "2008_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "308",
+    "DOI": "10.1038/s41587-021-01182-1",
+    "volume": "40",
+    "author": "G Palla",
+    "year": "2022",
+    "unstructured": "Palla G, Fischer DS, Regev A, et al. Spatial components of molecular tissue biology. Nat Biotechnol. 2022;40(3):308\u201318.",
+    "journal-title": "Nat Biotechnol"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "7275",
+    "DOI": "10.1038/s41598-020-64156-4",
+    "volume": "10",
+    "author": "RR Rawat",
+    "year": "2020",
+    "unstructured": "Rawat RR, Ortega I, Roy P, et al. Deep learned tissue \u201cfingerprints\u201d classify breast cancers by ER/PR/Her2 status from H&E images. Sci Rep. 2020;10(1):7275.",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "44",
+    "DOI": "10.1038/s41379-021-00911-w",
+    "volume": "35",
+    "author": "S Farahmand",
+    "year": "2022",
+    "unstructured": "Farahmand S, Fernandez AI, Ahmed FS, et al. Deep learning trained on hematoxylin and eosin tumor region of Interest predicts HER2 status and trastuzumab treatment response in HER2+ breast cancer. Mod Pathol. 2022;35(1):44\u201351.",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "5727",
+    "DOI": "10.1038/s41467-020-19334-3",
+    "volume": "11",
+    "author": "N Naik",
+    "year": "2020",
+    "unstructured": "Naik N, Madani A, Esteva A, et al. Deep learning-enabled breast cancer hormonal receptor status determination from base-level H&E stains. Nat Commun. 2020;11(1):5727.",
+    "journal-title": "Nat Commun"
+   },
+   {
+    "key": "2008_CR14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2022.102486",
+    "volume": "80",
+    "author": "W Lu",
+    "year": "2022",
+    "unstructured": "Lu W, Toss M, Dawood M, et al. SlideGraph+: whole slide image level graphs to predict HER2 status in breast cancer. Med Image Anal. 2022;80: 102486.",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "issue": "5",
+    "key": "2008_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "1126",
+    "DOI": "10.1158/1078-0432.CCR-19-1495",
+    "volume": "26",
+    "author": "PM Kulkarni",
+    "year": "2020",
+    "unstructured": "Kulkarni PM, Robinson EJ, Sarin Pradhan J, et al. Deep learning based on standard H&E images of primary melanoma tumors identifies patients at risk for visceral recurrence and death. Clin Cancer Res. 2020;26(5):1126\u201334.",
+    "journal-title": "Clin Cancer Res"
+   },
+   {
+    "issue": "6",
+    "key": "2008_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "volume": "5",
+    "author": "MY Lu",
+    "year": "2021",
+    "unstructured": "Lu MY, Williamson DFK, Chen TY, et al. Data-efficient and weakly supervised computational pathology on whole-slide images. Nat Biomed Eng. 2021;5(6):555\u201370.",
+    "journal-title": "Nat Biomed Eng"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "124",
+    "DOI": "10.1186/s13058-024-01863-0",
+    "volume": "26",
+    "author": "R Valieris",
+    "year": "2024",
+    "unstructured": "Valieris R, Martins L, Defelicibus A, et al. Weakly-supervised deep learning models enable HER2-low prediction from H & E stained slides. Breast Cancer Res. 2024;26(1):124.",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "key": "2008_CR18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.dsp.2021.103196",
+    "volume": "119",
+    "author": "S Morales",
+    "year": "2021",
+    "unstructured": "Morales S, Engan K, Naranjo V. Artificial intelligence in computational pathology\u2014challenges and future directions. Digit Signal Process. 2021;119: 103196.",
+    "journal-title": "Digit Signal Process"
+   },
+   {
+    "issue": "12",
+    "key": "2008_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "930",
+    "DOI": "10.1038/s44222-023-00096-8",
+    "volume": "1",
+    "author": "AH Song",
+    "year": "2023",
+    "unstructured": "Song AH, Jaume G, Williamson DFK, et al. Artificial intelligence for digital and computational pathology. Nat Rev Bioeng. 2023;1(12):930\u201349.",
+    "journal-title": "Nat Rev Bioeng"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "volume": "387",
+    "author": "S Modi",
+    "year": "2022",
+    "unstructured": "Modi S, Jacot W, Yamashita T, et al. Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer. N Engl J Med. 2022;387(1):9\u201320.",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "14",
+    "DOI": "10.1038/s41698-023-00352-5",
+    "volume": "7",
+    "author": "Z Huang",
+    "year": "2023",
+    "unstructured": "Huang Z, Shao W, Han Z, et al. Artificial intelligence reveals features associated with breast cancer neoadjuvant chemotherapy responses from multi-stain histopathologic images. NPJ Precis Oncol. 2023;7(1):14.",
+    "journal-title": "NPJ Precis Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "43",
+    "DOI": "10.1109/JPROC.2020.3004555",
+    "volume": "109",
+    "author": "F Zhuang",
+    "year": "2020",
+    "unstructured": "Zhuang F, Qi Z, Duan K, et al. A comprehensive survey on transfer learning. Proc IEEE. 2020;109(1):43\u201376.",
+    "journal-title": "Proc IEEE"
+   },
+   {
+    "key": "2008_CR23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cmpb.2019.06.023",
+    "volume": "187",
+    "author": "G Liang",
+    "year": "2020",
+    "unstructured": "Liang G, Zheng L. A transfer learning method with deep residual network for pediatric pneumonia diagnosis. Comput Methods Programs Biomed. 2020;187: 104964.",
+    "journal-title": "Comput Methods Programs Biomed"
+   },
+   {
+    "key": "2008_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kim D, Wang K, Sclaroff S, et al. A broad study of pre-training for domain generalization and adaptation. In: European conference on computer vision. Cham: Springer, 2022: 621\u2013638.",
+    "DOI": "10.1007/978-3-031-19827-4_36"
+   },
+   {
+    "key": "2008_CR25",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu Z, Lin Y, Cao Y, et al. Swin transformer: Hierarchical vision transformer using shifted windows. In: Proceedings of the IEEE/CVF international conference on computer vision. 2021: 10012\u201310022.",
+    "DOI": "10.1109/ICCV48922.2021.00986"
+   },
+   {
+    "issue": "8",
+    "key": "2008_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "1962",
+    "DOI": "10.1109/TMI.2016.2529665",
+    "volume": "35",
+    "author": "A Vahadane",
+    "year": "2016",
+    "unstructured": "Vahadane A, Peng T, Sethi A, et al. Structure-preserving color normalization and sparse stain separation for histological images. IEEE Trans Med Imaging. 2016;35(8):1962\u201371.",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "27",
+    "DOI": "10.4103/2153-3539.119005",
+    "volume": "4",
+    "author": "A Goode",
+    "year": "2013",
+    "unstructured": "Goode A, Gilbert B, Harkes J, et al. OpenSlide: a vendor-neutral software foundation for digital pathology. J Pathol Inform. 2013;4(1):27.",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "issue": "6",
+    "key": "2008_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "1715",
+    "DOI": "10.1158/1078-0432.CCR-05-2087",
+    "volume": "12",
+    "author": "P Wulfing",
+    "year": "2006",
+    "unstructured": "Wulfing P, Borchard J, Buerger H, et al. HER2-positive circulating tumor cells indicate poor clinical outcome in stage I to III breast cancer patients. Clin Cancer Res. 2006;12(6):1715\u201320.",
+    "journal-title": "Clin Cancer Res"
+   },
+   {
+    "key": "2008_CR29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Deng J, Dong W, Socher R, et al. Imagenet: a large-scale hierarchical image database. In: 2009 IEEE conference on computer vision and pattern recognition. IEEE, 2009: 248\u2013255.",
+    "DOI": "10.1109/CVPR.2009.5206848"
+   },
+   {
+    "key": "2008_CR30",
+    "unstructured": "Krizhevsky A, Hinton G. Learning multiple layers of features from tiny images. 2009."
+   },
+   {
+    "issue": "3",
+    "key": "2008_CR31",
+    "doi-asserted-by": "publisher",
+    "first-page": "850",
+    "DOI": "10.1038/s41591-024-02857-3",
+    "volume": "30",
+    "author": "RJ Chen",
+    "year": "2024",
+    "unstructured": "Chen RJ, Ding T, Lu MY, et al. Towards a general-purpose foundation model for computational pathology. Nat Med. 2024;30(3):850\u201362.",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "2008_CR32",
+    "unstructured": "Juyal D, Padigela H, Shah C, et al. PLUTO: pathology-universal transformer. arxiv preprint arXiv:2405.07905, 2024."
+   },
+   {
+    "key": "2008_CR33",
+    "unstructured": "Xu H, Usuyama N, Bagga J, et al. A whole-slide foundation model for digital pathology from real-world data. Nature, 2024: 1\u20138."
+   },
+   {
+    "key": "2008_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "667",
+    "DOI": "10.1007/s12282-017-0753-4",
+    "volume": "24",
+    "author": "M Inoue",
+    "year": "2017",
+    "unstructured": "Inoue M, Nakagomi H, Nakada H, et al. Specific sites of metastases in invasive lobular carcinoma: a retrospective cohort study of metastatic breast cancer. Breast Cancer. 2017;24:667\u201372.",
+    "journal-title": "Breast Cancer"
+   },
+   {
+    "key": "2008_CR35",
+    "doi-asserted-by": "publisher",
+    "first-page": "8",
+    "DOI": "10.1016/j.ctrv.2017.04.005",
+    "volume": "57",
+    "author": "C Solinas",
+    "year": "2017",
+    "unstructured": "Solinas C, Ceppi M, Lambertini M, et al. Tumor-infiltrating lymphocytes in patients with HER2-positive breast cancer treated with neoadjuvant chemotherapy plus trastuzumab, lapatinib or their combination: a meta-analysis of randomized controlled trials. Cancer Treat Rev. 2017;57:8\u201315.",
+    "journal-title": "Cancer Treat Rev"
+   },
+   {
+    "issue": "1",
+    "key": "2008_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "100",
+    "DOI": "10.1186/s13058-024-01852-3",
+    "volume": "26",
+    "author": "HC Lien",
+    "year": "2024",
+    "unstructured": "Lien HC, Lo C, Lee YH, et al. In situ HER2 RNA expression as a predictor of pathologic complete response of HER2-positive breast cancer patients receiving neoadjuvant chemotherapy and anti-HER2 targeted treatment. Breast Cancer Res. 2024;26(1):100.",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "issue": "23",
+    "key": "2008_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "5747",
+    "DOI": "10.1158/1078-0432.CCR-15-2338",
+    "volume": "22",
+    "author": "B Ingold Heppner",
+    "year": "2016",
+    "unstructured": "Ingold Heppner B, Untch M, Denkert C, et al. Tumor-infiltrating lymphocytes: a predictive and prognostic biomarker in neoadjuvant-treated HER2-positive breast cancer. Clin Cancer Res. 2016;22(23):5747\u201354.",
+    "journal-title": "Clin Cancer Res"
+   },
+   {
+    "key": "2008_CR38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li B, Liu Z, Shao L, et al. Point transformer with federated learning for predicting breast cancer HER2 status from hematoxylin and eosin-stained whole slide images. In: Proceedings of the AAAI conference on artificial intelligence. 2024, 38(4): 3000\u20133008.",
+    "DOI": "10.1609/aaai.v38i4.28082"
+   }
+  ],
+  "container-title": [
+   "Breast Cancer Research"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13058-025-02008-7.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1186/s13058-025-02008-7/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13058-025-02008-7.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     23
+    ]
+   ],
+   "date-time": "2025-04-23T11:57:32Z",
+   "timestamp": 1745409452000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://breast-cancer-research.biomedcentral.com/articles/10.1186/s13058-025-02008-7"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     23
+    ]
+   ]
+  },
+  "references-count": 38,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "2008"
+  ],
+  "URL": "https://doi.org/10.1186/s13058-025-02008-7",
+  "relation": {},
+  "ISSN": [
+   "1465-542X"
+  ],
+  "issn-type": [
+   {
+    "value": "1465-542X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     23
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "7 March 2024",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "24 March 2025",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "23 April 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "Approval for this study was obtained from the Ethics Committees of both Jiangmen Central Hospital and Jiangmen Maternity & Child Health Care Hospital.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Ethics approval and consent to participate"
+    }
+   },
+   {
+    "value": "The authors declare that they have no competing interests.",
+    "order": 3,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "62"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4409699935",
+  "title": "Transfer learning drives automatic HER2 scoring on HE-stained WSIs for breast cancer: a multi-cohort study",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://breast-cancer-research.biomedcentral.com/counter/pdf/10.1186/s13058-025-02008-7",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1186/s13058-025-02008-7",
+   "doi": "https://doi.org/10.1186/s13058-025-02008-7",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1186/s13058-025-02008-7",
+   "pdf_url": "https://breast-cancer-research.biomedcentral.com/counter/pdf/10.1186/s13058-025-02008-7",
+   "source": {
+    "id": "https://openalex.org/S42140187",
+    "display_name": "Breast Cancer Research",
+    "issn_l": "1465-5411",
+    "issn": [
+     "1465-5411",
+     "1465-542X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-2",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320256",
+    "host_organization_name": "BioMed Central",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320256",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "BioMed Central",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Breast Cancer Research",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4409699935",
+   "doi": "https://doi.org/10.1186/s13058-025-02008-7",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40269991"
+  },
+  "type": "article",
+  "cited_by_count": 2
+ },
+ "europepmc": {
+  "pmid": "40269991",
+  "pmcid": "PMC12020254",
+  "title": "Transfer learning drives automatic HER2 scoring on HE-stained WSIs for breast cancer: a multi-cohort study.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "27",
+   "journalIssueId": 3922290,
+   "dateOfPublication": "2025 Apr",
+   "monthOfPublication": 4,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Breast Cancer Res",
+    "title": "Breast cancer research : BCR",
+    "essn": "1465-542X",
+    "issn": "1465-5411",
+    "isoabbreviation": "Breast Cancer Res",
+    "nlmid": "100927353"
+   },
+   "printPublicationDate": "2025-04-01"
+  }
+ }
+}

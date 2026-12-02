@@ -1,0 +1,1031 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:13:46Z",
+   "timestamp": 1791220426975,
+   "version": "4.1.0"
+  },
+  "reference-count": 33,
+  "publisher": "MDPI AG",
+  "issue": "24",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       12,
+       17
+      ]
+     ],
+     "date-time": "2022-12-17T00:00:00Z",
+     "timestamp": 1671235200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. 81301879"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81301879"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. 81702839"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81702839"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. HP2022-31-503001"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. HP2022-31-503001"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. 2021-11"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 2021-11"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. 81301879"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81301879"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. 81702839"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81702839"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. HP2022-31-503001"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. HP2022-31-503001"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No. 2021-11"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 2021-11"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Hygiene and Health Development Scientific Research Fostering Plan of Haidian District Beijing",
+    "award": [
+     "No. 81301879"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81301879"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Hygiene and Health Development Scientific Research Fostering Plan of Haidian District Beijing",
+    "award": [
+     "No. 81702839"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81702839"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Hygiene and Health Development Scientific Research Fostering Plan of Haidian District Beijing",
+    "award": [
+     "No. HP2022-31-503001"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. HP2022-31-503001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Hygiene and Health Development Scientific Research Fostering Plan of Haidian District Beijing",
+    "award": [
+     "No. 2021-11"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 2021-11"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Science Foundation of Peking University Cancer Hospital",
+    "award": [
+     "No. 81301879"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81301879"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Science Foundation of Peking University Cancer Hospital",
+    "award": [
+     "No. 81702839"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 81702839"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Science Foundation of Peking University Cancer Hospital",
+    "award": [
+     "No. HP2022-31-503001"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. HP2022-31-503001"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Science Foundation of Peking University Cancer Hospital",
+    "award": [
+     "No. 2021-11"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 2021-11"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Cancers"
+  ],
+  "abstract": "<jats:p>Accurate detection of HER2 expression through immunohistochemistry (IHC) is of great clinical significance in the treatment of breast cancer. However, manual interpretation of HER2 is challenging, due to the interobserver variability among pathologists. We sought to explore a deep learning method to predict HER2 expression level and gene status based on a Whole Slide Image (WSI) of the HER2 IHC section. When applied to 228 invasive breast carcinoma of no special type (IBC-NST) DAB-stained slides, our GrayMap+ convolutional neural network (CNN) model accurately classified HER2 IHC level with mean accuracy 0.952 \u00b1 0.029 and predicted HER2 FISH status with mean accuracy 0.921 \u00b1 0.029. Our result also demonstrated strong consistency in HER2 expression score between our system and experienced pathologists (intraclass correlation coefficient (ICC) = 0.903, Cohen\u2019s \u03ba = 0.875). The discordant cases were found to be largely caused by high intra-tumor staining heterogeneity in the HER2 IHC group and low copy number in the HER2 FISH group.</jats:p>",
+  "DOI": "10.3390/cancers14246233",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     19
+    ]
+   ],
+   "date-time": "2022-12-19T08:41:41Z",
+   "timestamp": 1671439301000
+  },
+  "page": "6233",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 16,
+  "title": [
+   "Using Whole Slide Gray Value Map to Predict HER2 Expression and FISH Status in Breast Cancer"
+  ],
+  "prefix": "10.3390",
+  "volume": "14",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4581-5989",
+    "authenticated-orcid": false,
+    "given": "Qian",
+    "family": "Yao",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9787-1480",
+    "authenticated-orcid": false,
+    "given": "Wei",
+    "family": "Hou",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kaiyuan",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "PingAn Technology, Beijing 100016, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanhua",
+    "family": "Bai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mengping",
+    "family": "Long",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xinting",
+    "family": "Diao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ling",
+    "family": "Jia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0389-6239",
+    "authenticated-orcid": false,
+    "given": "Dongfeng",
+    "family": "Niu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education), Peking University Cancer Hospital and Institute, Beijing 100142, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiang",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "PingAn Technology, Beijing 100016, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "209",
+    "DOI": "10.3322/caac.21660",
+    "article-title": "Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries",
+    "volume": "71",
+    "author": "Sung",
+    "year": "2021",
+    "journal-title": "CA Cancer J. Clin."
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "177",
+    "DOI": "10.1126/science.3798106",
+    "article-title": "Human breast cancer: Correlation of relapse and survival with amplification of the HER-2/neu oncogene",
+    "volume": "235",
+    "author": "Slamon",
+    "year": "1987",
+    "journal-title": "Science"
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "first-page": "1120",
+    "DOI": "10.1200/JCO.1989.7.8.1120",
+    "article-title": "HER-2/neu oncogene protein and prognosis in breast cancer",
+    "volume": "7",
+    "author": "Tandon",
+    "year": "1989",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "first-page": "1195",
+    "DOI": "10.1016/S0140-6736(16)32616-2",
+    "article-title": "11 years\u2019 follow-up of trastuzumab after adjuvant chemotherapy in HER2-positive early breast cancer: Final analysis of the HERceptin Adjuvant (HERA) trial",
+    "volume": "389",
+    "author": "Cameron",
+    "year": "2017",
+    "journal-title": "Lancet"
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "first-page": "10",
+    "DOI": "10.1016/j.humpath.2020.01.003",
+    "article-title": "The updated 2018 American Society of Clinical Oncology/College of American Pathologists guideline on human epidermal growth factor receptor 2 interpretation in breast cancer: Comparison with previous guidelines and clinical significance of the proposed in situ hybridization groups",
+    "volume": "98",
+    "author": "Woo",
+    "year": "2020",
+    "journal-title": "Hum. Pathol."
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "2105",
+    "DOI": "10.1200/JCO.2018.77.8738",
+    "article-title": "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: American Society of Clinical Oncology/College of American Pathologists Clinical Practice Guideline Focused Update",
+    "volume": "36",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "first-page": "2946",
+    "DOI": "10.1016/j.ejca.2006.06.020",
+    "article-title": "High inter-observer agreement in immunohistochemical evaluation of HER-2/neu expression in breast cancer: A multicentre GEFPICS study",
+    "volume": "42",
+    "author": "Ghnassia",
+    "year": "2006",
+    "journal-title": "Eur. J. Cancer"
+   },
+   {
+    "key": "ref_8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1079",
+    "DOI": "10.1038/modpathol.3880440",
+    "article-title": "HER-2/neu in breast cancer: Interobserver variability and performance of immunohistochemistry with 4 antibodies compared with fluorescent in situ hybridization",
+    "volume": "14",
+    "author": "Thomson",
+    "year": "2001",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_9",
+    "doi-asserted-by": "crossref",
+    "first-page": "6598",
+    "DOI": "10.1158/1078-0432.CCR-05-0636",
+    "article-title": "Diagnostic evaluation of HER-2 as a molecular target: An assessment of accuracy and reproducibility of laboratory testing in large, prospective, randomized clinical trials",
+    "volume": "11",
+    "author": "Press",
+    "year": "2005",
+    "journal-title": "Clin. Cancer Res."
+   },
+   {
+    "key": "ref_10",
+    "doi-asserted-by": "crossref",
+    "first-page": "164",
+    "DOI": "10.1016/j.compbiomed.2019.05.020",
+    "article-title": "Automated segmentation of cell membranes to evaluate HER2 status in whole slide images using a modified deep learning network",
+    "volume": "110",
+    "author": "Khameneh",
+    "year": "2019",
+    "journal-title": "Comput. Biol. Med."
+   },
+   {
+    "key": "ref_11",
+    "doi-asserted-by": "crossref",
+    "first-page": "2189",
+    "DOI": "10.1109/TIP.2018.2795742",
+    "article-title": "Her2Net: A Deep Framework for Semantic Segmentation and Classification of Cell Membranes and Nuclei in Breast Cancer Evaluation",
+    "volume": "27",
+    "author": "Saha",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Image Process."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "first-page": "916",
+    "DOI": "10.1109/TMI.2009.2012901",
+    "article-title": "Automated quantitative assessment of HER-2/neu immunohistochemical expression in breast cancer",
+    "volume": "28",
+    "author": "Masmoudi",
+    "year": "2009",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "ref_13",
+    "doi-asserted-by": "crossref",
+    "first-page": "41",
+    "DOI": "10.1007/s10549-011-1514-2",
+    "article-title": "Digital image analysis of membrane connectivity is a robust measure of HER2 immunostains",
+    "volume": "132",
+    "author": "Eld",
+    "year": "2012",
+    "journal-title": "Breast Cancer Res. Treat."
+   },
+   {
+    "key": "ref_14",
+    "first-page": "291",
+    "article-title": "Quantification of histochemical staining by color deconvolution",
+    "volume": "23",
+    "author": "Ruifrok",
+    "year": "2001",
+    "journal-title": "Anal. Quant. Cytol. Histol."
+   },
+   {
+    "key": "ref_15",
+    "first-page": "449",
+    "article-title": "Immunohistochemical evaluation of c-erbB-2 oncogene expression in ductal carcinoma in situ and atypical ductal hyperplasia of the breast",
+    "volume": "3",
+    "author": "Lodato",
+    "year": "1990",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_16",
+    "doi-asserted-by": "crossref",
+    "first-page": "102924",
+    "DOI": "10.1016/j.bspc.2021.102924",
+    "article-title": "Automated scoring of CerbB2/HER2 receptors using histogram based analysis of immunohistochemistry breast cancer tissue images",
+    "volume": "69",
+    "author": "Kabakci",
+    "year": "2021",
+    "journal-title": "Biomed Signal Proces. Control"
+   },
+   {
+    "key": "ref_17",
+    "doi-asserted-by": "crossref",
+    "first-page": "436",
+    "DOI": "10.1038/nature14539",
+    "article-title": "Deep learning",
+    "volume": "521",
+    "author": "LeCun",
+    "year": "2015",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "first-page": "686",
+    "DOI": "10.1038/s41416-020-01122-x",
+    "article-title": "Deep learning in cancer pathology: A new generation of clinical biomarkers",
+    "volume": "124",
+    "author": "Echle",
+    "year": "2021",
+    "journal-title": "Br. J. Cancer"
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "first-page": "2620",
+    "DOI": "10.1109/TMI.2019.2907049",
+    "article-title": "Learning Where to See: A Novel Attention Model for Automated Immunohistochemical Scoring",
+    "volume": "38",
+    "author": "Qaiser",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "ref_20",
+    "first-page": "47",
+    "article-title": "Diagnose Like A Pathologist: Weakly-Supervised Pathologist-Tree Network for Slide-Level Immunohistochemical Scoring",
+    "volume": "35",
+    "author": "Chen",
+    "year": "2021",
+    "journal-title": "Proc. AAAI Conf. Artif. Intell."
+   },
+   {
+    "key": "ref_21",
+    "doi-asserted-by": "crossref",
+    "first-page": "14",
+    "DOI": "10.1038/s41698-020-0120-3",
+    "article-title": "Classification and mutation prediction based on histopathology H&E images in liver cancer using deep learning",
+    "volume": "4",
+    "author": "Chen",
+    "year": "2020",
+    "journal-title": "NPJ Precis. Oncol."
+   },
+   {
+    "key": "ref_22",
+    "doi-asserted-by": "crossref",
+    "first-page": "789",
+    "DOI": "10.1038/s43018-020-0087-6",
+    "article-title": "Pan-cancer image-based detection of clinically actionable genetic alterations",
+    "volume": "1",
+    "author": "Kather",
+    "year": "2020",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "ref_23",
+    "doi-asserted-by": "crossref",
+    "first-page": "661109",
+    "DOI": "10.3389/fgene.2021.661109",
+    "article-title": "Prediction of BRCA Gene Mutation in Breast Cancer Based on Deep Learning and Histopathology Images",
+    "volume": "12",
+    "author": "Wang",
+    "year": "2021",
+    "journal-title": "Front. Genet."
+   },
+   {
+    "key": "ref_24",
+    "doi-asserted-by": "crossref",
+    "first-page": "132",
+    "DOI": "10.1016/S1470-2045(20)30535-0",
+    "article-title": "Deep learning model for the prediction of microsatellite instability in colorectal cancer: A diagnostic study",
+    "volume": "22",
+    "author": "Yamashita",
+    "year": "2021",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "63",
+    "DOI": "10.3816/CBC.2004.n.011",
+    "article-title": "HER2 amplification ratios by fluorescence in situ hybridization and correlation with immunohistochemistry in a cohort of 6556 breast cancer tissues",
+    "volume": "5",
+    "author": "Owens",
+    "year": "2004",
+    "journal-title": "Clin. Breast Cancer"
+   },
+   {
+    "key": "ref_26",
+    "first-page": "334",
+    "article-title": "Towards Safe Weakly Supervised Learning",
+    "volume": "43",
+    "author": "Li",
+    "year": "2021",
+    "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell."
+   },
+   {
+    "key": "ref_27",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "ref_28",
+    "doi-asserted-by": "crossref",
+    "first-page": "45938",
+    "DOI": "10.1038/srep45938",
+    "article-title": "Relevance of deep learning to facilitate the diagnosis of HER2 status in breast cancer",
+    "volume": "7",
+    "author": "Vandenberghe",
+    "year": "2017",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "ref_29",
+    "doi-asserted-by": "crossref",
+    "first-page": "938",
+    "DOI": "10.1038/modpathol.2012.36",
+    "article-title": "Intratumoral heterogeneity of HER2 gene amplification in breast cancer: Its clinicopathological significance",
+    "volume": "25",
+    "author": "Seol",
+    "year": "2012",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_30",
+    "doi-asserted-by": "crossref",
+    "first-page": "1546",
+    "DOI": "10.1038/s41379-020-0504-5",
+    "article-title": "Integrated genomic characterization of ERBB2/HER2 alterations in invasive breast carcinoma: A focus on unusual FISH groups",
+    "volume": "33",
+    "author": "Yang",
+    "year": "2020",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_31",
+    "doi-asserted-by": "crossref",
+    "first-page": "1557",
+    "DOI": "10.1038/s41379-020-0519-y",
+    "article-title": "A clinicopathological study of 30 breast cancer cases with a HER2/CEP17 ratio of >/=2.0 but an average HER2 copy number of <4.0 signals per cell",
+    "volume": "33",
+    "author": "Wang",
+    "year": "2020",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_32",
+    "doi-asserted-by": "crossref",
+    "first-page": "28",
+    "DOI": "10.1038/s41523-019-0122-x",
+    "article-title": "Quantitative assessments and clinical outcomes in HER2 equivocal 2018 ASCO/CAP ISH group 4 breast cancer",
+    "volume": "5",
+    "author": "Gupta",
+    "year": "2019",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "key": "ref_33",
+    "doi-asserted-by": "crossref",
+    "first-page": "1180",
+    "DOI": "10.5858/arpa.2018-0378-CP",
+    "article-title": "Quantitative Image Analysis of Human Epidermal Growth Factor Receptor 2 Immunohistochemistry for Breast Cancer: Guideline From the College of American Pathologists",
+    "volume": "143",
+    "author": "Bui",
+    "year": "2019",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   }
+  ],
+  "container-title": [
+   "Cancers"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2072-6694/14/24/6233/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     11
+    ]
+   ],
+   "date-time": "2025-10-11T01:43:27Z",
+   "timestamp": 1760147007000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/2072-6694/14/24/6233"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     17
+    ]
+   ]
+  },
+  "references-count": 33,
+  "journal-issue": {
+   "issue": "24",
+   "published-online": {
+    "date-parts": [
+     [
+      2022,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "cancers14246233"
+  ],
+  "URL": "https://doi.org/10.3390/cancers14246233",
+  "relation": {},
+  "ISSN": [
+   "2072-6694"
+  ],
+  "issn-type": [
+   {
+    "value": "2072-6694",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     17
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4312140267",
+  "title": "Using Whole Slide Gray Value Map to Predict HER2 Expression and FISH Status in Breast Cancer",
+  "publication_year": 2022,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2072-6694/14/24/6233/pdf?version=1671282558",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.3390/cancers14246233",
+   "doi": "https://doi.org/10.3390/cancers14246233",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/cancers14246233",
+   "pdf_url": "https://www.mdpi.com/2072-6694/14/24/6233/pdf?version=1671282558",
+   "source": {
+    "id": "https://openalex.org/S168415115",
+    "display_name": "Cancers",
+    "issn_l": "2072-6694",
+    "issn": [
+     "2072-6694"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Cancers",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4312140267",
+   "doi": "https://doi.org/10.3390/cancers14246233",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/36551720"
+  },
+  "type": "article",
+  "cited_by_count": 14
+ },
+ "europepmc": {
+  "pmid": "36551720",
+  "pmcid": "PMC9777488",
+  "title": "Using Whole Slide Gray Value Map to Predict HER2 Expression and FISH Status in Breast Cancer.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2022",
+  "journalInfo": {
+   "issue": "24",
+   "volume": "14",
+   "journalIssueId": 3477689,
+   "dateOfPublication": "2022 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2022,
+   "journal": {
+    "medlineAbbreviation": "Cancers (Basel)",
+    "title": "Cancers",
+    "essn": "2072-6694",
+    "issn": "2072-6694",
+    "nlmid": "101526829",
+    "isoabbreviation": "Cancers (Basel)"
+   },
+   "printPublicationDate": "2022-12-01"
+  }
+ }
+}

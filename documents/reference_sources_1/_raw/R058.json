@@ -1,0 +1,1075 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     7
+    ]
+   ],
+   "date-time": "2026-10-07T14:46:24Z",
+   "timestamp": 1791384384542,
+   "version": "4.3.3"
+  },
+  "reference-count": 38,
+  "publisher": "Elsevier BV",
+  "issue": "8",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       4,
+       27
+      ]
+     ],
+     "date-time": "2023-04-27T00:00:00Z",
+     "timestamp": 1682553600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100004917",
+    "name": "Cancer Prevention and Research Institute of Texas",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RP180805"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RP180805"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004917",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100004917",
+    "name": "Cancer Prevention and Research Institute of Texas",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RP190107"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RP190107"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004917",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100004917",
+    "name": "Cancer Prevention and Research Institute of Texas",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RP230330"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RP230330"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004917",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2P30CA142543"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2P30CA142543"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "P50CA070907"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "P50CA070907"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "R01DE030656"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "R01DE030656"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "R01GM140012"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "R01GM140012"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "R01GM141519"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "R01GM141519"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "R35GM136375"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "R35GM136375"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "U01CA249245"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U01CA249245"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "mp.uscap.org",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Modern Pathology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.modpat.2023.100196",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     24
+    ]
+   ],
+   "date-time": "2023-04-24T11:44:07Z",
+   "timestamp": 1682336647000
+  },
+  "page": "100196",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 81,
+  "title": [
+   "A Deep Learning Approach for Histology-Based Nucleus Segmentation and Tumor Microenvironment Characterization"
+  ],
+  "prefix": "10.1016",
+  "volume": "36",
+  "author": [
+   {
+    "given": "Ruichen",
+    "family": "Rong",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hudanyun",
+    "family": "Sheng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kevin W.",
+    "family": "Jin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fangjiang",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Danni",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhuoyu",
+    "family": "Wen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chen",
+    "family": "Tang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Donghan M.",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Liwei",
+    "family": "Jia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohamed",
+    "family": "Amgad",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lee A.D.",
+    "family": "Cooper",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yang",
+    "family": "Xie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaowei",
+    "family": "Zhan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shidan",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guanghua",
+    "family": "Xiao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.4103/2153-3539.186902",
+    "article-title": "Deep learning for digital pathology image analysis: a comprehensive tutorial with selected use cases",
+    "volume": "7",
+    "author": "Janowczyk",
+    "year": "2016",
+    "journal-title": "J\u00a0Pathol Inform"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "60",
+    "DOI": "10.1016/j.media.2017.07.005",
+    "article-title": "A\u00a0survey on deep learning in medical image analysis",
+    "volume": "42",
+    "author": "Litjens",
+    "year": "2017",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.modpat.2023.100196_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "1686",
+    "DOI": "10.1016/j.ajpath.2019.05.007",
+    "article-title": "Pathology image analysis using segmentation deep learning algorithms",
+    "volume": "189",
+    "author": "Wang",
+    "year": "2019",
+    "journal-title": "Am J Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib4",
+    "article-title": "Deep learning for identifying metastatic breast cancer",
+    "volume": "18",
+    "author": "Wang",
+    "year": "2016",
+    "journal-title": "Preprint. Posted online June"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib5",
+    "series-title": "Proceedings. IEEE International Symposium on Biomedical Imaging",
+    "first-page": "770",
+    "article-title": "Active deep learning: improved training efficiency of convolutional neural networks for tissue classification in oral cavity cancer",
+    "author": "Folmsbee",
+    "year": "2018"
+   },
+   {
+    "issue": "18",
+    "key": "10.1016/j.modpat.2023.100196_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "3461",
+    "DOI": "10.1093/bioinformatics/btz083",
+    "article-title": "Structured crowdsourcing enables convolutional segmentation of histology images",
+    "volume": "35",
+    "author": "Amgad",
+    "year": "2019",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.modpat.2023.100196_bib7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/s41598-019-46718-3",
+    "article-title": "Pan-renal cell carcinoma classification and survival prediction from histopathology images using deep learning",
+    "volume": "9",
+    "author": "Tabibu",
+    "year": "2019",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.modpat.2023.100196_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1024",
+    "DOI": "10.1093/bioinformatics/btx723",
+    "article-title": "Identification of topological features in renal tumor microenvironment associated with patient survival",
+    "volume": "34",
+    "author": "Cheng",
+    "year": "2018",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "issue": "18",
+    "key": "10.1016/j.modpat.2023.100196_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "3073",
+    "DOI": "10.1093/bioinformatics/btab134",
+    "article-title": "HeteroGGM: an R package for Gaussian graphical model-based heterogeneity analysis",
+    "volume": "37",
+    "author": "Ren",
+    "year": "2021",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.modpat.2023.100196_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "2056",
+    "DOI": "10.1158/0008-5472.CAN-19-1629",
+    "article-title": "Computational staining of pathology images to study the tumor microenvironment in lung cancer",
+    "volume": "80",
+    "author": "Wang",
+    "year": "2020",
+    "journal-title": "Cancer Res"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib11",
+    "series-title": "Proceedings. IEEE International Conference on Computer Vision",
+    "first-page": "2961",
+    "article-title": "Mask r-cnn",
+    "author": "He",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib12",
+    "series-title": "Proceedings. IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+    "first-page": "2117",
+    "article-title": "Feature pyramid networks for object detection",
+    "author": "Lin",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib13",
+    "first-page": "91",
+    "article-title": "Faster r-cnn: towards real-time object detection with region proposal networks",
+    "volume": "28",
+    "author": "Ren",
+    "year": "2015",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib14",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2019.101563",
+    "article-title": "Hover-net: simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "volume": "58",
+    "author": "Graham",
+    "year": "2019",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib15",
+    "series-title": "Proceedings. IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+    "first-page": "6154",
+    "article-title": "Cascade r-cnn: delving into high quality object detection",
+    "author": "Cai",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib16",
+    "series-title": "Proceedings. IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+    "first-page": "10781",
+    "article-title": "Efficientdet: scalable and efficient object detection",
+    "author": "Tan",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib17",
+    "series-title": "Proceedings. IEEE International Conference on Computer Vision",
+    "first-page": "9627",
+    "article-title": "Fcos: fully convolutional one-stage object detection",
+    "author": "Tian",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib18",
+    "series-title": "European Conference on Computer Vision",
+    "first-page": "213",
+    "article-title": "End-to-end object detection with transformers",
+    "author": "Carion",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib19",
+    "article-title": "Deformable detr: deformable transformers for end-to-end object detection",
+    "author": "Zhu",
+    "year": "2021",
+    "journal-title": "Preprint"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib20",
+    "series-title": "Proceedings. IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+    "first-page": "779",
+    "article-title": "You only look once: unified, real-time object detection",
+    "author": "Redmon",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib21",
+    "article-title": "Yolov4: optimal speed and accuracy of object detection",
+    "author": "Bochkovskiy",
+    "year": "2020",
+    "journal-title": "Preprint"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib22",
+    "series-title": "Proceedings. IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+    "first-page": "13029",
+    "article-title": "Scaled-yolov4: scaling cross stage partial network",
+    "author": "Wang",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib23",
+    "article-title": "You only learn one representation: unified network for multiple tasks",
+    "author": "Wang",
+    "year": "2021",
+    "journal-title": "Preprint"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib24",
+    "article-title": "Yolox: exceeding yolo series in 2021",
+    "author": "Ge",
+    "year": "2021",
+    "journal-title": "Preprint"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib25",
+    "article-title": "YOLOv6: a single-stage object detection framework for industrial applications",
+    "author": "Li",
+    "year": "2022",
+    "journal-title": "Preprint"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib26",
+    "article-title": "YOLOv7: trainable bag-of-freebies sets new state-of-the-art for real-time object detectors",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "Preprint"
+   },
+   {
+    "issue": "1A",
+    "key": "10.1016/j.modpat.2023.100196_bib27",
+    "first-page": "A68",
+    "article-title": "The Cancer Genome Atlas (TCGA): an immeasurable source of knowledge",
+    "volume": "19",
+    "author": "Tomczak",
+    "year": "2015",
+    "journal-title": "Contemp Oncol"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.modpat.2023.100196_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.1258/jms.2011.011055",
+    "article-title": "Lung cancer screening with low-dose helical CT: results from the National Lung Screening Trial (NLST)",
+    "volume": "18",
+    "author": "Kramer",
+    "year": "2011",
+    "journal-title": "J\u00a0Med Screen"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib29",
+    "doi-asserted-by": "crossref",
+    "first-page": "giac037",
+    "DOI": "10.1093/gigascience/giac037",
+    "article-title": "NuCLS: a scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer",
+    "volume": "11",
+    "author": "Amgad",
+    "year": "2022",
+    "journal-title": "Gigascience"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib30",
+    "series-title": "Proceedings. IEEE International Conference on Computer Vision",
+    "first-page": "9157",
+    "article-title": "Yolact: real-time instance segmentation",
+    "author": "Bolya",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib31",
+    "doi-asserted-by": "crossref",
+    "first-page": "1108",
+    "DOI": "10.1109/TPAMI.2020.3014297",
+    "article-title": "Yolact++: better real-time instance segmentation",
+    "volume": "44",
+    "author": "Bolya",
+    "year": "2022",
+    "journal-title": "IEEE Trans Pattern Anal Mach Intell"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib32",
+    "series-title": "Kernel Smoothing",
+    "author": "Wand",
+    "year": "1994"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib33",
+    "doi-asserted-by": "crossref",
+    "first-page": "45",
+    "DOI": "10.2307/1402659",
+    "article-title": "Analysis of survival data under the proportional hazards model",
+    "volume": "43",
+    "author": "Breslow",
+    "year": "1975",
+    "journal-title": "Int Stat Rev"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.modpat.2023.100196_bib34",
+    "doi-asserted-by": "crossref",
+    "first-page": "385",
+    "DOI": "10.1002/(SICI)1097-0258(19970228)16:4<385::AID-SIM380>3.0.CO;2-3",
+    "article-title": "The lasso method for variable selection in the Cox model",
+    "volume": "16",
+    "author": "Tibshirani",
+    "year": "1997",
+    "journal-title": "Stat Med"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.modpat.2023.100196_bib35",
+    "doi-asserted-by": "crossref",
+    "first-page": "301",
+    "DOI": "10.1111/j.1467-9868.2005.00503.x",
+    "article-title": "Regularization and variable selection via the elastic net",
+    "volume": "67",
+    "author": "Zou",
+    "year": "2005",
+    "journal-title": "J\u00a0R Stat Soc Series B Stat Methodol"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib36",
+    "series-title": "Proceedings of the International Conference on Machine Learning",
+    "first-page": "6105",
+    "article-title": "Efficientnet: rethinking model scaling for convolutional neural networks",
+    "author": "Tan",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib37",
+    "series-title": "Proceedings. IEEE International Conference on Computer Vision",
+    "first-page": "5561",
+    "article-title": "Soft-NMS\u2014improving object detection with one line of code",
+    "author": "Bodla",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.modpat.2023.100196_bib38",
+    "series-title": "Proceedings. European Congress on Digital Pathology",
+    "first-page": "11",
+    "article-title": "Pannuke: an open pan-cancer histology dataset for nuclei instance segmentation and classification",
+    "author": "Gamper",
+    "year": "2019"
+   }
+  ],
+  "container-title": [
+   "Modern Pathology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0893395223001011?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0893395223001011?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2025-10-12T01:24:39Z",
+   "timestamp": 1760232279000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0893395223001011"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "references-count": 38,
+  "journal-issue": {
+   "issue": "8",
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0893395223001011"
+  ],
+  "URL": "https://doi.org/10.1016/j.modpat.2023.100196",
+  "relation": {},
+  "ISSN": [
+   "0893-3952"
+  ],
+  "issn-type": [
+   {
+    "value": "0893-3952",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "A Deep Learning Approach for Histology-Based Nucleus Segmentation and Tumor Microenvironment Characterization",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Modern Pathology",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.modpat.2023.100196",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2023 THE AUTHORS. Published by Elsevier Inc. on behalf of the United States & Canadian Academy of Pathology.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "100196"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4366824929",
+  "title": "A Deep Learning Approach for Histology-Based Nucleus Segmentation and Tumor Microenvironment Characterization",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "hybrid",
+   "oa_url": "http://www.modernpathology.org/article/S0893395223001011/pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.modpat.2023.100196",
+   "doi": "https://doi.org/10.1016/j.modpat.2023.100196",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.modpat.2023.100196",
+   "pdf_url": "http://www.modernpathology.org/article/S0893395223001011/pdf",
+   "source": {
+    "id": "https://openalex.org/S33606366",
+    "display_name": "Modern Pathology",
+    "issn_l": "0893-3952",
+    "issn": [
+     "0893-3952",
+     "1530-0285"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "doyens",
+     "jufo-2",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Modern Pathology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4366824929",
+   "doi": "https://doi.org/10.1016/j.modpat.2023.100196",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37100227"
+  },
+  "type": "article",
+  "cited_by_count": 77
+ },
+ "europepmc": {
+  "pmid": "37100227",
+  "pmcid": "PMC11161202",
+  "title": "A Deep Learning Approach for Histology-Based Nucleus Segmentation and Tumor Microenvironment Characterization.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2023",
+  "journalInfo": {
+   "issue": "8",
+   "volume": "36",
+   "journalIssueId": 3615963,
+   "dateOfPublication": "2023 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "Mod Pathol",
+    "title": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+    "essn": "1530-0285",
+    "issn": "0893-3952",
+    "nlmid": "8806605",
+    "isoabbreviation": "Mod Pathol"
+   },
+   "printPublicationDate": "2023-08-01"
+  }
+ }
+}

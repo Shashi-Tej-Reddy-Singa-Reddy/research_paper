@@ -1,0 +1,923 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     21
+    ]
+   ],
+   "date-time": "2026-08-21T15:20:38Z",
+   "timestamp": 1787325638664,
+   "version": "build-2736575974"
+  },
+  "reference-count": 57,
+  "publisher": "Frontiers Media SA",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       9
+      ]
+     ],
+     "date-time": "2025-06-09T00:00:00Z",
+     "timestamp": 1749427200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "frontiersin.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Front. Med."
+  ],
+  "abstract": "<jats:sec><jats:title>Introduction</jats:title><jats:p>The estrogen receptor (ER) is routinely assessed by immunohistochemistry (IHC) in breast cancer to stratify patients into therapeutic and prognostic groups. Pathology laboratories are burdened by an increased number of biopsies, and costly and resource-demanding molecular pathology analyses. Automatic, artificial intelligence-based prediction of biological properties from hematoxylin and eosin (HE)-stained slides could increase efficiency and potentially reduce costs at laboratories. The aim of this study was to develop a model for prediction of ER status from HE-stained tissue microarrays (TMAs). Our methodology can be used as proof-of-concept for the prediction of more complex and costly molecular analyses in cancer.</jats:p></jats:sec><jats:sec><jats:title>Methods</jats:title><jats:p>In this study, TMAs from more than 2,000 Norwegian breast cancer patients were used to train and predict ER status using the clustering-constrained attention multiple-instance learning (CLAM) framework. Two patch sizes were evaluated, multi-branch and single-branch CLAM configurations were compared, and a comprehensive hyperparameter search with more than 16 000 experiments was performed. The models were evaluated on internal and external test sets.</jats:p></jats:sec><jats:sec><jats:title>Results</jats:title><jats:p>On the internal test set, the proposed model achieved a micro accuracy, a macro accuracy, and an area under the curve of 0.91, 0.86, and 0.95, respectively. The corresponding results on the external test set were 0.93, 0.76, and 0.91, respectively. Using larger patch sizes resulted in significantly better classification performance, while no significant differences were observed when changing CLAM configurations.</jats:p></jats:sec>",
+  "DOI": "10.3389/fmed.2025.1593143",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     9
+    ]
+   ],
+   "date-time": "2025-06-09T05:25:11Z",
+   "timestamp": 1749446711000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "Predicting estrogen receptor status from HE-stained breast cancer slides using artificial intelligence"
+  ],
+  "prefix": "10.3389",
+  "volume": "12",
+  "author": [
+   {
+    "given": "Maren",
+    "family": "H\u00f8ib\u00f8",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ute",
+    "family": "Spiske",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andr\u00e9",
+    "family": "Pedersen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Borgny",
+    "family": "Ytterhus",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lars A.",
+    "family": "Akslen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elisabeth",
+    "family": "Wik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cecilie",
+    "family": "Askeland",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ingerid",
+    "family": "Reinertsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Erik",
+    "family": "Smistad",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marit",
+    "family": "Valla",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     9
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "doi-asserted-by": "publisher",
+    "first-page": "372",
+    "DOI": "10.1111/his.13760",
+    "article-title": "Artificial intelligence\u2014the third revolution in pathology",
+    "volume": "74",
+    "author": "Salto-Tellez",
+    "year": "2019",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "first-page": "970",
+    "DOI": "10.1016/j.annonc.2023.08.017",
+    "article-title": "Understanding breast cancer complexity to improve patient outcomes: The St Gallen International Consensus Conference for the Primary Therapy of Individuals with Early Breast Cancer 2023",
+    "volume": "34",
+    "author": "Curigliano",
+    "year": "2023",
+    "journal-title": "Ann Oncol"
+   },
+   {
+    "key": "B3",
+    "doi-asserted-by": "publisher",
+    "first-page": "1346",
+    "DOI": "10.1200/JCO.19.02309",
+    "article-title": "Estrogen and progesterone receptor testing in breast cancer: ASCO/CAP guideline update",
+    "volume": "38",
+    "author": "Allison",
+    "year": "2020",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B4",
+    "doi-asserted-by": "publisher",
+    "first-page": "557",
+    "DOI": "10.1016/j.beem.2015.04.008",
+    "article-title": "Estrogen receptor alpha and beta in health and disease",
+    "volume": "29",
+    "author": "Jia",
+    "year": "2015",
+    "journal-title": "Best Pract Res Clin Endocrinol Metab"
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "publisher",
+    "first-page": "789",
+    "DOI": "10.1016/S0039-128X(03)00122-3",
+    "article-title": "Steroid receptors and proliferation in the human breast",
+    "volume": "68",
+    "author": "Clarke",
+    "year": "2003",
+    "journal-title": "Steroids"
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "publisher",
+    "first-page": "276",
+    "DOI": "10.1056/NEJM200101253440407",
+    "article-title": "Estrogen and the Risk of Breast Cancer",
+    "volume": "344",
+    "author": "Clemons",
+    "year": "2001",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "key": "B7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1216",
+    "DOI": "10.1016/j.annonc.2021.06.023",
+    "article-title": "Customizing local and systemic therapies for women with early breast cancer: the St. Gallen International Consensus Guidelines for treatment of early breast cancer 2021",
+    "volume": "32",
+    "author": "Burstein",
+    "year": "2021",
+    "journal-title": "Ann Oncol"
+   },
+   {
+    "key": "B8",
+    "article-title": "Molecular testing for estrogen receptor, progesterone receptor, and HER2",
+    "author": "Allred",
+    "year": "2012",
+    "journal-title": "WHO classification of Tumours of the Breast"
+   },
+   {
+    "key": "B9",
+    "article-title": "Invasive breast carcinoma: General Overview",
+    "author": "Rakha",
+    "year": "2019",
+    "journal-title": "WHO classification of Tumours. Breast Tumours"
+   },
+   {
+    "key": "B10",
+    "first-page": "5748",
+    "article-title": "Frequency and distribution of estrogen receptor-positive cells in normal, nonlactating human breast tissue",
+    "volume": "47",
+    "author": "Petersen",
+    "year": "1987",
+    "journal-title": "Cancer Res"
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "publisher",
+    "first-page": "1331",
+    "DOI": "10.1200/JCO.22.02500",
+    "article-title": "Estrogen receptor status by immunohistochemistry is superior to the ligand-binding assay for predicting response to adjuvant endocrine therapy in breast cancer",
+    "volume": "41",
+    "author": "Harvey",
+    "year": "2023",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "first-page": "1545",
+    "DOI": "10.1038/bjc.1996.291",
+    "article-title": "Prognostic value of steroid receptors after long-term follow-up of 2257 operable breast cancers",
+    "volume": "73",
+    "author": "Pichon",
+    "year": "1996",
+    "journal-title": "Br J Cancer"
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "first-page": "29",
+    "DOI": "10.3816/CBC.2009.n.005",
+    "article-title": "Survival outcomes for patients with metastatic triple-negative breast cancer: implications for clinical practice and trial design",
+    "volume": "9",
+    "author": "Kassam",
+    "year": "2009",
+    "journal-title": "Clin Breast Cancer"
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "publisher",
+    "first-page": "26",
+    "DOI": "10.1038/modpathol.3800255",
+    "article-title": "Estrogen receptor-negative breast carcinomas: a review of morphology and immunophenotypical analysis",
+    "volume": "18",
+    "author": "Putti",
+    "year": "2005",
+    "journal-title": "Modern Pathol"
+   },
+   {
+    "key": "B15",
+    "article-title": "Invasive breast carcinoma of no special type",
+    "author": "Rakha",
+    "year": "2019",
+    "journal-title": "WHO classification of Tumours. Breast Tumours"
+   },
+   {
+    "key": "B16",
+    "article-title": "Metaplastic carcinoma",
+    "author": "Reis-Filho",
+    "year": "2019",
+    "journal-title": "WHO classification of Tumours. Breast Tumours"
+   },
+   {
+    "key": "B17",
+    "article-title": "Invasive lobular carcinoma",
+    "author": "Shin",
+    "year": "2019",
+    "journal-title": "WHO classification of Tumours. Breast Tumours"
+   },
+   {
+    "key": "B18",
+    "doi-asserted-by": "publisher",
+    "first-page": "971873",
+    "DOI": "10.3389/fmed.2022.971873",
+    "article-title": "H2G-Net: A multi-resolution refinement approach for segmentation of breast cancer region in gigapixel histopathological images",
+    "volume": "9",
+    "author": "Pedersen",
+    "year": "2022",
+    "journal-title": "Front Med"
+   },
+   {
+    "key": "B19",
+    "doi-asserted-by": "publisher",
+    "first-page": "101813",
+    "DOI": "10.1016/j.media.2020.101813",
+    "article-title": "Deep neural network models for computational histopathology: a survey",
+    "volume": "67",
+    "author": "Srinidhi",
+    "year": "2021",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "B20",
+    "first-page": "365",
+    "volume-title": "Artificial Intelligence in Studies of Malignant Tumours",
+    "author": "Pedersen",
+    "year": "2022"
+   },
+   {
+    "key": "B21",
+    "doi-asserted-by": "publisher",
+    "first-page": "26",
+    "DOI": "10.1007/s10586-022-03951-2",
+    "article-title": "A comprehensive review of the deep learning-based tumor analysis approaches in histopathological images: segmentation, classification and multi-learning tasks",
+    "volume": "1",
+    "author": "Abdel-Nabi",
+    "year": "2023",
+    "journal-title": "Cluster Comput"
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "publisher",
+    "first-page": "102337",
+    "DOI": "10.1016/j.compmedimag.2024.102337",
+    "article-title": "Multiple instance learning for digital pathology: a review of the state-of-the-art, limitations & future potential",
+    "volume": "112",
+    "author": "Gadermayr",
+    "year": "2024",
+    "journal-title": "Comput Med Imaging Graph"
+   },
+   {
+    "key": "B23",
+    "doi-asserted-by": "publisher",
+    "first-page": "e1439",
+    "DOI": "10.1002/widm.1439",
+    "article-title": "Deep learning in histopathology: a review",
+    "volume": "12",
+    "author": "Banerji",
+    "year": "2022",
+    "journal-title": "Data Mining Knowl Discov"
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "publisher",
+    "first-page": "1301",
+    "DOI": "10.1038/s41591-019-0508-1",
+    "article-title": "Clinical-grade computational pathology using weakly supervised deep learning on whole slide images",
+    "volume": "25",
+    "author": "Campanella",
+    "year": "2019",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "B25",
+    "doi-asserted-by": "publisher",
+    "first-page": "8894",
+    "DOI": "10.1038/s41598-021-88494-z",
+    "article-title": "Overcoming the limitations of patch-based learning to detect cancer in whole slide images",
+    "volume": "11",
+    "author": "Ciga",
+    "year": "2021",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "B26",
+    "article-title": "Attention-based deep multiple instance learning",
+    "author": "Ilse",
+    "year": "2018",
+    "journal-title": "arXiv:1802.04712"
+   },
+   {
+    "key": "B27",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "article-title": "Data-efficient and weakly supervised computational pathology on whole-slide images",
+    "volume": "5",
+    "author": "Lu",
+    "year": "2021",
+    "journal-title": "Nat Biomed Eng"
+   },
+   {
+    "key": "B28",
+    "doi-asserted-by": "publisher",
+    "first-page": "30",
+    "DOI": "10.1038/s41523-018-0079-1",
+    "article-title": "Image analysis with deep learning to predict breast cancer grade, ER status, histologic subtype, and intrinsic subtype",
+    "volume": "4",
+    "author": "Couture",
+    "year": "2018",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "first-page": "107243",
+    "DOI": "10.1016/j.isci.2023.107243",
+    "article-title": "Focalizing regions of biomarker relevance facilitates biomarker prediction on histopathological images",
+    "volume": "26",
+    "author": "Gan",
+    "year": "2023",
+    "journal-title": "iScience"
+   },
+   {
+    "key": "B30",
+    "doi-asserted-by": "publisher",
+    "first-page": "1650",
+    "DOI": "10.1016/j.ccell.2023.08.002",
+    "article-title": "Transformer-based biomarker prediction from colorectal cancer histology: a large-scale multicentric study",
+    "volume": "41",
+    "author": "Wagner",
+    "year": "2023",
+    "journal-title": "Cancer cell"
+   },
+   {
+    "key": "B31",
+    "article-title": "Predicting Ki67, ER, PR, and HER2 statuses from H&E-stained breast cancer images",
+    "author": "Akbarnejad",
+    "year": "2023",
+    "journal-title": "arXiv:2308.01982"
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "publisher",
+    "first-page": "14",
+    "DOI": "10.1038/s43856-021-00013-3",
+    "article-title": "Determining breast cancer biomarker status and associated morphological features using deep learning",
+    "volume": "1",
+    "author": "Gamble",
+    "year": "2021",
+    "journal-title": "Commun Med"
+   },
+   {
+    "key": "B33",
+    "doi-asserted-by": "publisher",
+    "first-page": "7275",
+    "DOI": "10.1038/s41598-020-64156-4",
+    "article-title": "Deep learned tissue \u201cfingerprints\u201d classify breast cancers by ER/PR/Her2 status from H&E images",
+    "volume": "10",
+    "author": "Rawat",
+    "year": "2020",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "B34",
+    "first-page": "91",
+    "article-title": "Double-tier attention based multi-label learning network for predicting biomarkers from whole slide images of breast cancer",
+    "volume-title": "Medical Image Computing and Computer Assisted Intervention-MICCAI 2024",
+    "author": "Wang",
+    "year": "2024"
+   },
+   {
+    "key": "B35",
+    "doi-asserted-by": "publisher",
+    "first-page": "100410",
+    "DOI": "10.1016/j.jpi.2024.100410",
+    "article-title": "Deep learning-based classification of breast cancer molecular subtypes from H&E whole-slide images",
+    "volume": "16",
+    "author": "Tafavvoghi",
+    "year": "2024",
+    "journal-title": "J Pathol Inf"
+   },
+   {
+    "key": "B36",
+    "article-title": "Benchmarking self-supervised learning on diverse pathology datasets",
+    "author": "Kang",
+    "year": "2023",
+    "journal-title": "arXiv:2212.04690"
+   },
+   {
+    "key": "B37",
+    "doi-asserted-by": "publisher",
+    "first-page": "102559",
+    "DOI": "10.1016/j.media.2022.102559",
+    "article-title": "Transformer-based unsupervised contrastive learning for histopathological image classification",
+    "volume": "81",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "first-page": "10012",
+    "DOI": "10.1109/ICCV48922.2021.00986",
+    "article-title": "Swin transformer: Hierarchical vision transformer using shifted windows",
+    "author": "Liu",
+    "year": "2021",
+    "journal-title": "Proceedings of the IEEE/CVF International Conference on Computer Vision"
+   },
+   {
+    "key": "B39",
+    "article-title": "An image is worth 16x16 words: transformers for image recognition at scale",
+    "author": "Dosovitskiy",
+    "year": "2020",
+    "journal-title": "arXiv:2010.11929"
+   },
+   {
+    "key": "B40",
+    "doi-asserted-by": "publisher",
+    "first-page": "770",
+    "DOI": "10.1109/CVPR.2016.90",
+    "article-title": "Deep Residual Learning for Image Recognition",
+    "author": "He",
+    "year": "2016",
+    "journal-title": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+   },
+   {
+    "key": "B41",
+    "article-title": "Benchmarking pathology feature extractors for whole slide image classification",
+    "author": "W\u00f6lflein",
+    "year": "2024",
+    "journal-title": "arXiv:2311.11772"
+   },
+   {
+    "key": "B42",
+    "doi-asserted-by": "publisher",
+    "first-page": "850",
+    "DOI": "10.1038/s41591-024-02857-3",
+    "article-title": "Towards a general-purpose foundation model for computational pathology",
+    "volume": "30",
+    "author": "Chen",
+    "year": "2024",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "B43",
+    "doi-asserted-by": "publisher",
+    "first-page": "831",
+    "DOI": "10.1093/oxfordjournals.aje.a114720",
+    "article-title": "A prospective study of reproductive factors and breast cancer",
+    "volume": "126",
+    "author": "Kv\u00e5le",
+    "year": "1987",
+    "journal-title": "Am J Epidemiol"
+   },
+   {
+    "key": "B44",
+    "doi-asserted-by": "publisher",
+    "first-page": "1625",
+    "DOI": "10.1158/1055-9965.EPI-16-0427",
+    "article-title": "Molecular subtypes of breast cancer: long-term incidence trends and prognostic differences",
+    "volume": "25",
+    "author": "Valla",
+    "year": "2016",
+    "journal-title": "Cancer Epidemiol Biomarkers Prev"
+   },
+   {
+    "key": "B45",
+    "doi-asserted-by": "publisher",
+    "first-page": "140",
+    "DOI": "10.1007/s10549-013-2647-2",
+    "article-title": "Molecular subtypes, histopathological grade and survival in a historic cohort of breast cancer patients",
+    "volume": "7",
+    "author": "Engstr\u00f8m",
+    "year": "2013",
+    "journal-title": "Breast Cancer Res Treat"
+   },
+   {
+    "key": "B46",
+    "doi-asserted-by": "publisher",
+    "first-page": "19",
+    "DOI": "10.5324/nje.v13i1.305",
+    "article-title": "The Nord-Trondelag Health Study 1995-97 (HUNT2): objectives, contents, methods and participation",
+    "volume": "13",
+    "author": "Holmen",
+    "year": "2003",
+    "journal-title": "Norsk Epidemiologi"
+   },
+   {
+    "key": "B47",
+    "doi-asserted-by": "publisher",
+    "first-page": "485",
+    "DOI": "10.1007/s10654-015-0045-2",
+    "article-title": "Size at birth and risk of breast cancer: update from a prospective population-based study",
+    "volume": "30",
+    "author": "Sandvei",
+    "year": "2015",
+    "journal-title": "Eur J Epidemiol"
+   },
+   {
+    "key": "B48",
+    "doi-asserted-by": "publisher",
+    "first-page": "299",
+    "DOI": "10.1186/s12885-021-08027-9",
+    "article-title": "The association of women's birth size with risk of molecular breast cancer subtypes: a cohort study",
+    "volume": "21",
+    "author": "Sandvei",
+    "year": "2021",
+    "journal-title": "BMC Cancer"
+   },
+   {
+    "key": "B49",
+    "doi-asserted-by": "publisher",
+    "first-page": "e112121",
+    "DOI": "10.1371/journal.pone.0112121",
+    "article-title": "Evaluation of Ki67 expression across distinct categories of breast cancer specimens: a population-based study of matched surgical specimens, core needle biopsies and tissue microarrays",
+    "volume": "9",
+    "author": "Knutsvik",
+    "year": "2014",
+    "journal-title": "PLoS ONE"
+   },
+   {
+    "key": "B50",
+    "doi-asserted-by": "publisher",
+    "first-page": "1108",
+    "DOI": "10.1158/1055-9965.EPI-04-0394",
+    "article-title": "A basal epithelial phenotype is more frequent in interval breast cancers compared with screen detected tumors",
+    "volume": "14",
+    "author": "Collett",
+    "year": "2005",
+    "journal-title": "Cancer Epidemiol Biomark Prevent"
+   },
+   {
+    "key": "B51",
+    "doi-asserted-by": "publisher",
+    "first-page": "1496",
+    "DOI": "10.1038/s41592-021-01326-w",
+    "article-title": "OME-NGFF: a next-generation file format for expanding bioimaging data-access strategies",
+    "volume": "18",
+    "author": "Moore",
+    "year": "2021",
+    "journal-title": "Nat Methods"
+   },
+   {
+    "key": "B52",
+    "doi-asserted-by": "publisher",
+    "first-page": "16878",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "article-title": "QuPath: open source software for digital pathology image analysis",
+    "volume": "7",
+    "author": "Bankhead",
+    "year": "2017",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "B53",
+    "doi-asserted-by": "publisher",
+    "first-page": "2623",
+    "DOI": "10.1145/3292500.3330701",
+    "article-title": "Optuna: a next-generation hyperparameter optimization framework",
+    "author": "Akiba",
+    "year": "2019",
+    "journal-title": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery"
+   },
+   {
+    "key": "B54",
+    "first-page": "8024",
+    "article-title": "PyTorch: an imperative style, high-performance deep learning library",
+    "author": "Paszke",
+    "year": "2019",
+    "journal-title": "Advances in Neural Information Processing Systems 32"
+   },
+   {
+    "key": "B55",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.25080/Majora-92bf1922-011",
+    "article-title": "statsmodels: Econometric and statistical modeling with python",
+    "author": "Seabold",
+    "year": "2010",
+    "journal-title": "9th Python in Science Conference"
+   },
+   {
+    "key": "B56",
+    "doi-asserted-by": "publisher",
+    "first-page": "1152",
+    "DOI": "10.1093/jnci/djm059",
+    "article-title": "Breast cancer incidence, 1980\u20132006: combined roles of menopausal hormone therapy, screening mammography, and estrogen receptor status",
+    "volume": "99",
+    "author": "Glass",
+    "year": "2007",
+    "journal-title": "JNCI"
+   },
+   {
+    "key": "B57",
+    "doi-asserted-by": "publisher",
+    "first-page": "2020",
+    "DOI": "10.1093/jnci/91.23.2020",
+    "article-title": "Breast tumor characteristics as predictors of mammographic detection: comparison of interval- and screen-detected cancers",
+    "volume": "91",
+    "author": "Porter",
+    "year": "1999",
+    "journal-title": "JNCI"
+   }
+  ],
+  "container-title": [
+   "Frontiers in Medicine"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.frontiersin.org/articles/10.3389/fmed.2025.1593143/full",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     9
+    ]
+   ],
+   "date-time": "2025-06-09T05:25:13Z",
+   "timestamp": 1749446713000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.frontiersin.org/articles/10.3389/fmed.2025.1593143/full"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     9
+    ]
+   ]
+  },
+  "references-count": 57,
+  "alternative-id": [
+   "10.3389/fmed.2025.1593143"
+  ],
+  "URL": "https://doi.org/10.3389/fmed.2025.1593143",
+  "relation": {},
+  "ISSN": [
+   "2296-858X"
+  ],
+  "issn-type": [
+   {
+    "value": "2296-858X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     9
+    ]
+   ]
+  },
+  "article-number": "1593143"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4411131372",
+  "title": "Predicting estrogen receptor status from HE-stained breast cancer slides using artificial intelligence",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1593143/pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.3389/fmed.2025.1593143",
+   "doi": "https://doi.org/10.3389/fmed.2025.1593143",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3389/fmed.2025.1593143",
+   "pdf_url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1593143/pdf",
+   "source": {
+    "id": "https://openalex.org/S2597052008",
+    "display_name": "Frontiers in Medicine",
+    "issn_l": "2296-858X",
+    "issn": [
+     "2296-858X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320527",
+    "host_organization_name": "Frontiers Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320527"
+    ],
+    "host_organization_lineage_names": [
+     "Frontiers Media"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Frontiers in Medicine",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411131372",
+   "doi": "https://doi.org/10.3389/fmed.2025.1593143",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40552175"
+  },
+  "type": "article",
+  "cited_by_count": 5
+ },
+ "europepmc": {
+  "pmid": "40552175",
+  "pmcid": "PMC12183256",
+  "title": "Predicting estrogen receptor status from HE-stained breast cancer slides using artificial intelligence.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "volume": "12",
+   "journalIssueId": 3893115,
+   "dateOfPublication": "2025 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Front Med (Lausanne)",
+    "title": "Frontiers in medicine",
+    "essn": "2296-858X",
+    "issn": "2296-858X",
+    "isoabbreviation": "Front Med (Lausanne)",
+    "nlmid": "101648047"
+   },
+   "printPublicationDate": "2025-01-01"
+  }
+ }
+}

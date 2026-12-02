@@ -1,0 +1,784 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:09Z",
+   "timestamp": 1791220449358,
+   "version": "4.1.0"
+  },
+  "reference-count": 29,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       5
+      ]
+     ],
+     "date-time": "2024-03-05T00:00:00Z",
+     "timestamp": 1709596800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       5
+      ]
+     ],
+     "date-time": "2024-03-05T00:00:00Z",
+     "timestamp": 1709596800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Breast Cancer Res Treat"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1007/s10549-024-07256-3",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     5
+    ]
+   ],
+   "date-time": "2024-03-05T02:01:57Z",
+   "timestamp": 1709604117000
+  },
+  "page": "403-411",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 10,
+  "title": [
+   "Immunohistochemical assessment of HER2 low breast cancer: interobserver reproducibility and correlation with digital image analysis"
+  ],
+  "prefix": "10.1007",
+  "volume": "205",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-3229-4173",
+    "authenticated-orcid": false,
+    "given": "Hongxia",
+    "family": "Sun",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eun Young",
+    "family": "Kang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5847-0561",
+    "authenticated-orcid": false,
+    "given": "Hui",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4214-8308",
+    "authenticated-orcid": false,
+    "given": "Keith J.",
+    "family": "Sweeney",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0008-4393-5750",
+    "authenticated-orcid": false,
+    "given": "Michael",
+    "family": "Suchko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yun",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jianguo",
+    "family": "Wen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Savitri",
+    "family": "Krishnamurthy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1236-7315",
+    "authenticated-orcid": false,
+    "given": "Constance T.",
+    "family": "Albarracin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qing-Qing",
+    "family": "Ding",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wai Chin",
+    "family": "Foo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aysegul A.",
+    "family": "Sahin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     5
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "7256_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "177",
+    "DOI": "10.1126/science.3798106",
+    "volume": "235",
+    "author": "DJ Slamon",
+    "year": "1987",
+    "unstructured": "Slamon DJ, Clark GM, Wong SG, Levin WJ, Ullrich A, McGuire WL (1987) Human breast cancer: correlation of relapse and survival with amplification of the HER-2/neu oncogene. Science 235:177\u2013182. https://doi.org/10.1126/science.3798106",
+    "journal-title": "Science"
+   },
+   {
+    "key": "7256_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1120",
+    "DOI": "10.1200/JCO.1989.7.8.1120",
+    "volume": "7",
+    "author": "AK Tandon",
+    "year": "1989",
+    "unstructured": "Tandon AK, Clark GM, Chamness GC, Ullrich A, McGuire WL (1989) HER-2/neu oncogene protein and prognosis in breast cancer. J Clin Oncol 7:1120\u20131128. https://doi.org/10.1200/JCO.1989.7.8.1120",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "7256_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "392",
+    "DOI": "10.3816/CBC.2008.n.047",
+    "volume": "8",
+    "author": "JW Park",
+    "year": "2008",
+    "unstructured": "Park JW, Neve RM, Szollosi J, Benz CC (2008) Unraveling the biologic and clinical complexities of HER2. Clin Breast Cancer 8:392\u2013401. https://doi.org/10.3816/CBC.2008.n.047",
+    "journal-title": "Clin Breast Cancer"
+   },
+   {
+    "key": "7256_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "4",
+    "DOI": "10.3121/cmr.2009.825",
+    "volume": "7",
+    "author": "AA Onitilo",
+    "year": "2009",
+    "unstructured": "Onitilo AA, Engel JM, Greenlee RT, Mukesh BN (2009) Breast cancer subtypes based on ER/PR and Her2 expression: comparison of clinicopathologic features and survival. Clin Med Res 7:4\u201313. https://doi.org/10.3121/cmr.2009.825",
+    "journal-title": "Clin Med Res"
+   },
+   {
+    "key": "7256_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "783",
+    "DOI": "10.1056/NEJM200103153441101",
+    "volume": "344",
+    "author": "DJ Slamon",
+    "year": "2001",
+    "unstructured": "Slamon DJ, Leyland-Jones B, Shak S, Fuchs H, Paton V, Bajamonde A, Fleming T, Eiermann W, Wolter J, Pegram M, Baselga J, Noron L (2001) Use of chemotherapy plus a monoclonal antibody against HER2 for metastatic breast cancer that overexpresses HER2. N Engl J Med 344:783\u2013792. https://doi.org/10.1056/NEJM200103153441101",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "key": "7256_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "1673",
+    "DOI": "10.1056/NEJMoa052122",
+    "volume": "353",
+    "author": "EH Romond",
+    "year": "2005",
+    "unstructured": "Romond EH, Perez EA, Bryant J, Suman VJ, Geyer CE Jr, Davidson NE, Tan-Chiu E, Martino S, Paik S, Kaufman PA, Swain SM, Pisansky TM, Fehrenbacher L, Kutteh LA, Vogel VG, Visscher DW, Yothers G, Jenkins RB, Brown AM, Dakhil SR, Mamounas EP, Lingle WL, Klein PM, Ingle JN, Wolmark N (2005) Trastuzumab plus adjuvant chemotherapy for operable HER2-positive breast cancer. N Engl J Med 353:1673\u20131684. https://doi.org/10.1056/NEJMoa052122",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "key": "7256_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "724",
+    "DOI": "10.1056/NEJMoa1413513",
+    "volume": "372",
+    "author": "SM Swain",
+    "year": "2015",
+    "unstructured": "Swain SM, Baselga J, Kim SB, Ro J, Semiglazov V, Campone M, Ciruelos E, Ferrero JM, Schneeweiss A, Heeson S, Clark E, Ross G, Benyunes M, Cort\u00e9s J, CLEOPATRA Study Group (2015) Pertuzumab, trastuzumab, and docetaxel in HER2-positive metastatic breast cancer. N Engl J Med 372:724\u2013734. https://doi.org/10.1056/NEJMoa1413513",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "key": "7256_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "2105",
+    "DOI": "10.1200/JCO.2018.77.8738",
+    "volume": "36",
+    "author": "AC Wolff",
+    "year": "2018",
+    "unstructured": "Wolff AC, Hammond MEH, Allison KH, Harvey BE, Mangu PB, Bartlett JMS, Bilous M, Ellis IO, Fitzgibbons P, Hanna W, Jenkins RB, Press MF, Spears PA, Vance GH, Viale G, McShane LM, Dowsett M (2018) Human epidermal growth factor receptor 2 testing in breast cancer: American society of clinical oncology/college of American pathologists clinical practice guideline focused update. J Clin Oncol 36:2105\u20132122. https://doi.org/10.1200/JCO.2018.77.8738",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "7256_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "volume": "387",
+    "author": "S Modi",
+    "year": "2022",
+    "unstructured": "Modi S, Jacot W, Yamashita T, Sohn J, Vidal M, Tokunaga E, Tsurutani J, Ueno NT, Prat A, Chae YS, Lee KS, Niikura N, Park YH, Xu B, Wang X, Gil-Gil M, Li W, Pierga JY, Im SA, Moore HCF, Rugo HS, Yerushalmi R, Zagouri F, Gombos A, Kim SB, Liu Q, Luo T, Saura C, Schmid P, Sun T, Gambhire D, Yung L, Wang Y, Singh J, Vitazka P, Meinhardt G, Harbeck N, Cameron DA, DESTINY-Breast04 Trial Investigators (2022) Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer. N Engl J Med 387:9\u201320. https://doi.org/10.1056/NEJMoa2203690",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "key": "7256_CR10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.anndiagpath.2019.151451",
+    "volume": "45",
+    "author": "C Castera",
+    "year": "2020",
+    "unstructured": "Castera C, Bernet L (2020) HER2 immunohistochemistry inter-observer reproducibility in 205 cases of invasive breast carcinoma additionally tested by ISH. Ann Diagn Pathol 45:151451. https://doi.org/10.1016/j.anndiagpath.2019.151451",
+    "journal-title": "Ann Diagn Pathol"
+   },
+   {
+    "key": "7256_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41523-020-00208-2",
+    "volume": "7",
+    "author": "F Schettini",
+    "year": "2021",
+    "unstructured": "Schettini F, Chic N, Braso-Maristany F, Pare L, Pascual T, Conte B, Martinez-Saez O, Adamo B, Vidal M, Barnadas E, Fern\u00e1ndez-Martinez A, Gonz\u00e1lez-Farre B, Sanfeliu E, Cejalvo JM, Perrone G, Sabarese G, Zalfa F, Peg V, Fasani R, Villagrasa P, Gavil\u00e1 J, Barrios CH, Lluch A, Mart\u00edn M, Locci M, De Placido S, Prat A (2021) Clinical, pathological, and PAM50 gene expression features of HER2-low breast cancer. NPJ Breast Cancer 7:1. https://doi.org/10.1038/s41523-020-00208-2",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "key": "7256_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "677",
+    "DOI": "10.4103/IJPM.IJPM_983_20",
+    "volume": "64",
+    "author": "SH Md Pauzi",
+    "year": "2021",
+    "unstructured": "Md Pauzi SH, Masir N, Yahaya A, Mohammed F, Tizen Laim NMS, Mustangin M, Aizudin AN, Talib A, Teoh KH, Karim N, Oy-Leng JW, Rajadurai P (2021) HER2 testing by immunohistochemistry in breast cancer: A multicenter proficiency ring study. Indian J Pathol Microbiol 64:677\u2013682. https://doi.org/10.4103/IJPM.IJPM_983_20",
+    "journal-title": "Indian J Pathol Microbiol"
+   },
+   {
+    "key": "7256_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "volume": "8",
+    "author": "AI Fernandez",
+    "year": "2022",
+    "unstructured": "Fernandez AI, Liu M, Bellizzi A, Brock J, Fadare O, Hanley K, Harigopal M, Jorns JM, Kuba MG, Ly A, Podoll M, Rabe K, Sanders MA, Singh K, Snir OL, Soong TR, Wei S, Wen H, Wong S, Yoon E, Pusztai L, Reisenbichler E, Rimm DL (2022) Examination of low ERBB2 protein expression in breast cancer tissue. JAMA Oncol 8:1\u20134. https://doi.org/10.1001/jamaoncol.2021.7239",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "7256_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "321",
+    "DOI": "10.1007/s10549-020-05546-0",
+    "volume": "180",
+    "author": "AC Li",
+    "year": "2020",
+    "unstructured": "Li AC, Zhao J, Zhao C, Ma Z, Hartage R, Zhang Y, Li X, Parwani AV (2020) Quantitative digital imaging analysis of HER2 immunohistochemistry predicts the response to anti-HER2 neoadjuvant chemotherapy in HER2-positive breast carcinoma. Breast Cancer Res Treat 180:321\u2013329. https://doi.org/10.1007/s10549-020-05546-0",
+    "journal-title": "Breast Cancer Res Treat"
+   },
+   {
+    "key": "7256_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "2",
+    "DOI": "10.4103/jpi.jpi_52_19",
+    "volume": "11",
+    "author": "R Hartage",
+    "year": "2020",
+    "unstructured": "Hartage R, Li AC, Hammond S, Parwani AV (2020) A validation study of human epidermal growth factor receptor 2 immunohistochemistry digital imaging analysis and its correlation with human epidermal growth factor receptor 2 fluorescence in situ hybridization results in breast carcinoma. J Pathol Inform 11:2. https://doi.org/10.4103/jpi.jpi_52_19",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "key": "7256_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "443",
+    "DOI": "10.1007/s00428-021-03154-x",
+    "volume": "479",
+    "author": "M Yue",
+    "year": "2021",
+    "unstructured": "Yue M, Zhang J, Wang X, Yan K, Cai L, Tian K, Niu S, Han X, Yu Y, Huang J, Han D, Yao J, Lui Y (2021) Can AI-assisted microscope facilitate breast HER2 interpretation? A multi-institutional ring study. Virchows Arch 479:443\u2013449. https://doi.org/10.1007/s00428-021-03154-x",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "key": "7256_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "912",
+    "DOI": "10.1111/his.14877",
+    "volume": "82",
+    "author": "M Sode",
+    "year": "2023",
+    "unstructured": "Sode M, Thagaard J, Eriksen JO, Laenkholm AV (2023) Digital image analysis and assisted reading of the HER2 score display reduced concordance: pitfalls in the categorisation of HER2-low breast cancer. Histopathology 82:912\u2013924. https://doi.org/10.1111/his.14877",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "7256_CR18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2022.100054",
+    "volume": "36",
+    "author": "S Wu",
+    "year": "2023",
+    "unstructured": "Wu S, Yue M, Zhang J, Li X, Li Z, Zhang H, Wang X, Han X, Cai L, Shang J, Jia Z, Wang X, Li J, Liu Y (2023) The role of artificial intelligence in accurate interpretation of HER2 immunohistochemical scores 0 and 1+ in breast cancer. Mod Pathol 36:100054. https://doi.org/10.1016/j.modpat.2022.100054",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "7256_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "41",
+    "DOI": "10.1007/s10549-011-1514-2",
+    "volume": "132",
+    "author": "A Brugmann",
+    "year": "2012",
+    "unstructured": "Brugmann A, Eld M, Lelkaitis G, Nielsen S, Grunkin M, Hansen JD, Foged NT, Vyberg M (2012) Digital image analysis of membrane connectivity is a robust measure of HER2 immunostains. Breast Cancer Res Treat 132:41\u201349. https://doi.org/10.1007/s10549-011-1514-2",
+    "journal-title": "Breast Cancer Res Treat"
+   },
+   {
+    "key": "7256_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "191",
+    "DOI": "10.1007/s00428-015-1868-7",
+    "volume": "468",
+    "author": "HO Helin",
+    "year": "2016",
+    "unstructured": "Helin HO, Tuominen VJ, Ylinen O, Helin HJ, Isola J (2016) Free digital image analysis software helps to resolve equivocal scores in HER2 immunohistochemistry. Virchows Arch 468:191\u2013198. https://doi.org/10.1007/s00428-015-1868-7",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "key": "7256_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "367",
+    "DOI": "10.1007/s10549-015-3475-3",
+    "volume": "152",
+    "author": "H Holten-Rossing",
+    "year": "2015",
+    "unstructured": "Holten-Rossing H, Moller Talman ML, Kristensson M, Vainer B (2015) Optimizing HER2 assessment in breast cancer: application of automated image analysis. Breast Cancer Res Treat 152:367\u2013375. https://doi.org/10.1007/s10549-015-3475-3",
+    "journal-title": "Breast Cancer Res Treat"
+   },
+   {
+    "key": "7256_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "227",
+    "DOI": "10.1111/his.13333",
+    "volume": "72",
+    "author": "T Qaiser",
+    "year": "2018",
+    "unstructured": "Qaiser T, Mukherjee A, Reddy Pb C, Munugoti SD, Tallam V, Pitkaaho T, Lehtimaki T, Naughton T, Berseth M, Pedraza A, Mukundan R, Smith M, Bhalerao A, Rodner E, Simon M, Denzler J, Huang CH, Bueno G, Snead D, Ellis IO, Ilyas M, Rajpoot N (2018) HER2 challenge contest: a detailed assessment of automated HER2 scoring algorithms in whole slide images of breast cancer tissues. Histopathology 72:227\u2013238. https://doi.org/10.1111/his.13333",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "7256_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "2087",
+    "DOI": "10.1016/j.prp.2018.10.015",
+    "volume": "214",
+    "author": "MR Jakobsen",
+    "year": "2018",
+    "unstructured": "Jakobsen MR, Teerapakpinyo C, Shuangshoti S, Keelawat S (2018) Comparison between digital image analysis and visual assessment of immunohistochemical HER2 expression in breast cancer. Pathol Res Pract 214:2087\u20132092. https://doi.org/10.1016/j.prp.2018.10.015",
+    "journal-title": "Pathol Res Pract"
+   },
+   {
+    "key": "7256_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "147",
+    "DOI": "10.1177/172460080401900210",
+    "volume": "19",
+    "author": "Italian Network for Quality Assurance of Tumor Biomarkers (INQAT) Group",
+    "year": "2004",
+    "unstructured": "Italian Network for Quality Assurance of Tumor Biomarkers (INQAT) Group (2004) Interobserver reproducibility of immunohistochemical HER-2/neu evaluation in human breast cancer: the real-world experience. Int J Biol Markers 19:147\u2013154. https://doi.org/10.1177/172460080401900210",
+    "journal-title": "Int J Biol Markers"
+   },
+   {
+    "key": "7256_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "160",
+    "DOI": "10.5152/ejbh.2018.3961",
+    "volume": "14",
+    "author": "T Canda",
+    "year": "2018",
+    "unstructured": "Canda T, Yavuz E, \u00d6zdemir N, \u0130lvan S, Dizbay SS, Durak MG, Tuzlal\u0131 S, Zekio\u011flu O, Demir A, Onur H, \u00dcst\u00fcnda\u011f K, G\u00f6kta\u015f B (2018) Immunohistochemical HER2 status evaluation in breast cancer pathology samples: a multicenter, parallel-design concordance study. Eur J Breast Health 14:160\u2013165. https://doi.org/10.5152/ejbh.2018.3961",
+    "journal-title": "Eur J Breast Health"
+   },
+   {
+    "key": "7256_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "41",
+    "DOI": "10.1186/s13058-015-0543-x",
+    "volume": "17",
+    "author": "DA Yardley",
+    "year": "2015",
+    "unstructured": "Yardley DA, Kaufman PA, Huang W, Krekow L, Savin M, Lawler WE, Zrada S, Starr A, Einhorn H, Schwartzberg LS, Adams JW, Lie Y, Paquet AC, Sperinde J, Haddad M, Anderson S, Brigino M, Pesano R, Bates MP, Weidler J, Bosserman L (2015) Quantitative measurement of HER2 expression in breast cancers: comparison with \u201creal-world\u201d routine HER2 testing in a multicenter Collaborative Biomarker Study and correlation with overall survival. Breast Cancer Res 17:41. https://doi.org/10.1186/s13058-015-0543-x",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "key": "7256_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "1101",
+    "DOI": "10.1038/s41374-022-00804-9",
+    "volume": "102",
+    "author": "M Moutafi",
+    "year": "2022",
+    "unstructured": "Moutafi M, Robbins CJ, Yaghoobi V, Fernandez AI, Martinez-Morilla S, Xirou V, Bai Y, Song Y, Gaule P, Krueger J, Bloom K, Hill S, Liebler DC, Fulton R, Rimm DL (2022) Quantitative measurement of HER2 expression to subclassify ERBB2 unamplified breast cancer. Lab Invest 102:1101\u20131108. https://doi.org/10.1038/s41374-022-00804-9",
+    "journal-title": "Lab Invest"
+   },
+   {
+    "key": "7256_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "1008",
+    "DOI": "10.1093/clinchem/hvab047",
+    "volume": "67",
+    "author": "JJ Kennedy",
+    "year": "2021",
+    "unstructured": "Kennedy JJ, Whiteaker JR, Kennedy LC, Bosch DE, Lerch ML, Schoenherr RM, Zhao L, Lin C, Chowdhury S, Kilgore MR, Allison KH, Wang P, Hoofnagle AN, Baird GS, Paulovich AG (2021) Quantification of human epidermal growth factor receptor 2 by immunopeptide enrichment and targeted mass spectrometry in formalin-fixed paraffin-embedded and frozen breast cancer tissues. Clin Chem 67:1008\u20131018. https://doi.org/10.1093/clinchem/hvab047",
+    "journal-title": "Clin Chem"
+   },
+   {
+    "key": "7256_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "775",
+    "DOI": "10.1016/j.jmoldx.2022.04.002",
+    "volume": "24",
+    "author": "K Xu",
+    "year": "2022",
+    "unstructured": "Xu K, Bayani J, Mallon E, Pond GR, Piper T, Hasenburg A, Markopoulos CJ, Dirix L, Seynaeve CM, van de Velde CJH, Rea DW, Bartlett JMS (2022) Discordance between immunohistochemistry and Erb-B2 receptor tyrosine kinase 2 mRNA to determine human epidermal growth factor receptor 2 low status for breast cancer. J Mol Diagn 24:775\u2013783. https://doi.org/10.1016/j.jmoldx.2022.04.002",
+    "journal-title": "J Mol Diagn"
+   }
+  ],
+  "container-title": [
+   "Breast Cancer Research and Treatment"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s10549-024-07256-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1007/s10549-024-07256-3/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1007/s10549-024-07256-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     17
+    ]
+   ],
+   "date-time": "2024-05-17T22:05:35Z",
+   "timestamp": 1715983535000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://link.springer.com/10.1007/s10549-024-07256-3"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     5
+    ]
+   ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "7256"
+  ],
+  "URL": "https://doi.org/10.1007/s10549-024-07256-3",
+  "relation": {},
+  "ISSN": [
+   "0167-6806",
+   "1573-7217"
+  ],
+  "issn-type": [
+   {
+    "value": "0167-6806",
+    "type": "print"
+   },
+   {
+    "value": "1573-7217",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     5
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "29 November 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "18 January 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "5 March 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "The authors have no relevant financial or non-financial interests to disclose.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Conflict of interest"
+    }
+   },
+   {
+    "value": "The study received approval from the institution's Quality Improvement Assessment Board.",
+    "order": 3,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Ethical approval"
+    }
+   },
+   {
+    "value": "Not applicable.",
+    "order": 4,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Consent to participate/publish"
+    }
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4392469399",
+  "title": "Immunohistochemical assessment of HER2 low breast cancer: interobserver reproducibility and correlation with digital image analysis",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4392469399",
+   "doi": "https://doi.org/10.1007/s10549-024-07256-3",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38441847"
+  },
+  "type": "article",
+  "cited_by_count": 10
+ },
+ "europepmc": {
+  "pmid": "38441847",
+  "pmcid": null,
+  "title": "Immunohistochemical assessment of HER2 low breast cancer: interobserver reproducibility and correlation with digital image analysis.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "2",
+   "volume": "205",
+   "journalIssueId": 3772898,
+   "dateOfPublication": "2024 Jun",
+   "monthOfPublication": 6,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Breast Cancer Res Treat",
+    "title": "Breast cancer research and treatment",
+    "essn": "1573-7217",
+    "issn": "0167-6806",
+    "nlmid": "8111104",
+    "isoabbreviation": "Breast Cancer Res Treat"
+   },
+   "printPublicationDate": "2024-06-01"
+  }
+ }
+}

@@ -1,0 +1,1033 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     29
+    ]
+   ],
+   "date-time": "2026-09-29T03:19:39Z",
+   "timestamp": 1790651979020,
+   "version": "4.1.0"
+  },
+  "reference-count": 67,
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       22
+      ]
+     ],
+     "date-time": "2024-11-22T00:00:00Z",
+     "timestamp": 1732233600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       11,
+       22
+      ]
+     ],
+     "date-time": "2024-11-22T00:00:00Z",
+     "timestamp": 1732233600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       28
+      ]
+     ],
+     "date-time": "2024-10-28T00:00:00Z",
+     "timestamp": 1730073600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "csbj.org",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Comput Struct Biotechnol J"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     12
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.csbj.2024.10.046",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     13
+    ]
+   ],
+   "date-time": "2024-11-13T09:16:22Z",
+   "timestamp": 1731489382000
+  },
+  "page": "699-710",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 7,
+  "title": [
+   "Keep it accurate and robust: An enhanced nuclei analysis framework"
+  ],
+  "prefix": "10.34133",
+  "volume": "24",
+  "author": [
+   {
+    "given": "Wenhua",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Institute of Artificial Intelligence, Shanghai University, Shanghai 200444, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sen",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiation Oncology, Stanford University School of Medicine, Stanford, CA 94305 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Meiwei",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tencent AI Lab, Shenzhen 518057, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chuan",
+    "family": "He",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Shanghai Aitrox Technology Corporation Limited, Shanghai, 200444, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuchen",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiation Oncology, Stanford University School of Medicine, Stanford, CA 94305 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jun",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tencent AI Lab, Shenzhen 518057, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiyue",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiation Oncology, Stanford University School of Medicine, Stanford, CA 94305 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fang",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, The Affiliated Yantai Yuhuangding Hospital of Qingdao University, Yantai, 264000, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "221",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     22
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_3_3_2_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "3024",
+    "DOI": "10.3390/diagnostics12123024",
+    "article-title": "Efficient staining-invariant nuclei segmentation approach using self-supervised deep contrastive network",
+    "volume": "12",
+    "author": "Abdel-Nasser M.",
+    "year": "2022",
+    "unstructured": "Abdel-Nasser M., Singh V.K. and Mohamed E.M.: Efficient staining-invariant nuclei segmentation approach using self-supervised deep contrastive network. Diagnostics 2022; 12: 3024.",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "key": "e_1_3_3_3_2",
+    "first-page": "105810E",
+    "volume-title": "Medical imaging 2018: digital pathology, international society for optics and photonics",
+    "author": "Alsubaie N.",
+    "year": "2018",
+    "unstructured": "Alsubaie N., Sirinukunwattana K., Raza S.E.A., Snead D. and Rajpoot N.: A bottom-up approach for tumour differentiation in whole slide images of lung adenocarcinoma. In: Medical imaging 2018: digital pathology, international society for optics and photonics. : 2018: 105810E."
+   },
+   {
+    "key": "e_1_3_3_4_2",
+    "first-page": "20",
+    "volume-title": "MICCAI workshop on computational pathology, PMLR",
+    "author": "Bancher B.",
+    "year": "2021",
+    "unstructured": "Bancher B., Mahbod A., Ellinger I., Ecker R. and Dorffner G.: Improving mask r-cnn for nuclei instance segmentation in hematoxylin & eosin-stained histological images. In: MICCAI workshop on computational pathology, PMLR. : 2021: 20."
+   },
+   {
+    "key": "e_1_3_3_5_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1255",
+    "DOI": "10.1016/S1470-2045(20)30433-2",
+    "article-title": "Tumour mutational burden as a driver for treatment choice in resistant tumours (and beyond)",
+    "volume": "21",
+    "author": "Bersanelli M.",
+    "year": "2020",
+    "unstructured": "Bersanelli M.: Tumour mutational burden as a driver for treatment choice in resistant tumours (and beyond). Lancet Oncol 2020; 21: 1255.",
+    "journal-title": "Lancet Oncol"
+   },
+   {
+    "key": "e_1_3_3_6_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "985",
+    "DOI": "10.1007/978-3-642-21551-3_33",
+    "volume-title": "Handbook of computational statistics",
+    "author": "B\u00fchlmann P.",
+    "year": "2012",
+    "unstructured": "B\u00fchlmann P.: Bagging, boosting and ensemble methods. In: Handbook of computational statistics. : Springer 2012: 985."
+   },
+   {
+    "key": "e_1_3_3_7_2",
+    "first-page": "1",
+    "article-title": "Cascade r-cnn: high quality object detection and instance segmentation",
+    "author": "Cai Z.",
+    "year": "2019",
+    "unstructured": "Cai Z. and Vasconcelos N.: Cascade r-cnn: high quality object detection and instance segmentation. IEEE Trans Pattern Anal Mach Intell 2019; : 1.",
+    "journal-title": "IEEE Trans Pattern Anal Mach Intell"
+   },
+   {
+    "key": "e_1_3_3_8_2",
+    "volume-title": "Proceedings of the European conference on computer vision workshops (ECCVW)",
+    "author": "Cao H.",
+    "year": "2022",
+    "unstructured": "Cao H., Wang Y., Chen J., Jiang D., Zhang X., Tian Q. et al: Swin-unet: unet-like pure transformer for medical image segmentation. In: Proceedings of the European conference on computer vision workshops (ECCVW). : 2022."
+   },
+   {
+    "key": "e_1_3_3_9_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "67",
+    "DOI": "10.1016/0933-3657(95)00021-6",
+    "article-title": "An expert system for the detection of cervical cancer cells using knowledge-based image analyzer",
+    "volume": "8",
+    "author": "Chan S.W.",
+    "year": "1996",
+    "unstructured": "Chan S.W., Leung K.S. and Wong W.F.: An expert system for the detection of cervical cancer cells using knowledge-based image analyzer. Artif Intell Med 1996; 8: 67.",
+    "journal-title": "Artif Intell Med"
+   },
+   {
+    "key": "e_1_3_3_10_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "9014",
+    "DOI": "10.1016/j.eswa.2011.01.120",
+    "article-title": "A support vector machine classifier with rough set-based feature selection for breast cancer diagnosis",
+    "volume": "38",
+    "author": "Chen H.L.",
+    "year": "2011",
+    "unstructured": "Chen H.L., Yang B., Liu J. and Liu D.Y.: A support vector machine classifier with rough set-based feature selection for breast cancer diagnosis. Expert Syst Appl 2011; 38: 9014.",
+    "journal-title": "Expert Syst Appl"
+   },
+   {
+    "key": "e_1_3_3_11_2",
+    "article-title": "Deep neural networks segment neuronal membranes in electron microscopy images",
+    "volume": "25",
+    "author": "Ciresan D.",
+    "year": "2012",
+    "unstructured": "Ciresan D., Giusti A., Gambardella L. and Schmidhuber J.: Deep neural networks segment neuronal membranes in electron microscopy images. Adv Neural Inf Process Syst 2012; 25.",
+    "journal-title": "Adv Neural Inf Process Syst"
+   },
+   {
+    "key": "e_1_3_3_12_2",
+    "first-page": "411",
+    "volume-title": "International conference on medical image computing and computer-assisted intervention",
+    "author": "Cire\u015fan D.C.",
+    "year": "2013",
+    "unstructured": "Cire\u015fan D.C., Giusti A., Gambardella L.M. and Schmidhuber J.: Mitosis detection in breast cancer histology images with deep neural networks. In: International conference on medical image computing and computer-assisted intervention. : Springer 2013: 411."
+   },
+   {
+    "key": "e_1_3_3_13_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "213",
+    "DOI": "10.1007/s001380050104",
+    "article-title": "Image-guided decision support system for pathology",
+    "volume": "11",
+    "author": "Comaniciu D.",
+    "year": "1999",
+    "unstructured": "Comaniciu D., Meer P. and Foran D.J.: Image-guided decision support system for pathology. Mach Vis Appl 1999; 11: 213.",
+    "journal-title": "Mach Vis Appl"
+   },
+   {
+    "key": "e_1_3_3_14_2",
+    "first-page": "664",
+    "volume-title": "Proceedings of the IEEE/CVF international conference on computer vision",
+    "author": "Dawood M.",
+    "year": "2021",
+    "unstructured": "Dawood M., Branson K., Rajpoot N.M. and Minhas F.: Albrt: cellular composition prediction in routine histology images. In: Proceedings of the IEEE/CVF international conference on computer vision. : 2021: 664."
+   },
+   {
+    "key": "e_1_3_3_15_2",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.bspc.2022.104199",
+    "article-title": "Attention augmented distance regression and classification network for nuclei instance segmentation and type classification in histology images",
+    "volume": "79",
+    "author": "Dogar G.M.",
+    "year": "2023",
+    "unstructured": "Dogar G.M., Shahzad M. and Fraz M.M.: Attention augmented distance regression and classification network for nuclei instance segmentation and type classification in histology images. Biomed Signal Process Control 2023; 79: 104199.",
+    "journal-title": "Biomed Signal Process Control"
+   },
+   {
+    "key": "e_1_3_3_16_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1122",
+    "DOI": "10.1001/jama.2015.1405",
+    "article-title": "Diagnostic concordance among pathologists interpreting breast biopsy specimens",
+    "volume": "313",
+    "author": "Elmore J.G.",
+    "year": "2015",
+    "unstructured": "Elmore J.G., Longton G.M., Carney P.A., Geller B.M., Onega T., Tosteson A.N. et al: Diagnostic concordance among pathologists interpreting breast biopsy specimens. JAMA 2015; 313: 1122.",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "e_1_3_3_17_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1365-2559.1991.tb00229.x"
+   },
+   {
+    "key": "e_1_3_3_18_2",
+    "first-page": "6910",
+    "volume-title": "Proceedings of the IEEE/CVF international conference on computer vision (ICCV)",
+    "author": "Fang Y.",
+    "year": "2021",
+    "unstructured": "Fang Y., Yang S., Wang X., Li Y., Fang C., Shan Y. et al: Instances as queries. In: Proceedings of the IEEE/CVF international conference on computer vision (ICCV). : 2021: 6910."
+   },
+   {
+    "key": "e_1_3_3_19_2",
+    "first-page": "153",
+    "article-title": "Colorectal carcinoma: pathologic aspects",
+    "volume": "3",
+    "author": "Fleming M.",
+    "year": "2012",
+    "unstructured": "Fleming M., Ravula S., Tatishchev S.F. and Wang H.L.: Colorectal carcinoma: pathologic aspects. J Gastroint Oncol 2012; 3: 153.",
+    "journal-title": "J Gastroint Oncol"
+   },
+   {
+    "key": "e_1_3_3_20_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1186/s13046-020-01586-y",
+    "article-title": "Relevance of immune cell and tumor microenvironment imaging in the new era of immunotherapy",
+    "volume": "39",
+    "author": "Galli F.",
+    "year": "2020",
+    "unstructured": "Galli F., Aguilera J.V., Palermo B., Markovic S.N., Nistic\u00f2 P. and Signore A.: Relevance of immune cell and tumor microenvironment imaging in the new era of immunotherapy. J Exp Clin Cancer Res 2020; 39: 1.",
+    "journal-title": "J Exp Clin Cancer Res"
+   },
+   {
+    "key": "e_1_3_3_21_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "11",
+    "DOI": "10.1007/978-3-030-23937-4_2",
+    "volume-title": "European congress on digital pathology",
+    "author": "Gamper J.",
+    "year": "2019",
+    "unstructured": "Gamper J., Koohbanani N.A., Benet K., Khuram A. and Rajpoot N.: Pannuke: an open pan-cancer histology dataset for nuclei instance segmentation and classification. In: European congress on digital pathology. : Springer 2019: 11."
+   },
+   {
+    "key": "e_1_3_3_22_2",
+    "unstructured": "Gamper J. Koohbanani N.A. Graham S. Jahanifar M. Khurram S.A. Azam A. et al: Pannuke dataset extension insights and baselines. 2020. arXiv preprint arXiv:2003.10778."
+   },
+   {
+    "key": "e_1_3_3_23_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "199",
+    "DOI": "10.1016/j.media.2018.12.001",
+    "article-title": "Mild-net: minimal information loss dilated network for gland instance segmentation in colon histology images",
+    "volume": "52",
+    "author": "Graham S.",
+    "year": "2019",
+    "unstructured": "Graham S., Chen H., Gamper J., Dou Q., Heng P.A., Snead D. et al: Mild-net: minimal information loss dilated network for gland instance segmentation in colon histology images. Med Image Anal 2019; 52: 199.",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "e_1_3_3_24_2",
+    "first-page": "684",
+    "volume-title": "Proceedings of the IEEE/CVF international conference on computer vision",
+    "author": "Graham S.",
+    "year": "2021",
+    "unstructured": "Graham S., Jahanifar M., Azam A., Nimir M., Tsang Y.W., Dodd K. et al: Lizard: a large-scale dataset for colonic nuclear instance segmentation and classification. In: Proceedings of the IEEE/CVF international conference on computer vision. : 2021: 684."
+   },
+   {
+    "key": "e_1_3_3_25_2",
+    "unstructured": "Graham S. Jahanifar M. Vu Q.D. Hadjigeorghiou G. Leech T. Snead D. et al: Conic: Colon nuclei identification and counting challenge 2022. 2021. arXiv:2111.14485."
+   },
+   {
+    "key": "e_1_3_3_26_2",
+    "article-title": "Hover-net: simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "volume": "101563",
+    "author": "Graham S.",
+    "year": "2019",
+    "unstructured": "Graham S., Vu Q.D., Raza S.E.A., Azam A., Tsang Y.W., Kwak J.T. et al: Hover-net: simultaneous segmentation and classification of nuclei in multi-tissue histology images. Med Image Anal 2019; 101563.",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "e_1_3_3_27_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "479",
+    "DOI": "10.1007/BF01457662",
+    "article-title": "Nuclear image analysis of immunohistochemically stained cells in breast carcinomas",
+    "volume": "105",
+    "author": "Haroske G.",
+    "year": "1996",
+    "unstructured": "Haroske G., Dimmer V., Friedrich K., Meyer W., Thieme B., Theissig F. et al: Nuclear image analysis of immunohistochemically stained cells in breast carcinomas. Histochem Cell Biol 1996; 105: 479.",
+    "journal-title": "Histochem Cell Biol"
+   },
+   {
+    "key": "e_1_3_3_28_2",
+    "article-title": "Efficient multi-organ multi-center cell nuclei segmentation method based on deep learnable aggregation network",
+    "volume": "38",
+    "author": "Hassan L.",
+    "year": "2021",
+    "unstructured": "Hassan L., Saleh A., Abdel-Nasser M., Omer O.A. and Puig D.: Efficient multi-organ multi-center cell nuclei segmentation method based on deep learnable aggregation network. Trait Signal 2021; 38.",
+    "journal-title": "Trait Signal"
+   },
+   {
+    "key": "e_1_3_3_29_2",
+    "first-page": "2961",
+    "volume-title": "Proceedings of the IEEE international conference on computer vision",
+    "author": "He K.",
+    "year": "2017",
+    "unstructured": "He K., Gkioxari G., Doll\u00e1r P. and Girshick R.: Mask r-cnn. In: Proceedings of the IEEE international conference on computer vision. : 2017: 2961."
+   },
+   {
+    "key": "e_1_3_3_30_2",
+    "first-page": "770",
+    "volume-title": "Proceedings of the IEEE conference on computer vision and pattern recognition",
+    "author": "He K.",
+    "year": "2016",
+    "unstructured": "He K., Zhang X., Ren S. and Sun J.: Deep residual learning for image recognition. In: Proceedings of the IEEE conference on computer vision and pattern recognition. : 2016: 770."
+   },
+   {
+    "key": "e_1_3_3_31_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2020.101892"
+   },
+   {
+    "key": "e_1_3_3_32_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2024.103143"
+   },
+   {
+    "key": "e_1_3_3_33_2",
+    "unstructured": "Hu J. Shen L. Albanie S. Sun G. and Wu E.: Squeeze-and-excitation networks. 2019. arXiv:1709.01507."
+   },
+   {
+    "key": "e_1_3_3_34_2",
+    "first-page": "7132",
+    "volume-title": "Proceedings of the IEEE conference on computer vision and pattern recognition",
+    "author": "Hu J.",
+    "year": "2018",
+    "unstructured": "Hu J., Shen L. and Sun G.: Squeeze-and-excitation networks. In: Proceedings of the IEEE conference on computer vision and pattern recognition. : 2018: 7132."
+   },
+   {
+    "key": "e_1_3_3_35_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "97",
+    "DOI": "10.1109/RBME.2013.2295804",
+    "article-title": "Methods for nuclei detection, segmentation, and classification in digital histopathology: a review\u2014current status and future potential",
+    "volume": "7",
+    "author": "Irshad H.",
+    "year": "2013",
+    "unstructured": "Irshad H., Veillard A., Roux L. and Racoceanu D.: Methods for nuclei detection, segmentation, and classification in digital histopathology: a review\u2014current status and future potential. IEEE Rev Biomed Eng 2013; 7: 97.",
+    "journal-title": "IEEE Rev Biomed Eng"
+   },
+   {
+    "key": "e_1_3_3_36_2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Isensee F. Wald T. Ulrich C. Baumgartner M. Roy S. Maier-Hein K. et al: nnu-net revisited: a call for rigorous validation in 3d medical image segmentation. 2024. arXiv preprint arXiv:2404.09556.",
+    "DOI": "10.1007/978-3-031-72114-4_47"
+   },
+   {
+    "key": "e_1_3_3_37_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/nrd2683"
+   },
+   {
+    "key": "e_1_3_3_38_2",
+    "first-page": "339",
+    "volume-title": "European conference on computer vision",
+    "author": "Khan A.",
+    "year": "2016",
+    "unstructured": "Khan A., Gould S. and Salzmann M.: Deep convolutional neural networks for human embryonic cell counting. In: European conference on computer vision. : Springer 2016: 339."
+   },
+   {
+    "key": "e_1_3_3_39_2",
+    "unstructured": "Kingma D.P. and Ba J.: Adam: a method for stochastic optimization. 2014. arXiv preprint arXiv:1412.6980."
+   },
+   {
+    "key": "e_1_3_3_40_2",
+    "first-page": "9404",
+    "volume-title": "Proceedings of the IEEE/CVF conference on computer vision and pattern recognition",
+    "author": "Kirillov A.",
+    "year": "2019",
+    "unstructured": "Kirillov A., He K., Girshick R., Rother C. and Doll\u00e1r P.: Panoptic segmentation. In: Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. : 2019: 9404."
+   },
+   {
+    "key": "e_1_3_3_41_2",
+    "first-page": "4015",
+    "volume-title": "Proceedings of the IEEE/CVF international conference on computer vision",
+    "author": "Kirillov A.",
+    "year": "2023",
+    "unstructured": "Kirillov A., Mintun E., Ravi N., Mao H., Rolland C., Gustafson L. et al: Segment anything. In: Proceedings of the IEEE/CVF international conference on computer vision. : 2023: 4015."
+   },
+   {
+    "key": "e_1_3_3_42_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "17",
+    "DOI": "10.1016/B978-0-12-801460-8.00002-1",
+    "article-title": "Data mining process",
+    "volume": "1",
+    "author": "Kotu V.",
+    "year": "2015",
+    "unstructured": "Kotu V. and Deshpande B.: Data mining process. Predict Anal Data Min 2015; 1: 17.",
+    "journal-title": "Predict Anal Data Min"
+   },
+   {
+    "key": "e_1_3_3_43_2",
+    "volume-title": "Data science: concepts and practice",
+    "author": "Kotu V.",
+    "year": "2018",
+    "unstructured": "Kotu V. and Deshpande B.: Data science: concepts and practice. : Morgan Kaufmann 2018."
+   },
+   {
+    "key": "e_1_3_3_44_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "650",
+    "DOI": "10.1016/j.neuroimage.2018.07.005",
+    "article-title": "Fully convolutional network ensembles for white matter hyperintensities segmentation in mr images",
+    "volume": "183",
+    "author": "Li H.",
+    "year": "2018",
+    "unstructured": "Li H., Jiang G., Zhang J., Wang R., Wang Z., Zheng W.S. et al: Fully convolutional network ensembles for white matter hyperintensities segmentation in mr images. NeuroImage 2018; 183: 650.",
+    "journal-title": "NeuroImage"
+   },
+   {
+    "key": "e_1_3_3_45_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "424",
+    "DOI": "10.1016/j.neucom.2013.08.004",
+    "article-title": "Libd3c: ensemble classifiers with a clustering and dynamic selection strategy",
+    "volume": "123",
+    "author": "Lin C.",
+    "year": "2014",
+    "unstructured": "Lin C., Chen W., Qiu C., Wu Y., Krishnan S. and Zou Q.: Libd3c: ensemble classifiers with a clustering and dynamic selection strategy. Neurocomputing 2014; 123: 424.",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "e_1_3_3_46_2",
+    "volume-title": "Proceedings of the IEEE/CVF international conference on computer vision (ICCV)",
+    "author": "Liu Z.",
+    "year": "2021",
+    "unstructured": "Liu Z., Lin Y., Cao Y., Hu H., Wei Y., Zhang Z. et al: Swin transformer: hierarchical vision transformer using shifted windows. In: Proceedings of the IEEE/CVF international conference on computer vision (ICCV). : 2021."
+   },
+   {
+    "key": "e_1_3_3_47_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41374-018-0095-7"
+   },
+   {
+    "key": "e_1_3_3_48_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "21",
+    "DOI": "10.1109/MCAS.2006.1688199",
+    "article-title": "Ensemble based systems in decision making",
+    "volume": "6",
+    "author": "Polikar R.",
+    "year": "2006",
+    "unstructured": "Polikar R.: Ensemble based systems in decision making. IEEE Circuits Syst Mag 2006; 6: 21.",
+    "journal-title": "IEEE Circuits Syst Mag"
+   },
+   {
+    "key": "e_1_3_3_49_2",
+    "unstructured": "Prabhu AV Bishnoi J Minu R. Segmentation of neoplastic cell nuclei for assisted cell labelling using mask r-cnn."
+   },
+   {
+    "key": "e_1_3_3_50_2",
+    "first-page": "265",
+    "volume-title": "Medical Image Computing and Computer Assisted Intervention - MICCAI 2018 - 21st International Conference, Proceedings, part II",
+    "author": "Schmidt U.",
+    "year": "2018",
+    "unstructured": "Schmidt U., Weigert M., Broaddus C. and Myers G.: Cell detection with star-convex polygons. In: Medical Image Computing and Computer Assisted Intervention - MICCAI 2018 - 21st International Conference, Proceedings, part II. : 2018: 265."
+   },
+   {
+    "key": "e_1_3_3_51_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "3449",
+    "DOI": "10.1093/eurheartj/ehx545",
+    "article-title": "Clinical genetics and outcome of left ventricular non-compaction cardiomyopathy",
+    "volume": "38",
+    "author": "Sedaghat-Hamedani F.",
+    "year": "2017",
+    "unstructured": "Sedaghat-Hamedani F., Haas J., Zhu F., Geier C., Kayvanpour E., Liss M. et al: Clinical genetics and outcome of left ventricular non-compaction cardiomyopathy. Eur Heart J 2017; 38: 3449.",
+    "journal-title": "Eur Heart J"
+   },
+   {
+    "key": "e_1_3_3_52_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "61",
+    "DOI": "10.1016/j.knosys.2016.01.002",
+    "article-title": "Evolving support vector machines using fruit fly optimization for medical data classification",
+    "volume": "96",
+    "author": "Shen L.",
+    "year": "2016",
+    "unstructured": "Shen L., Chen H., Yu Z., Kang W., Zhang B., Li H. et al: Evolving support vector machines using fruit fly optimization for medical data classification. Knowl-Based Syst 2016; 96: 61.",
+    "journal-title": "Knowl-Based Syst"
+   },
+   {
+    "key": "e_1_3_3_53_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2016.08.008"
+   },
+   {
+    "key": "e_1_3_3_54_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2016.2525803"
+   },
+   {
+    "key": "e_1_3_3_55_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-018-31799-3",
+    "article-title": "Novel digital signatures of tissue phenotypes for predicting distant metastasis in colorectal cancer",
+    "volume": "8",
+    "author": "Sirinukunwattana K.",
+    "year": "2018",
+    "unstructured": "Sirinukunwattana K., Snead D., Epstein D., Aftab Z., Mujeeb I., Tsang Y.W. et al: Novel digital signatures of tissue phenotypes for predicting distant metastasis in colorectal cancer. Sci Rep 2018; 8: 1.",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "e_1_3_3_56_2",
+    "article-title": "Deep neural network models for computational histopathology: a survey",
+    "author": "Srinidhi C.L.",
+    "year": "2020",
+    "unstructured": "Srinidhi C.L., Ciga O. and Martel A.L.: Deep neural network models for computational histopathology: a survey. Med Image Anal 2020; : 101813.",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "e_1_3_3_57_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2021.3085712"
+   },
+   {
+    "key": "e_1_3_3_58_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "355",
+    "DOI": "10.3390/electronics12020355",
+    "article-title": "Mulvernet: nucleus segmentation and classification of pathology images using the hover-net and multiple filter units",
+    "volume": "12",
+    "author": "Vo V.T.T.",
+    "year": "2023",
+    "unstructured": "Vo V.T.T. and Kim S.H.: Mulvernet: nucleus segmentation and classification of pathology images using the hover-net and multiple filter units. Electronics 2023; 12: 355.",
+    "journal-title": "Electronics"
+   },
+   {
+    "key": "e_1_3_3_59_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "14403",
+    "DOI": "10.1007/s00521-023-08394-3",
+    "article-title": "An improved hover-net for nuclear segmentation and classification in histopathology images",
+    "volume": "35",
+    "author": "Wang J.",
+    "year": "2023",
+    "unstructured": "Wang J., Qin L., Chen D., Wang J., Han B.W., Zhu Z. et al: An improved hover-net for nuclear segmentation and classification in histopathology images. Neural Comput Appl 2023; 35: 14403.",
+    "journal-title": "Neural Comput Appl"
+   },
+   {
+    "key": "e_1_3_3_60_2",
+    "volume-title": "The IEEE international symposium on biomedical imaging challenges (ISBIC)",
+    "author": "Weigert M.",
+    "year": "2022",
+    "unstructured": "Weigert M. and Schmidt U.: Nuclei instance segmentation and classification in histopathology images with stardist. In: The IEEE international symposium on biomedical imaging challenges (ISBIC). : 2022."
+   },
+   {
+    "key": "e_1_3_3_61_2",
+    "volume-title": "The IEEE winter conference on applications of computer vision (WACV)",
+    "author": "Weigert M.",
+    "year": "2020",
+    "unstructured": "Weigert M., Schmidt U., Haase R., Sugawara K. and Myers G.: Star-convex polyhedra for 3d object detection and segmentation in microscopy. In: The IEEE winter conference on applications of computer vision (WACV). : 2020."
+   },
+   {
+    "key": "e_1_3_3_62_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "859",
+    "DOI": "10.1109/TBME.2013.2291703",
+    "article-title": "Automatic ki-67 counting using robust cell detection and online dictionary learning",
+    "volume": "61",
+    "author": "Xing F.",
+    "year": "2013",
+    "unstructured": "Xing F., Su H., Neltner J. and Yang L.: Automatic ki-67 counting using robust cell detection and online dictionary learning. IEEE Trans Biomed Eng 2013; 61: 859.",
+    "journal-title": "IEEE Trans Biomed Eng"
+   },
+   {
+    "key": "e_1_3_3_63_2",
+    "first-page": "274",
+    "volume-title": "European conference on computer vision",
+    "author": "Xue Y.",
+    "year": "2016",
+    "unstructured": "Xue Y., Ray N., Hugh J. and Bigras G.: Cell counting by regression using convolutional neural network. In: European conference on computer vision. : Springer 2016: 274."
+   },
+   {
+    "key": "e_1_3_3_64_2",
+    "unstructured": "Yao K. Huang K. Sun J. Hussain A. and Jude C.: Pointnu-net: simultaneous multi-tissue histology nuclei segmentation and classification in the clinical wild. 2021. arXiv preprint arXiv:2111.01557."
+   },
+   {
+    "key": "e_1_3_3_65_2",
+    "first-page": "694",
+    "volume-title": "Proceedings of the IEEE/CVF international conference on computer vision",
+    "author": "Zhu Y.",
+    "year": "2021",
+    "unstructured": "Zhu Y., Chen Z., Zheng Y., Zhang Q. and Wang X.: Real-time cell counting in unlabeled microscopy images. In: Proceedings of the IEEE/CVF international conference on computer vision. : 2021: 694."
+   },
+   {
+    "key": "e_1_3_3_66_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "515",
+    "DOI": "10.3389/fgene.2018.00515",
+    "article-title": "Predicting diabetes mellitus with machine learning techniques",
+    "volume": "9",
+    "author": "Zou Q.",
+    "year": "2018",
+    "unstructured": "Zou Q., Qu K., Luo Y., Yin D., Ju Y. and Tang H.: Predicting diabetes mellitus with machine learning techniques. Front Genet 2018; 9: 515.",
+    "journal-title": "Front Genet"
+   },
+   {
+    "key": "e_1_3_3_67_2",
+    "first-page": "1",
+    "article-title": "A pathology foundation model for cancer diagnosis and prognosis prediction",
+    "author": "Xiyue W.",
+    "year": "2024",
+    "unstructured": "Xiyue W., Junhan Z., Marostica E., Yuan W., Jietian J., Jiayu Z, Ruijiang L., Hongping T., Kanran W., Yu L. et al: A pathology foundation model for cancer diagnosis and prognosis prediction. Nature Publishing Group UK London 2024; : 1.",
+    "journal-title": "Nature Publishing Group UK London"
+   },
+   {
+    "key": "e_1_3_3_68_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "103047",
+    "DOI": "10.1016/j.media.2023.103047",
+    "article-title": "CoNIC Challenge: pushing the frontiers of nuclear detection, segmentation, classification and counting",
+    "volume": "92",
+    "author": "Simon G.",
+    "year": "2024",
+    "unstructured": "Simon G., Quoc Dang V., Mostafa J., Martin W., Uwe S., Wenhua Z., Jun Z., Sen Y., Jinxi X., Xiyue W. et al: CoNIC Challenge: pushing the frontiers of nuclear detection, segmentation, classification and counting. Med Image Anal 2024; 92: 103047.",
+    "journal-title": "Med Image Anal"
+   }
+  ],
+  "container-title": [
+   "Computational and Structural Biotechnology Journal"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2001037024003672?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2001037024003672?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://spj.science.org/doi/pdf/10.1016/j.csbj.2024.10.046",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     5
+    ]
+   ],
+   "date-time": "2026-05-05T20:55:09Z",
+   "timestamp": 1778014509000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://spj.science.org/doi/10.1016/j.csbj.2024.10.046"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     22
+    ]
+   ]
+  },
+  "references-count": 67,
+  "alternative-id": [
+   "10.1016/j.csbj.2024.10.046"
+  ],
+  "URL": "https://doi.org/10.1016/j.csbj.2024.10.046",
+  "relation": {},
+  "ISSN": [
+   "2001-0370"
+  ],
+  "issn-type": [
+   {
+    "value": "2001-0370",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     22
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Keep it accurate and robust: An enhanced nuclei analysis framework",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Computational and Structural Biotechnology Journal",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.csbj.2024.10.046",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2024 The Authors. Published by Elsevier B.V. on behalf of Research Network of Computational and Structural Biotechnology.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4404321427",
+  "title": "Keep it accurate and robust: An enhanced nuclei analysis framework",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1016/j.csbj.2024.10.046",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.csbj.2024.10.046",
+   "doi": "https://doi.org/10.1016/j.csbj.2024.10.046",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.csbj.2024.10.046",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764539591",
+    "display_name": "Computational and Structural Biotechnology Journal",
+    "issn_l": "2001-0370",
+    "issn": [
+     "2001-0370"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Computational and Structural Biotechnology Journal",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4404321427",
+   "doi": "https://doi.org/10.1016/j.csbj.2024.10.046",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39650700"
+  },
+  "type": "article",
+  "cited_by_count": 6
+ },
+ "europepmc": {
+  "pmid": "39650700",
+  "pmcid": "PMC11621583",
+  "title": "Keep it accurate and robust: An enhanced nuclei analysis framework.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "volume": "24",
+   "journalIssueId": 3682479,
+   "dateOfPublication": "2024 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Comput Struct Biotechnol J",
+    "title": "Computational and structural biotechnology journal",
+    "essn": "2001-0370",
+    "issn": "2001-0370",
+    "isoabbreviation": "Comput Struct Biotechnol J",
+    "nlmid": "101585369"
+   },
+   "printPublicationDate": "2024-12-01"
+  }
+ }
+}

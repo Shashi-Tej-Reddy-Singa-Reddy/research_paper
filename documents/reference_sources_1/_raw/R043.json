@@ -1,0 +1,806 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     17
+    ]
+   ],
+   "date-time": "2026-10-17T13:14:49Z",
+   "timestamp": 1792242889651,
+   "version": "4.4.0"
+  },
+  "reference-count": 33,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       1
+      ]
+     ],
+     "date-time": "2025-11-01T00:00:00Z",
+     "timestamp": 1761955200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       1
+      ]
+     ],
+     "date-time": "2025-11-01T00:00:00Z",
+     "timestamp": 1761955200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2025-08-24T00:00:00Z",
+     "timestamp": 1755993600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Journal of Pathology Informatics"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jpi.2025.100513",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     26
+    ]
+   ],
+   "date-time": "2025-08-26T15:24:05Z",
+   "timestamp": 1756221845000
+  },
+  "page": "100513",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 9,
+  "special_numbering": "C",
+  "title": [
+   "Quantification of HER2-low and ultra-low expression in breast cancer specimens by quantitative IHC and artificial intelligence"
+  ],
+  "prefix": "10.1016",
+  "volume": "19",
+  "author": [
+   {
+    "given": "Frederik",
+    "family": "Aidt",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elad",
+    "family": "Arbel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Itay",
+    "family": "Remer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Oded",
+    "family": "Ben-David",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Amir",
+    "family": "Ben-Dor",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniela",
+    "family": "Rabkin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kirsten",
+    "family": "Hoff",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karin",
+    "family": "Salomon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sarit",
+    "family": "Aviel-Ronen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gitte",
+    "family": "Nielsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jens",
+    "family": "Mollerup",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lars",
+    "family": "Jacobsen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anya",
+    "family": "Tsalenko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0005",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fonc.2021.676939",
+    "article-title": "A companion diagnostic with significant clinical impact in treatment of breast and gastric cancer",
+    "volume": "11",
+    "author": "J\u00f8rgensen",
+    "year": "2021",
+    "journal-title": "Front Oncol"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0010",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/s41571-025-01016-y",
+    "article-title": "HER2 testing: evolution and update for a companion diagnostic assay",
+    "author": "Robbins",
+    "year": "2025",
+    "journal-title": "Nat Rev Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0015",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fmolb.2022.834651",
+    "article-title": "HER2 low, ultra-low, and novel complementary biomarkers: expanding the spectrum of HER2 positivity in breast cancer",
+    "volume": "9",
+    "author": "Venetis",
+    "year": "2022",
+    "journal-title": "Front Mol Biosci"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jpi.2025.100513_bb0020",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.esmoop.2024.102989",
+    "article-title": "Open questions, current challenges, and future perspectives in targeting human epidermal growth factor receptor 2-low breast cancer",
+    "volume": "9",
+    "author": "Curigliano",
+    "year": "2024",
+    "journal-title": "ESMO Open"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2025.100513_bb0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "705",
+    "DOI": "10.1007/s11523-024-01079-4",
+    "article-title": "Trastuzumab-Deruxtecan: redefining HER2 as a tumor agnostic biomarker",
+    "volume": "19",
+    "author": "Zouein",
+    "year": "2024",
+    "journal-title": "Target Oncol"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2025.100513_bb0030",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.esmoop.2025.105082",
+    "article-title": "Patient-reported outcomes with trastuzumab deruxtecan in hormone receptor-positive, HER2-low or HER2-ultralow metastatic breast cancer: results from the randomized DESTINY-Breast06 trial",
+    "volume": "10",
+    "author": "Hu",
+    "year": "2025",
+    "journal-title": "ESMO Open"
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.jpi.2025.100513_bb0135",
+    "doi-asserted-by": "crossref",
+    "first-page": "645",
+    "DOI": "10.1016/j.annonc.2023.05.008",
+    "article-title": "ESMO expert consensus statements (ECS) on the definition, diagnosis, and management of HER2-low breast cancer",
+    "volume": "34",
+    "author": "Tarantino",
+    "year": "2023",
+    "journal-title": "Ann Oncol"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.jpi.2025.100513_bb0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "article-title": "Examination of low ERBB2 protein expression in breast cancer tissue",
+    "volume": "8",
+    "author": "Fernandez",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2025.100513_bb0040",
+    "doi-asserted-by": "crossref",
+    "first-page": "484",
+    "DOI": "10.1093/ajcp/aqac184",
+    "article-title": "Interobserver and interantibody reproducibility of HER2 immunohistochemical scoring in an enriched HER2-low-expressing breast cancer cohort",
+    "volume": "159",
+    "author": "Karakas",
+    "year": "2023",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0045",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.1016/j.breast.2023.06.005",
+    "article-title": "Concordance of HER2-low scoring in breast carcinoma among expert pathologists in the United Kingdom and the republic of Ireland -on behalf of the UK national coordinating committee for breast pathology",
+    "volume": "70",
+    "author": "Zaakouk",
+    "year": "2023",
+    "journal-title": "Breast"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0050",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1136/jcp-2023-209055",
+    "article-title": "Low interobserver agreement among subspecialised breast pathologists in evaluating HER2-low breast cancer",
+    "author": "Turashvili",
+    "year": "2023",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2025.100513_bb0055",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2022.100032",
+    "article-title": "Multi-institutional assessment of pathologist scoring HER2 immunohistochemistry",
+    "volume": "36",
+    "author": "Robbins",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "5_Supplement",
+    "key": "10.1016/j.jpi.2025.100513_bb0060",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1158/1538-7445.SABCS22-HER2-13",
+    "article-title": "Abstract HER2-13: HER2-13 proficiency assessment of HER2-low breast cancer scoring with the Ventana PATHWAY 4B5 and Dako HercepTest HER2 assays and the impact of pathologist training",
+    "volume": "83(HER2-13)",
+    "author": "R\u00fcschoff",
+    "year": "2023",
+    "journal-title": "Cancer Res"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2025.100513_bb0065",
+    "doi-asserted-by": "crossref",
+    "first-page": "685",
+    "DOI": "10.1007/s00428-022-03378-5",
+    "article-title": "Comparison of HercepTest mAb pharmDx (Dako Omnis, GE001) with Ventana PATHWAY anti-HER-2/neu (4B5) in breast cancer: correlation with HER2 amplification and HER2 low status",
+    "volume": "481",
+    "author": "R\u00fcschoff",
+    "year": "2022",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jpi.2025.100513_bb0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "920",
+    "DOI": "10.1111/his.15273",
+    "article-title": "Quantitative comparison of immunohistochemical HER2-low detection in an interlaboratory study",
+    "volume": "85",
+    "author": "Hempenius",
+    "year": "2024",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.jpi.2025.100513_bb0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "469",
+    "DOI": "10.1097/PAI.0000000000001230",
+    "article-title": "Comparing the sensitivity of HER2 epitope detection of HercepTest mAb pharmDx (Dako Omnis, GE001) and Ventana PATHWAY anti-HER-2/neu (4B5) using IHC calibrators",
+    "volume": "32",
+    "author": "Aidt",
+    "year": "2024",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2025.100513_bb0080",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2023.100408",
+    "article-title": "Correlation of HER2 protein level with mRNA level quantified by RNAscope in breast cancer",
+    "volume": "37",
+    "author": "Li",
+    "year": "2024",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.jpi.2025.100513_bb0090",
+    "doi-asserted-by": "crossref",
+    "first-page": "1036",
+    "DOI": "10.1021/bc400311g",
+    "article-title": "Improved catalyzed reporter deposition, iCARD",
+    "volume": "25",
+    "author": "Lohse",
+    "year": "2014",
+    "journal-title": "Bioconjug Chem"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.jpi.2025.100513_bb0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "180",
+    "DOI": "10.1038/modpathol.2016.176",
+    "article-title": "A novel quantitative immunohistochemistry method for precise protein measurements directly in formalin-fixed, paraffin-embedded specimens: analytical performance measuring HER2",
+    "volume": "30",
+    "author": "Jensen",
+    "year": "2017",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "suppl 16",
+    "key": "10.1016/j.jpi.2025.100513_bb0100",
+    "article-title": "Artificial intelligence-powered human epidermal growth factor receptor 2 (HER2) analyzer in breast cancer as an assistance tool for pathologists to reduce interobserver variation",
+    "volume": "40",
+    "author": "Jung",
+    "year": "2022",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2025.100513_bb0105",
+    "article-title": "Determining HER2 status by artificial intelligence: an investigation of primary, metastatic, and HER2 low breast tumors",
+    "volume": "13",
+    "author": "Palm",
+    "year": "2023",
+    "journal-title": "Diagnostics (Basel)"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpi.2025.100513_bb0110",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.modpat.2022.100054",
+    "article-title": "The role of artificial intelligence in accurate interpretation of HER2 Immunohistochemical scores 0 and 1+ in breast cancer",
+    "volume": "36",
+    "author": "Wu",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.jpi.2025.100513_bb0115",
+    "doi-asserted-by": "crossref",
+    "first-page": "478",
+    "DOI": "10.1111/his.15274",
+    "article-title": "Development of a deep-learning model tailored for HER2 detection in breast cancer to aid pathologists in interpreting HER2-low cases",
+    "volume": "85",
+    "author": "Bannier",
+    "year": "2024",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2025.100513_bb0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "12129",
+    "DOI": "10.1038/s41598-024-61957-9",
+    "article-title": "HER2 quantitative continuous scoring for accurate patient selection in HER2 negative trastuzumab deruxtecan treated breast cancer",
+    "volume": "14",
+    "author": "Kapil",
+    "year": "2024",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0125",
+    "author": "McKelvey"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0130",
+    "author": "Arbel"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0140",
+    "series-title": "ORB: An efficient alternative to SIFT or SURF. Conference Paper Presented at: Proceedings of the IEEE International Conference on Computer Vision",
+    "author": "Rublee",
+    "year": "2011"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.jpi.2025.100513_bb0145",
+    "doi-asserted-by": "crossref",
+    "first-page": "437",
+    "DOI": "10.1200/JOP.18.00206",
+    "article-title": "HER2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update summary",
+    "volume": "14",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "J Oncol Pract"
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.jpi.2025.100513_bb0150",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: ASCO-College of American pathologists guideline update",
+    "volume": "41",
+    "author": "Wolff",
+    "year": "2023",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0155",
+    "author": "Arbel"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.jpi.2025.100513_bb0160",
+    "doi-asserted-by": "crossref",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "article-title": "A multi-organ nucleus segmentation challenge. Article",
+    "volume": "39",
+    "author": "Kumar",
+    "year": "2020",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "10.1016/j.jpi.2025.100513_bb0165",
+    "series-title": "Deep Residual Learning for Image Recognition. presented at: 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR); 27\u201330 June 2016",
+    "author": "He",
+    "year": "2016"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.jpi.2025.100513_bb0170",
+    "doi-asserted-by": "crossref",
+    "first-page": "1266",
+    "DOI": "10.1186/s12885-018-5172-1",
+    "article-title": "A novel detection methodology for HER2 protein quantitation in formalin-fixed, paraffin embedded clinical samples using fluorescent nanoparticles: an analytical and clinical validation study",
+    "volume": "18",
+    "author": "Hicks",
+    "year": "2018",
+    "journal-title": "BMC Cancer"
+   }
+  ],
+  "container-title": [
+   "Journal of Pathology Informatics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2153353925000999?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S2153353925000999?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     13
+    ]
+   ],
+   "date-time": "2025-12-13T06:10:40Z",
+   "timestamp": 1765606240000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2153353925000999"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "references-count": 33,
+  "alternative-id": [
+   "S2153353925000999"
+  ],
+  "URL": "https://doi.org/10.1016/j.jpi.2025.100513",
+  "relation": {
+   "has-preprint": [
+    {
+     "id-type": "doi",
+     "id": "10.1101/2025.01.22.634230",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2153-3539"
+  ],
+  "issn-type": [
+   {
+    "value": "2153-3539",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Quantification of HER2-low and ultra-low expression in breast cancer specimens by quantitative IHC and artificial intelligence",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Journal of Pathology Informatics",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.jpi.2025.100513",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2025 The Authors. Published by Elsevier Inc. on behalf of Association for Pathology Informatics.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "100513"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4413655329",
+  "title": "Quantification of HER2-low and ultra-low expression in breast cancer specimens by quantitative IHC and artificial intelligence",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1016/j.jpi.2025.100513",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.jpi.2025.100513",
+   "doi": "https://doi.org/10.1016/j.jpi.2025.100513",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.jpi.2025.100513",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210177785",
+    "display_name": "Journal of Pathology Informatics",
+    "issn_l": "2153-3539",
+    "issn": [
+     "2153-3539",
+     "2229-5089"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-70"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Pathology Informatics",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413655329",
+   "doi": "https://doi.org/10.1016/j.jpi.2025.100513",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/41049354"
+  },
+  "type": "article",
+  "cited_by_count": 9
+ },
+ "europepmc": {
+  "pmid": "41049354",
+  "pmcid": "PMC12495233",
+  "title": "Quantification of HER2-low and ultra-low expression in breast cancer specimens by quantitative IHC and artificial intelligence.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "volume": "19",
+   "journalIssueId": 4013804,
+   "dateOfPublication": "2025 Nov",
+   "monthOfPublication": 11,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "J Pathol Inform",
+    "title": "Journal of pathology informatics",
+    "essn": "2153-3539",
+    "issn": "2229-5089",
+    "isoabbreviation": "J Pathol Inform",
+    "nlmid": "101528849"
+   },
+   "printPublicationDate": "2025-11-01"
+  }
+ }
+}

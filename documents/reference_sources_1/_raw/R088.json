@@ -1,0 +1,1223 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     19
+    ]
+   ],
+   "date-time": "2026-10-19T19:56:55Z",
+   "timestamp": 1792439815527,
+   "version": "4.5.0"
+  },
+  "reference-count": 61,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       19
+      ]
+     ],
+     "date-time": "2025-11-19T00:00:00Z",
+     "timestamp": 1763510400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       19
+      ]
+     ],
+     "date-time": "2025-11-19T00:00:00Z",
+     "timestamp": 1763510400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "npj Digit. Med."
+  ],
+  "DOI": "10.1038/s41746-025-02027-w",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2025-11-19T12:57:08Z",
+   "timestamp": 1763557028000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 23,
+  "title": [
+   "PathOrchestra: a comprehensive foundation model for computational pathology with over 100 diverse clinical-grade tasks"
+  ],
+  "prefix": "10.1038",
+  "volume": "8",
+  "author": [
+   {
+    "given": "Fang",
+    "family": "Yan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jianfeng",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiawen",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wei",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yirong",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Linda",
+    "family": "Wei",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiaxuan",
+    "family": "Lu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wen",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zizhao",
+    "family": "Gao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jianan",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Heng",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hong",
+    "family": "Yan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiabo",
+    "family": "Ma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Minda",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yang",
+    "family": "Lu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qing",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yizhi",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xitong",
+    "family": "Ling",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xuenian",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zihan",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qiang",
+    "family": "Huang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shengyi",
+    "family": "Hua",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mianxin",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lei",
+    "family": "Ma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tian",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaofan",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yonghong",
+    "family": "He",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hao",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shaoting",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhe",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2027_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "265",
+    "DOI": "10.1016/S2589-7500(23)00027-4",
+    "volume": "5",
+    "author": "Y Tolkach",
+    "year": "2023",
+    "unstructured": "Tolkach, Y. et al. Artificial intelligence for tumour tissue detection and histological regression grading in oesophageal adenocarcinomas: a retrospective algorithm development and validation study. Lancet Digit. Health 5, 265\u2013275 (2023).",
+    "journal-title": "Lancet Digit. Health"
+   },
+   {
+    "key": "2027_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "231",
+    "DOI": "10.1038/s41597-023-02125-y",
+    "volume": "10",
+    "author": "K Ding",
+    "year": "2023",
+    "unstructured": "Ding, K. et al. A large-scale synthetic pathological dataset for deep learning-enabled segmentation of breast cancer. Sci. Data 10, 231\u2013241 (2023).",
+    "journal-title": "Sci. Data"
+   },
+   {
+    "key": "2027_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "volume": "5",
+    "author": "MY Lu",
+    "year": "2021",
+    "unstructured": "Lu, M. Y. et al. Data-efficient and weakly supervised computational pathology on whole-slide images. Nat. Biomed. Eng. 5, 555\u2013570 (2021).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "2027_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "57",
+    "DOI": "10.1038/s41551-023-01120-3",
+    "volume": "8",
+    "author": "J Anaya",
+    "year": "2024",
+    "unstructured": "Anaya, J., Sidhom, J.-W., Mahmood, F. & Baras, A. S. Multiple-instance learning of somatic mutations for the classification of tumour type and the prediction of microsatellite status. Nat. Biomed. Eng. 8, 57\u201367 (2024).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "2027_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "1372",
+    "DOI": "10.1001/jamaoncol.2020.2485",
+    "volume": "6",
+    "author": "K Nagpal",
+    "year": "2020",
+    "unstructured": "Nagpal, K. et al. Development and validation of a deep learning algorithm for gleason grading of prostate cancer from biopsy specimens. JAMA Oncol. 6, 1372\u20131380 (2020).",
+    "journal-title": "JAMA Oncol."
+   },
+   {
+    "key": "2027_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "187",
+    "DOI": "10.1016/S1470-2045(19)30793-4",
+    "volume": "21",
+    "author": "A Madabhushi",
+    "year": "2020",
+    "unstructured": "Madabhushi, A., Feldman, M. D. & Leo, P. Deep-learning approaches for gleason grading of prostate biopsies. Lancet Oncol. 21, 187\u2013189 (2020).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "2027_CR7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41467-022-34275-9",
+    "volume": "13",
+    "author": "G Shamai",
+    "year": "2022",
+    "unstructured": "Shamai, G. et al. Deep learning-based image analysis predicts pd-l1 status from h&e-stained histopathology images in breast cancer. Nat. Commun. 13, 6753 (2022).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "2027_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "827",
+    "DOI": "10.1038/s41551-020-0578-x",
+    "volume": "4",
+    "author": "B He",
+    "year": "2020",
+    "unstructured": "He, B. et al. Integrating spatial gene expression and breast tumour morphology via deep learning. Nat. Biomed. Eng. 4, 827\u2013834 (2020).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "2027_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "789",
+    "DOI": "10.1038/s43018-020-0087-6",
+    "volume": "1",
+    "author": "JN Kather",
+    "year": "2020",
+    "unstructured": "Kather, J. N. et al. Pan-cancer image-based detection of clinically actionable genetic alterations. Nat. Cancer 1, 789\u2013799 (2020).",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "2027_CR10",
+    "first-page": "53798",
+    "volume": "37",
+    "author": "G Jaume",
+    "year": "2024",
+    "unstructured": "Jaume, G. et al. Hest-1k: A dataset for spatial transcriptomics and histology image analysis. Adv. Neural. Inf. Process Syst. 37, 53798\u201353833 (2024).",
+    "journal-title": "Adv. Neural. Inf. Process Syst."
+   },
+   {
+    "key": "2027_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "71",
+    "DOI": "10.1038/s41746-021-00427-2",
+    "volume": "4",
+    "author": "E Wulczyn",
+    "year": "2021",
+    "unstructured": "Wulczyn, E. et al. Interpretable survival prediction for colorectal cancer using deep learning. NPJ Digit. Med. 4, 71\u201381 (2021).",
+    "journal-title": "NPJ Digit. Med."
+   },
+   {
+    "key": "2027_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "33",
+    "DOI": "10.1016/S2589-7500(23)00208-X",
+    "volume": "6",
+    "author": "X Jiang",
+    "year": "2024",
+    "unstructured": "Jiang, X. et al. End-to-end prognostication in colorectal cancer by deep learning: a retrospective, multicentre study. Lancet Digit. Health 6, 33\u201343 (2024).",
+    "journal-title": "Lancet Digit. Health"
+   },
+   {
+    "key": "2027_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "430",
+    "DOI": "10.1038/s41591-022-02134-1",
+    "volume": "29",
+    "author": "S Foersch",
+    "year": "2023",
+    "unstructured": "Foersch, S. et al. Multistain deep learning for prediction of prognosis and therapy response in colorectal cancer. Nat. Med. 29, 430\u2013439 (2023).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2027_CR14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/ncomms12474",
+    "volume": "7",
+    "author": "K-H Yu",
+    "year": "2016",
+    "unstructured": "Yu, K.-H. et al. Predicting non-small cell lung cancer prognosis by fully automated microscopic pathology image features. Nat. Commun. 7, 12474 (2016).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "2027_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "575",
+    "DOI": "10.1038/s41591-022-01709-2",
+    "volume": "28",
+    "author": "J Lipkova",
+    "year": "2022",
+    "unstructured": "Lipkova, J. et al. Deep learning-enabled assessment of cardiac allograft rejection from endomyocardial biopsies. Nat. Med. 28, 575\u2013582 (2022).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2027_CR16",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Oquab, M. et al. Dinov2: Learning robust visual features without supervision. arXiv https://doi.org/10.48550/arXiv.2304.07193 (2023).",
+    "DOI": "10.48550/arXiv.2304.07193"
+   },
+   {
+    "key": "2027_CR17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, X., Xie, S. & He, K. An empirical study of training self-supervised vision transformers. In Proceedings of the IEEE/CVF International Conference on Computer Vision (CVPR), 9640\u20139649 (IEEE, 2021).",
+    "DOI": "10.1109/ICCV48922.2021.00950"
+   },
+   {
+    "key": "2027_CR18",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K. et al. Masked autoencoders are scalable vision learners. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 16000\u201316009 (IEEE, 2022).",
+    "DOI": "10.1109/CVPR52688.2022.01553"
+   },
+   {
+    "key": "2027_CR19",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Achiam, J. et al. Gpt-4 technical report. arXiv https://doi.org/10.48550/arXiv.2303.08774 (2023).",
+    "DOI": "10.48550/arXiv.2303.08774"
+   },
+   {
+    "key": "2027_CR20",
+    "first-page": "1877",
+    "volume": "33",
+    "author": "T Brown",
+    "year": "2020",
+    "unstructured": "Brown, T. et al. Language models are few-shot learners. Adv. Neural Inform. Process. Syst. 33, 1877\u20131901 (2020).",
+    "journal-title": "Adv. Neural Inform. Process. Syst."
+   },
+   {
+    "key": "2027_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "181",
+    "DOI": "10.1038/s41586-024-07441-w",
+    "volume": "630",
+    "author": "H Xu",
+    "year": "2024",
+    "unstructured": "Xu, H., Usuyama, N. & Bagga, J. et al. A whole-slide foundation model for digital pathology from real-world data. Nature 630, 181\u2013188 (2024).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "2027_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "850",
+    "DOI": "10.1038/s41591-024-02857-3",
+    "volume": "30",
+    "author": "RJ Chen",
+    "year": "2024",
+    "unstructured": "Chen, R J., Ding, T. & Lu, M Y. et al. Towards a general-purpose foundation model for computational pathology. Nat. Med. 30, 850\u2013862 (2024).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2027_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "970",
+    "DOI": "10.1038/s41586-024-07894-z",
+    "volume": "634",
+    "author": "X Wang",
+    "year": "2024",
+    "unstructured": "Wang, X., Zhao, J. & Marostica, E. et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Nature 634, 970\u2013978 (2024).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "2027_CR24",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Ma, J. et al. A generalizable pathology foundation model using a unified knowledge distillation pretraining framework. Nat. Biomed. Eng. 1\u201320 https://doi.org/10.1038/s41551-025-01488-4 (2025).",
+    "DOI": "10.1038/s41551-025-01488-4"
+   },
+   {
+    "key": "2027_CR25",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Cheng, B., Misra, I., Schwing, A. G., Kirillov, A. & Girdhar, R. Masked-attention mask transformer for universal image segmentation. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 1290\u20131299 (IEEE, 2022).",
+    "DOI": "10.1109/CVPR52688.2022.00135"
+   },
+   {
+    "key": "2027_CR26",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Dosovitskiy, A. An image is worth 16\u2009x\u200916 words: transformers for image recognition at scale. Internat. Conf. Learn. Repres. https://doi.org/10.48550/arXiv.2010.11929 (2021).",
+    "DOI": "10.48550/arXiv.2010.11929"
+   },
+   {
+    "key": "2027_CR27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Caron, M. et al. Emerging properties in self-supervised vision transformers. In Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), 9650\u20139660 (IEEE, 2021).",
+    "DOI": "10.1109/ICCV48922.2021.00951"
+   },
+   {
+    "key": "2027_CR28",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Zhou, J. et al. ibot: Image bert pre-training with online tokenizer. arXiv https://doi.org/10.48550/arXiv.2111.07832 (2021).",
+    "DOI": "10.48550/arXiv.2111.07832"
+   },
+   {
+    "key": "2027_CR29",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Sablayrolles, A., Douze, M., Schmid, C. & J\u00e9gou, H. Spreading vectors for similarity search. Int. Conf. Learn. Represent. https://doi.org/10.48550/arXiv.1806.03198 (2019).",
+    "DOI": "10.48550/arXiv.1806.03198"
+   },
+   {
+    "key": "2027_CR30",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Fan, H., Wu, Y., Xie, S. & Girshick, R. Momentum contrast for unsupervised visual representation learning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 9729\u20139738 (IEEE, 2020).",
+    "DOI": "10.1109/CVPR42600.2020.00975"
+   },
+   {
+    "key": "2027_CR31",
+    "doi-asserted-by": "publisher",
+    "first-page": "4510",
+    "DOI": "10.1109/TIP.2019.2906582",
+    "volume": "28",
+    "author": "MS Hosseini",
+    "year": "2019",
+    "unstructured": "Hosseini, M. S., Zhang, Y. & Plataniotis, K. N. Encoding visual sensitivity by maxpol convolution filters for image sharpness assessment. IEEE Trans. Image Process. 28, 4510\u20134525 (2019).",
+    "journal-title": "IEEE Trans. Image Process."
+   },
+   {
+    "key": "2027_CR32",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1038/s41587-021-01094-0",
+    "volume": "40",
+    "author": "NF Greenwald",
+    "year": "2022",
+    "unstructured": "Greenwald, N. F. et al. Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning. Nat. Biotechnol. 40, 555\u2013565 (2022).",
+    "journal-title": "Nat. Biotechnol."
+   },
+   {
+    "key": "2027_CR33",
+    "unstructured": "Ilse, M., Tomczak, J. & Welling, M. Attention-based deep multiple instance learning. In International Conference on Machine Learning (ICML), 2127\u20132136 (PMLR, 2018)."
+   },
+   {
+    "key": "2027_CR34",
+    "unstructured": "Chen, Z. et al. Vision transformer adapter for dense predictions. In International Conference on Learning Representations (ICLR) (ICLR, 2023)."
+   },
+   {
+    "key": "2027_CR35",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Li, Y., Mao, H., Girshick, R. & He, K. Exploring plain vision transformer backbones for object detection. In Proceedings of the IEEE/CVF Conference on European Conference on Computer Vision (ECCV), 280\u2013296 (IEEE, 2022).",
+    "DOI": "10.1007/978-3-031-20077-9_17"
+   },
+   {
+    "key": "2027_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "volume": "318",
+    "author": "BE Bejnordi",
+    "year": "2017",
+    "unstructured": "Bejnordi, B. E. et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA 318, 2199\u20132210 (2017).",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "2027_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "550",
+    "DOI": "10.1109/TMI.2018.2867350",
+    "volume": "38",
+    "author": "P Bandi",
+    "year": "2018",
+    "unstructured": "Bandi, P. et al. From detection of individual metastases to classification of lymph node status at the patient level: the camelyon17 challenge. IEEE Trans. Med. Imag. 38, 550\u2013560 (2018).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "2027_CR38",
+    "doi-asserted-by": "publisher",
+    "first-page": "806603",
+    "DOI": "10.3389/fonc.2021.806603",
+    "volume": "11",
+    "author": "S Abousamra",
+    "year": "2022",
+    "unstructured": "Abousamra, S. et al. Deep learning-based mapping of tumor infiltrating lymphocytes in whole slide images of 23 types of cancer. Front. Oncol. 11, 806603 (2022).",
+    "journal-title": "Front. Oncol."
+   },
+   {
+    "key": "2027_CR39",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Veeling, B. S., Linmans, J., Winkens, J., Cohen, T. & Welling, M. Rotation equivariant CNNs for digital pathology. arXiv https://doi.org/10.48550/arXiv.1806.03962 (2018).",
+    "DOI": "10.48550/arXiv.1806.03962"
+   },
+   {
+    "key": "2027_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "489",
+    "DOI": "10.1016/j.media.2016.08.008",
+    "volume": "35",
+    "author": "K Sirinukunwattana",
+    "year": "2017",
+    "unstructured": "Sirinukunwattana, K. et al. Gland segmentation in colon histology images: the glas challenge contest. Med. Image. Anal. 35, 489\u2013502 (2017).",
+    "journal-title": "Med. Image. Anal."
+   },
+   {
+    "key": "2027_CR41",
+    "unstructured": "Gamper, J. et al. Pannuke dataset extension, insights and baselines. arXiv preprint arXiv:2003.10778 (2020)."
+   },
+   {
+    "key": "2027_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "101563",
+    "DOI": "10.1016/j.media.2019.101563",
+    "volume": "58",
+    "author": "S Graham",
+    "year": "2019",
+    "unstructured": "Graham, S. et al. Hover-net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images. Med. Image. Anal. 58, 101563 (2019).",
+    "journal-title": "Med. Image. Anal."
+   },
+   {
+    "key": "2027_CR43",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Jiayan, H., Zheng, J., Jinbo, K. & Shuoyu, X. Domain-stratified training for cross-organ and cross-scanner adenocarcinoma segmentation in the cosas 2024 challenge. arXiv https://doi.org/10.48550/arXiv.2409.12418 (2024).",
+    "DOI": "10.48550/arXiv.2409.12418"
+   },
+   {
+    "key": "2027_CR44",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Greenwald, N. F. et al. Whole-cell segmentation of tissue images with human-level performance using large-scale data annotation and deep learning. Nat. Biotechnol. 40, 555\u2212565 (2022).",
+    "DOI": "10.1038/s41587-021-01094-0"
+   },
+   {
+    "key": "2027_CR45",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Borkowski, A. A., Bui, M. M., Thomas, L. B., Wilson, C. P. & Mastorides, S. M. Lung and colon cancer histopathological image dataset (lc25000). arXiv https://doi.org/10.48550/arXiv.1912.12142 (2019).",
+    "DOI": "10.48550/arXiv.1912.12142"
+   },
+   {
+    "key": "2027_CR46",
+    "doi-asserted-by": "publisher",
+    "first-page": "1455",
+    "DOI": "10.1109/TBME.2015.2496264",
+    "volume": "63",
+    "author": "FA Spanhol",
+    "year": "2015",
+    "unstructured": "Spanhol, F. A., Oliveira, L. S., Petitjean, C. & Heutte, L. A dataset for breast cancer histopathological image classification. IEEE Trans. Biomed. Eng. 63, 1455\u20131462 (2015).",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "2027_CR47",
+    "doi-asserted-by": "publisher",
+    "first-page": "68",
+    "DOI": "10.5114/wo.2014.47136",
+    "volume": "2015",
+    "author": "K Tomczak",
+    "year": "2015",
+    "unstructured": "Tomczak, K., Czerwi\u0144ska, P. & Wiznerowicz, M. Review the cancer genome atlas (tcga): an immeasurable source of knowledge. Contemp. Oncol. Wsp\u00f3\u0142czesna Onkologia 2015, 68\u201377 (2015).",
+    "journal-title": "Contemp. Oncol. Wsp\u00f3\u0142czesna Onkologia"
+   },
+   {
+    "key": "2027_CR48",
+    "doi-asserted-by": "publisher",
+    "first-page": "122",
+    "DOI": "10.1016/j.media.2019.05.010",
+    "volume": "56",
+    "author": "G Aresta",
+    "year": "2019",
+    "unstructured": "Aresta, G. et al. Bach: Grand challenge on breast cancer histology images. Med. Image. Anal. 56, 122\u2013139 (2019).",
+    "journal-title": "Med. Image. Anal."
+   },
+   {
+    "key": "2027_CR49",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41597-022-01450-y",
+    "volume": "9",
+    "author": "B\u00c1 Pataki",
+    "year": "2022",
+    "unstructured": "Pataki, B. \u00c1. et al. Huncrc: annotated pathological slides to enhance deep learning applications in colorectal cancer screening. Sci. Data 9, 370 (2022).",
+    "journal-title": "Sci. Data"
+   },
+   {
+    "key": "2027_CR50",
+    "doi-asserted-by": "publisher",
+    "first-page": "154",
+    "DOI": "10.1038/s41591-021-01620-2",
+    "volume": "28",
+    "author": "W Bulten",
+    "year": "2022",
+    "unstructured": "Bulten, W. et al. Artificial intelligence for diagnosis and gleason grading of prostate cancer: the panda challenge. Nat. Med. 28, 154\u2013163 (2022).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "2027_CR51",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Tsuneki, M. & Kanavati, F. Patchgastricadc22. Zenodo https://doi.org/10.5281/zenodo.6021442 (2021).",
+    "DOI": "10.5281/zenodo.6021442"
+   },
+   {
+    "key": "2027_CR52",
+    "doi-asserted-by": "publisher",
+    "first-page": "84",
+    "DOI": "10.1038/s43856-024-00502-1",
+    "volume": "4",
+    "author": "X Huo",
+    "year": "2024",
+    "unstructured": "Huo, X. et al. A comprehensive ai model development framework for consistent gleason grading. Commun. Med. 4, 84 (2024).",
+    "journal-title": "Commun. Med."
+   },
+   {
+    "key": "2027_CR53",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kather, J. N., Halama, N. & Marx, A. 100,000 histological images of human colorectal cancer and healthy tissue. Zenodo https://doi.org/10.1109/ISBI.2009.5193250 (2018).",
+    "DOI": "10.1109/ISBI.2009.5193250"
+   },
+   {
+    "key": "2027_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "881",
+    "DOI": "10.1109/TMI.2021.3125459",
+    "volume": "41",
+    "author": "C Zhu",
+    "year": "2021",
+    "unstructured": "Zhu, C., Chen, W., Peng, T., Wang, Y. & Jin, M. Hard sample aware noise robust learning for histopathology image classification. IEEE Trans. Med. Imag. 41, 881\u2013894 (2021).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "2027_CR55",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Han, C. et al. Wsss4luad: Grand challenge on weakly-supervised tissue semantic segmentation for lung adenocarcinoma. arXiv https://doi.org/10.48550/arXiv.2204.06455 (2022).",
+    "DOI": "10.48550/arXiv.2204.06455"
+   },
+   {
+    "key": "2027_CR56",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/srep27988",
+    "volume": "6",
+    "author": "JN Kather",
+    "year": "2016",
+    "unstructured": "Kather, J. N. et al. Multi-class texture analysis in colorectal cancer histology. Sci. Rep. 6, 27988 (2016).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "2027_CR57",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Roetzer-Pejrimovsky, T. et al. The digital brain tumour atlas, an open histopathology resource. Sci. Data 9, 55 (2022).",
+    "DOI": "10.1038/s41597-022-01157-0"
+   },
+   {
+    "key": "2027_CR58",
+    "doi-asserted-by": "publisher",
+    "first-page": "102485",
+    "DOI": "10.1016/j.media.2022.102485",
+    "volume": "80",
+    "author": "Q Da",
+    "year": "2022",
+    "unstructured": "Da, Q. et al. Digestpath: A benchmark dataset with challenge review for the pathological detection and segmentation of digestive-system. Med. Image. Anal. 80, 102485 (2022).",
+    "journal-title": "Med. Image. Anal."
+   },
+   {
+    "key": "2027_CR59",
+    "doi-asserted-by": "publisher",
+    "first-page": "3794",
+    "DOI": "10.1109/TMI.2023.3307892",
+    "volume": "42",
+    "author": "H Wu",
+    "year": "2023",
+    "unstructured": "Wu, H., Wang, Z., Zhao, Z., Chen, C. & Qin, J. Continual nuclei segmentation via prototype-wise relation distillation and contrastive learning. IEEE Trans. Med. Imag. 42, 3794\u20133804 (2023).",
+    "journal-title": "IEEE Trans. Med. Imag."
+   },
+   {
+    "key": "2027_CR60",
+    "doi-asserted-by": "publisher",
+    "first-page": "100688",
+    "DOI": "10.1016/j.patter.2023.100688",
+    "volume": "4",
+    "author": "D Komura",
+    "year": "2023",
+    "unstructured": "Komura, D. et al. Restaining-based annotation for cancer histology segmentation to overcome annotation-related limitations among pathologists. Patterns 4, 100688 (2023).",
+    "journal-title": "Patterns"
+   },
+   {
+    "key": "2027_CR61",
+    "doi-asserted-by": "publisher",
+    "first-page": "1883",
+    "DOI": "10.4249/scholarpedia.1883",
+    "volume": "4",
+    "author": "LE Peterson",
+    "year": "2009",
+    "unstructured": "Peterson, L. E. K-nearest neighbor. Scholarpedia 4, 1883 (2009).",
+    "journal-title": "Scholarpedia"
+   }
+  ],
+  "container-title": [
+   "npj Digital Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41746-025-02027-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41746-025-02027-w",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41746-025-02027-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2025-11-19T12:57:16Z",
+   "timestamp": 1763557036000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41746-025-02027-w"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     19
+    ]
+   ]
+  },
+  "references-count": 61,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "2027"
+  ],
+  "URL": "https://doi.org/10.1038/s41746-025-02027-w",
+  "relation": {},
+  "ISSN": [
+   "2398-6352"
+  ],
+  "issn-type": [
+   {
+    "value": "2398-6352",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     19
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "24 March 2025",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "23 September 2025",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "19 November 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "695"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4416389231",
+  "title": "PathOrchestra: a comprehensive foundation model for computational pathology with over 100 diverse clinical-grade tasks",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41746-025-02027-w.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41746-025-02027-w",
+   "doi": "https://doi.org/10.1038/s41746-025-02027-w",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41746-025-02027-w",
+   "pdf_url": "https://www.nature.com/articles/s41746-025-02027-w.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210195431",
+    "display_name": "npj Digital Medicine",
+    "issn_l": "2398-6352",
+    "issn": [
+     "2398-6352"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "doyens",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj Digital Medicine",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4416389231",
+   "doi": "https://doi.org/10.1038/s41746-025-02027-w",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/41258399"
+  },
+  "type": "article",
+  "cited_by_count": 22
+ },
+ "europepmc": {
+  "pmid": "41258399",
+  "pmcid": "PMC12630941",
+  "title": "PathOrchestra: a comprehensive foundation model for computational pathology with over 100 diverse clinical-grade tasks.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "8",
+   "journalIssueId": 4040841,
+   "dateOfPublication": "2025 Nov",
+   "monthOfPublication": 11,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "NPJ Digit Med",
+    "title": "NPJ digital medicine",
+    "essn": "2398-6352",
+    "issn": "2398-6352",
+    "nlmid": "101731738",
+    "isoabbreviation": "NPJ Digit Med"
+   },
+   "printPublicationDate": "2025-11-01"
+  }
+ }
+}

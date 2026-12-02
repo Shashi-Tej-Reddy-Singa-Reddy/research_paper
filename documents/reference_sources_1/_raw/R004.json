@@ -1,0 +1,1051 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     26
+    ]
+   ],
+   "date-time": "2026-10-26T03:35:54Z",
+   "timestamp": 1792985754492,
+   "version": "4.5.0"
+  },
+  "reference-count": 26,
+  "publisher": "Massachusetts Medical Society",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       7,
+       7
+      ]
+     ],
+     "date-time": "2022-07-07T00:00:00Z",
+     "timestamp": 1657152000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://www.nejmgroup.org/legal/terms-of-use.htm"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100022274",
+    "name": "Daiichi Sankyo",
+    "doi-asserted-by": "crossref",
+    "award": [
+     "N/A"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "N/A"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100022274",
+      "id-type": "DOI",
+      "asserted-by": "crossref"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100004325",
+    "name": "AstraZeneca",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "N/A"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "N/A"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004325",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "N Engl J Med"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     7
+    ]
+   ]
+  },
+  "DOI": "10.1056/nejmoa2203690",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     6,
+     5
+    ]
+   ],
+   "date-time": "2022-06-05T08:00:26Z",
+   "timestamp": 1654416026000
+  },
+  "page": "9-20",
+  "source": "Crossref",
+  "is-referenced-by-count": 2633,
+  "title": [
+   "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer"
+  ],
+  "prefix": "10.1056",
+  "volume": "387",
+  "author": [
+   {
+    "given": "Shanu",
+    "family": "Modi",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William",
+    "family": "Jacot",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Toshinari",
+    "family": "Yamashita",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2303-2764",
+    "authenticated-orcid": false,
+    "given": "Joohyuk",
+    "family": "Sohn",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maria",
+    "family": "Vidal",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eriko",
+    "family": "Tokunaga",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Junji",
+    "family": "Tsurutani",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Naoto T.",
+    "family": "Ueno",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aleix",
+    "family": "Prat",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yee Soo",
+    "family": "Chae",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Keun Seok",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Naoki",
+    "family": "Niikura",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yeon Hee",
+    "family": "Park",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Binghe",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaojia",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Miguel",
+    "family": "Gil-Gil",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wei",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jean-Yves",
+    "family": "Pierga",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Seock-Ah",
+    "family": "Im",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Halle C.F.",
+    "family": "Moore",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hope S.",
+    "family": "Rugo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rinat",
+    "family": "Yerushalmi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Flora",
+    "family": "Zagouri",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrea",
+    "family": "Gombos",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sung-Bae",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qiang",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ting",
+    "family": "Luo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cristina",
+    "family": "Saura",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Schmid",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tao",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dhiraj",
+    "family": "Gambhire",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lotus",
+    "family": "Yung",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yibin",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jasmeet",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrik",
+    "family": "Vitazka",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gerold",
+    "family": "Meinhardt",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nadia",
+    "family": "Harbeck",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David A.",
+    "family": "Cameron",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From the Memorial Sloan Kettering Cancer Center, New York (S.M.); Institut du Cancer de Montpellier, Universit\u00e9 Montpellier, INSERM Unit\u00e9 1194, Montpellier (W.J.), and Institut Curie, Universit\u00e9 Paris Cit\u00e9, Paris (J.-Y.P.) \u2014 both in France; Kanagawa Cancer Center, Yokohama (T.Y.), Kyushu Cancer Center, National Hospital Organization, Fukuoka (E.T.), Showa University Hospital, Tokyo (J.T.), and Tokai University School of Medicine, Isehara-shi (N.N.) \u2014 all in Japan; Yonsei Cancer Center, Yonsei University Health System (J. Sohn), Samsung Medical Center (Y.H.P.), Seoul National University Hospital, Cancer Research Institute, Seoul National University College of Medicine, Seoul National University (S.-A.I.), and Asan Medical Center, University of Ulsan College of Medicine (S.-B.K.), Seoul, Kyungpook National University Chilgok Hospital, Daegu (Y.S.C.), and the National Cancer Center, Goyang-si (K.S.L.) \u2014 all in South Korea; the Department of Medical Oncology, Hospital Cl\u00ednic de Barcelona (M.V., A.P.), Translat..."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "150",
+  "reference": [
+   {
+    "key": "e_1_3_5_2_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41523-020-00208-2"
+   },
+   {
+    "key": "e_1_3_5_3_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.19.02488"
+   },
+   {
+    "key": "e_1_3_5_4_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.19.01455"
+   },
+   {
+    "key": "e_1_3_5_5_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2010.29.5865"
+   },
+   {
+    "key": "e_1_3_5_6_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41572-019-0111-2"
+   },
+   {
+    "key": "e_1_3_5_7_2",
+    "unstructured": "National Comprehensive Cancer Network. NCCN clinical practice guidelines in oncology: breast cancer. Version 2.2022. 2021 (https://www.nccn.org/professionals/physician_gls/pdf/breast.pdf)."
+   },
+   {
+    "key": "e_1_3_5_8_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S1470-2045(14)71159-3"
+   },
+   {
+    "key": "e_1_3_5_9_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa1607303"
+   },
+   {
+    "key": "e_1_3_5_10_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa1609709"
+   },
+   {
+    "key": "e_1_3_5_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S1470-2045(18)30292-4"
+   },
+   {
+    "key": "e_1_3_5_12_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.clbc.2021.10.002"
+   },
+   {
+    "key": "e_1_3_5_13_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2028485"
+   },
+   {
+    "key": "e_1_3_5_14_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0140-6736(11)60070-6"
+   },
+   {
+    "key": "e_1_3_5_15_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2013.52.4892"
+   },
+   {
+    "key": "e_1_3_5_16_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1248/cpb.c18-00744"
+   },
+   {
+    "key": "e_1_3_5_17_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1078-0432.CCR-15-2822"
+   },
+   {
+    "key": "e_1_3_5_18_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/cas.12966"
+   },
+   {
+    "key": "e_1_3_5_19_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.19.02318"
+   },
+   {
+    "key": "e_1_3_5_20_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.SABCS21-PD8-02"
+   },
+   {
+    "key": "e_1_3_5_21_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.SABCS20-PD3-07"
+   },
+   {
+    "key": "e_1_3_5_22_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/annonc/mdr444"
+   },
+   {
+    "key": "e_1_3_5_23_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2018.77.8738"
+   },
+   {
+    "key": "e_1_3_5_24_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa1914510"
+   },
+   {
+    "key": "e_1_3_5_25_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2115022"
+   },
+   {
+    "key": "e_1_3_5_26_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.AM2021-CT167"
+   },
+   {
+    "key": "e_1_3_5_27_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1001/jamaoncol.2021.7239"
+   }
+  ],
+  "container-title": [
+   "New England Journal of Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.nejm.org/doi/pdf/10.1056/NEJMoa2203690",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     11
+    ]
+   ],
+   "date-time": "2025-06-11T19:13:05Z",
+   "timestamp": 1749669185000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.nejm.org/doi/10.1056/NEJMoa2203690"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     7
+    ]
+   ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+   "issue": "1",
+   "published-print": {
+    "date-parts": [
+     [
+      2022,
+      7,
+      7
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1056/NEJMoa2203690"
+  ],
+  "URL": "https://doi.org/10.1056/nejmoa2203690",
+  "relation": {
+   "has-review": [
+    {
+     "id-type": "doi",
+     "id": "10.3410/f.742178874.793594085",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "0028-4793",
+   "1533-4406"
+  ],
+  "issn-type": [
+   {
+    "value": "0028-4793",
+    "type": "print"
+   },
+   {
+    "value": "1533-4406",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     7
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4281640394",
+  "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer",
+  "publication_year": 2022,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2203690?articleTools=true",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1056/nejmoa2203690",
+   "doi": "https://doi.org/10.1056/nejmoa2203690",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1056/nejmoa2203690",
+   "pdf_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2203690?articleTools=true",
+   "source": {
+    "id": "https://openalex.org/S62468778",
+    "display_name": "New England Journal of Medicine",
+    "issn_l": "0028-4793",
+    "issn": [
+     "0028-4793",
+     "0096-6762",
+     "1533-4406",
+     "2331-4710"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320239",
+    "host_organization_name": "Massachusetts Medical Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320239"
+    ],
+    "host_organization_lineage_names": [
+     "Massachusetts Medical Society"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "New England Journal of Medicine",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4281640394",
+   "doi": "https://doi.org/10.1056/nejmoa2203690",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/35665782"
+  },
+  "type": "article",
+  "cited_by_count": 2689
+ },
+ "europepmc": {
+  "pmid": "35665782",
+  "pmcid": "PMC10561652",
+  "title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer.",
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "pubYear": "2022",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "387",
+   "journalIssueId": 3386393,
+   "dateOfPublication": "2022 Jul",
+   "monthOfPublication": 7,
+   "yearOfPublication": 2022,
+   "journal": {
+    "medlineAbbreviation": "N Engl J Med",
+    "title": "The New England journal of medicine",
+    "essn": "1533-4406",
+    "issn": "0028-4793",
+    "isoabbreviation": "N Engl J Med",
+    "nlmid": "0255562"
+   },
+   "printPublicationDate": "2022-07-01"
+  }
+ }
+}

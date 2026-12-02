@@ -1,0 +1,648 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:06Z",
+   "timestamp": 1791220446074,
+   "version": "4.1.0"
+  },
+  "reference-count": 34,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       4
+      ]
+     ],
+     "date-time": "2025-04-04T00:00:00Z",
+     "timestamp": 1743724800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       4
+      ]
+     ],
+     "date-time": "2025-04-04T00:00:00Z",
+     "timestamp": 1743724800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100004325",
+    "name": "AstraZeneca",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100004325",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Diagn Pathol"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n          <jats:sec>\n            <jats:title>Background</jats:title>\n            <jats:p>Breast cancer was previously categorized as human epidermal growth factor receptor 2 (HER2)-positive (immunohistochemistry [IHC] 3+, IHC 2+ / in situ hybridization [ISH]\u2013positive) or HER2-negative (IHC 0, IHC 1+, IHC 2+/ISH\u2212). Recent studies of trastuzumab deruxtecan, a HER2-directed antibody-drug conjugate, have explored the spectrum of HER2 expression in tumors categorized as HER2-negative, including HER2-low (IHC 1+, IHC 2+/ISH\u2212) and HER2-ultralow (IHC 0 with membrane staining). Clinical relevance of HER2-low and HER2-ultralow is reinforced by encouraging efficacy findings in these populations.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Objective</jats:title>\n            <jats:p>To assess HER2-low and HER2-ultralow scoring performance by pathologists, and compare real-world HER2-low scoring with centralized scoring by trained pathologists.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Methods</jats:title>\n            <jats:p>Formalin-fixed, paraffin-embedded breast cancer samples stained by the VENTANA anti-HER2/neu (4B5) Rabbit Monoclonal Primary Antibody (Roche) assay were selected to ensure adequate representation across all HER2 IHC scores (<jats:italic>N</jats:italic>\u2009=\u2009500). Samples were rescored in a central laboratory by three pathologists trained in HER2-low scoring, and a majority consensus generated. Agreement between consensus and historical real-world HER2 scores was assessed by Fleiss\u2019 kappa across HER2 scores (IHC 0, 1+, 2+, 3+).</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Results</jats:title>\n            <jats:p>Substantial agreement was observed among central pathologists across HER2 scores (\u03ba\u2009=\u20090.69), for the HER2-low cutoff (IHC 0 vs. IHC 1+, 2+, 3+; \u03ba\u2009=\u20090.79), and the HER2-ultralow cutoff (IHC 0 absent membrane staining vs. IHC 0 with membrane staining, 1+, 2+, 3+; \u03ba\u2009=\u20090.68). Substantial agreement was observed between real-world pathologists and central consensus for the HER2-low cutoff (\u03ba\u2009=\u20090.72).</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>Conclusions</jats:title>\n            <jats:p>Pathologists can reproducibly score HER2-low and HER2-ultralow when supported by training. Findings may aid decision-making for patients with breast cancer who are potentially eligible for HER2-directed therapy.</jats:p>\n          </jats:sec>",
+  "DOI": "10.1186/s13000-025-01624-3",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     5
+    ]
+   ],
+   "date-time": "2025-04-05T04:12:23Z",
+   "timestamp": 1743826343000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 15,
+  "title": [
+   "Accuracy of human epidermal growth factor receptor 2 (HER2) immunohistochemistry scoring by pathologists in breast cancer, including the HER2-low cutoff"
+  ],
+  "prefix": "10.1186",
+  "volume": "20",
+  "author": [
+   {
+    "given": "Agata",
+    "family": "Wr\u00f3bel",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michel",
+    "family": "Vandenberghe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marietta",
+    "family": "Scott",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Frances",
+    "family": "Jones",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tsuyoshi",
+    "family": "Matsuo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anne-Marie",
+    "family": "Boothman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jessica",
+    "family": "Whiteley",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Craig",
+    "family": "Barker",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     4
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "1624_CR1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wolff AC, Hammond ME, Schwartz JN, Hagerty KL, Allred DC, Cote RJ, et al. American Society of Clinical Oncology/College of American Pathologists guideline recommendations for human epidermal growth factor receptor 2 testing in breast cancer. Arch Pathol Lab Med. 2007;131:18\u201343.",
+    "DOI": "10.5858/2007-131-18-ASOCCO"
+   },
+   {
+    "key": "1624_CR2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wolff AC, Hammond ME, Allison KH, Harvey BE, Mangu PB, Bartlett JM, et al. Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update. J Clin Oncol. 2018;36:2105\u201322.",
+    "DOI": "10.1200/JCO.2018.77.8738"
+   },
+   {
+    "key": "1624_CR3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Slamon DJ, Leyland-Jones B, Shak S, Fuchs H, Paton V, Bajamonde A, et al. Use of chemotherapy plus a monoclonal antibody against HER2 for metastatic breast cancer that overexpresses HER2. N Engl J Med. 2001;344:783\u201392.",
+    "DOI": "10.1056/NEJM200103153441101"
+   },
+   {
+    "key": "1624_CR4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Gennari A, Andr\u00e9 F, Barrios CH, Cort\u00e9s J, de Azambuja E, DeMichele A, et al. ESMO Clinical Practice Guideline for the diagnosis, staging and treatment of patients with metastatic breast cancer. Ann Oncol. 2021;32:1475\u201395.",
+    "DOI": "10.1016/j.annonc.2021.09.019"
+   },
+   {
+    "key": "1624_CR5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wolff AC, Somerfield MR, Dowsett M, Hammond ME, Hayes DF, McShane LM, et al. Human epidermal growth factor receptor 2 testing in breast cancer: ASCO\u2013College of American Pathologists guideline update. J Clin Oncol. 2023;41:3867\u201372.",
+    "DOI": "10.1200/JCO.22.02864"
+   },
+   {
+    "key": "1624_CR6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Tarantino P, Viale G, Press MF, Hu X, Penault-Llorca F, Bardia A, et al. ESMO expert consensus statements (ECS) on the definition, diagnosis, and management of HER2-low breast cancer. Ann Oncol. 2023;34:645\u201359.",
+    "DOI": "10.1016/j.annonc.2023.05.008"
+   },
+   {
+    "key": "1624_CR7",
+    "unstructured": "PATHWAY anti-HER2/neu (4B5) rabbit monoclonal primary antibody package insert [Internet]. 2022 [cited 2024 Feb 23]. Available from: https://elabdoc-prod.roche.com/eLD/api/downloads/fc569ff5-2236-ea11-fc90-005056a71a5d?countryIsoCode=us"
+   },
+   {
+    "key": "1624_CR8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Modi S, Park H, Murthy RK, Iwata H, Tamura K, Tsurutani J, et al. Antitumor activity and safety of trastuzumab deruxtecan in patients with HER2-low-expressing advanced breast cancer: results from a phase Ib study. J Clin Oncol. 2020;38:1887\u201396.",
+    "DOI": "10.1200/JCO.19.02318"
+   },
+   {
+    "key": "1624_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Mosele F, Deluche E, Lusque A, Le Bescond L, Filleron T, Pradat Y, et al. Trastuzumab deruxtecan in metastatic breast cancer with variable HER2 expression: the phase 2 DAISY trial. Nat Med. 2023;29:2110\u201320.",
+    "DOI": "10.1038/s41591-023-02478-2"
+   },
+   {
+    "key": "1624_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nakada T, Sugihara K, Jikoh T, Abe Y, Agatsuma T. The latest research and development into the antibody-drug conjugate, [fam-] trastuzumab deruxtecan (DS-8201a), for HER2 cancer therapy. Chem Pharm Bull (Tokyo). 2019;67:173\u201385.",
+    "DOI": "10.1248/cpb.c18-00744"
+   },
+   {
+    "key": "1624_CR11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ogitani Y, Aida T, Hagihara K, Yamaguchi J, Ishii C, Harada N, et al. DS-8201a, a novel HER2-targeting ADC with a novel DNA topoisomerase I inhibitor, demonstrates a promising antitumor efficacy with differentiation from T-DM1. Clin Cancer Res. 2016;22:5097\u2013108.",
+    "DOI": "10.1158/1078-0432.CCR-15-2822"
+   },
+   {
+    "key": "1624_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Modi S, Jacot W, Yamashita T, Sohn J, Vidal M, Tokunaga E, et al. Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer. N Engl J Med. 2022;387:9\u201320.",
+    "DOI": "10.1056/NEJMoa2203690"
+   },
+   {
+    "key": "1624_CR13",
+    "unstructured": "European Medicines Agency (EMA). ENHERTU: summary of product characteristics [Internet]. 2024 [cited 2024 Sep 25]. Available from: https://www.ema.europa.eu/en/documents/product-information/enhertu-epar-product-information_en.pdf"
+   },
+   {
+    "key": "1624_CR14",
+    "unstructured": "U.S. Food and Drug Administration (FDA). ENHERTU (fam-trastuzumab deruxtecan-nxki): highlights of prescribing information [Internet]. 2024 [cited 2024 Sep 25]. Available from: www.accessdata.fda.gov/drugsatfda_docs/label/2024/761139s028lbl.pdf"
+   },
+   {
+    "key": "1624_CR15",
+    "unstructured": "Daiichi-Sankyo. Press release. ENHERTU\u00ae approved in Japan as first HER2 directed therapy for patients with HER2 low metastatic breast cancer [Internet]. 2023 [cited 2024 Apr 5]. Available from: https://www.daiichisankyo.com/files/news/pressrelease/pdf/202303/20230327_E.pdf"
+   },
+   {
+    "key": "1624_CR16",
+    "unstructured": "AstraZeneca. Press release. Enhertu approved in China as the first HER2-directed therapy for patients with HER2-low metastatic breast cancer [Internet]. 2023 [cited 2024 Apr 5]. Available from: https://www.astrazeneca.com/media-centre/press-releases/2023/enhertu-approved-in-china-as-the-first-her2-directed-therapy-for-patients-with-her2-low-metastatic-breast-cancer.html"
+   },
+   {
+    "key": "1624_CR17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bardia A, Hu X, Dent R, Yonemori K, Barrios CH, O\u2019Shaughnessy JA, et al. Trastuzumab deruxtecan after endocrine therapy in metastatic breast cancer. N Engl J Med. 2024;391:2110\u201322.",
+    "DOI": "10.1056/NEJMoa2407086"
+   },
+   {
+    "key": "1624_CR18",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Garrido C, Manoogian M, Ghambire D, Lucas S, Karnoub M, Olson MT, et al. Analytical and clinical validation of PATHWAY anti-HER-2/neu (4B5) antibody to assess HER2-low status for trastuzumab deruxtecan treatment in breast cancer. Virchows Arch. 2024;484:1005\u201314.",
+    "DOI": "10.1007/s00428-023-03671-x"
+   },
+   {
+    "key": "1624_CR19",
+    "unstructured": "Australian approval for use of VENTANA HER2 (4B5) assay for HER2 IHC [Internet]. 2023 [cited 2024 May 9]. Available from: https://www.ebs.tga.gov.au/servlet/xmlmillr6?dbid=ebs/PublicHTML/pdfStore.nsf%26docid=421354%26agid=%28PrintDetailsPublic%29%26actionid=1"
+   },
+   {
+    "key": "1624_CR20",
+    "unstructured": "Roche. Press release. Roche obtains CE Mark for first companion diagnostic to identify patients with HER2-low metastatic breast cancer eligible for ENHERTU [Internet]. Diagnostics. 2024 [cited 2024 May 9]. Available from: https://diagnostics.roche.com/global/en/news-listing/2024/roche-obtains-ce-mark-for-first-companion-diagnostic-to-identify-patients-with-her2-low-metastatic-breast-cancer-eligible-for-enhertu.html"
+   },
+   {
+    "key": "1624_CR21",
+    "unstructured": "Japanese Pharmaceuticals and Medical Devices Agency. List of in vitro companion diagnostics or medical devices (CDx products) approved in Japan [Internet]. 2024 [cited 2024 May 13]. Available from: https://www.pmda.go.jp/files/000266999.pdf"
+   },
+   {
+    "key": "1624_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Fernandez AI, Liu M, Bellizzi A, Brock J, Fadare O, Hanley K, et al. Examination of low ERBB2 protein expression in breast cancer tissue. JAMA Oncol. 2022;8:607\u201310.",
+    "DOI": "10.1001/jamaoncol.2021.7239"
+   },
+   {
+    "key": "1624_CR23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zaakouk M, Quinn C, Provenzano E, Boyd C, Callagy G, Elsheikh S, et al. Concordance of HER2-low scoring in breast carcinoma among expert pathologists in the united Kingdom and the Republic of Ireland \u2013 on behalf of the UK National coordinating committee for breast pathology. Breast. 2023;70:82\u201391.",
+    "DOI": "10.1016/j.breast.2023.06.005"
+   },
+   {
+    "key": "1624_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Karakas C, Tyburski H, Turner BM, Wang X, Schiffhauer LM, Katerji H, et al. Interobserver and interantibody reproducibility of HER2 immunohistochemical scoring in an enriched HER2-low\u2013expressing breast cancer cohort. Am J Clin Pathol. 2023;159:484\u201391.",
+    "DOI": "10.1093/ajcp/aqac184"
+   },
+   {
+    "key": "1624_CR25",
+    "doi-asserted-by": "crossref",
+    "unstructured": "R\u00fcschoff J, Penner A, Ellis IO, Hammond MEH, Lebeau A, Osamura RY, et al. HER2-13 proficiency assessment of HER2-low breast cancer scoring with the Ventana PATHWAY 4B5 and Dako HercepTest HER2 assays and the impact of pathologist training. Cancer Res. 2023;83(Suppl 5):HER2\u201313. (Abstract).",
+    "DOI": "10.1158/1538-7445.SABCS22-HER2-13"
+   },
+   {
+    "key": "1624_CR26",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Viale G, Basik M, Niikura N, Tokunaga E, Brucker S, Penault-Llorca F, et al. Retrospective study to estimate the prevalence and describe the clinicopathological characteristics, treatments received, and outcomes of HER2-low breast cancer. ESMO Open. 2023;8:101615.",
+    "DOI": "10.1016/j.esmoop.2023.101615"
+   },
+   {
+    "key": "1624_CR27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Scott M, Vandenberghe ME, Scorer P, Boothman A-M, Barker C. Prevalence of HER2 low in breast cancer subtypes using the VENTANA anti-HER2/neu (4B5) assay. J Clin Oncol. 2021;39(Suppl. 15):1021 (Abstract).",
+    "DOI": "10.1200/JCO.2021.39.15_suppl.1021"
+   },
+   {
+    "key": "1624_CR28",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Landis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics. 1977;33:159\u201374.",
+    "DOI": "10.2307/2529310"
+   },
+   {
+    "key": "1624_CR29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dieras VC, Andr\u00e9 F, Lusque A, Pistilli B, Bachelot T, Pierga J, et al. Trastuzumab deruxtecan (T-DXd) for advanced breast cancer (ABC) patients (pts), regardless of HER2 status: a phase II study with biomarkers analysis (DAISY) \u2013 update analysis with longer follow-up. ESMO Open. 2024;9(Suppl 4):4. (Abstract).",
+    "DOI": "10.1016/j.esmoop.2024.103016"
+   },
+   {
+    "key": "1624_CR30",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Modi S, Salgado R, Guarneri V, Alagappan D, Dennis N, Newell AH et al. An open-label, interventional, multicenter study of trastuzumab deruxtecan monotherapy in patients with unresectable and/or metastatic HER2-low or HER2 immunohistochemistry 0 breast cancer: DESTINY-Breast15. Cancer Res. 2024;84(Suppl. 9):PO2-19-06 (Abstract).",
+    "DOI": "10.1158/1538-7445.SABCS23-PO2-19-06"
+   },
+   {
+    "key": "1624_CR31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Krishnamurthy S, Schnitt S, Vincent-Salomon A, Canas-Marques R, Colon E, Kantekure K, et al. Fully automated artificial intelligence solution for human epidermal growth factor receptor 2 immunohistochemistry scoring in breast cancer: a multireader study. JCO Precis Oncol. 2024;8:e2400353.",
+    "DOI": "10.1200/PO.24.00353"
+   },
+   {
+    "key": "1624_CR32",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Brevet M, Li Z, Parwani A. Computational pathology in the identification of HER2-low breast cancer: opportunities and challenges. J Pathol Inform. 2023;15:100343.",
+    "DOI": "10.1016/j.jpi.2023.100343"
+   },
+   {
+    "key": "1624_CR33",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Schettini F, Chic N, Bras\u00f3-Maristany F, Par\u00e9 L, Pascual T, Conte B, et al. Clinical, pathological, and PAM50 gene expression features of HER2-low breast cancer. NPJ Breast Cancer. 2021;7:1.",
+    "DOI": "10.1038/s41523-020-00208-2"
+   },
+   {
+    "key": "1624_CR34",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hou Y, Nitta H, Li Z. HER2 intratumoral heterogeneity in breast cancer, an evolving concept. Cancers (Basel). 2023;15:2664.",
+    "DOI": "10.3390/cancers15102664"
+   }
+  ],
+  "container-title": [
+   "Diagnostic Pathology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13000-025-01624-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1186/s13000-025-01624-3/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13000-025-01624-3.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     5
+    ]
+   ],
+   "date-time": "2025-04-05T04:12:39Z",
+   "timestamp": 1743826359000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://diagnosticpathology.biomedcentral.com/articles/10.1186/s13000-025-01624-3"
+   }
+  },
+  "subtitle": [
+   "HER2 IHC scoring concordance in breast cancer"
+  ],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     4
+    ]
+   ]
+  },
+  "references-count": 34,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "1624"
+  ],
+  "URL": "https://doi.org/10.1186/s13000-025-01624-3",
+  "relation": {},
+  "ISSN": [
+   "1746-1596"
+  ],
+  "issn-type": [
+   {
+    "value": "1746-1596",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     4
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "17 January 2025",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "26 February 2025",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "4 April 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "AstraZeneca has a governance framework and processes to ensure that commercial sources have appropriate patient consent and ethical approval in place for collection of samples for research purposes, including use by for-profit companies. The AstraZeneca Biobank in the UK is licensed by the Human Tissue Authority (Licence No. 12109) and has National Research Ethics Service Committee (NREC) approval as a Research Tissue Bank (RTB) (REC No 22/NW/0102), which covers the use of the samples for this project.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Ethics approval and consent to participate"
+    }
+   },
+   {
+    "value": "Not applicable.",
+    "order": 3,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Consent for publication"
+    }
+   },
+   {
+    "value": "All authors are employees of AstraZeneca. MV, MS, FJ, TM, A-MB, JW, and CB hold shares in AstraZeneca.",
+    "order": 4,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "35"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4409157553",
+  "title": "Accuracy of human epidermal growth factor receptor 2 (HER2) immunohistochemistry scoring by pathologists in breast cancer, including the HER2-low cutoff",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://diagnosticpathology.biomedcentral.com/counter/pdf/10.1186/s13000-025-01624-3",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1186/s13000-025-01624-3",
+   "doi": "https://doi.org/10.1186/s13000-025-01624-3",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1186/s13000-025-01624-3",
+   "pdf_url": "https://diagnosticpathology.biomedcentral.com/counter/pdf/10.1186/s13000-025-01624-3",
+   "source": {
+    "id": "https://openalex.org/S124750060",
+    "display_name": "Diagnostic Pathology",
+    "issn_l": "1746-1596",
+    "issn": [
+     "1746-1596"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320256",
+    "host_organization_name": "BioMed Central",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320256",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "BioMed Central",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Diagnostic Pathology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4409157553",
+   "doi": "https://doi.org/10.1186/s13000-025-01624-3",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40186179"
+  },
+  "type": "article",
+  "cited_by_count": 14
+ },
+ "europepmc": {
+  "pmid": "40186179",
+  "pmcid": "PMC11969812",
+  "title": "Accuracy of human epidermal growth factor receptor 2 (HER2) immunohistochemistry scoring by pathologists in breast cancer, including the HER2-low cutoff : HER2 IHC scoring concordance in breast cancer.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "20",
+   "journalIssueId": 3922278,
+   "dateOfPublication": "2025 Apr",
+   "monthOfPublication": 4,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Diagn Pathol",
+    "title": "Diagnostic pathology",
+    "essn": "1746-1596",
+    "issn": "1746-1596",
+    "isoabbreviation": "Diagn Pathol",
+    "nlmid": "101251558"
+   },
+   "printPublicationDate": "2025-04-01"
+  }
+ }
+}

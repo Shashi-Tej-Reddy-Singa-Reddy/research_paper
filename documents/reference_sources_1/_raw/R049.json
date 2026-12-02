@@ -1,0 +1,1718 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     2
+    ]
+   ],
+   "date-time": "2026-10-02T18:17:25Z",
+   "timestamp": 1790965045384,
+   "version": "4.1.0"
+  },
+  "reference-count": 66,
+  "publisher": "Oxford University Press (OUP)",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       5,
+       17
+      ]
+     ],
+     "date-time": "2022-05-17T00:00:00Z",
+     "timestamp": 1652745600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 136,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "U01CA220401"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U01CA220401"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100000002",
+    "name": "National Institutes of Health",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "U24CA19436201"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U24CA19436201"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000002",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     17
+    ]
+   ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n               <jats:sec>\n                  <jats:title>Background</jats:title>\n                  <jats:p>Deep learning enables accurate high-resolution mapping of cells and tissue structures that can serve as the foundation of interpretable machine-learning models for computational pathology. However, generating adequate labels for these structures is a critical barrier, given the time and effort required from pathologists.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Results</jats:title>\n                  <jats:p>This article describes a novel collaborative framework for engaging crowds of medical students and pathologists to produce quality labels for cell nuclei. We used this approach to produce the NuCLS dataset, containing &amp;gt;220,000 annotations of cell nuclei in breast cancers. This builds on prior work labeling tissue regions to produce an integrated tissue region- and cell-level annotation dataset for training that is the largest such resource for multi-scale analysis of breast cancer histology. This article presents data and analysis results for single and multi-rater annotations from both non-experts and pathologists. We present a novel workflow that uses algorithmic suggestions to collect accurate segmentation data without the need for laborious manual tracing of nuclei. Our results indicate that even noisy algorithmic suggestions do not adversely affect pathologist accuracy and can help non-experts improve annotation quality. We also present a new approach for inferring truth from multiple raters and show that non-experts can produce accurate annotations for visually distinctive classes.</jats:p>\n               </jats:sec>\n               <jats:sec>\n                  <jats:title>Conclusions</jats:title>\n                  <jats:p>This study is the most extensive systematic exploration of the large-scale use of wisdom-of-the-crowd approaches to generate data for computational pathology applications.</jats:p>\n               </jats:sec>",
+  "DOI": "10.1093/gigascience/giac037",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     17
+    ]
+   ],
+   "date-time": "2022-05-17T12:17:40Z",
+   "timestamp": 1652789860000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 114,
+  "title": [
+   "NuCLS: A scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer"
+  ],
+  "prefix": "10.1093",
+  "volume": "11",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-7599-6162",
+    "authenticated-orcid": false,
+    "given": "Mohamed",
+    "family": "Amgad",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Northwestern University , 750 N Lake Shore Dr., Chicago, IL 60611,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lamees A",
+    "family": "Atteya",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Cairo Health Care Administration, Egyptian Ministry of Health , 3 Magles El Shaab Street, Cairo, Postal code 222,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hagar",
+    "family": "Hussein",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Nasser institute for research and treatment , 3 Magles El Shaab Street, Cairo, Postal code 222,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kareem Hosny",
+    "family": "Mohammed",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology and Laboratory Medicine, University of Pennsylvania , 3620 Hamilton Walk M163, Philadelphia, PA 19104,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1551-4309",
+    "authenticated-orcid": false,
+    "given": "Ehab",
+    "family": "Hafiz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Clinical Laboratory Research, Theodor Bilharz Research Institute , 1 El-Nile Street, Imbaba Warrak El-Hadar, Giza, Postal code 12411,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8953-4030",
+    "authenticated-orcid": false,
+    "given": "Maha A T",
+    "family": "Elsebaie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Medicine, Cook County Hospital , 1969 W Ogden Ave, Chicago, IL 60612,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7317-0842",
+    "authenticated-orcid": false,
+    "given": "Ahmed M",
+    "family": "Alhusseiny",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Baystate Medical Center, University of Massachusetts , 759 Chestnut St, Springfield, MA 01199,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohamed Atef",
+    "family": "AlMoslemany",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Menoufia University , Gamal Abd El-Nasir, Qism Shebeen El-Kom, Shibin el Kom, Menofia Governorate, Postal code: 32511,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6301-0191",
+    "authenticated-orcid": false,
+    "given": "Abdelmagid M",
+    "family": "Elmatboly",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Al-Azhar University , 15 Mohammed Abdou, El-Darb El-Ahmar, Cairo Governorate, Postal code 11651,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philip A",
+    "family": "Pappalardo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Consultant for The Center for Applied Proteomics and Molecular Medicine (CAPMM), George Mason University , 10920 George Mason Circle Institute for Advanced Biomedical Research Room 2008, MS1A9 Manassas, Virginia 20110,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5182-4961",
+    "authenticated-orcid": false,
+    "given": "Rokia Adel",
+    "family": "Sakr",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, National Liver Institute , Gamal Abd El-Nasir, Qism Shebeen El-Kom, Shibin el Kom, Menofia Governorate, Postal code: 32511,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9310-1983",
+    "authenticated-orcid": false,
+    "given": "Pooya",
+    "family": "Mobadersany",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Northwestern University , 750 N Lake Shore Dr., Chicago, IL 60611,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ahmad",
+    "family": "Rachid",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Ain Shams University , 38 Abbassia, Next to the Al-Nour Mosque, Cairo, Postal code: 1181,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0101-0131",
+    "authenticated-orcid": false,
+    "given": "Anas M",
+    "family": "Saad",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Cleveland Clinic Foundation , 9500 Euclid Ave. Cleveland, Ohio 44195,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5591-2467",
+    "authenticated-orcid": false,
+    "given": "Ahmad M",
+    "family": "Alkashash",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Indiana University , 635 Barnhill Drive Medical Science Building A-128 Indianapolis, IN 46202,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Inas A",
+    "family": "Ruhban",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Damascus University , Damascus, Damaskus, PO Box 30621, Syria"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anas",
+    "family": "Alrefai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Ain Shams University , 38 Abbassia, Next to the Al-Nour Mosque, Cairo, Postal code: 1181,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nada M",
+    "family": "Elgazar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Mansoura University , 1 El Gomhouria St, Dakahlia Governorate 35516,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ali",
+    "family": "Abdulkarim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Cairo University , Kasr Al Ainy Hospitals, Kasr Al Ainy St., Cairo, Postal code: 11562,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7290-1404",
+    "authenticated-orcid": false,
+    "given": "Abo-Alela",
+    "family": "Farag",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Ain Shams University , 38 Abbassia, Next to the Al-Nour Mosque, Cairo, Postal code: 1181,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1331-5218",
+    "authenticated-orcid": false,
+    "given": "Amira",
+    "family": "Etman",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Menoufia University , Gamal Abd El-Nasir, Qism Shebeen El-Kom, Shibin el Kom, Menofia Governorate, Postal code: 32511,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ahmed G",
+    "family": "Elsaeed",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Mansoura University , 1 El Gomhouria St, Dakahlia Governorate 35516,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yahya",
+    "family": "Alagha",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Cairo University , Kasr Al Ainy Hospitals, Kasr Al Ainy St., Cairo, Postal code: 11562,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yomna A",
+    "family": "Amer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Menoufia University , Gamal Abd El-Nasir, Qism Shebeen El-Kom, Shibin el Kom, Menofia Governorate, Postal code: 32511,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ahmed M",
+    "family": "Raslan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Anaesthesia and Critical Care, Menoufia University Hospital , Gamal Abd El-Nasir, Qism Shebeen El-Kom, Shibin el Kom, Menofia Governorate, Postal code: 32511,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1506-3613",
+    "authenticated-orcid": false,
+    "given": "Menatalla K",
+    "family": "Nadim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Clinical Pathology, Ain Shams University , 38 Abbassia, Next to the Al-Nour Mosque, Cairo, Postal code: 1181,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mai A T",
+    "family": "Elsebaie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Ain Shams University , 38 Abbassia, Next to the Al-Nour Mosque, Cairo, Postal code: 1181,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ahmed",
+    "family": "Ayad",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Research Department, Oncology Consultants , 2130 W. Holcombe Blvd, 10th Floor, Houston, Texas 77030,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Liza E",
+    "family": "Hanna",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Nasser institute for research and treatment , 3 Magles El Shaab Street, Cairo, Postal code 222,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4185-4841",
+    "authenticated-orcid": false,
+    "given": "Ahmed",
+    "family": "Gadallah",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Faculty of Medicine, Ain Shams University , 38 Abbassia, Next to the Al-Nour Mosque, Cairo, Postal code: 1181,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9327-8471",
+    "authenticated-orcid": false,
+    "given": "Mohamed",
+    "family": "Elkady",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Siparadigm Diagnostic Informatics , 25 Riverside Dr no. 2, Pine Brook, NJ 07058,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bradley",
+    "family": "Drumheller",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology and Laboratory Medicine, Emory University School of Medicine , 201 Dowman Dr, Atlanta, GA 30322,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7977-6909",
+    "authenticated-orcid": false,
+    "given": "David",
+    "family": "Jaye",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology and Laboratory Medicine, Emory University School of Medicine , 201 Dowman Dr, Atlanta, GA 30322,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4580-8770",
+    "authenticated-orcid": false,
+    "given": "David",
+    "family": "Manthey",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Kitware Inc. , 1712 Route 9. Suite 300. Clifton Park, New York 12065,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1386-8701",
+    "authenticated-orcid": false,
+    "given": "David A",
+    "family": "Gutman",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Neurology, Emory University School of Medicine , 201 Dowman Dr, Atlanta, GA 30322,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0021-8731",
+    "authenticated-orcid": false,
+    "given": "Habiba",
+    "family": "Elfandy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, National Cancer Institute , Kasr Al Eini Street, Fom El Khalig, Cairo, Postal code: 11562,",
+      "place": [
+       "Egypt"
+      ]
+     },
+     {
+      "name": "Department of Pathology , Children\u2019s Cancer Hospital Egypt (CCHE 57357), 1 Seket Al-Emam Street, El-Madbah El-Kadeem Yard, El-Saida Zenab, Cairo, Postal code: 11562,",
+      "place": [
+       "Egypt"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3504-4965",
+    "authenticated-orcid": false,
+    "given": "Lee A D",
+    "family": "Cooper",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology, Northwestern University , 750 N Lake Shore Dr., Chicago, IL 60611,",
+      "place": [
+       "USA"
+      ]
+     },
+     {
+      "name": "Lurie Cancer Center, Northwestern University , 675 N St Clair St Fl 21 Ste 100, Chicago, IL 60611,",
+      "place": [
+       "USA"
+      ]
+     },
+     {
+      "name": "Center for Computational Imaging and Signal Analytics, Northwestern University Feinberg School of Medicine , 750 N Lake Shore Dr., Chicago, IL 60611,",
+      "place": [
+       "USA"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "286",
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     5,
+     17
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2024111706272181900_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "60",
+    "DOI": "10.1016/j.media.2017.07.005",
+    "article-title": "A survey on deep learning in medical image analysis",
+    "volume": "42",
+    "author": "Litjens",
+    "year": "2017",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "issue": "3",
+    "key": "2024111706272181900_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "286",
+    "DOI": "10.1002/path.5331",
+    "article-title": "Computational pathology definitions, best practices, and recommendations for regulatory guidance: a white paper from the Digital Pathology Association",
+    "volume": "249",
+    "author": "Abels",
+    "year": "2019",
+    "journal-title": "J Pathol"
+   },
+   {
+    "key": "2024111706272181900_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "7",
+    "DOI": "10.4103/jpi.jpi_64_19",
+    "article-title": "Value of public challenges for the development of pathology deep learning algorithms",
+    "volume": "11",
+    "author": "Hartman",
+    "year": "2020",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "key": "2024111706272181900_bib4",
+    "doi-asserted-by": "crossref",
+    "first-page": "16",
+    "DOI": "10.1038/s41523-020-0154-2",
+    "article-title": "Report on computational assessment of tumor infiltrating lymphocytes from the International Immuno-Oncology Biomarker Working Group",
+    "volume": "6",
+    "author": "Amgad",
+    "year": "2020",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "issue": "108",
+    "key": "2024111706272181900_bib5",
+    "doi-asserted-by": "crossref",
+    "first-page": "108ra113",
+    "DOI": "10.1126/scitranslmed.3002564",
+    "article-title": "Systematic analysis of breast cancer morphology uncovers stromal features associated with survival",
+    "volume": "3",
+    "author": "Beck",
+    "year": "2011",
+    "journal-title": "Sci Transl Med"
+   },
+   {
+    "key": "2024111706272181900_bib6",
+    "first-page": "5338",
+    "article-title": "Concept bottleneck models",
+    "volume-title": "Proc Mach Learn Res",
+    "author": "Koh",
+    "year": "2020"
+   },
+   {
+    "key": "2024111706272181900_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "284",
+    "DOI": "10.1109/ISBI.2008.4540988",
+    "article-title": "Automated gland and nuclei segmentation for grading of prostate and breast cancer histopathology",
+    "volume-title": "2008 5th IEEE International Symposium on Biomedical Imaging: From Nano to Macro",
+    "author": "Naik",
+    "year": "2008"
+   },
+   {
+    "issue": "2",
+    "key": "2024111706272181900_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "317",
+    "DOI": "10.1136/amiajnl-2011-000700",
+    "article-title": "Integrated morphologic analysis for the identification and characterization of disease subtypes",
+    "volume": "19",
+    "author": "Cooper",
+    "year": "2012",
+    "journal-title": "J Am Med Inform Assoc"
+   },
+   {
+    "issue": "10",
+    "key": "2024111706272181900_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "2617",
+    "DOI": "10.1109/TBME.2010.2060338",
+    "article-title": "An integrative approach for in silico glioma research",
+    "volume": "57",
+    "author": "Cooper",
+    "year": "2010",
+    "journal-title": "IEEE Trans Biomed Eng"
+   },
+   {
+    "issue": "4",
+    "key": "2024111706272181900_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "950",
+    "DOI": "10.1016/j.cell.2017.10.014",
+    "article-title": "Comprehensive and integrated genomic characterization of adult soft tissue sarcomas",
+    "volume": "171",
+    "author": "Alexander",
+    "year": "2017",
+    "journal-title": "Cell"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "181",
+    "DOI": "10.1016/j.celrep.2018.03.086",
+    "article-title": "Spatial organization and molecular correlation of tumor-infiltrating lymphocytes using deep learning on pathology images",
+    "volume": "23",
+    "author": "Saltz",
+    "year": "2018",
+    "journal-title": "Cell Rep"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1613",
+    "DOI": "10.1038/s41467-021-21896-9",
+    "article-title": "Human-interpretable image features derived from densely mapped cancer pathology slides predict diverse molecular phenotypes",
+    "volume": "12",
+    "author": "Diao",
+    "year": "2021",
+    "journal-title": "Nat Commun"
+   },
+   {
+    "key": "2024111706272181900_bib13",
+    "first-page": "260",
+    "article-title": "Capturing cellular topology in multi-gigapixel pathology images",
+    "volume-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+    "author": "Lu",
+    "year": "2020"
+   },
+   {
+    "issue": "6",
+    "key": "2024111706272181900_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "763",
+    "DOI": "10.1016/j.humpath.2010.11.008",
+    "article-title": "Pathology graduate medical education (overview from 2006-2010)",
+    "volume": "42",
+    "author": "Alexander",
+    "year": "2011",
+    "journal-title": "Hum Pathol"
+   },
+   {
+    "key": "2024111706272181900_bib15",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1561/9781680832136",
+    "article-title": "Crowdsourcing in computer vision",
+    "author": "Kovashka",
+    "year": "2016"
+   },
+   {
+    "issue": "141",
+    "key": "2024111706272181900_bib16",
+    "doi-asserted-by": "crossref",
+    "first-page": "20170387",
+    "DOI": "10.1098/rsif.2017.0387",
+    "article-title": "Opportunities and obstacles for deep learning in biology and medicine",
+    "volume": "15",
+    "author": "Ching",
+    "year": "2018",
+    "journal-title": "J R Soc Interface"
+   },
+   {
+    "issue": "6",
+    "key": "2024111706272181900_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "e0127470",
+    "DOI": "10.1371/journal.pone.0127470",
+    "article-title": "Medical student research: an integrated mixed-methods systematic review and meta-analysis",
+    "volume": "10",
+    "author": "Amgad",
+    "year": "2015",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "2024111706272181900_bib18",
+    "article-title": "Teacher-student chain for efficient semi-supervised histology image classification",
+    "author": "Shaw",
+    "year": "2020"
+   },
+   {
+    "key": "2024111706272181900_bib19",
+    "first-page": "8533",
+    "article-title": "Robust histopathology image analysis: to label or to synthesize?",
+    "volume": "2019",
+    "author": "Hou",
+    "year": "2019",
+    "journal-title": "Proc IEEE Comput Soc Conf Comput Vis Pattern Recognit"
+   },
+   {
+    "key": "2024111706272181900_bib20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1142/9789814644730_0029",
+    "article-title": "Crowdsourcing image annotation for nucleus detection and segmentation in computational pathology: evaluating experts, automated methods, and the crowd",
+    "author": "Irshad",
+    "year": "2015",
+    "journal-title": "Pac Symp Biocomput"
+   },
+   {
+    "issue": "8",
+    "key": "2024111706272181900_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1301",
+    "DOI": "10.1038/s41591-019-0508-1",
+    "article-title": "Clinical-grade computational pathology using weakly supervised deep learning on whole slide images",
+    "volume": "25",
+    "author": "Campanella",
+    "year": "2019",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "2024111706272181900_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "101771",
+    "DOI": "10.1016/j.media.2020.101771",
+    "article-title": "NuClick: A deep learning framework for interactive segmentation of microscopic images",
+    "volume": "65",
+    "author": "Alemi\u00a0Koohbanani",
+    "year": "2020",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "2024111706272181900_bib23",
+    "doi-asserted-by": "crossref",
+    "first-page": "102337",
+    "DOI": "10.1016/j.media.2021.102337",
+    "article-title": "SAFRON: Stitching Across the Frontier for Generating Colorectal Cancer Histology Images",
+    "volume": "77",
+    "author": "Deshpande",
+    "year": "2022",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "issue": "11",
+    "key": "2024111706272181900_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "3257",
+    "DOI": "10.1109/TMI.2019.2927182",
+    "article-title": "Deep adversarial training for multi-organ nuclei segmentation in histopathology images",
+    "volume": "39",
+    "author": "Mahmood",
+    "year": "2020",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "issue": "10",
+    "key": "2024111706272181900_bib25",
+    "doi-asserted-by": "crossref",
+    "first-page": "2845",
+    "DOI": "10.1109/TMI.2021.3056023",
+    "article-title": "Self-Path: self-supervision for classification of pathology images with limited annotations",
+    "volume": "40",
+    "author": "Koohbanani",
+    "year": "2021",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "2024111706272181900_bib26",
+    "article-title": "A survey of crowdsourcing in medical image analysis",
+    "author": "\u00d8rting",
+    "year": "2019"
+   },
+   {
+    "key": "2024111706272181900_bib27",
+    "article-title": "Fooling the crowd with deep learning-based methods",
+    "author": "Marzahl",
+    "year": "2019"
+   },
+   {
+    "issue": "18",
+    "key": "2024111706272181900_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "3461",
+    "DOI": "10.1093/bioinformatics/btz083",
+    "article-title": "Structured crowdsourcing enables convolutional segmentation of histology images",
+    "volume": "35",
+    "author": "Amgad",
+    "year": "2019",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "key": "2024111706272181900_bib29",
+    "doi-asserted-by": "crossref",
+    "first-page": "101563",
+    "DOI": "10.1016/j.media.2019.101563",
+    "article-title": "Hover-Net: simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "volume": "58",
+    "author": "Graham",
+    "year": "2019",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "issue": "5",
+    "key": "2024111706272181900_bib30",
+    "doi-asserted-by": "crossref",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "article-title": "A multi-organ nucleus segmentation challenge",
+    "volume": "39",
+    "author": "Kumar",
+    "year": "2020",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "2024111706272181900_bib31",
+    "doi-asserted-by": "crossref",
+    "first-page": "234",
+    "DOI": "10.1109/RBME.2016.2515127",
+    "article-title": "Robust nucleus/cell detection and segmentation in digital pathology and microscopy images: a comprehensive review",
+    "volume": "9",
+    "author": "Xing",
+    "year": "2016",
+    "journal-title": "IEEE Rev Biomed Eng"
+   },
+   {
+    "key": "2024111706272181900_bib32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-23937-4_2",
+    "article-title": "PanNuke: an open pan-cancer histology dataset for nuclei instance segmentation and classification",
+    "author": "Gamper",
+    "year": "2019",
+    "journal-title": "Digital Pathology. ECDP 2019"
+   },
+   {
+    "key": "2024111706272181900_bib33",
+    "article-title": "Pannuke dataset extension, insights and baselines",
+    "author": "Gamper",
+    "year": "2020"
+   },
+   {
+    "key": "2024111706272181900_bib34",
+    "doi-asserted-by": "crossref",
+    "first-page": "111",
+    "DOI": "10.1016/j.media.2019.02.012",
+    "article-title": "Predicting breast tumor proliferation from whole-slide images: the TUPAC16 challenge",
+    "volume": "54",
+    "author": "Veta",
+    "year": "2019",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "2024111706272181900_bib35",
+    "doi-asserted-by": "crossref",
+    "first-page": "29",
+    "DOI": "10.4103/2153-3539.186902",
+    "article-title": "Deep learning for digital pathology image analysis: a comprehensive tutorial with selected use cases",
+    "volume": "7",
+    "author": "Janowczyk",
+    "year": "2016",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "key": "2024111706272181900_bib36",
+    "doi-asserted-by": "crossref",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "article-title": "Multi-organ nuclei segmentation and classification challenge",
+    "volume": "39",
+    "author": "Verma",
+    "year": "2020",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "2024111706272181900_bib37",
+    "first-page": "684",
+    "article-title": "Lizard: a large-scale dataset for colonic nuclear instance segmentation and classification",
+    "author": "Graham",
+    "year": "2021",
+    "journal-title": "Proceedings of the IEEE/CVF International Conference on Computer Vision"
+   },
+   {
+    "issue": "12",
+    "key": "2024111706272181900_bib38",
+    "doi-asserted-by": "crossref",
+    "first-page": "3413",
+    "DOI": "10.1109/TMI.2021.3085712",
+    "article-title": "MoNuSAC2020: A Multi-organ Nuclei Segmentation and Classification Challenge",
+    "volume": "40",
+    "author": "Verma",
+    "year": "2021",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "2024111706272181900_bib39",
+    "doi-asserted-by": "crossref",
+    "first-page": "45",
+    "DOI": "10.4103/jpi.jpi_83_20",
+    "article-title": "A pathologist-annotated dataset for validating artificial intelligence: a project description and pilot study",
+    "volume": "12",
+    "author": "Dudgeon",
+    "year": "2021",
+    "journal-title": "J Pathol Inform"
+   },
+   {
+    "issue": "6",
+    "key": "2024111706272181900_bib40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/gigascience/giy065",
+    "article-title": "1399 H&E-stained sentinel lymph node sections of breast cancer patients: the CAMELYON dataset",
+    "volume": "7",
+    "author": "Litjens",
+    "year": "2018",
+    "journal-title": "Gigascience"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib41",
+    "doi-asserted-by": "crossref",
+    "first-page": "185",
+    "DOI": "10.1038/s41597-020-0528-1",
+    "article-title": "Dataset of segmented nuclei in hematoxylin and eosin stained histopathology images of ten cancer types",
+    "volume": "7",
+    "author": "Hou",
+    "year": "2020",
+    "journal-title": "Sci Data"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib42",
+    "doi-asserted-by": "crossref",
+    "first-page": "14588",
+    "DOI": "10.1038/s41598-017-15092-3",
+    "article-title": "Interactive phenotyping of large-scale histology imaging data with HistomicsML",
+    "volume": "7",
+    "author": "Nalisnik",
+    "year": "2017",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "2024111706272181900_bib43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/bioinformatics/btab670",
+    "article-title": "Explainable nucleus classification using Decision Tree Approximation of Learned Embeddings",
+    "author": "Amgad",
+    "year": "2021",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "key": "2024111706272181900_bib44",
+    "first-page": "2961",
+    "article-title": "Mask r-cnn",
+    "volume-title": "Proceedings of the IEEE international conference on computer vision",
+    "author": "He",
+    "year": "2017"
+   },
+   {
+    "issue": "21",
+    "key": "2024111706272181900_bib45",
+    "doi-asserted-by": "crossref",
+    "first-page": "e75",
+    "DOI": "10.1158/0008-5472.CAN-17-0629",
+    "article-title": "The Digital Slide Archive: a software platform for management, integration, and analysis of histology for cancer research",
+    "volume": "77",
+    "author": "Gutman",
+    "year": "2017",
+    "journal-title": "Cancer Res"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib46",
+    "doi-asserted-by": "crossref",
+    "first-page": "20",
+    "DOI": "10.2307/2346806",
+    "article-title": "Maximum likelihood estimation of observer error-rates using the EM algorithm",
+    "volume": "28",
+    "author": "Dawid",
+    "year": "1979",
+    "journal-title": "Appl Stat"
+   },
+   {
+    "issue": "5",
+    "key": "2024111706272181900_bib47",
+    "doi-asserted-by": "crossref",
+    "first-page": "541",
+    "DOI": "10.14778/3055540.3055547",
+    "article-title": "Truth inference in crowdsourcing",
+    "volume": "10",
+    "author": "Zheng",
+    "year": "2017",
+    "journal-title": "Proceedings VLDB Endowment"
+   },
+   {
+    "key": "2024111706272181900_bib48",
+    "doi-asserted-by": "crossref",
+    "first-page": "1665",
+    "DOI": "10.1109/CVPR.2017.181",
+    "article-title": "Simple does it: weakly supervised instance and semantic segmentation",
+    "volume-title": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "author": "Khoreva",
+    "year": "2017"
+   },
+   {
+    "key": "2024111706272181900_bib49",
+    "first-page": "109560M",
+    "article-title": "Joint region and nucleus segmentation for characterization of tumor infiltrating lymphocytes in breast cancer",
+    "volume": "10956",
+    "author": "Amgad",
+    "year": "2019",
+    "journal-title": "Proc SPIE Int Soc Opt Eng"
+   },
+   {
+    "issue": "2",
+    "key": "2024111706272181900_bib50",
+    "doi-asserted-by": "crossref",
+    "first-page": "259",
+    "DOI": "10.1093/annonc/mdu450",
+    "article-title": "The evaluation of tumor-infiltrating lymphocytes (TILs) in breast cancer: recommendations by an International TILs Working Group 2014",
+    "volume": "26",
+    "author": "Salgado",
+    "year": "2015",
+    "journal-title": "Ann Oncol"
+   },
+   {
+    "key": "2024111706272181900_bib51",
+    "doi-asserted-by": "crossref",
+    "first-page": "1107",
+    "DOI": "10.1109/ISBI.2009.5193250",
+    "article-title": "A method for normalizing histology slides for quantitative analysis",
+    "volume-title": "2009 IEEE International Symposium on Biomedical Imaging: From Nano to Macro",
+    "author": "Macenko",
+    "year": "2009"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib52",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "article-title": "A threshold selection method from gray-level histograms",
+    "volume": "9",
+    "author": "Otsu",
+    "year": "1979",
+    "journal-title": "IEEE Trans Syst Man Cybern"
+   },
+   {
+    "key": "2024111706272181900_bib53",
+    "volume-title": "Digital Image Processing",
+    "author": "Gonzalez",
+    "year": "1992"
+   },
+   {
+    "issue": "2",
+    "key": "2024111706272181900_bib54",
+    "doi-asserted-by": "crossref",
+    "first-page": "265",
+    "DOI": "10.1109/TPAMI.2003.1177156",
+    "article-title": "A linear time algorithm for computing exact Euclidean distance transforms of binary images in arbitrary dimensions",
+    "volume": "25",
+    "author": "Maurer",
+    "year": "2003",
+    "journal-title": "IEEE Trans Pattern Anal Mach Intell"
+   },
+   {
+    "key": "2024111706272181900_bib55",
+    "article-title": "Use of watersheds in contour detection",
+    "volume-title": "Proceedings of the International Workshop on Image Processing, Rennes",
+    "author": "Beucher",
+    "year": "1979"
+   },
+   {
+    "issue": "2",
+    "key": "2024111706272181900_bib56",
+    "doi-asserted-by": "crossref",
+    "first-page": "171",
+    "DOI": "10.1016/0165-1684(90)90127-K",
+    "article-title": "Automated basin delineation from digital elevation models using mathematical morphology",
+    "volume": "20",
+    "author": "Soille",
+    "year": "1990",
+    "journal-title": "Signal Process"
+   },
+   {
+    "key": "2024111706272181900_bib57",
+    "doi-asserted-by": "crossref",
+    "article-title": "Crowdsourcing truth inference",
+    "author": "Zheng",
+    "DOI": "10.14778/3055540.3055547"
+   },
+   {
+    "key": "2024111706272181900_bib58",
+    "volume-title": "Content Analysis: An Introduction to its Methodology",
+    "author": "Krippendorff",
+    "year": "1980"
+   },
+   {
+    "key": "2024111706272181900_bib59",
+    "article-title": "Fast Krippendorff",
+    "author": "Castro"
+   },
+   {
+    "key": "2024111706272181900_bib60",
+    "article-title": "Krippendorff alpha",
+    "author": "Grill"
+   },
+   {
+    "issue": "5",
+    "key": "2024111706272181900_bib61",
+    "doi-asserted-by": "crossref",
+    "first-page": "378",
+    "DOI": "10.1037/h0031619",
+    "article-title": "Measuring nominal scale agreement among many raters",
+    "volume": "76",
+    "author": "Fleiss",
+    "year": "1971",
+    "journal-title": "Psychol Bull"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib62",
+    "doi-asserted-by": "crossref",
+    "first-page": "37",
+    "DOI": "10.1177/001316446002000104",
+    "article-title": "A coefficient of agreement for nominal scales",
+    "volume": "20",
+    "author": "Cohen",
+    "year": "1960",
+    "journal-title": "Educ Psychol Meas"
+   },
+   {
+    "issue": "1",
+    "key": "2024111706272181900_bib63",
+    "doi-asserted-by": "crossref",
+    "first-page": "50",
+    "DOI": "10.1214/aoms/1177730491",
+    "article-title": "On a test of whether one of two random variables is stochastically larger than the other",
+    "volume": "18",
+    "author": "Mann",
+    "year": "1947",
+    "journal-title": "Ann Math Stat"
+   },
+   {
+    "key": "2024111706272181900_bib64",
+    "doi-asserted-by": "crossref",
+    "first-page": "196",
+    "DOI": "10.1007/978-1-4612-4380-9_16",
+    "article-title": "Individual comparisons by ranking methods",
+    "volume-title": "Breakthroughs in Statistics: Methodology and Distribution",
+    "author": "Wilcoxon",
+    "year": "1992"
+   },
+   {
+    "key": "2024111706272181900_bib65",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2018.2820199",
+    "article-title": "Whole-slide mitosis detection in H&E breast histology using PHH3 as a reference to train distilled stain-invariant convolutional networks",
+    "author": "Tellez",
+    "year": "2018",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "2024111706272181900_bib66",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Amgad M, Atteya LA, Hussein H, et al. \u00a0Supporting data for \u201cNuCLS: a scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer.\u201d. GigaScience Database. 2022. 10.5524/102207.",
+    "DOI": "10.1093/gigascience/giac037"
+   }
+  ],
+  "container-title": [
+   "GigaScience"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giac037/60705325/giac037.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giac037/60705325/giac037.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     17
+    ]
+   ],
+   "date-time": "2024-11-17T06:30:50Z",
+   "timestamp": 1731825050000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://academic.oup.com/gigascience/article/doi/10.1093/gigascience/giac037/6586817"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "references-count": 66,
+  "URL": "https://doi.org/10.1093/gigascience/giac037",
+  "relation": {},
+  "ISSN": [
+   "2047-217X"
+  ],
+  "issn-type": [
+   {
+    "value": "2047-217X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published-other": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "article-number": "giac037"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4280494974",
+  "title": "NuCLS: A scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer",
+  "publication_year": 2022,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giac037/43733435/giac037.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1093/gigascience/giac037",
+   "doi": "https://doi.org/10.1093/gigascience/giac037",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1093/gigascience/giac037",
+   "pdf_url": "https://academic.oup.com/gigascience/article-pdf/doi/10.1093/gigascience/giac037/43733435/giac037.pdf",
+   "source": {
+    "id": "https://openalex.org/S2735135405",
+    "display_name": "GigaScience",
+    "issn_l": "2047-217X",
+    "issn": [
+     "2047-217X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310311647",
+    "host_organization_name": "University of Oxford",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "GigaScience",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4280494974",
+   "doi": "https://doi.org/10.1093/gigascience/giac037",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/35579553"
+  },
+  "type": "article",
+  "cited_by_count": 136
+ },
+ "europepmc": {
+  "pmid": "35579553",
+  "pmcid": "PMC9112766",
+  "title": "NuCLS: A scalable crowdsourcing approach and dataset for nucleus classification and segmentation in breast cancer.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2022",
+  "journalInfo": {
+   "volume": "11",
+   "journalIssueId": 3360989,
+   "dateOfPublication": "2022 May",
+   "monthOfPublication": 5,
+   "yearOfPublication": 2022,
+   "journal": {
+    "medlineAbbreviation": "Gigascience",
+    "title": "GigaScience",
+    "essn": "2047-217X",
+    "issn": "2047-217X",
+    "isoabbreviation": "Gigascience",
+    "nlmid": "101596872"
+   },
+   "printPublicationDate": "2022-05-01"
+  }
+ }
+}

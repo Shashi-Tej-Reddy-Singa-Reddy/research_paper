@@ -1,0 +1,1394 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     25
+    ]
+   ],
+   "date-time": "2026-09-25T06:31:39Z",
+   "timestamp": 1790317899412,
+   "version": "4.1.0"
+  },
+  "reference-count": 84,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2023-08-01T00:00:00Z",
+     "timestamp": 1690848000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001807",
+    "name": "FAPESP",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2022/03020-1"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2022/03020-1"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001807",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100002322",
+    "name": "CAPES",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100002322",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003593",
+    "name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "3136432021-0"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "3136432021-0"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003593",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003593",
+    "name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "4309652018-4"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "4309652018-4"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003593",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100003593",
+    "name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "3114042021-9"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "3114042021-9"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100003593",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100004901",
+    "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Pesquisa do Estado de Minas Gerais",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "-00578-18"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "-00578-18"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100004901",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100004901",
+    "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Pesquisa do Estado de Minas Gerais",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "1575210"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "1575210"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100004901",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Biomedical Signal Processing and Control"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.bspc.2023.104978",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     27
+    ]
+   ],
+   "date-time": "2023-04-27T13:13:15Z",
+   "timestamp": 1682601195000
+  },
+  "page": "104978",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 16,
+  "special_numbering": "C",
+  "title": [
+   "A stain color normalization with robust dictionary learning for breast cancer histological images processing"
+  ],
+  "prefix": "10.1016",
+  "volume": "85",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-9291-8892",
+    "authenticated-orcid": false,
+    "given": "Tha\u00edna A. Azevedo",
+    "family": "Tosta",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2944-1646",
+    "authenticated-orcid": false,
+    "given": "Andr\u00e9 Dias",
+    "family": "Freitas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2650-3960",
+    "authenticated-orcid": false,
+    "given": "Paulo Rog\u00e9rio",
+    "family": "de Faria",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Leandro Alves",
+    "family": "Neves",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4635-5037",
+    "authenticated-orcid": false,
+    "given": "Alessandro Santana",
+    "family": "Martins",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marcelo Zanchetta",
+    "family": "do Nascimento",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.bspc.2023.104978_b1",
+    "series-title": "Estimativa 2020 \u2013 Incid\u00eancia de C\u00e2ncer no Brasil",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b2",
+    "series-title": "American Society of Clinical Oncology Educational Book, Vol. 38",
+    "first-page": "451",
+    "article-title": "Breast Cancer in Latin America: a map of the disease in the region",
+    "author": "Cazap",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b3",
+    "series-title": "International Symposium on Medical Information Processing and Analysis, Vol. 9681",
+    "article-title": "Unsupervised color normalisation for H and E stained histopathology image analysis",
+    "author": "Celis",
+    "year": "2015"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.bspc.2023.104978_b4",
+    "doi-asserted-by": "crossref",
+    "first-page": "78",
+    "DOI": "10.1109/MSP.2014.2346443",
+    "article-title": "Automated histology analysis: Opportunities for signal processing",
+    "volume": "32",
+    "author": "McCann",
+    "year": "2014",
+    "journal-title": "IEEE Signal Process. Mag."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b5",
+    "series-title": "2009 IEEE International Symposium on Biomedical Imaging: From Nano to Macro",
+    "first-page": "1107",
+    "article-title": "A method for normalizing histology slides for quantitative analysis",
+    "author": "Macenko",
+    "year": "2009"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.bspc.2023.104978_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1862",
+    "DOI": "10.1109/TBME.2015.2405791",
+    "article-title": "A complete color normalization approach to histopathology images using color cues computed from saturation-weighted statistics",
+    "volume": "62",
+    "author": "Li",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b7",
+    "series-title": "Theory and Practice of Histological Techniques",
+    "author": "Suvarna",
+    "year": "2013"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b8",
+    "doi-asserted-by": "crossref",
+    "first-page": "319",
+    "DOI": "10.1111/j.1365-2818.2011.03579.x",
+    "article-title": "Digitally adjusting chromogenic dye proportions in brightfield microscopy images",
+    "volume": "245",
+    "author": "Bilgin",
+    "year": "2012",
+    "journal-title": "J. Microsc."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.bspc.2023.104978_b9",
+    "doi-asserted-by": "crossref",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "article-title": "A nonlinear mapping approach to stain normalization in digital histopathology images using image-specific color deconvolution",
+    "volume": "61",
+    "author": "Khan",
+    "year": "2014",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "issue": "17",
+    "key": "10.1016/j.bspc.2023.104978_b10",
+    "article-title": "Empirical comparison of color normalization methods for epithelial-stromal classification in H and E images",
+    "volume": "7",
+    "author": "Sethi",
+    "year": "2016",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b11",
+    "doi-asserted-by": "crossref",
+    "first-page": "58",
+    "DOI": "10.1007/978-3-642-15948-0_8",
+    "article-title": "Appearance normalization of histology slides",
+    "volume": "6357",
+    "author": "Niethammer",
+    "year": "2010",
+    "journal-title": "Mach. Learn. Med. Imaging"
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.bspc.2023.104978_b12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1962",
+    "DOI": "10.1109/TMI.2016.2529665",
+    "article-title": "Structure-preserving color normalization and sparse stain separation for histological images",
+    "volume": "35",
+    "author": "Vahadane",
+    "year": "2016",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.bspc.2023.104978_b13",
+    "doi-asserted-by": "crossref",
+    "first-page": "528",
+    "DOI": "10.1118/1.4939130",
+    "article-title": "A method for normalizing pathology images to improve feature extraction for quantitative pathology",
+    "volume": "43",
+    "author": "Tam",
+    "year": "2016",
+    "journal-title": "Med. Phys."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b14",
+    "doi-asserted-by": "crossref",
+    "first-page": "118",
+    "DOI": "10.1016/j.artmed.2018.10.004",
+    "article-title": "Computational normalization of H&E-stained histological images: Progress, challenges and future potential",
+    "volume": "95",
+    "author": "Tosta",
+    "year": "2019",
+    "journal-title": "Artif. Intell. Med."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b15",
+    "series-title": "Medical Imaging 2017: Digital Pathology, Vol. 10140",
+    "article-title": "Color normalization of histology slides using graph regularized sparse nmf",
+    "author": "Sha",
+    "year": "2017"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b16",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1371/journal.pone.0174489",
+    "article-title": "An alternative reference space for H&E color normalization",
+    "volume": "12",
+    "author": "Zarella",
+    "year": "2017",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b17",
+    "doi-asserted-by": "crossref",
+    "first-page": "50",
+    "DOI": "10.1016/j.compmedimag.2016.05.003",
+    "article-title": "Stain normalization using sparse autoencoders (StaNoSA): application to digital pathology",
+    "volume": "57",
+    "author": "Janowczyk",
+    "year": "2017",
+    "journal-title": "Comput. Med. Imaging Graph."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "792",
+    "DOI": "10.1109/TMI.2017.2781228",
+    "article-title": "Adversarial stain transfer for histopathology image analysis",
+    "volume": "37",
+    "author": "BenTaieb",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b19",
+    "series-title": "2018 IEEE Symposium Series on Computational Intelligence",
+    "first-page": "1254",
+    "article-title": "Staining of histopathology slides using image style transfer algorithm",
+    "author": "Ganesh",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b20",
+    "series-title": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
+    "first-page": "640",
+    "article-title": "Colorization of H&E stained tissue using deep learning",
+    "author": "Samsi",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b21",
+    "series-title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+    "first-page": "274",
+    "article-title": "Deep convolutional Gaussian mixture model for stain-color normalization of histopathological images",
+    "author": "Zanjani",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b22",
+    "series-title": "International Symposium on Biomedical Imaging",
+    "first-page": "573",
+    "article-title": "Stain normalization of histopathology images using generative adversarial networks",
+    "author": "Zanjani",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b23",
+    "series-title": "2019 Ieee 16th International Symposium on Biomedical Imaging (Isbi 2019)",
+    "first-page": "953",
+    "article-title": "Staingan: Stain style transfer for digital histological images",
+    "author": "Shaban",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b24",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fmed.2019.00193",
+    "article-title": "A high-performance system for robust stain normalization of whole-slide images in histopathology",
+    "volume": "6",
+    "author": "Anghel",
+    "year": "2019",
+    "journal-title": "Front. Med."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "28982",
+    "DOI": "10.1109/ACCESS.2019.2894791",
+    "article-title": "Novel color normalization method for Hematoxylin & Eosin stained histopathology images",
+    "volume": "7",
+    "author": "Roy",
+    "year": "2019",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.bspc.2023.104978_b26",
+    "doi-asserted-by": "crossref",
+    "first-page": "34",
+    "DOI": "10.1109/38.946629",
+    "article-title": "Color transfer between images",
+    "volume": "21",
+    "author": "Reinhard",
+    "year": "2001",
+    "journal-title": "IEEE Comput. Graph. Appl."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b27",
+    "series-title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+    "first-page": "694",
+    "article-title": "Enhanced cycle-consistent generative adversarial network for color normalization of H&E stained images",
+    "author": "Zhou",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b28",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2019.101544",
+    "article-title": "Quantifying the effects of data augmentation and stain color normalization in convolutional neural networks for computational pathology",
+    "volume": "58",
+    "author": "Tellez",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b29",
+    "doi-asserted-by": "crossref",
+    "first-page": "107",
+    "DOI": "10.1016/j.cmpb.2019.01.008",
+    "article-title": "Adaptive color deconvolution for histological WSI normalization",
+    "volume": "170",
+    "author": "Zheng",
+    "year": "2019",
+    "journal-title": "Comput. Methods Programs Biomed."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.bspc.2023.104978_b30",
+    "doi-asserted-by": "crossref",
+    "first-page": "1735",
+    "DOI": "10.1109/TMI.2019.2956944",
+    "article-title": "Circular clustering in fuzzy approximation spaces for color normalization of histological images",
+    "volume": "39",
+    "author": "Maji",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b31",
+    "doi-asserted-by": "crossref",
+    "first-page": "267",
+    "DOI": "10.1016/j.neucom.2020.04.008",
+    "article-title": "StainCNNs: An efficient stain feature learning method",
+    "volume": "406",
+    "author": "Lei",
+    "year": "2020",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b32",
+    "first-page": "1",
+    "article-title": "Dual stage normalization approach towards classification of breast cancer",
+    "author": "Aswathy",
+    "year": "2020",
+    "journal-title": "IETE J. Res."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b33",
+    "doi-asserted-by": "crossref",
+    "first-page": "2339",
+    "DOI": "10.1007/s11042-019-08262-0",
+    "article-title": "A hybrid approach for stain normalisation in digital histopathological images",
+    "volume": "79",
+    "author": "Bukenya",
+    "year": "2020",
+    "journal-title": "Multimedia Tools Appl."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b34",
+    "series-title": "Machine Learning for Medical Image Reconstruction: Third International Workshop, MLMIR 2020, Held in Conjunction with MICCAI 2020, Lima, Peru, October 8, 2020, Proceedings 3",
+    "first-page": "153",
+    "article-title": "Stain style transfer of histopathology images via structure-preserved generative learning",
+    "author": "Liang",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b35",
+    "series-title": "2020 International Conference on Machine Vision and Image Processing",
+    "first-page": "1",
+    "article-title": "Pix2pix-based stain-to-stain translation: A solution for robust stain normalization in histopathology images analysis",
+    "author": "Salehi",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b36",
+    "series-title": "2020 IEEE International Conference on Image Processing",
+    "first-page": "360",
+    "article-title": "Disentangled representation learning based multidomain stain normalization for histological images",
+    "author": "Xiang",
+    "year": "2020"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.bspc.2023.104978_b37",
+    "doi-asserted-by": "crossref",
+    "first-page": "337",
+    "DOI": "10.1109/JBHI.2020.2983206",
+    "article-title": "Stain standardization capsule for application-driven histopathological image normalization",
+    "volume": "25",
+    "author": "Zheng",
+    "year": "2020",
+    "journal-title": "IEEE J. Biomed. Health Inf."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.bspc.2023.104978_b38",
+    "doi-asserted-by": "crossref",
+    "first-page": "3355",
+    "DOI": "10.1109/TMI.2020.2992108",
+    "article-title": "Class-agnostic weighted normalization of staining in histopathology images using a spatially constrained mixture model",
+    "volume": "39",
+    "author": "Shafiei",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b39",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cmpb.2020.105506",
+    "article-title": "Stain Color Adaptive Normalization (SCAN) algorithm: Separation and standardization of histological stains in digital pathology",
+    "volume": "193",
+    "author": "Salvi",
+    "year": "2020",
+    "journal-title": "Comput. Methods Programs Biomed."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b40",
+    "first-page": "1",
+    "article-title": "A new complete color normalization method for H&E stained histopatholgical images",
+    "author": "Vijh",
+    "year": "2021",
+    "journal-title": "Appl. Intell."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b41",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compmedimag.2021.101901",
+    "article-title": "Retinex model based stain normalization technique for whole slide image analysis",
+    "volume": "90",
+    "author": "Hoque",
+    "year": "2021",
+    "journal-title": "Comput. Med. Imaging Graph."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b42",
+    "series-title": "2021 IEEE 18th International Symposium on Biomedical Imaging",
+    "first-page": "1563",
+    "article-title": "Fast, self supervised, fully convolutional color normalization of h&e stained images",
+    "author": "Patil",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b43",
+    "series-title": "International Conference on Pattern Recognition",
+    "first-page": "120",
+    "article-title": "Self-attentive adversarial stain normalization",
+    "author": "Shrivastava",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b44",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2021.102004",
+    "article-title": "Residual cyclegan for robust domain transformation of histopathological tissue slides",
+    "volume": "70",
+    "author": "de Bel",
+    "year": "2021",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b45",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2021: 24th International Conference, Strasbourg, France, September 27\u2013October 1, 2021, Proceedings, Part VIII 24",
+    "first-page": "581",
+    "article-title": "Semi-supervised adversarial learning for stain normalisation in histopathology images",
+    "author": "Cong",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b46",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3389/fmed.2021.746307",
+    "article-title": "Stainnet: a fast and robust stain normalization network",
+    "volume": "8",
+    "author": "Kang",
+    "year": "2021",
+    "journal-title": "Front. Med."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b47",
+    "series-title": "Medical Imaging 2021: Digital Pathology, Vol. 11603",
+    "first-page": "263",
+    "article-title": "Multiple-datasets and multiple-label based color normalization in histopathology with cGAN",
+    "author": "Ke",
+    "year": "2021"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.bspc.2023.104978_b48",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1186/s13000-021-01126-y",
+    "article-title": "Normalization of HE-stained histological images using cycle consistent generative adversarial networks",
+    "volume": "16",
+    "author": "Runz",
+    "year": "2021",
+    "journal-title": "Diagn. Pathol."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b49",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.cmpb.2020.105815",
+    "article-title": "Style transfer strategy for developing a generalizable deep learning application in digital pathology",
+    "volume": "198",
+    "author": "Shin",
+    "year": "2021",
+    "journal-title": "Comput. Methods Programs Biomed."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b50",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102580",
+    "article-title": "Colour adaptive generative networks for stain normalisation of histopathology images",
+    "volume": "82",
+    "author": "Cong",
+    "year": "2022",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.bspc.2023.104978_b51",
+    "doi-asserted-by": "crossref",
+    "first-page": "288",
+    "DOI": "10.3390/app12010288",
+    "article-title": "SA-GAN: stain acclimation generative adversarial network for histopathology image analysis",
+    "volume": "12",
+    "author": "Kausar",
+    "year": "2022",
+    "journal-title": "Appl. Sci."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.bspc.2023.104978_b52",
+    "doi-asserted-by": "crossref",
+    "first-page": "202",
+    "DOI": "10.3390/jimaging8070202",
+    "article-title": "StainCUT: Stain normalization with contrastive learning",
+    "volume": "8",
+    "author": "Guti\u00e9rrez P\u00e9rez",
+    "year": "2022",
+    "journal-title": "J. Imaging"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b53",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2022.106335",
+    "article-title": "Stain normalization using score-based diffusion model through stain separation and overlapped moving window patch strategies",
+    "volume": "152",
+    "author": "Jeong",
+    "year": "2023",
+    "journal-title": "Comput. Biol. Med."
+   },
+   {
+    "issue": "1\u20134",
+    "key": "10.1016/j.bspc.2023.104978_b54",
+    "first-page": "191",
+    "article-title": "Abnormal breast detection in mammogram images by feed-forward neural network trained by Jaya algorithm",
+    "volume": "151",
+    "author": "Wang",
+    "year": "2017",
+    "journal-title": "Fund. Inform."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.bspc.2023.104978_b55",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.ipm.2020.102439",
+    "article-title": "Improved breast cancer classification through combining graph convolutional network and convolutional neural network",
+    "volume": "58",
+    "author": "Zhang",
+    "year": "2021",
+    "journal-title": "Inf. Process. Manage."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.bspc.2023.104978_b56",
+    "doi-asserted-by": "crossref",
+    "first-page": "051213",
+    "DOI": "10.1117/1.JEI.27.5.051213",
+    "article-title": "Effective histopathological image area reduction method for real-time applications",
+    "volume": "27",
+    "author": "\u00d6zt\u00fcrk",
+    "year": "2018",
+    "journal-title": "J. Electron. Imaging"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b57",
+    "doi-asserted-by": "crossref",
+    "first-page": "234",
+    "DOI": "10.1002/ima.22309",
+    "article-title": "Cell-type based semantic segmentation of histopathological images using deep convolutional neural networks",
+    "volume": "29",
+    "author": "\u00d6zt\u00fcrk",
+    "year": "2019",
+    "journal-title": "Int. J. Imaging Syst. Technol."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b58",
+    "doi-asserted-by": "crossref",
+    "first-page": "299",
+    "DOI": "10.1016/j.compeleceng.2019.04.012",
+    "article-title": "HIC-net: A deep convolutional neural network model for classification of histopathological breast images",
+    "volume": "76",
+    "author": "\u00d6zt\u00fcrk",
+    "year": "2019",
+    "journal-title": "Comput. Electr. Eng."
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.bspc.2023.104978_b59",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1371/journal.pone.0114885",
+    "article-title": "Computational pathology to discriminate benign from malignant intraductal proliferations of the breast",
+    "volume": "9",
+    "author": "Dong",
+    "year": "2014",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b60",
+    "series-title": "IEEE International Conference on Image Processing",
+    "article-title": "Evaluation and benchmark for biological image segmentation",
+    "author": "Gelasca",
+    "year": "2008"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.bspc.2023.104978_b61",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1145/3347711",
+    "article-title": "How complex is your classification problem? A survey on measuring classification complexity",
+    "volume": "52",
+    "author": "Lorena",
+    "year": "2019",
+    "journal-title": "ACM Comput. Surv."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b62",
+    "series-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition",
+    "first-page": "415",
+    "article-title": "Online robust dictionary learning",
+    "author": "Lu",
+    "year": "2013"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b63",
+    "series-title": "Histopathology Techniques and its Management",
+    "author": "Nayak",
+    "year": "2017"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.bspc.2023.104978_b64",
+    "doi-asserted-by": "crossref",
+    "first-page": "1455",
+    "DOI": "10.1109/TBME.2015.2496264",
+    "article-title": "A dataset for breast cancer histopathological image classification",
+    "volume": "63",
+    "author": "Spanhol",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b65",
+    "series-title": "International Conference on Medical Image Computing and Computer-Assisted Intervention, Vol. 4191",
+    "first-page": "504",
+    "article-title": "A boosting cascade for automated detection of prostate cancer from digitized histology",
+    "author": "Doyle",
+    "year": "2006"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b66",
+    "doi-asserted-by": "crossref",
+    "first-page": "338",
+    "DOI": "10.1007/s10278-007-9044-5",
+    "article-title": "Information entropy measure for evaluation of image quality",
+    "volume": "21",
+    "author": "Tsai",
+    "year": "2008",
+    "journal-title": "J. Digit. Imaging"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b67",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compmedimag.2019.101646",
+    "article-title": "Unsupervised method for normalization of hematoxylin-eosin stain in histological images",
+    "volume": "77",
+    "author": "Tosta",
+    "year": "2019",
+    "journal-title": "Comput. Med. Imaging Graph."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b68",
+    "series-title": "2009 World Congress on Nature & Biologically Inspired Computing (NaBIC)",
+    "first-page": "210",
+    "article-title": "Cuckoo search via L\u00e9vy flights",
+    "author": "Yang",
+    "year": "2009"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.bspc.2023.104978_b69",
+    "doi-asserted-by": "crossref",
+    "first-page": "1286",
+    "DOI": "10.1016/j.isatra.2014.04.007",
+    "article-title": "Cuckoo search algorithm based satellite image contrast and brightness enhancement using DWT\u2013SVD",
+    "volume": "53",
+    "author": "Bhandari",
+    "year": "2014",
+    "journal-title": "ISA Trans."
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.bspc.2023.104978_b70",
+    "doi-asserted-by": "crossref",
+    "first-page": "8707",
+    "DOI": "10.1016/j.eswa.2015.07.025",
+    "article-title": "Tsallis entropy based multilevel thresholding for colored satellite image segmentation using evolutionary algorithms",
+    "volume": "42",
+    "author": "Bhandari",
+    "year": "2015",
+    "journal-title": "Expert Syst. Appl."
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.bspc.2023.104978_b71",
+    "doi-asserted-by": "crossref",
+    "first-page": "4723",
+    "DOI": "10.1109/TIT.2009.2027527",
+    "article-title": "Comparing measures of sparsity",
+    "volume": "55",
+    "author": "Hurley",
+    "year": "2009",
+    "journal-title": "IEEE Trans. Inform. Theory"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.bspc.2023.104978_b72",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "article-title": "A threshold selection method from gray-level histograms",
+    "volume": "9",
+    "author": "Otsu",
+    "year": "1979",
+    "journal-title": "IEEE Trans. Syst. Man Cybern."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b73",
+    "doi-asserted-by": "crossref",
+    "first-page": "209",
+    "DOI": "10.1109/LSP.2012.2227726",
+    "article-title": "Making a completely blind image quality analyzer",
+    "volume": "20",
+    "author": "Mittal",
+    "year": "2012",
+    "journal-title": "IEEE Signal Process. Lett."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.bspc.2023.104978_b74",
+    "doi-asserted-by": "crossref",
+    "first-page": "3337",
+    "DOI": "10.3390/cancers12113337",
+    "article-title": "Experimental assessment of color deconvolution and color normalization for automated classification of histology images stained with hematoxylin and eosin",
+    "volume": "12",
+    "author": "Bianconi",
+    "year": "2020",
+    "journal-title": "Cancers"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b75",
+    "series-title": "Stain normalisation toolbox",
+    "author": "Khan",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b76",
+    "series-title": "Proceedings of the IEEE International Conference on Computer Vision",
+    "first-page": "2223",
+    "article-title": "Unpaired image-to-image translation using cycle-consistent adversarial networks",
+    "author": "Zhu",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b77",
+    "series-title": "2016 International Joint Conference on Neural Networks",
+    "first-page": "2560",
+    "article-title": "Breast cancer histopathological image classification using convolutional neural networks",
+    "author": "Spanhol",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b78",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.artmed.2022.102420",
+    "article-title": "CycleGAN for virtual stain transfer: Is seeing really believing?",
+    "volume": "133",
+    "author": "Vasiljevi\u0107",
+    "year": "2022",
+    "journal-title": "Artif. Intell. Med."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b79",
+    "series-title": "2017 IEEE 14th International Symposium on Biomedical Imaging (ISBI 2017)",
+    "first-page": "152",
+    "article-title": "Architectural patterns for differential diagnosis of proliferative breast lesions from histopathological images",
+    "author": "Nguyen",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b80",
+    "series-title": "IOP Conference Series: Earth and Environmental Science, Vol. 440",
+    "article-title": "Breast tumors multi-classification study based on histopathological images with radiomics approach",
+    "author": "Zhao",
+    "year": "2020"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.bspc.2023.104978_b81",
+    "doi-asserted-by": "crossref",
+    "first-page": "2141",
+    "DOI": "10.1109/TMI.2016.2550620",
+    "article-title": "Automated detection of DCIS in whole-slide H&E stained breast histopathology images",
+    "volume": "35",
+    "author": "Bejnordi",
+    "year": "2016",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.bspc.2023.104978_b82",
+    "doi-asserted-by": "crossref",
+    "first-page": "528",
+    "DOI": "10.3390/diagnostics11030528",
+    "article-title": "Conventional machine learning versus deep learning for magnification dependent histopathological breast cancer image classification: A comparative study with visual explanation",
+    "volume": "11",
+    "author": "Boumaraf",
+    "year": "2021",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b83",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compbiomed.2020.103954",
+    "article-title": "Breast cancer detection from biopsy images using nucleus guided transfer learning and belief based fusion",
+    "volume": "124",
+    "author": "George",
+    "year": "2020",
+    "journal-title": "Comput. Biol. Med."
+   },
+   {
+    "key": "10.1016/j.bspc.2023.104978_b84",
+    "series-title": "2018 International Symposium on Fundamentals of Electrical Engineering",
+    "first-page": "1",
+    "article-title": "Convolution kernel size effect on convolutional neural network in histopathological image processing applications",
+    "author": "\u00d6zt\u00fcrk",
+    "year": "2018"
+   }
+  ],
+  "container-title": [
+   "Biomedical Signal Processing and Control"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1746809423004111?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1746809423004111?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     15
+    ]
+   ],
+   "date-time": "2026-05-15T06:04:58Z",
+   "timestamp": 1778825098000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1746809423004111"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "references-count": 84,
+  "alternative-id": [
+   "S1746809423004111"
+  ],
+  "URL": "https://doi.org/10.1016/j.bspc.2023.104978",
+  "relation": {},
+  "ISSN": [
+   "1746-8094"
+  ],
+  "issn-type": [
+   {
+    "value": "1746-8094",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "A stain color normalization with robust dictionary learning for breast cancer histological images processing",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Biomedical Signal Processing and Control",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.bspc.2023.104978",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2023 Elsevier Ltd. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "104978"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4367175852",
+  "title": "A stain color normalization with robust dictionary learning for breast cancer histological images processing",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "http://doi.org/10.1016/j.bspc.2023.104978",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:repositorio.unesp.br:11449/248749",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://doi.org/10.1016/j.bspc.2023.104978",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306402641",
+    "display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Cient\u00edficas)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4383465926",
+    "host_organization_name": "LA Referencia",
+    "host_organization_lineage": [
+     "https://openalex.org/I4383465926"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "instacron:UNESP",
+   "raw_type": "info:eu-repo/semantics/publishedVersion"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4367175852",
+   "doi": "https://doi.org/10.1016/j.bspc.2023.104978"
+  },
+  "type": "article",
+  "cited_by_count": 18
+ },
+ "europepmc": {
+  "pmid": null,
+  "pmcid": null,
+  "title": null,
+  "isOpenAccess": null,
+  "inEPMC": null,
+  "pubYear": null,
+  "journalInfo": null
+ }
+}

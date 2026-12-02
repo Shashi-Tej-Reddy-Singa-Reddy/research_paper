@@ -1,0 +1,1172 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     30
+    ]
+   ],
+   "date-time": "2026-09-30T09:33:41Z",
+   "timestamp": 1790760821135,
+   "version": "4.1.0"
+  },
+  "reference-count": 79,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       11,
+       22
+      ]
+     ],
+     "date-time": "2023-11-22T00:00:00Z",
+     "timestamp": 1700611200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       11,
+       22
+      ]
+     ],
+     "date-time": "2023-11-22T00:00:00Z",
+     "timestamp": 1700611200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Universiti Tunku Abdul Rahman Research Fund",
+    "award": [
+     "IPSR/RMC/UTARRF/2022-C1/H01"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "IPSR/RMC/UTARRF/2022-C1/H01"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Universiti Tunku Abdul Rahman Research Fund",
+    "award": [
+     "IPSR/RMC/UTARRF/2022-C1/H01"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "IPSR/RMC/UTARRF/2022-C1/H01"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Universiti Tunku Abdul Rahman Research Fund",
+    "award": [
+     "IPSR/RMC/UTARRF/2022-C1/H01"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "IPSR/RMC/UTARRF/2022-C1/H01"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Universiti Tunku Abdul Rahman Research Fund",
+    "award": [
+     "IPSR/RMC/UTARRF/2022-C1/H01"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "IPSR/RMC/UTARRF/2022-C1/H01"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title><jats:p>Debates persist regarding the impact of Stain Normalization (SN) on recent breast cancer histopathological studies. While some studies propose no influence on classification outcomes, others argue for improvement. This study aims to assess the efficacy of SN in breast cancer histopathological classification, specifically focusing on Invasive Ductal Carcinoma (IDC) grading using Convolutional Neural Networks (CNNs). The null hypothesis asserts that SN has no effect on the accuracy of CNN-based IDC grading, while the alternative hypothesis suggests the contrary. We evaluated six SN techniques, with five templates selected as target images for the conventional SN techniques. We also utilized seven ImageNet pre-trained CNNs for IDC grading. The performance of models trained with and without SN was compared to discern the influence of SN on classification outcomes. The analysis unveiled a<jats:italic>p</jats:italic>-value of 0.11, indicating no statistically significant difference in Balanced Accuracy Scores between models trained with StainGAN-normalized images, achieving a score of 0.9196 (the best-performing SN technique), and models trained with non-normalized images, which scored 0.9308. As a result, we did not reject the null hypothesis, indicating that we found no evidence to support a significant discrepancy in effectiveness between stain-normalized and non-normalized datasets for IDC grading tasks. This study demonstrates that SN has a limited impact on IDC grading, challenging the assumption of performance enhancement through SN.</jats:p>",
+  "DOI": "10.1038/s41598-023-46619-6",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     22
+    ]
+   ],
+   "date-time": "2023-11-22T17:02:08Z",
+   "timestamp": 1700672528000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 35,
+  "title": [
+   "Evaluating the effectiveness of stain normalization techniques in automated grading of invasive ductal carcinoma histopathological images"
+  ],
+  "prefix": "10.1038",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Wingates",
+    "family": "Voon",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yan Chai",
+    "family": "Hum",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yee Kai",
+    "family": "Tee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wun-She",
+    "family": "Yap",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Humaira",
+    "family": "Nisar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hamam",
+    "family": "Mokayed",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Neha",
+    "family": "Gupta",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Khin Wee",
+    "family": "Lai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     22
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "46619_CR1",
+    "doi-asserted-by": "crossref",
+    "first-page": "109",
+    "DOI": "10.4103/2231-4040.72251",
+    "volume": "1",
+    "author": "GN Sharma",
+    "year": "2010",
+    "unstructured": "Sharma, G. N., Dave, R., Sanadya, J., Sharma, P. & Sharma, K. K. Various types and management of breast cancer: An overview. J. Adv. Pharm. Technol. Res. 1, 109\u2013126 (2010).",
+    "journal-title": "J. Adv. Pharm. Technol. Res."
+   },
+   {
+    "key": "46619_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "2142",
+    "DOI": "10.1002/1097-0142(19911115)68:10<2142::AID-CNCR2820681010>3.0.CO;2-D",
+    "volume": "68",
+    "author": "DE Henson",
+    "year": "1991",
+    "unstructured": "Henson, D. E., Ries, L., Freedman, L. S. & Carriaga, M. Relationship among outcome, stage of disease, and histologic grade for 22,616 cases of breast cancer. The basis for a prognostic index. Cancer 68, 2142\u20132149 (1991).",
+    "journal-title": "Cancer"
+   },
+   {
+    "key": "46619_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "88",
+    "DOI": "10.1136/jcp.55.2.88",
+    "volume": "55",
+    "author": "S Frkovic-Grazio",
+    "year": "2002",
+    "unstructured": "Frkovic-Grazio, S. & Bracko, M. Long term prognostic value of Nottingham histological grade and its components in early (pT1n0m0) breast carcinoma. J. Clin. Pathol. 55, 88\u201392 (2002).",
+    "journal-title": "J. Clin. Pathol."
+   },
+   {
+    "key": "46619_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "1048",
+    "DOI": "10.5858/arpa.2013-0435-OA",
+    "volume": "138",
+    "author": "AM Schwartz",
+    "year": "2014",
+    "unstructured": "Schwartz, A. M., Henson, D. E., Chen, D. & Rajamarthandan, S. Histologic grade remains a prognostic factor for breast cancer regardless of the number of positive lymph nodes and tumor size: A study of 161 708 cases of breast cancer from the SEER program. Arch. Pathol. Lab. Med. 138, 1048\u20131052 (2014).",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "46619_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "2607",
+    "DOI": "10.1186/bcr2607",
+    "volume": "12",
+    "author": "EA Rakha",
+    "year": "2010",
+    "unstructured": "Rakha, E. A. et al. Breast cancer prognostic classification in the molecular era: The role of histological grade. Breast Cancer Res. 12, 2607 (2010).",
+    "journal-title": "Breast Cancer Res."
+   },
+   {
+    "key": "46619_CR6",
+    "unstructured": "Johns Hopkins University. Staging and Grade - Breast Pathology (Johns Hopkins Pathology, 2021). https://pathology.jhu.edu/breast/staging-grade/."
+   },
+   {
+    "key": "46619_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "538",
+    "DOI": "10.1016/j.cmpb.2011.12.007",
+    "volume": "107",
+    "author": "L He",
+    "year": "2012",
+    "unstructured": "He, L., Long, L. R., Antani, S. & Thoma, G. R. Histology image analysis for carcinoma detection and grading. Comput. Methods Programs Biomed. 107, 538\u2013556 (2012).",
+    "journal-title": "Comput. Methods Programs Biomed."
+   },
+   {
+    "key": "46619_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "1122",
+    "DOI": "10.1001/jama.2015.1405",
+    "volume": "313",
+    "author": "JG Elmore",
+    "year": "2015",
+    "unstructured": "Elmore, J. G. et al. Diagnostic concordance among pathologists interpreting breast biopsy specimens. JAMA 313, 1122\u20131132 (2015).",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "46619_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "113387",
+    "DOI": "10.1016/j.eswa.2020.113387",
+    "volume": "151",
+    "author": "BM Priego-Torres",
+    "year": "2020",
+    "unstructured": "Priego-Torres, B. M., Sanchez-Morillo, D., Fernandez-Granero, M. A. & Garcia-Rojo, M. Automatic segmentation of whole-slide H&E-stained breast histopathology images using a deep convolutional neural network architecture. Expert Syst. Appl. 151, 113387 (2020).",
+    "journal-title": "Expert Syst. Appl."
+   },
+   {
+    "key": "46619_CR10",
+    "first-page": "3052",
+    "volume": "2008",
+    "author": "J-R Dalle",
+    "year": "2008",
+    "unstructured": "Dalle, J.-R., Leow, W. K., Racoceanu, D., Tutac, A. E. & Putti, T. C. Automatic breast cancer grading of histopathological images. Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. 2008, 3052\u20133055 (2008).",
+    "journal-title": "Annu. Int. Conf. IEEE Eng. Med. Biol. Soc."
+   },
+   {
+    "key": "46619_CR11",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Doyle, S., Agner, S., Madabhushi, A., Feldman, M. & Tomaszewski, J. Automated grading of breast cancer histopathology using spectral clustering with textural and architectural image features. 2008 5th IEEE International Symposium on Biomedical Imaging: From Nano to Macro, Proceedings, ISBI 496\u2013499. https://doi.org/10.1109/ISBI.2008.4541041 (2008).",
+    "DOI": "10.1109/ISBI.2008.4541041"
+   },
+   {
+    "key": "46619_CR12",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Naik, S. et al. Automated gland and nuclei segmentation for grading of prostate and breast cancer histopathology. 2008 5th IEEE International Symposium on Biomedical Imaging: From Nano to Macro, Proceedings, ISBI 284\u2013287. https://doi.org/10.1109/ISBI.2008.4540988 (2008).",
+    "DOI": "10.1109/ISBI.2008.4540988"
+   },
+   {
+    "key": "46619_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "2089",
+    "DOI": "10.1109/TBME.2013.2245129",
+    "volume": "60",
+    "author": "A Basavanhally",
+    "year": "2013",
+    "unstructured": "Basavanhally, A. et al. Multi-field-of-view framework for distinguishing tumor grade in ER+ breast cancer from entire histopathology slides. IEEE Trans. Biomed. Eng. 60, 2089\u20132099 (2013).",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "46619_CR14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1371/journal.pone.0185110",
+    "volume": "12",
+    "author": "K Dimitropoulos",
+    "year": "2017",
+    "unstructured": "Dimitropoulos, K. et al. Grading of invasive breast carcinoma through Grassmannian VLAD encoding. PLoS ONE 12, e0185110 (2017).",
+    "journal-title": "PLoS ONE"
+   },
+   {
+    "key": "46619_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "34",
+    "DOI": "10.1016/j.neucom.2016.05.084",
+    "volume": "229",
+    "author": "T Wan",
+    "year": "2017",
+    "unstructured": "Wan, T., Cao, J., Chen, J. & Qin, Z. Automated grading of breast cancer histopathology using cascaded ensemble with combination of multi-level image features. Neurocomputing 229, 34\u201344 (2017).",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "46619_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "14509",
+    "DOI": "10.1007/s11042-018-6970-9",
+    "volume": "79",
+    "author": "L Li",
+    "year": "2020",
+    "unstructured": "Li, L. et al. Multi-task deep learning for fine-grained classification and grading in breast cancer histopathological images. Multimed. Tools Appl. 79, 14509\u201314528 (2020).",
+    "journal-title": "Multimed. Tools Appl."
+   },
+   {
+    "key": "46619_CR17",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Yan, R. et al. NANet: Nuclei-aware network for grading of breast cancer in HE stained pathological images. Proceedings\u20142020 IEEE International Conference on Bioinformatics and Biomedicine, BIBM 2020 865\u2013870. https://doi.org/10.1109/BIBM49941.2020.9313329 (2020).",
+    "DOI": "10.1109/BIBM49941.2020.9313329"
+   },
+   {
+    "key": "46619_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "620",
+    "DOI": "10.3390/e23050620",
+    "volume": "23",
+    "author": "Z Senousy",
+    "year": "2021",
+    "unstructured": "Senousy, Z., Abdelsamea, M. M., Mohamed, M. M. & Gaber, M. M. 3E-net: Entropy-based elastic ensemble of deep convolutional neural networks for grading of invasive breast carcinoma histopathological microscopic images. Entropy 23, 620 (2021).",
+    "journal-title": "Entropy"
+   },
+   {
+    "key": "46619_CR19",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Abdelli, A., Saouli, R., Djemal, K. & Youkana, I. Combined datasets for breast cancer grading based on multi-CNN architectures. 2020 10th International Conference on Image Processing Theory, Tools, and Applications, IPTA 2020. https://doi.org/10.1109/IPTA50016.2020.9286653 (2020).",
+    "DOI": "10.1109/IPTA50016.2020.9286653"
+   },
+   {
+    "key": "46619_CR20",
+    "unstructured": "Zavareh, P. H., Safayari, A. & Bolhasani, H. BCNet: A Deep Convolutional Neural Network for Breast Cancer Grading. http://arxiv.org/abs/2107.05037 (2021)."
+   },
+   {
+    "key": "46619_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "5902",
+    "DOI": "10.21037/qims-23-46",
+    "volume": "13",
+    "author": "JC Koo",
+    "year": "2023",
+    "unstructured": "Koo, J. C. et al. Non-annotated renal histopathological image analysis with deep ensemble learning. Quant. Imaging Med. Surg. 13, 5902\u20135920 (2023).",
+    "journal-title": "Quant. Imaging Med. Surg."
+   },
+   {
+    "key": "46619_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "1793",
+    "DOI": "10.3390/diagnostics13101793",
+    "volume": "13",
+    "author": "MP Yong",
+    "year": "2023",
+    "unstructured": "Yong, M. P. et al. Histopathological gastric cancer detection on GasHisSDB dataset using deep ensemble learning. Diagnostics 13, 1793 (2023).",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "key": "46619_CR23",
+    "unstructured": "Mccann, M. T. Tools for automated histology image analysis. Carnegie Melon University Thesis Report (2015)."
+   },
+   {
+    "key": "46619_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "72",
+    "DOI": "10.1109/MSP.2014.2346443",
+    "volume": "32",
+    "author": "MT McCann",
+    "year": "2015",
+    "unstructured": "McCann, M. T., Ozolek, J. A., Castro, C. A., Parvin, B. & Kova\u010devi\u0107, J. Automated histology analysis: Opportunities for signal processing. IEEE Signal Process. Mag. 32, 72\u201387. https://doi.org/10.1109/MSP.2014.2346443 (2015).",
+    "journal-title": "IEEE Signal Process. Mag."
+   },
+   {
+    "key": "46619_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "120902",
+    "DOI": "10.1146/annurev-pathol-011811-120902",
+    "volume": "8",
+    "author": "F Ghaznavi",
+    "year": "2013",
+    "unstructured": "Ghaznavi, F., Evans, A., Madabhushi, A. & Feldman, M. Digital imaging in pathology: Whole-slide imaging and beyond. Annu. Rev. Pathol. 8, 120902. https://doi.org/10.1146/annurev-pathol-011811-120902 (2013).",
+    "journal-title": "Annu. Rev. Pathol."
+   },
+   {
+    "key": "46619_CR26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2019.101544",
+    "volume": "58",
+    "author": "D Tellez",
+    "year": "2019",
+    "unstructured": "Tellez, D. et al. Quantifying the effects of data augmentation and stain color normalization in convolutional neural networks for computational pathology. Med. Image Anal. 58, 101544 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "46619_CR27",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Gupta, V., Singh, A., Sharma, K. & Bhavsar, A. Automated classification for breast cancer histopathology images: Is stain normalization important? Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10550 LNCS, 160\u2013169 (2017).",
+    "DOI": "10.1007/978-3-319-67543-5_16"
+   },
+   {
+    "key": "46619_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "405",
+    "DOI": "10.1016/j.ins.2019.08.072",
+    "volume": "508",
+    "author": "A Kumar",
+    "year": "2020",
+    "unstructured": "Kumar, A. et al. Deep feature learning for histopathological image classification of canine mammary tumors and human breast cancer. Inf. Sci. (N Y) 508, 405\u2013421 (2020).",
+    "journal-title": "Inf. Sci. (N Y)"
+   },
+   {
+    "key": "46619_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "4373",
+    "DOI": "10.3390/s20164373",
+    "volume": "20",
+    "author": "Z Hameed",
+    "year": "2020",
+    "unstructured": "Hameed, Z., Zahia, S., Garcia-Zapirain, B., Aguirre, J. J. & Vanegas, A. M. Breast cancer histopathology image classification using an ensemble of deep learning models. Sensors 20, 4373 (2020).",
+    "journal-title": "Sensors"
+   },
+   {
+    "key": "46619_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-022-19278-2",
+    "volume": "12",
+    "author": "Z Hameed",
+    "year": "2022",
+    "unstructured": "Hameed, Z., Garcia-Zapirain, B., Aguirre, J. J. & Isaza-Ruget, M. A. Multiclass classification of breast cancer histopathology images using multilevel features of deep convolutional neural network. Sci. Rep. 12, 1\u201321 (2022).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "46619_CR31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nawaz, W., Ahmed, S., Tahir, A. & Khan, H. A. Classification Of Breast Cancer Histology Images Using ALEXNET. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10882 LNCS, 869\u2013876 (2018).",
+    "DOI": "10.1007/978-3-319-93000-8_99"
+   },
+   {
+    "key": "46619_CR32",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1155/2021/5580914",
+    "volume": "2021",
+    "author": "C Munien",
+    "year": "2021",
+    "unstructured": "Munien, C. & Viriri, S. Classification of hematoxylin and eosin-stained breast cancer histology microscopy images using transfer learning with EfficientNets. Comput. Intell. Neurosci. 2021, 1\u201317 (2021).",
+    "journal-title": "Comput. Intell. Neurosci."
+   },
+   {
+    "key": "46619_CR33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cmpbup.2021.100004",
+    "volume": "1",
+    "author": "M Salvi",
+    "year": "2021",
+    "unstructured": "Salvi, M., Molinari, F., Acharya, U. R., Molinaro, L. & Meiburger, K. M. Impact of stain normalization and patch selection on the performance of convolutional neural networks in histological breast and prostate cancer classification. Comput. Methods Programs Biomed Update 1, 100004 (2021).",
+    "journal-title": "Comput. Methods Programs Biomed Update"
+   },
+   {
+    "key": "46619_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "151",
+    "DOI": "10.1049/cvi2.12021",
+    "volume": "15",
+    "author": "S Alkassar",
+    "year": "2021",
+    "unstructured": "Alkassar, S., Jebur, B. A., Abdullah, M. A. M., Al-Khalidy, J. H. & Chambers, J. A. Going deeper: Magnification-invariant approach for breast cancer classification using histopathological images. IET Comput. Vis. 15, 151\u2013164 (2021).",
+    "journal-title": "IET Comput. Vis."
+   },
+   {
+    "key": "46619_CR35",
+    "doi-asserted-by": "publisher",
+    "first-page": "187531",
+    "DOI": "10.1109/ACCESS.2020.3029881",
+    "volume": "8",
+    "author": "F Shahidi",
+    "year": "2020",
+    "unstructured": "Shahidi, F., Daud, S. M., Abas, H., Ahmad, N. A. & Maarop, N. Breast cancer classification using deep learning approaches and histopathology image: A comparison study. IEEE Access 8, 187531\u2013187552 (2020).",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "46619_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "404",
+    "DOI": "10.1109/TMI.2015.2476509",
+    "volume": "35",
+    "author": "B Ehteshami Bejnordi",
+    "year": "2016",
+    "unstructured": "Ehteshami Bejnordi, B. et al. stain specific standardization of whole-slide histopathological images. IEEE Trans. Med. Imaging 35, 404\u2013415 (2016).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "46619_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "4",
+    "DOI": "10.4103/2153-3539.126153",
+    "volume": "5",
+    "author": "P Bautista",
+    "year": "2014",
+    "unstructured": "Bautista, P., Hashimoto, N. & Yagi, Y. Color standardization in whole slide imaging using a color calibration slide. J. Pathol. Inform. 5, 4 (2014).",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "46619_CR38",
+    "doi-asserted-by": "publisher",
+    "first-page": "1400",
+    "DOI": "10.1109/TBME.2014.2303852",
+    "volume": "61",
+    "author": "M Veta",
+    "year": "2014",
+    "unstructured": "Veta, M., Pluim, J. P. W., van Diest, P. J. & Viergever, M. A. Breast cancer histopathology image analysis: A review. IEEE Trans. Biomed. Eng. 61, 1400\u20131411 (2014).",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "46619_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "volume": "61",
+    "author": "AM Khan",
+    "year": "2014",
+    "unstructured": "Khan, A. M., Rajpoot, N., Treanor, D. & Magee, D. A nonlinear mapping approach to stain normalization in digital histopathology images using image-specific color deconvolution. IEEE Trans. Biomed. Eng. 61, 1729\u20131738 (2014).",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "46619_CR40",
+    "doi-asserted-by": "publisher",
+    "first-page": "34",
+    "DOI": "10.1109/38.946629",
+    "volume": "21",
+    "author": "E Reinhard",
+    "year": "2001",
+    "unstructured": "Reinhard, E., Ashikhmin, M., Gooch, B. & Shirley, P. Color transfer between images. IEEE Comput. Graph Appl. 21, 34\u201341 (2001).",
+    "journal-title": "IEEE Comput. Graph Appl."
+   },
+   {
+    "key": "46619_CR41",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Macenko, M. et al. A method for normalizing histology slides for quantitative analysis. In IEEE International Symposium on Biomedical Imaging 1107\u20131110 (IEEE, 2009).",
+    "DOI": "10.1109/ISBI.2009.5193250"
+   },
+   {
+    "key": "46619_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "1962",
+    "DOI": "10.1109/TMI.2016.2529665",
+    "volume": "35",
+    "author": "A Vahadane",
+    "year": "2016",
+    "unstructured": "Vahadane, A. et al. Structure-preserving color normalization and sparse stain separation for histological images. IEEE Trans Med Imaging 35, 1962\u20131971 (2016).",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "46619_CR43",
+    "doi-asserted-by": "publisher",
+    "first-page": "107",
+    "DOI": "10.1016/j.cmpb.2019.01.008",
+    "volume": "170",
+    "author": "Y Zheng",
+    "year": "2019",
+    "unstructured": "Zheng, Y. et al. Adaptive color deconvolution for histological WSI normalization. Comput. Methods Programs Biomed. 170, 107\u2013120 (2019).",
+    "journal-title": "Comput. Methods Programs Biomed."
+   },
+   {
+    "key": "46619_CR44",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Veeling, B. S., Linmans, J., Winkens, J., Cohen, T. & Welling, M. Rotation Equivariant CNNs for Digital Pathology. arXiv preprint arXiv 11071 LNCS, 210\u2013218 (2018).",
+    "DOI": "10.1007/978-3-030-00934-2_24"
+   },
+   {
+    "key": "46619_CR45",
+    "doi-asserted-by": "publisher",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "volume": "318",
+    "author": "BE Bejnordi",
+    "year": "2017",
+    "unstructured": "Bejnordi, B. E. et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA 318, 2199\u20132210 (2017).",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "46619_CR46",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Shaban, M. T., Baur, C., Navab, N. & Albarqouni, S. Staingan: Stain style transfer for digital histological images. In 2019 IEEE 16th International Symposium on Biomedical Imaging (ISBI 2019) vols 2019-April 953\u2013956 (IEEE, 2019).",
+    "DOI": "10.1109/ISBI.2019.8759152"
+   },
+   {
+    "key": "46619_CR47",
+    "doi-asserted-by": "publisher",
+    "first-page": "746307",
+    "DOI": "10.3389/fmed.2021.746307",
+    "volume": "8",
+    "author": "H Kang",
+    "year": "2021",
+    "unstructured": "Kang, H. et al. StainNet: A fast and robust stain normalization network. Front. Med. 8, 746307 (2021).",
+    "journal-title": "Front. Med."
+   },
+   {
+    "key": "46619_CR48",
+    "unstructured": "Tan, M. & Le, Q. V. EfficientNet: Rethinking model scaling for convolutional neural networks. In 36th International Conference on Machine Learning, ICML 2019 vols 2019-June 10691\u201310700 (International Machine Learning Society (IMLS), 2019)."
+   },
+   {
+    "key": "46619_CR49",
+    "unstructured": "Tan, M. & Le, Q. V. EfficientNetV2: Smaller Models and Faster Training (2021)."
+   },
+   {
+    "key": "46619_CR50",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition 2016-Decem, 770\u2013778 (2015).",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "key": "46619_CR51",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Identity mappings in deep residual networks. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 9908 LNCS, 630\u2013645 (2016).",
+    "DOI": "10.1007/978-3-319-46493-0_38"
+   },
+   {
+    "key": "46619_CR52",
+    "unstructured": "Howard, A. G. et al. MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications (2017)."
+   },
+   {
+    "key": "46619_CR53",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Sandler, M., Howard, A., Zhu, M., Zhmoginov, A. & Chen, L.-C. MobileNetV2: Inverted residuals and linear bottlenecks. In 2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition 4510\u20134520 (IEEE, 2018). https://doi.org/10.1109/CVPR.2018.00474.",
+    "DOI": "10.1109/CVPR.2018.00474"
+   },
+   {
+    "key": "46619_CR54",
+    "doi-asserted-by": "publisher",
+    "first-page": "85",
+    "DOI": "10.1007/978-3-030-04946-1_10",
+    "volume": "810",
+    "author": "X Pan",
+    "year": "2020",
+    "unstructured": "Pan, X. et al. Multi-task deep learning for fine-grained classification/grading in breast cancer histopathological images. Stud. Comput. Intell. 810, 85\u201395 (2020).",
+    "journal-title": "Stud. Comput. Intell."
+   },
+   {
+    "key": "46619_CR55",
+    "doi-asserted-by": "publisher",
+    "first-page": "4061",
+    "DOI": "10.3390/s22114061",
+    "volume": "22",
+    "author": "R Yan",
+    "year": "2022",
+    "unstructured": "Yan, R. et al. Nuclei-guided network for breast cancer grading in HE-stained pathological images. Sensors 22, 4061 (2022).",
+    "journal-title": "Sensors"
+   },
+   {
+    "key": "46619_CR56",
+    "doi-asserted-by": "publisher",
+    "first-page": "19200",
+    "DOI": "10.1038/s41598-022-21848-3",
+    "volume": "12",
+    "author": "W Voon",
+    "year": "2022",
+    "unstructured": "Voon, W. et al. Performance analysis of seven Convolutional Neural Networks (CNNs) with transfer learning for Invasive Ductal Carcinoma (IDC) grading in breast histopathological images. Sci. Rep. 12, 19200 (2022).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "46619_CR57",
+    "first-page": "291",
+    "volume": "23",
+    "author": "AC Ruifrok",
+    "year": "2001",
+    "unstructured": "Ruifrok, A. C. & Johnston, D. A. Quantification of histochemical staining by color deconvolution. Anal. Quant. Cytol. Histol. 23, 291\u2013299 (2001).",
+    "journal-title": "Anal. Quant. Cytol. Histol."
+   },
+   {
+    "key": "46619_CR58",
+    "doi-asserted-by": "publisher",
+    "first-page": "337",
+    "DOI": "10.1109/JBHI.2020.2983206",
+    "volume": "25",
+    "author": "Y Zheng",
+    "year": "2021",
+    "unstructured": "Zheng, Y. et al. Stain standardization capsule for application-driven histopathological image normalization. IEEE J. Biomed. Health Inform. 25, 337\u2013347 (2021).",
+    "journal-title": "IEEE J. Biomed. Health Inform."
+   },
+   {
+    "key": "46619_CR59",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhou, N., Cai, D., Han, X. & Yao, J. Enhanced cycle-consistent generative adversarial network for color normalization of H&E stained images. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11764 694\u2013702 (2019).",
+    "DOI": "10.1007/978-3-030-32239-7_77"
+   },
+   {
+    "key": "46619_CR60",
+    "unstructured": "Zanjani, F. G., Zinger, S., de With, P. H. N., Bejnordi, B. E. & van der Laak, J. Histopathology stain-color normalization using deep generative models. Medical Imaging with Deep Learning (2018)."
+   },
+   {
+    "key": "46619_CR61",
+    "doi-asserted-by": "publisher",
+    "first-page": "267",
+    "DOI": "10.1016/j.neucom.2020.04.008",
+    "volume": "406",
+    "author": "G Lei",
+    "year": "2020",
+    "unstructured": "Lei, G. et al. StainCNNs: An efficient stain feature learning method. Neurocomputing 406, 267\u2013273 (2020).",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "46619_CR62",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhu, J. Y., Park, T., Isola, P. & Efros, A. A. unpaired image-to-image translation using cycle-consistent adversarial networks. Proceedings of the IEEE International Conference on Computer Vision 2017-October 2242\u20132251 (2017).",
+    "DOI": "10.1109/ICCV.2017.244"
+   },
+   {
+    "key": "46619_CR63",
+    "doi-asserted-by": "publisher",
+    "first-page": "1455",
+    "DOI": "10.1109/TBME.2015.2496264",
+    "volume": "63",
+    "author": "FA Spanhol",
+    "year": "2016",
+    "unstructured": "Spanhol, F. A., Oliveira, L. S., Petitjean, C. & Heutte, L. A dataset for breast cancer histopathological image classification. IEEE Trans. Biomed. Eng. 63, 1455\u20131462 (2016).",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "46619_CR64",
+    "doi-asserted-by": "publisher",
+    "first-page": "550",
+    "DOI": "10.1109/TMI.2018.2867350",
+    "volume": "38",
+    "author": "P B\u00e1ndi",
+    "year": "2019",
+    "unstructured": "B\u00e1ndi, P. et al. From detection of individual metastases to classification of lymph node status at the patient level: The CAMELYON17 challenge. IEEE Trans. Med. Imaging 38, 550\u2013560 (2019).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "46619_CR65",
+    "doi-asserted-by": "publisher",
+    "first-page": "122",
+    "DOI": "10.1016/j.media.2019.05.010",
+    "volume": "56",
+    "author": "G Aresta",
+    "year": "2019",
+    "unstructured": "Aresta, G. et al. BACH: Grand challenge on breast cancer histology images. Med. Image Anal. 56, 122\u2013139 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "46619_CR66",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.cmpb.2020.105506",
+    "volume": "193",
+    "author": "M Salvi",
+    "year": "2020",
+    "unstructured": "Salvi, M., Michielli, N. & Molinari, F. Stain Color Adaptive Normalization (SCAN) algorithm: Separation and standardization of histological stains in digital pathology. Comput. Methods Programs Biomed. 193, 105506 (2020).",
+    "journal-title": "Comput. Methods Programs Biomed."
+   },
+   {
+    "key": "46619_CR67",
+    "doi-asserted-by": "publisher",
+    "first-page": "56",
+    "DOI": "10.1007/978-3-030-23937-4_7",
+    "volume": "11435",
+    "author": "F Bianconi",
+    "year": "2019",
+    "unstructured": "Bianconi, F. et al. Evaluation of colour pre-processing on patch-based classification of H&E-stained images. Eur. Congr. Digit. Pathol. 11435, 56\u201364 (2019).",
+    "journal-title": "Eur. Congr. Digit. Pathol."
+   },
+   {
+    "key": "46619_CR68",
+    "doi-asserted-by": "publisher",
+    "first-page": "42",
+    "DOI": "10.1016/j.micron.2018.07.005",
+    "volume": "114",
+    "author": "S Roy",
+    "year": "2018",
+    "unstructured": "Roy, S., Kumar Jain, A., Lal, S. & Kini, J. A study about color normalization methods for histopathology images. Micron 114, 42\u201361 (2018).",
+    "journal-title": "Micron"
+   },
+   {
+    "key": "46619_CR69",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5281/ZENODO.834910",
+    "author": "C Zioga",
+    "year": "2017",
+    "unstructured": "Zioga, C. et al. Breast carcinoma histological images from the Department of Pathology, \u2018Agios Pavlos\u2019 General Hospital of Thessaloniki, Greece, Greece. ZENODO https://doi.org/10.5281/ZENODO.834910 (2017)."
+   },
+   {
+    "key": "46619_CR70",
+    "unstructured": "Analytics Vidhya. How to dealing with imbalanced classes in machine learning. Analytics Vidhya https://www.analyticsvidhya.com/blog/2020/10/improve-class-imbalance-class-weights/ (2020)."
+   },
+   {
+    "key": "46619_CR71",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Deng, J. et al. ImageNet: A Large-Scale Hierarchical Image Database 248\u2013255 https://doi.org/10.1109/CVPR.2009.5206848. (2010).",
+    "DOI": "10.1109/CVPR.2009.5206848"
+   },
+   {
+    "key": "46619_CR72",
+    "unstructured": "Ridnik, T., Ben-Baruch, E., Noy, A. & Zelnik-Manor, L. ImageNet-21K Pretraining for the Masses (2021)."
+   },
+   {
+    "key": "46619_CR73",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kingma, D. P. & Ba, J. L. Adam: A method for stochastic optimization. In 3rd International Conference on Learning Representations, ICLR 2015 (International Conference on Learning Representations, ICLR, 2014). https://doi.org/10.48550/arxiv.1412.6980.",
+    "DOI": "10.48550/arxiv.1412.6980"
+   },
+   {
+    "key": "46619_CR74",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.imu.2020.100341",
+    "volume": "19",
+    "author": "H Bolhasani",
+    "year": "2020",
+    "unstructured": "Bolhasani, H., Amjadi, E., Tabatabaeian, M. & Jassbi, S. J. A histopathological image dataset for grading breast invasive ductal carcinomas. Inform. Med. Unlocked 19, 100341 (2020).",
+    "journal-title": "Inform. Med. Unlocked"
+   },
+   {
+    "key": "46619_CR75",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Lee, C.-C., Kuo, P.-T. P. & Peng, C.-H. H&E stain normalization using U-net. In 2022 IEEE 22nd International Conference on Bioinformatics and Bioengineering (BIBE) 29\u201332 (IEEE, 2022). https://doi.org/10.1109/BIBE55377.2022.00014.",
+    "DOI": "10.1109/BIBE55377.2022.00014"
+   },
+   {
+    "key": "46619_CR76",
+    "doi-asserted-by": "crossref",
+    "unstructured": "P\u00e9rez-Bueno, F. et al. Bayesian K-SVD for H and E blind color deconvolution. Applications to stain normalization, data augmentation and cancer classification. Computerized Medical Imaging and Graphics 97, 102048 (2022).",
+    "DOI": "10.1016/j.compmedimag.2022.102048"
+   },
+   {
+    "key": "46619_CR77",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang, G., Liu, Z., Van Der Maaten, L. & Weinberger, K. Q. Densely connected convolutional networks. In 30th IEEE Conference on Computer Vision and Pattern Recognition, CVPR 2017 vols 2017-January 2261\u20132269 (Institute of Electrical and Electronics Engineers Inc., 2016).",
+    "DOI": "10.1109/CVPR.2017.243"
+   },
+   {
+    "key": "46619_CR78",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Simonyan, K. & Zisserman, A. Very deep convolutional networks for large-scale image recognition. In 3rd International Conference on Learning Representations, ICLR 201\u2014Conference Track Proceedings (International Conference on Learning Representations, ICLR, 2014). https://doi.org/10.48550/arxiv.1409.1556.",
+    "DOI": "10.48550/arxiv.1409.1556"
+   },
+   {
+    "key": "46619_CR79",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Liu, Z. et al. A ConvNet for the 2020s. arXiv preprint arXiv 11966\u201311976 https://doi.org/10.48550/arxiv.2201.03545 (2022).",
+    "DOI": "10.48550/arxiv.2201.03545"
+   }
+  ],
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-023-46619-6.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-023-46619-6",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-023-46619-6.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     2
+    ]
+   ],
+   "date-time": "2024-11-02T19:13:56Z",
+   "timestamp": 1730574836000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-023-46619-6"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     22
+    ]
+   ]
+  },
+  "references-count": 79,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "46619"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-023-46619-6",
+  "relation": {
+   "references": [
+    {
+     "id-type": "uri",
+     "id": "",
+     "asserted-by": "subject"
+    }
+   ]
+  },
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     22
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "28 February 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "2 November 2023",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "22 November 2023",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "20518"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4388895542",
+  "title": "Evaluating the effectiveness of stain normalization techniques in automated grading of invasive ductal carcinoma histopathological images",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41598-023-46619-6.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41598-023-46619-6",
+   "doi": "https://doi.org/10.1038/s41598-023-46619-6",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41598-023-46619-6",
+   "pdf_url": "https://www.nature.com/articles/s41598-023-46619-6.pdf",
+   "source": {
+    "id": "https://openalex.org/S196734849",
+    "display_name": "Scientific Reports",
+    "issn_l": "2045-2322",
+    "issn": [
+     "2045-2322"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Reports",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4388895542",
+   "doi": "https://doi.org/10.1038/s41598-023-46619-6",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37993544"
+  },
+  "type": "article",
+  "cited_by_count": 35
+ },
+ "europepmc": {
+  "pmid": "37993544",
+  "pmcid": "PMC10665422",
+  "title": "Evaluating the effectiveness of stain normalization techniques in automated grading of invasive ductal carcinoma histopathological images.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2023",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "13",
+   "journalIssueId": 3656691,
+   "dateOfPublication": "2023 Nov",
+   "monthOfPublication": 11,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "Sci Rep",
+    "title": "Scientific reports",
+    "essn": "2045-2322",
+    "issn": "2045-2322",
+    "isoabbreviation": "Sci Rep",
+    "nlmid": "101563288"
+   },
+   "printPublicationDate": "2023-11-01"
+  }
+ }
+}

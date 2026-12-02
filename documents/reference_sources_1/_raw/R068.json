@@ -1,0 +1,788 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T19:51:14Z",
+   "timestamp": 1792785074697,
+   "version": "4.5.0"
+  },
+  "reference-count": 28,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       10
+      ]
+     ],
+     "date-time": "2024-01-10T00:00:00Z",
+     "timestamp": 1704844800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       10
+      ]
+     ],
+     "date-time": "2024-01-10T00:00:00Z",
+     "timestamp": 1704844800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100000057",
+    "name": "U.S. Department of Health & Human Services | NIH | National Institute of General Medical Sciences",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "T32GM008444"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "T32GM008444"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100000057",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Stony Brook Provost ProFund 2022 award; the generosity of Bob Beals and Betsy Barton"
+   },
+   {
+    "DOI": "10.13039/100004440",
+    "name": "Wellcome Trust",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "223750/Z/21/Z"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "223750/Z/21/Z"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004440",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100004440",
+    "name": "Wellcome Trust",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "223750/Z/21/Z"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "223750/Z/21/Z"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004440",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100004440",
+    "name": "Wellcome Trust",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "223750/Z/21/Z"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "223750/Z/21/Z"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100004440",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Stony Brook Provost ProFund 2022 award; the generosity of Bob Beals and Betsy Barton."
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "npj Precis. Onc."
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Digital pathology has seen a proliferation of deep learning models in recent years, but many models are not readily reusable. To address this challenge, we developed WSInfer: an open-source software ecosystem designed to streamline the sharing and reuse of deep learning models for digital pathology. The increased access to trained models can augment research on the diagnostic, prognostic, and predictive capabilities of digital pathology.</jats:p>",
+  "DOI": "10.1038/s41698-024-00499-9",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     10
+    ]
+   ],
+   "date-time": "2024-01-10T11:01:56Z",
+   "timestamp": 1704884516000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 29,
+  "title": [
+   "Open and reusable deep learning for pathology with WSInfer and QuPath"
+  ],
+  "prefix": "10.1038",
+  "volume": "8",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5544-7577",
+    "authenticated-orcid": false,
+    "given": "Jakub R.",
+    "family": "Kaczmarzyk",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alan",
+    "family": "O\u2019Callaghan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fiona",
+    "family": "Inglis",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0007-0695-6918",
+    "authenticated-orcid": false,
+    "given": "Swarad",
+    "family": "Gat",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tahsin",
+    "family": "Kurc",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rajarsi",
+    "family": "Gupta",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0223-1059",
+    "authenticated-orcid": false,
+    "given": "Erich",
+    "family": "Bremer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4851-8813",
+    "authenticated-orcid": false,
+    "given": "Peter",
+    "family": "Bankhead",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3451-2165",
+    "authenticated-orcid": false,
+    "given": "Joel H.",
+    "family": "Saltz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     10
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "499_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "73",
+    "DOI": "10.1007/s40139-019-00200-x",
+    "volume": "7",
+    "author": "R Gupta",
+    "year": "2019",
+    "unstructured": "Gupta, R., Kurc, T., Sharma, A., Almeida, J. S. & Saltz, J. The emergence of pathomics. Curr. Pathobiol. Rep. 7, 73\u201384 (2019).",
+    "journal-title": "Curr. Pathobiol. Rep."
+   },
+   {
+    "key": "499_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "686",
+    "DOI": "10.1038/s41416-020-01122-x",
+    "volume": "124",
+    "author": "A Echle",
+    "year": "2021",
+    "unstructured": "Echle, A. et al. Deep learning in cancer pathology: a new generation of clinical biomarkers. Br. J. Cancer 124, 686\u2013696 (2021).",
+    "journal-title": "Br. J. Cancer"
+   },
+   {
+    "key": "499_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "775",
+    "DOI": "10.1038/s41591-021-01343-4",
+    "volume": "27",
+    "author": "J van der Laak",
+    "year": "2021",
+    "unstructured": "van der Laak, J., Litjens, G. & Ciompi, F. Deep learning in histopathology: the path to the clinic. Nat. Med. 27, 775\u2013784 (2021).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "499_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "1744",
+    "DOI": "10.1038/s41591-022-01905-0",
+    "volume": "28",
+    "author": "SJ Wagner",
+    "year": "2022",
+    "unstructured": "Wagner, S. J. et al. Make deep learning algorithms in computational pathology more reproducible and reusable. Nat. Med. 28, 1744\u20131746 (2022).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "499_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "100350",
+    "DOI": "10.1016/j.modpat.2023.100350",
+    "volume": "37",
+    "author": "SJ Wagner",
+    "year": "2023",
+    "unstructured": "Wagner, S. J. et al. Built to last? Reproducibility and reusability of deep learning algorithms in computational pathology. Mod. Pathol. 37, 100350 (2023).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "499_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "181",
+    "DOI": "10.1016/j.celrep.2018.03.086",
+    "volume": "23",
+    "author": "J Saltz",
+    "year": "2018",
+    "unstructured": "Saltz, J. et al. Spatial organization and molecular correlation of tumor-infiltrating lymphocytes using deep learning on pathology images. Cell Rep. 23, 181\u2013193.e7 (2018).",
+    "journal-title": "Cell Rep."
+   },
+   {
+    "key": "499_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1491",
+    "DOI": "10.1016/j.ajpath.2020.03.012",
+    "volume": "190",
+    "author": "H Le",
+    "year": "2020",
+    "unstructured": "Le, H. et al. Utilizing automated breast cancer detection to identify spatial distributions of tumor-infiltrating lymphocytes in invasive breast cancer. Am. J. Pathol. 190, 1491\u20131504 (2020).",
+    "journal-title": "Am. J. Pathol."
+   },
+   {
+    "key": "499_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "806603",
+    "DOI": "10.3389/fonc.2021.806603",
+    "volume": "11",
+    "author": "S Abousamra",
+    "year": "2022",
+    "unstructured": "Abousamra, S. et al. Deep learning-based mapping of tumor infiltrating lymphocytes in whole slide images of 23 types of cancer. Front. Oncol. 11, 806603 (2022).",
+    "journal-title": "Front. Oncol."
+   },
+   {
+    "key": "499_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "2148",
+    "DOI": "10.3390/cancers14092148",
+    "volume": "14",
+    "author": "DJ Fassler",
+    "year": "2022",
+    "unstructured": "Fassler, D. J. et al. Spatial characterization of tumor-infiltrating lymphocytes and breast cancer progression. Cancers 14, 2148 (2022).",
+    "journal-title": "Cancers"
+   },
+   {
+    "key": "499_CR10",
+    "first-page": "97",
+    "volume": "66",
+    "author": "S Li",
+    "year": "2022",
+    "unstructured": "Li, S. et al. Predictive and prognostic values of tumor infiltrating lymphocytes in breast cancers treated with neoadjuvant chemotherapy: a meta-analysis. Breast. J. Eur. Soc. Mastol. 66, 97\u2013109 (2022).",
+    "journal-title": "Breast. J. Eur. Soc. Mastol."
+   },
+   {
+    "key": "499_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "13765",
+    "DOI": "10.18632/oncotarget.7282",
+    "volume": "7",
+    "author": "D-Q Zeng",
+    "year": "2016",
+    "unstructured": "Zeng, D.-Q. et al. Prognostic and predictive value of tumor-infiltrating lymphocytes for clinical therapeutic research in patients with non-small cell lung cancer. Oncotarget 7, 13765\u201313781 (2016).",
+    "journal-title": "Oncotarget"
+   },
+   {
+    "key": "499_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "808964",
+    "DOI": "10.3389/fimmu.2021.808964",
+    "volume": "12",
+    "author": "Z Bai",
+    "year": "2021",
+    "unstructured": "Bai, Z. et al. Tumor-infiltrating lymphocytes in colorectal cancer: the fundamental indication and application on immunotherapy. Front. Immunol. 12, 808964 (2021).",
+    "journal-title": "Front. Immunol."
+   },
+   {
+    "key": "499_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s43856-022-00186-5",
+    "volume": "2",
+    "author": "J Pocock",
+    "year": "2022",
+    "unstructured": "Pocock, J. et al. TIAToolbox as an end-to-end library for advanced tissue image analytics. Commun. Med. 2, 1\u201314 (2022).",
+    "journal-title": "Commun. Med."
+   },
+   {
+    "key": "499_CR14",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Cardoso, M. J. et al. MONAI: An open-source framework for deep learning in healthcare. Preprint at arXiv https://doi.org/10.48550/arXiv.2211.02701 (2022).",
+    "DOI": "10.48550/arXiv.2211.02701"
+   },
+   {
+    "key": "499_CR15",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Dolezal, J. M. et al. Slideflow: deep learning for digital histopathology with real-time whole-slide visualization. Preprint at arXiv https://doi.org/10.48550/arXiv.2304.04142 (2023).",
+    "DOI": "10.48550/arXiv.2304.04142"
+   },
+   {
+    "key": "499_CR16",
+    "unstructured": "PHARAOH. https://www.pathologyreports.ai/."
+   },
+   {
+    "key": "499_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "volume": "318",
+    "author": "B Ehteshami Bejnordi",
+    "year": "2017",
+    "unstructured": "Ehteshami Bejnordi, B. et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA 318, 2199\u20132210 (2017).",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "499_CR18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/gigascience/giy065",
+    "volume": "7",
+    "author": "G Litjens",
+    "year": "2018",
+    "unstructured": "Litjens, G. et al. 1399 H&E-stained sentinel lymph node sections of breast cancer patients: the CAMELYON dataset. GigaScience 7, giy065 (2018).",
+    "journal-title": "GigaScience"
+   },
+   {
+    "key": "499_CR19",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Kather, J. N., Halama, N. & Marx, A. 100,000 histological images of human colorectal cancer and healthy tissue. Zenodo https://doi.org/10.5281/zenodo.1214456 (2018).",
+    "DOI": "10.5281/zenodo.1214456"
+   },
+   {
+    "key": "499_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "1406",
+    "DOI": "10.1053/j.gastro.2020.06.021",
+    "volume": "159",
+    "author": "A Echle",
+    "year": "2020",
+    "unstructured": "Echle, A. et al. Clinical-grade detection of microsatellite instability in colorectal tumors by deep learning. Gastroenterology 159, 1406\u20131416.e11 (2020).",
+    "journal-title": "Gastroenterology"
+   },
+   {
+    "key": "499_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "800",
+    "DOI": "10.1038/s43018-020-0085-8",
+    "volume": "1",
+    "author": "Y Fu",
+    "year": "2020",
+    "unstructured": "Fu, Y. et al. Pan-cancer computational histopathology reveals mutations, tumor composition and prognosis. Nat. Cancer 1, 800\u2013810 (2020).",
+    "journal-title": "Nat. Cancer"
+   },
+   {
+    "key": "499_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "volume": "5",
+    "author": "MY Lu",
+    "year": "2021",
+    "unstructured": "Lu, M. Y. et al. Data-efficient and weakly supervised computational pathology on whole-slide images. Nat. Biomed. Eng. 5, 555\u2013570 (2021).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "499_CR23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "volume": "7",
+    "author": "P Bankhead",
+    "year": "2017",
+    "unstructured": "Bankhead, P. et al. QuPath: open source software for digital pathology image analysis. Sci. Rep. 7, 16878 (2017).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "499_CR24",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Mitchell, M. et al. Model cards for model reporting. In Proc. Conference on Fairness, Accountability, and Transparency 220\u2013229 https://doi.org/10.1145/3287560.3287596 (2019).",
+    "DOI": "10.1145/3287560.3287596"
+   },
+   {
+    "key": "499_CR25",
+    "unstructured": "Lung cancer detection pipeline. https://github.com/SBU-BMI/quip_lung_cancer_detection."
+   },
+   {
+    "key": "499_CR26",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Veeling, B. S., Linmans, J., Winkens, J., Cohen, T. & Welling, M. Rotation equivariant CNNs for digital pathology. In Medical Image Computing and Computer Assisted Intervention \u2013 MICCAI 2018 (eds. Frangi, A. F., Schnabel, J. A., Davatzikos, C., Alberola-L\u00f3pez, C. & Fichtinger, G.) 210\u2013218 (Springer International Publishing, 2018). https://doi.org/10.1007/978-3-030-00934-2_24.",
+    "DOI": "10.1007/978-3-030-00934-2_24"
+   },
+   {
+    "key": "499_CR27",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Le, H. et al. Pancreatic cancer detection in whole slide images using noisy label annotations. In Medical Image Computing and Computer Assisted Intervention \u2013 MICCAI 2019 (eds. Shen, D. et al.) 541\u2013549 (Springer International Publishing, 2019). https://doi.org/10.1007/978-3-030-32239-7_60.",
+    "DOI": "10.1007/978-3-030-32239-7_60"
+   },
+   {
+    "key": "499_CR28",
+    "unstructured": "Prostate adenocarcinoma detection pipeline. https://github.com/SBU-BMI/quip_prad_cancer_detection."
+   }
+  ],
+  "container-title": [
+   "npj Precision Oncology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41698-024-00499-9.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41698-024-00499-9",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41698-024-00499-9.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     10
+    ]
+   ],
+   "date-time": "2024-01-10T11:06:53Z",
+   "timestamp": 1704884813000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41698-024-00499-9"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     10
+    ]
+   ]
+  },
+  "references-count": 28,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "499"
+  ],
+  "URL": "https://doi.org/10.1038/s41698-024-00499-9",
+  "relation": {},
+  "ISSN": [
+   "2397-768X"
+  ],
+  "issn-type": [
+   {
+    "value": "2397-768X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     10
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "22 September 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "21 December 2023",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "10 January 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare the following competing interests: T.K., R.G., and J.H.S. are co-founders of Chilean Wool, LLC. The remaining authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "9"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4390705971",
+  "title": "Open and reusable deep learning for pathology with WSInfer and QuPath",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41698-024-00499-9.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41698-024-00499-9",
+   "doi": "https://doi.org/10.1038/s41698-024-00499-9",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41698-024-00499-9",
+   "pdf_url": "https://www.nature.com/articles/s41698-024-00499-9.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210211538",
+    "display_name": "npj Precision Oncology",
+    "issn_l": "2397-768X",
+    "issn": [
+     "2397-768X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj Precision Oncology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4390705971",
+   "doi": "https://doi.org/10.1038/s41698-024-00499-9",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38200147"
+  },
+  "type": "article",
+  "cited_by_count": 26
+ },
+ "europepmc": {
+  "pmid": "38200147",
+  "pmcid": "PMC10781748",
+  "title": "Open and reusable deep learning for pathology with WSInfer and QuPath.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "8",
+   "journalIssueId": 3689500,
+   "dateOfPublication": "2024 Jan",
+   "monthOfPublication": 1,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "NPJ Precis Oncol",
+    "title": "NPJ precision oncology",
+    "essn": "2397-768X",
+    "issn": "2397-768X",
+    "nlmid": "101708166",
+    "isoabbreviation": "NPJ Precis Oncol"
+   },
+   "printPublicationDate": "2024-01-01"
+  }
+ }
+}

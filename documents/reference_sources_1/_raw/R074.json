@@ -1,0 +1,685 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     29
+    ]
+   ],
+   "date-time": "2026-06-29T11:32:23Z",
+   "timestamp": 1782732743791,
+   "version": "3.54.5"
+  },
+  "reference-count": 31,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       12,
+       5
+      ]
+     ],
+     "date-time": "2023-12-05T00:00:00Z",
+     "timestamp": 1701734400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       12,
+       5
+      ]
+     ],
+     "date-time": "2023-12-05T00:00:00Z",
+     "timestamp": 1701734400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Ovarian Cancer Moon Shot at MD Anderson Cancer Center"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Estrogen receptor (ER) positivity by immunohistochemistry has long been a main selection criterium for breast cancer patients to be treated with endocrine therapy. However, ER positivity might not directly correlate with activated ER signaling activity, which is a better predictor for endocrine therapy responsiveness. In this study, we investigated if a deep learning method using whole-slide H&amp;E-stained images could predict ER signaling activity. First, ER signaling activity score was determined using RNAseq data available from each of the 1082 breast cancer samples in the TCGA Pan-Cancer dataset based on the Hallmark Estrogen Response Early gene set from the Molecular Signature Database (MSigDB). Then the processed H&amp;E-stained images and ER signaling activity scores from a training cohort were fed into ResNet101 with three additional fully connected layers to generate a predicted ER activity score. The trained models were subsequently applied to an independent testing cohort. The result demonstrated that ER\u2009+\u2009/HER2- breast cancer patients with a higher predicted ER activity score had longer progression-free survival (\n                    <jats:italic>p</jats:italic>\n                    \u2009=\u20090.0368) than those with lower predicted ER activity score. In conclusion, a convolutional deep neural network can predict prognosis and endocrine therapy response in breast cancer patients based on whole-slide H&amp;E-stained images. The trained models were found to robustly predict the prognosis of ER\u2009+\u2009/HER2- patients. This information is valuable for patient management, as it does not require RNA-seq or microarray data analyses. Thus, these models can reduce the cost of the diagnosis workflow if such information is required.\n                  </jats:p>",
+  "DOI": "10.1038/s41598-023-48830-x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2023-12-05T11:56:28Z",
+   "timestamp": 1701777388000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 7,
+  "title": [
+   "Deep learning-enabled breast cancer endocrine response determination from H&amp;E staining based on ESR1 signaling activity"
+  ],
+  "prefix": "10.1038",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Chun Wai",
+    "family": "Ng",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kwong-Kwok",
+    "family": "Wong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     5
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "48830_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "2557",
+    "DOI": "10.1056/NEJMra1307118",
+    "volume": "383",
+    "author": "HJ Burstein",
+    "year": "2020",
+    "unstructured": "Burstein, H. J. Systemic therapy for estrogen receptor-positive, HER2-negative breast cancer. N. Engl. J. Med. 383, 2557\u20132570. https://doi.org/10.1056/NEJMra1307118 (2020).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "48830_CR2",
+    "first-page": "428",
+    "volume": "19",
+    "author": "RM Jeselsohn",
+    "year": "2021",
+    "unstructured": "Jeselsohn, R. M. The evolving use of SERDs in estrogen receptor-positive, HER2-negative metastatic breast cancer. Clin. Adv. Hematol. Oncol. 19, 428\u2013431 (2021).",
+    "journal-title": "Clin. Adv. Hematol. Oncol."
+   },
+   {
+    "key": "48830_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "319",
+    "DOI": "10.1200/OP.21.00384",
+    "volume": "18",
+    "author": "NP McAndrew",
+    "year": "2022",
+    "unstructured": "McAndrew, N. P. & Finn, R. S. Clinical review on the management of hormone receptor-positive metastatic breast cancer. JCO Oncol. Pract. 18, 319\u2013327. https://doi.org/10.1200/OP.21.00384 (2022).",
+    "journal-title": "JCO Oncol. Pract."
+   },
+   {
+    "key": "48830_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "17",
+    "DOI": "10.4137/BCBCR.S29420",
+    "volume": "9",
+    "author": "MI Nounou",
+    "year": "2015",
+    "unstructured": "Nounou, M. I. et al. Breast cancer: Conventional diagnosis and treatment modalities and recent patents and technologies. Breast Cancer (Auckl) 9, 17\u201334. https://doi.org/10.4137/BCBCR.S29420 (2015).",
+    "journal-title": "Breast Cancer (Auckl)"
+   },
+   {
+    "key": "48830_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "961",
+    "DOI": "10.3889/oamjms.2018.231",
+    "volume": "6",
+    "author": "B Kondov",
+    "year": "2018",
+    "unstructured": "Kondov, B. et al. Presentation of the molecular subtypes of breast cancer detected by immunohistochemistry in surgically treated patients. Open Access Maced. J. Med. Sci. 6, 961\u2013967. https://doi.org/10.3889/oamjms.2018.231 (2018).",
+    "journal-title": "Open Access Maced. J. Med. Sci."
+   },
+   {
+    "key": "48830_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "3959",
+    "DOI": "10.1200/JCO.21.01392",
+    "volume": "39",
+    "author": "HJ Burstein",
+    "year": "2021",
+    "unstructured": "Burstein, H. J. et al. Endocrine treatment and targeted therapy for hormone receptor-positive, human epidermal growth factor receptor 2-negative metastatic breast cancer: ASCO guideline update. J. Clin. Oncol. 39, 3959\u20133977. https://doi.org/10.1200/JCO.21.01392 (2021).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "48830_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "E9",
+    "DOI": "10.1097/NCC.0000000000000430",
+    "volume": "41",
+    "author": "JL Milata",
+    "year": "2018",
+    "unstructured": "Milata, J. L., Otte, J. L. & Carpenter, J. S. Oral endocrine therapy nonadherence, adverse effects, decisional support, and decisional needs in women with breast cancer. Cancer Nurs. 41, E9\u2013E18. https://doi.org/10.1097/NCC.0000000000000430 (2018).",
+    "journal-title": "Cancer Nurs."
+   },
+   {
+    "key": "48830_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "135",
+    "DOI": "10.1016/bs.apcsb.2019.01.001",
+    "volume": "116",
+    "author": "N Fuentes",
+    "year": "2019",
+    "unstructured": "Fuentes, N. & Silveyra, P. Estrogen receptor signaling mechanisms. Adv. Protein Chem. Struct. Biol. 116, 135\u2013170. https://doi.org/10.1016/bs.apcsb.2019.01.001 (2019).",
+    "journal-title": "Adv. Protein Chem. Struct. Biol."
+   },
+   {
+    "key": "48830_CR9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/cancers12123557",
+    "author": "M Oshi",
+    "year": "2020",
+    "unstructured": "Oshi, M. et al. Degree of early estrogen response predict survival after endocrine therapy in primary and metastatic ER-positive breast cancer. Cancers https://doi.org/10.3390/cancers12123557 (2020).",
+    "journal-title": "Cancers"
+   },
+   {
+    "key": "48830_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "592912",
+    "DOI": "10.3389/fphar.2020.592912",
+    "volume": "11",
+    "author": "J Yao",
+    "year": "2020",
+    "unstructured": "Yao, J., Deng, K., Huang, J., Zeng, R. & Zuo, J. Progress in the understanding of the mechanism of tamoxifen resistance in breast cancer. Front. Pharmacol. 11, 592912. https://doi.org/10.3389/fphar.2020.592912 (2020).",
+    "journal-title": "Front. Pharmacol."
+   },
+   {
+    "key": "48830_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "44",
+    "DOI": "10.1038/s41379-021-00911-w",
+    "volume": "35",
+    "author": "S Farahmand",
+    "year": "2022",
+    "unstructured": "Farahmand, S. et al. Deep learning trained on hematoxylin and eosin tumor region of Interest predicts HER2 status and trastuzumab treatment response in HER2+ breast cancer. Mod. Pathol. 35, 44\u201351. https://doi.org/10.1038/s41379-021-00911-w (2022).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "48830_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "5727",
+    "DOI": "10.1038/s41467-020-19334-3",
+    "volume": "11",
+    "author": "N Naik",
+    "year": "2020",
+    "unstructured": "Naik, N. et al. Deep learning-enabled breast cancer hormonal receptor status determination from base-level H&E stains. Nat. Commun. 11, 5727. https://doi.org/10.1038/s41467-020-19334-3 (2020).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "48830_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "7",
+    "DOI": "10.1186/1471-2105-14-7",
+    "volume": "14",
+    "author": "S Hanzelmann",
+    "year": "2013",
+    "unstructured": "Hanzelmann, S., Castelo, R. & Guinney, J. GSVA: Gene set variation analysis for microarray and RNA-seq data. BMC Bioinform. 14, 7. https://doi.org/10.1186/1471-2105-14-7 (2013).",
+    "journal-title": "BMC Bioinform."
+   },
+   {
+    "key": "48830_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "417",
+    "DOI": "10.1016/j.cels.2015.12.004",
+    "volume": "1",
+    "author": "A Liberzon",
+    "year": "2015",
+    "unstructured": "Liberzon, A. et al. The molecular signatures database (MSigDB) hallmark gene set collection. Cell Syst. 1, 417\u2013425. https://doi.org/10.1016/j.cels.2015.12.004 (2015).",
+    "journal-title": "Cell Syst."
+   },
+   {
+    "key": "48830_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "15545",
+    "DOI": "10.1073/pnas.0506580102",
+    "volume": "102",
+    "author": "A Subramanian",
+    "year": "2005",
+    "unstructured": "Subramanian, A. et al. Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proc. Natl. Acad. Sci. U. S. A. 102, 15545\u201315550. https://doi.org/10.1073/pnas.0506580102 (2005).",
+    "journal-title": "Proc. Natl. Acad. Sci. U. S. A."
+   },
+   {
+    "key": "48830_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "e262",
+    "DOI": "10.1016/S1470-2045(19)30149-4",
+    "volume": "20",
+    "author": "KY Ngiam",
+    "year": "2019",
+    "unstructured": "Ngiam, K. Y. & Khor, I. W. Big data and machine learning algorithms for health-care delivery. Lancet Oncol. 20, e262\u2013e273. https://doi.org/10.1016/S1470-2045(19)30149-4 (2019).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "48830_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "7275",
+    "DOI": "10.1038/s41598-020-64156-4",
+    "volume": "10",
+    "author": "RR Rawat",
+    "year": "2020",
+    "unstructured": "Rawat, R. R. et al. Deep learned tissue \u201cfingerprints\u201d classify breast cancers by ER/PR/Her2 status from H&E images. Sci. Rep. 10, 7275. https://doi.org/10.1038/s41598-020-64156-4 (2020).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "48830_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "6753",
+    "DOI": "10.1038/s41467-022-34275-9",
+    "volume": "13",
+    "author": "G Shamai",
+    "year": "2022",
+    "unstructured": "Shamai, G. et al. Deep learning-based image analysis predicts PD-L1 status from H&E-stained histopathology images in breast cancer. Nat. Commun. 13, 6753. https://doi.org/10.1038/s41467-022-34275-9 (2022).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "48830_CR19",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/ijms231911326",
+    "author": "C Nero",
+    "year": "2022",
+    "unstructured": "Nero, C. et al. Deep-learning to predict BRCA mutation and survival from digital H&E slides of epithelial ovarian cancer. Int. J. Mol. Sci. https://doi.org/10.3390/ijms231911326 (2022).",
+    "journal-title": "Int. J. Mol. Sci."
+   },
+   {
+    "key": "48830_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "14",
+    "DOI": "10.1038/s43856-021-00013-3",
+    "volume": "1",
+    "author": "P Gamble",
+    "year": "2021",
+    "unstructured": "Gamble, P. et al. Determining breast cancer biomarker status and associated morphological features using deep learning. Commun. Med. (Lond) 1, 14. https://doi.org/10.1038/s43856-021-00013-3 (2021).",
+    "journal-title": "Commun. Med. (Lond)"
+   },
+   {
+    "key": "48830_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "80",
+    "DOI": "10.1016/j.ejca.2021.10.007",
+    "volume": "160",
+    "author": "L Schneider",
+    "year": "2022",
+    "unstructured": "Schneider, L. et al. Integration of deep learning-based image analysis and genomic data in cancer pathology: A systematic review. Eur. J. Cancer 160, 80\u201391. https://doi.org/10.1016/j.ejca.2021.10.007 (2022).",
+    "journal-title": "Eur. J. Cancer"
+   },
+   {
+    "issue": "172\u2013180",
+    "key": "48830_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "e173",
+    "DOI": "10.1016/j.celrep.2018.03.046",
+    "volume": "23",
+    "author": "GP Way",
+    "year": "2018",
+    "unstructured": "Way, G. P. et al. Machine learning detects pan-cancer Ras pathway activation in the cancer genome atlas. Cell Rep 23(172\u2013180), e173. https://doi.org/10.1016/j.celrep.2018.03.046 (2018).",
+    "journal-title": "Cell Rep"
+   },
+   {
+    "key": "48830_CR23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/bib/bbaa258",
+    "author": "X Li",
+    "year": "2021",
+    "unstructured": "Li, X., Li, S., Wang, Y., Zhang, S. & Wong, K. C. Identification of pan-cancer Ras pathway activation with deep learning. Brief Bioinform. https://doi.org/10.1093/bib/bbaa258 (2021).",
+    "journal-title": "Brief Bioinform."
+   },
+   {
+    "key": "48830_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "3128",
+    "DOI": "10.1038/s41598-021-82612-7",
+    "volume": "11",
+    "author": "YC Tang",
+    "year": "2021",
+    "unstructured": "Tang, Y. C. & Gottlieb, A. Explainable drug sensitivity prediction through cancer pathway enrichment. Sci. Rep. 11, 3128. https://doi.org/10.1038/s41598-021-82612-7 (2021).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "48830_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "1187",
+    "DOI": "10.3390/electronics10101187",
+    "volume": "10",
+    "author": "H Zhu",
+    "year": "2021",
+    "unstructured": "Zhu, H., Xie, C., Fei, Y. & Tao, H. Attention mechanisms in CNN-based single image super-resolution: A brief review and a new perspective. Electronics 10, 1187 (2021).",
+    "journal-title": "Electronics"
+   },
+   {
+    "key": "48830_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "401",
+    "DOI": "10.1158/2159-8290.CD-12-0095",
+    "volume": "2",
+    "author": "E Cerami",
+    "year": "2012",
+    "unstructured": "Cerami, E. et al. The cBio cancer genomics portal: An open platform for exploring multidimensional cancer genomics data. Cancer Discov. 2, 401\u2013404. https://doi.org/10.1158/2159-8290.CD-12-0095 (2012).",
+    "journal-title": "Cancer Discov."
+   },
+   {
+    "key": "48830_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "pl1",
+    "DOI": "10.1126/scisignal.2004088",
+    "volume": "6",
+    "author": "J Gao",
+    "year": "2013",
+    "unstructured": "Gao, J. et al. Integrative analysis of complex cancer genomics and clinical profiles using the cBioPortal. Sci. Signal 6, pl1. https://doi.org/10.1126/scisignal.2004088 (2013).",
+    "journal-title": "Sci. Signal"
+   },
+   {
+    "key": "48830_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "261",
+    "DOI": "10.1038/s41592-019-0686-2",
+    "volume": "17",
+    "author": "P Virtanen",
+    "year": "2020",
+    "unstructured": "Virtanen, P. et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods 17, 261\u2013272. https://doi.org/10.1038/s41592-019-0686-2 (2020).",
+    "journal-title": "Nat Methods"
+   },
+   {
+    "key": "48830_CR29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.21105/joss.01317",
+    "author": "C Davidson-Pilon",
+    "year": "2019",
+    "unstructured": "Davidson-Pilon, C. lifelines: Survival analysis in Python. J. Open Source Softw. https://doi.org/10.21105/joss.01317 (2019).",
+    "journal-title": "J. Open Source Softw."
+   },
+   {
+    "key": "48830_CR30",
+    "unstructured": "Paszke, A. et al. PyTorch: An imperative style, high-performance deep learning library. Adv Neur In 32 (2019)."
+   },
+   {
+    "key": "48830_CR31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/Cvpr.2016.90",
+    "author": "KM He",
+    "year": "2016",
+    "unstructured": "He, K. M., Zhang, X. Y., Ren, S. Q. & Sun, J. Deep residual learning for image recognition. Proc. Cvpr IEEE https://doi.org/10.1109/Cvpr.2016.90 (2016).",
+    "journal-title": "Proc. Cvpr IEEE"
+   }
+  ],
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-023-48830-x.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-023-48830-x",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-023-48830-x.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     5
+    ]
+   ],
+   "date-time": "2023-12-05T12:01:16Z",
+   "timestamp": 1701777676000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-023-48830-x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     5
+    ]
+   ]
+  },
+  "references-count": 31,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2023,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "48830"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-023-48830-x",
+  "relation": {
+   "has-preprint": [
+    {
+     "id-type": "doi",
+     "id": "10.21203/rs.3.rs-3011384/v1",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     5
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "1 June 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "30 November 2023",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "5 December 2023",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "21454"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4389334336",
+  "title": "Deep learning-enabled breast cancer endocrine response determination from H&E staining based on ESR1 signaling activity",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41598-023-48830-x.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41598-023-48830-x",
+   "doi": "https://doi.org/10.1038/s41598-023-48830-x",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41598-023-48830-x",
+   "pdf_url": "https://www.nature.com/articles/s41598-023-48830-x.pdf",
+   "source": {
+    "id": "https://openalex.org/S196734849",
+    "display_name": "Scientific Reports",
+    "issn_l": "2045-2322",
+    "issn": [
+     "2045-2322"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Reports",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4389334336",
+   "doi": "https://doi.org/10.1038/s41598-023-48830-x",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38052873"
+  },
+  "type": "article",
+  "cited_by_count": 8
+ },
+ "europepmc": {
+  "pmid": "38052873",
+  "pmcid": "PMC10698147",
+  "title": "Deep learning-enabled breast cancer endocrine response determination from H&E staining based on ESR1 signaling activity.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2023",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "13",
+   "journalIssueId": 3671610,
+   "dateOfPublication": "2023 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "Sci Rep",
+    "title": "Scientific reports",
+    "essn": "2045-2322",
+    "issn": "2045-2322",
+    "isoabbreviation": "Sci Rep",
+    "nlmid": "101563288"
+   },
+   "printPublicationDate": "2023-12-01"
+  }
+ }
+}

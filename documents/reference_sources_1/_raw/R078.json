@@ -1,0 +1,593 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     21
+    ]
+   ],
+   "date-time": "2026-10-21T15:30:04Z",
+   "timestamp": 1792596604032,
+   "version": "4.5.0"
+  },
+  "reference-count": 45,
+  "publisher": "IEEE",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2022-06-01T00:00:00Z",
+     "timestamp": 1654041600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       6,
+       1
+      ]
+     ],
+     "date-time": "2022-06-01T00:00:00Z",
+     "timestamp": 1654041600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.1109/cvprw56347.2022.00198",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     8,
+     23
+    ]
+   ],
+   "date-time": "2022-08-23T19:52:53Z",
+   "timestamp": 1661284373000
+  },
+  "page": "1814-1823",
+  "source": "Crossref",
+  "is-referenced-by-count": 138,
+  "title": [
+   "BCI: Breast Cancer Immunohistochemical Image Generation through Pyramid Pix2pix"
+  ],
+  "prefix": "10.1109",
+  "author": [
+   {
+    "given": "Shengjie",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Beijing University of Posts and Telecommunications,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chuang",
+    "family": "Zhu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Beijing University of Posts and Telecommunications,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Feng",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Capital Medical University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xinyu",
+    "family": "Jia",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Beijing University of Posts and Telecommunications,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhongyue",
+    "family": "Shi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Capital Medical University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mulan",
+    "family": "Jin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Capital Medical University,Beijing,China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "263",
+  "reference": [
+   {
+    "key": "ref39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5858/arpa.2018-0902-SA"
+   },
+   {
+    "key": "ref38",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TIP.2003.819861"
+   },
+   {
+    "key": "ref33",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ISBI.2019.8759152"
+   },
+   {
+    "key": "ref32",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11263-018-1072-8"
+   },
+   {
+    "key": "ref31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2016.352"
+   },
+   {
+    "key": "ref30",
+    "first-page": "102",
+    "article-title": "Playing for data: Ground truth from computer games",
+    "author": "richter",
+    "year": "2016",
+    "journal-title": "European Conference on Computer Vision"
+   },
+   {
+    "key": "ref37",
+    "first-page": "0",
+    "article-title": "Esrgan: Enhanced super-resolution generative adversarial networks",
+    "author": "wang",
+    "year": "2018",
+    "journal-title": "Proceedings of the European Conference on Computer Vision (ECCV) Workshops"
+   },
+   {
+    "key": "ref36",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2018.00917"
+   },
+   {
+    "key": "ref35",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1055-9965.EPI-16-0858"
+   },
+   {
+    "key": "ref34",
+    "article-title": "You only need adversarial supervision for semantic image synthesis",
+    "author": "sushko",
+    "year": "2020"
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCVW54120.2021.00389"
+   },
+   {
+    "key": "ref40",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fonc.2021.759007"
+   },
+   {
+    "key": "ref11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.compbiomed.2019.05.020"
+   },
+   {
+    "key": "ref12",
+    "article-title": "U-gat-it: Unsupervised generative attentional networks with adaptive layer-instance normalization for image-to-image translation",
+    "author": "kim",
+    "year": "2019"
+   },
+   {
+    "key": "ref13",
+    "first-page": "1857",
+    "article-title": "Learning to discover cross-domain rela tions with generative adversarial networks",
+    "author": "kim",
+    "year": "2017",
+    "journal-title": "International Conference on Machine Learning"
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2009.2035616"
+   },
+   {
+    "key": "ref15",
+    "article-title": "Breaking the dilemma of medical image-to-image translation",
+    "author": "kong",
+    "year": "2021"
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3390/jimaging6090082"
+   },
+   {
+    "key": "ref17",
+    "first-page": "1",
+    "volume": "33",
+    "author": "laffont",
+    "year": "2014"
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1080/02699930903485076"
+   },
+   {
+    "key": "ref19",
+    "first-page": "4681",
+    "article-title": "Photo-realistic single image super-resolution using a generative adversarial network",
+    "author": "ledig",
+    "year": "2017",
+    "journal-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition"
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2019.00835"
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR42600.2020.00821"
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2019.00244"
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2018.00916"
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2016.350"
+   },
+   {
+    "key": "ref29",
+    "article-title": "Spatial pattern templates for recognition of objects with regular structure",
+    "author": "\u0161\u00e1ra radim tyle?ek",
+    "year": "2013",
+    "journal-title": "Proc GCPR"
+   },
+   {
+    "key": "ref5",
+    "article-title": "Gans n&#x2019;roses: Stable, controllable, diverse image to image translation (works for videos too!)",
+    "author": "chong",
+    "year": "2021"
+   },
+   {
+    "key": "ref8",
+    "first-page": "172",
+    "author": "huang",
+    "year": "2018",
+    "journal-title": "Proceedings of the European Conference on Computer Vision (ECCV)"
+   },
+   {
+    "key": "ref7",
+    "article-title": "Multimodal image-to-image translation via a single generative adversarial network",
+    "author": "huang",
+    "year": "2020"
+   },
+   {
+    "key": "ref2",
+    "article-title": "Neural stain-style transfer learning using gan for histopathological images",
+    "author": "cho",
+    "year": "2017"
+   },
+   {
+    "key": "ref9",
+    "first-page": "1125",
+    "article-title": "Image-to-image translation with conditional adversarial networks",
+    "author": "isola",
+    "year": "2017",
+    "journal-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition"
+   },
+   {
+    "key": "ref1",
+    "first-page": "1209",
+    "article-title": "Coco-stuff: Thing and stuff classes in context",
+    "author": "caesar",
+    "year": "2018",
+    "journal-title": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition"
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR42600.2020.00559"
+   },
+   {
+    "key": "ref45",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCV.2017.244"
+   },
+   {
+    "key": "ref22",
+    "first-page": "700",
+    "article-title": "Unsupervised image-to-image translation networks",
+    "author": "liu",
+    "year": "2017",
+    "journal-title": "Advances in neural information processing systems"
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s11263-019-01284-z"
+   },
+   {
+    "key": "ref42",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCV.2017.310"
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1023/B:VISI.0000029664.99615.94"
+   },
+   {
+    "key": "ref41",
+    "article-title": "Gan-based virtual re-staining: a promising solution for whole slide image analysis",
+    "author": "xu",
+    "year": "2019"
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/ICCV.1999.790410"
+   },
+   {
+    "key": "ref44",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/s12911-019-0913-x"
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/978-3-030-58539-6_44"
+   },
+   {
+    "key": "ref43",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/CVPR.2017.544"
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1109/TMI.2014.2377694"
+   }
+  ],
+  "event": {
+   "name": "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+   "location": "New Orleans, LA, USA",
+   "start": {
+    "date-parts": [
+     [
+      2022,
+      6,
+      19
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2022,
+      6,
+      20
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "http://xplorestaging.ieee.org/ielx7/9856930/9856648/09857332.pdf?arnumber=9857332",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     9,
+     12
+    ]
+   ],
+   "date-time": "2022-09-12T20:08:46Z",
+   "timestamp": 1663013326000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ieeexplore.ieee.org/document/9857332/"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     6
+    ]
+   ]
+  },
+  "references-count": 45,
+  "URL": "https://doi.org/10.1109/cvprw56347.2022.00198",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     6
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4225010001",
+  "title": "BCI: Breast Cancer Immunohistochemical Image Generation through Pyramid Pix2pix",
+  "publication_year": 2022,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://arxiv.org/pdf/2204.11425",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:arXiv.org:2204.11425",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2204.11425",
+   "pdf_url": "https://arxiv.org/pdf/2204.11425",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv (Cornell University)",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I205783295",
+    "host_organization_name": "Cornell University",
+    "host_organization_lineage": [
+     "https://openalex.org/I205783295"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4225010001",
+   "doi": "https://doi.org/10.1109/cvprw56347.2022.00198"
+  },
+  "type": "conference-paper",
+  "cited_by_count": 149
+ },
+ "europepmc": {
+  "pmid": null,
+  "pmcid": null,
+  "title": null,
+  "isOpenAccess": null,
+  "inEPMC": null,
+  "pubYear": null,
+  "journalInfo": null
+ }
+}

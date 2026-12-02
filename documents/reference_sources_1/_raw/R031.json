@@ -1,0 +1,409 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     7
+    ]
+   ],
+   "date-time": "2026-06-07T01:45:26Z",
+   "timestamp": 1780796726033,
+   "version": "3.54.1"
+  },
+  "reference-count": 0,
+  "publisher": "AME Publishing Company",
+  "issue": "6",
+  "content-domain": {
+   "domain": [
+    "amegroups.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Gland Surg"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "DOI": "10.21037/gs-2024-560",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     27
+    ]
+   ],
+   "date-time": "2025-06-27T09:17:52Z",
+   "timestamp": 1751015872000
+  },
+  "page": "1042-1051",
+  "update-policy": "https://doi.org/10.21037/ame_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "Artificial intelligence-assisted HER2 interpretation for breast cancers in a multi-laboratory study"
+  ],
+  "prefix": "10.21037",
+  "volume": "14",
+  "author": [
+   {
+    "given": "Libo",
+    "family": "Yang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jie",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Leyi",
+    "family": "Gao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fengling",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xudan",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juan",
+    "family": "Ji",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pei",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ping",
+    "family": "Hua",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiulan",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rong",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhenru",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fei",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bing",
+    "family": "Wei",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhang",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "8611",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "container-title": [
+   "Gland Surgery"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://gs.amegroups.com/article/download/139861/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     27
+    ]
+   ],
+   "date-time": "2025-06-27T09:17:54Z",
+   "timestamp": 1751015874000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://gs.amegroups.com/article/view/139861/html"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "6",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      6
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      6
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.21037/gs-2024-560",
+  "relation": {},
+  "ISSN": [
+   "2227-684X",
+   "2227-8575"
+  ],
+  "issn-type": [
+   {
+    "value": "2227-684X",
+    "type": "print"
+   },
+   {
+    "value": "2227-8575",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4411738555",
+  "title": "Artificial intelligence-assisted HER2 interpretation for breast cancers in a multi-laboratory study",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.21037/gs-2024-560",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.21037/gs-2024-560",
+   "doi": "https://doi.org/10.21037/gs-2024-560",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.21037/gs-2024-560",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764374275",
+    "display_name": "Gland Surgery",
+    "issn_l": "2227-684X",
+    "issn": [
+     "2227-684X",
+     "2227-8575"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310321814",
+    "host_organization_name": "AME Publishing Company",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310321814"
+    ],
+    "host_organization_lineage_names": [
+     "AME Publishing Company"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Gland Surgery",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4411738555",
+   "doi": "https://doi.org/10.21037/gs-2024-560",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40671770"
+  },
+  "type": "article",
+  "cited_by_count": 3
+ },
+ "europepmc": {
+  "pmid": "40671770",
+  "pmcid": "PMC12261348",
+  "title": "Artificial intelligence-assisted HER2 interpretation for breast cancers in a multi-laboratory study.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "6",
+   "volume": "14",
+   "journalIssueId": 3979003,
+   "dateOfPublication": "2025 Jun",
+   "monthOfPublication": 6,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Gland Surg",
+    "title": "Gland surgery",
+    "essn": "2227-8575",
+    "issn": "2227-684X",
+    "nlmid": "101606638",
+    "isoabbreviation": "Gland Surg"
+   },
+   "printPublicationDate": "2025-06-01"
+  }
+ }
+}

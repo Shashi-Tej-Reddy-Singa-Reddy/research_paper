@@ -1,0 +1,2625 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     16
+    ]
+   ],
+   "date-time": "2026-10-16T19:39:45Z",
+   "timestamp": 1792179585270,
+   "version": "4.4.0"
+  },
+  "reference-count": 185,
+  "publisher": "Archives of Pathology and Laboratory Medicine",
+  "issue": "6",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Context.\u2014</jats:title>\n                    <jats:p>In 2014, the College of American Pathologists developed an evidence-based guideline to address analytic validation of immunohistochemical assays. Fourteen recommendations were offered. Per the National Academy of Medicine standards for developing trustworthy guidelines, guidelines should be updated when new evidence suggests modifications.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Objective.\u2014</jats:title>\n                    <jats:p>To assess evidence published since the release of the original guideline and develop updated evidence-based recommendations.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Design.\u2014</jats:title>\n                    <jats:p>The College of American Pathologists convened an expert panel to perform a systematic review of the literature and update the original guideline recommendations using the Grading of Recommendations Assessment, Development and Evaluation approach.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results.\u2014</jats:title>\n                    <jats:p>Two strong recommendations, 1 conditional recommendation, and 12 good practice statements are offered in this updated guideline. They address analytic validation or verification of predictive and nonpredictive assays, and recommended revalidation procedures following changes in assay conditions.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions.\u2014</jats:title>\n                    <jats:p>While many of the original guideline statements remain similar, new recommendations address analytic validation of assays with distinct scoring systems, such as programmed death receptor-1 and analytic verification of US Food and Drug Administration approved/cleared assays; more specific guidance is offered for validating immunohistochemistry performed on cytology specimens.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.5858/arpa.2023-0483-cp",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ],
+   "date-time": "2024-02-23T10:03:48Z",
+   "timestamp": 1708682628000
+  },
+  "page": "e111-e153",
+  "source": "Crossref",
+  "is-referenced-by-count": 57,
+  "title": [
+   "Principles of Analytic Validation of Immunohistochemical Assays: Guideline Update"
+  ],
+  "prefix": "10.5858",
+  "volume": "148",
+  "author": [
+   {
+    "given": "Jeffrey D.",
+    "family": "Goldsmith",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "From the Department of Pathology, Boston Children\u2019s Hospital and Harvard Medical School, Boston, Massachusetts (Goldsmith)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Megan L.",
+    "family": "Troxell",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Department of Pathology, Stanford University School of Medicine, Stanford, California (Troxell)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sinchita",
+    "family": "Roy-Chowdhuri",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Department of Pathology, The University of Texas MD Anderson Cancer Center, Houston, Texas (Roy-Chowdhuri)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carol F.",
+    "family": "Colasacco",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Pathology and Laboratory Quality Center for Evidence-based Guidelines, College of American Pathologists, Northfield, Illinois (Colasacco, Kalicanin, Thomas)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mary Elizabeth",
+    "family": "Edgerton",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Department of Pathology and Microbiology, University of Nebraska Medical Center, Omaha, Nebraska (Edgerton)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick L.",
+    "family": "Fitzgibbons",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Department of Pathology, Providence St Jude Medical Center, Fullerton, California (Fitzgibbons)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Regan",
+    "family": "Fulton",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Array Science, LLC, Sausalito, California (Fulton)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Haas",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Seagull Laboratory Consulting, Janesville, Wisconsin (Haas)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patricia L.",
+    "family": "Kandalaft",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Pacific Pathology Partners, Seattle, Washington (Kandalaft)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tanja",
+    "family": "Kalicanin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Pathology and Laboratory Quality Center for Evidence-based Guidelines, College of American Pathologists, Northfield, Illinois (Colasacco, Kalicanin, Thomas)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Christina",
+    "family": "Lacchetti",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Policy and Advocacy, American Society of Clinical Oncology, Alexandria, Virginia (Lacchetti)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patti",
+    "family": "Loykasek",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Molecular, Immunohistochemistry and Flow Cytometry, Pathology Laboratory Associates, Tulsa, Oklahoma (Loykasek)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nicole E.",
+    "family": "Thomas",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Pathology and Laboratory Quality Center for Evidence-based Guidelines, College of American Pathologists, Northfield, Illinois (Colasacco, Kalicanin, Thomas)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Paul E.",
+    "family": "Swanson",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Department of Laboratory Medicine and Pathology, University of Washington Medical Center, Seattle, Washington (Swanson)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew M.",
+    "family": "Bellizzi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "the Department of Pathology, University of Iowa Hospitals and Clinics, Iowa City, Iowa (Bellizzi)"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "3906",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "issue": "11",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b01",
+    "doi-asserted-by": "crossref",
+    "first-page": "1432",
+    "DOI": "10.5858/arpa.2013-0610-CP",
+    "article-title": "Principles of analytic validation of immunohistochemical assays: guideline from the College of American Pathologists Pathology and Laboratory Quality Center",
+    "volume": "138",
+    "author": "Fitzgibbons",
+    "year": "2014",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "issue": "9",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b02",
+    "doi-asserted-by": "crossref",
+    "first-page": "1247",
+    "DOI": "10.5858/arpa.2016-0558-CP",
+    "article-title": "Analytic validation of immunohistochemical assays: a comparison of laboratory practices before and after introduction of an evidence-based guideline",
+    "volume": "141",
+    "author": "Fitzgibbons",
+    "year": "2017",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b03",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.17226/13058",
+    "volume-title": "Committee on Standards for Developing Trustworthy Clinical Practice Guidelines. Clinical Practice Guidelines We Can Trust",
+    "author": "Graham",
+    "year": "2011"
+   },
+   {
+    "issue": "40",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b04",
+    "first-page": "7001",
+    "article-title": "Clinical laboratory improvement amendments of 1988: final rule",
+    "volume": "57",
+    "author": "US Department of Health and Human Services",
+    "year": "1992",
+    "journal-title": "Fed Regist"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b05",
+    "article-title": "PROSPERO: international prospective register of systematic reviews",
+    "author": "National Institute for Health and Care Research"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b06",
+    "first-page": "137",
+    "volume-title": "Cochrane Handbook for Systematic Reviews of Interventions, Version 5.1.0",
+    "author": "Lefebvre",
+    "year": "2011"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b07",
+    "doi-asserted-by": "crossref",
+    "first-page": "178",
+    "DOI": "10.1016/j.jclinepi.2021.03.001",
+    "article-title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+    "volume": "134",
+    "author": "Page",
+    "year": "2021",
+    "journal-title": "J Clin Epidemiol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b08",
+    "article-title": "The GRADE Working Group. GRADE handbook for grading quality of evidence and strength of recommendations",
+    "author": "Schuenemann"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b09",
+    "doi-asserted-by": "crossref",
+    "first-page": "383",
+    "DOI": "10.1016/j.jclinepi.2010.04.026",
+    "article-title": "GRADE guidelines: 1. Introduction-GRADE evidence profiles and summary of findings tables",
+    "volume": "64",
+    "author": "Guyatt",
+    "year": "2011",
+    "journal-title": "J Clin Epidemiol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b10",
+    "doi-asserted-by": "crossref",
+    "first-page": "i2016",
+    "DOI": "10.1136/bmj.i2016",
+    "article-title": "GRADE evidence to decision (EtD) frameworks: a systematic and transparent approach to making well informed healthcare choices. 1: Introduction",
+    "volume": "353",
+    "author": "Alonso-Coello",
+    "year": "2016",
+    "journal-title": "BMJ"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b11",
+    "doi-asserted-by": "crossref",
+    "first-page": "597",
+    "DOI": "10.1016/j.jclinepi.2014.12.011",
+    "article-title": "Guideline panels should not GRADE good practice statements",
+    "volume": "68",
+    "author": "Guyatt",
+    "year": "2015",
+    "journal-title": "J Clin Epidemiol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b12",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.5858/arpa.2011-0676-CP",
+    "article-title": "Immunohistochemistry validation procedures and practices: a College of American Pathologists survey of 727 laboratories",
+    "volume": "137",
+    "author": "Hardy",
+    "year": "2013",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b13",
+    "volume-title": "Quality Assurance for Design Control and Implementation of Immunohistochemistry Assays",
+    "author": "Clinical and Laboratory Standards Institute",
+    "year": "2011",
+    "edition": "2nd ed"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b14",
+    "doi-asserted-by": "crossref",
+    "first-page": "584",
+    "DOI": "10.1038/modpathol.3800774",
+    "article-title": "Standardization of HER2 testing: results of an international proficiency-testing ring study",
+    "volume": "20",
+    "author": "Dowsett",
+    "year": "2007",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b15",
+    "doi-asserted-by": "crossref",
+    "first-page": "18",
+    "DOI": "10.5858/2007-131-18-ASOCCO",
+    "article-title": "American Society of Clinical Oncology/College of American Pathologists guideline recommendations for human epidermal growth factor receptor 2 testing in breast cancer",
+    "volume": "131",
+    "author": "Wolff",
+    "year": "2007",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b16",
+    "volume-title": "Evaluation of Qualitative, Binary Output Examination Performance",
+    "author": "Clinical and Laboratory Standards Institute.",
+    "year": "2023",
+    "edition": "3rd ed"
+   },
+   {
+    "issue": "Suppl 6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b17",
+    "doi-asserted-by": "crossref",
+    "first-page": "S1",
+    "DOI": "10.6004/jnccn.2009.0079",
+    "article-title": "NCCN Task Force report: estrogen receptor and progesterone receptor testing in breast cancer by immunohistochemistry",
+    "volume": "7",
+    "author": "Allred",
+    "year": "2009",
+    "journal-title": "J Natl Compr Canc Netw"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b18",
+    "doi-asserted-by": "crossref",
+    "first-page": "554",
+    "DOI": "10.1097/PAI.0b013e31816c3f79",
+    "article-title": "Rapid and specific diagnosis of tuberculous pleuritis with immunohistochemistry by detecting Mycobacterium tuberculosis complex specific antigen MPT64 in patients from a HIV endemic area",
+    "volume": "16",
+    "author": "Baba",
+    "year": "2008",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "383",
+    "DOI": "10.1111/j.1365-2559.2011.03760.x",
+    "article-title": "HER2 status in gastro-oesophageal adenocarcinomas assessed by two rabbit monoclonal antibodies (SP3 and 4B5) and two in situ hybridization methods (FISH and SISH)",
+    "volume": "58",
+    "author": "Boers",
+    "year": "2011",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b20",
+    "doi-asserted-by": "crossref",
+    "first-page": "241",
+    "DOI": "10.1007/s00428-009-0728-8",
+    "article-title": "Comprehensive immunohistochemical analysis of Her-2/neu oncoprotein overexpression in breast cancer: HercepTest (Dako) for manual testing and Her-2/neuTest 4B5 (Ventana) for Ventana BenchMark automatic staining system with correlation to results of fluorescence in situ hybridization (FISH)",
+    "volume": "454",
+    "author": "Mayr",
+    "year": "2009",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "issue": "1\u20132",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b21",
+    "first-page": "149",
+    "article-title": "Validation of a fully automated HER2 staining kit in breast cancer",
+    "volume": "32",
+    "author": "Moelans",
+    "year": "2010",
+    "journal-title": "Cell Oncol"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b22",
+    "doi-asserted-by": "crossref",
+    "first-page": "489",
+    "DOI": "10.1097/PAI.0b013e3181e3d893",
+    "article-title": "An immunohistochemical and fluorescence in situ hybridization-based comparison between the Oracle HER2 Bond Immunohistochemical System, Dako HercepTest, and Vysis PathVysion HER2 FISH using both commercially validated and modified ASCO/CAP and United Kingdom HER2 IHC scoring guidelines",
+    "volume": "18",
+    "author": "O\u2019Grady",
+    "year": "2010",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b23",
+    "doi-asserted-by": "crossref",
+    "first-page": "325",
+    "DOI": "10.1097/01.pai.0000213135.16783.bc",
+    "article-title": "Development of standard estrogen and progesterone receptor immunohistochemical assays for selection of patients for antihormonal therapy",
+    "volume": "15",
+    "author": "Phillips",
+    "year": "2007",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b24",
+    "doi-asserted-by": "crossref",
+    "first-page": "408",
+    "DOI": "10.1309/97WN-W6UX-XJWT-02H2",
+    "article-title": "Evaluation of HER-2/neu immunohistochemical assay sensitivity and scoring on formalin-fixed and paraffin-processed cell lines and breast tumors: a comparative study involving results from laboratories in 21 countries",
+    "volume": "118",
+    "author": "Rhodes",
+    "year": "2002",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "7",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "879",
+    "DOI": "10.1038/modpathol.2009.37",
+    "article-title": "Validation of the 4B5 rabbit monoclonal antibody in determining Her2/neu status in breast cancer",
+    "volume": "22",
+    "author": "van der Vegt",
+    "year": "2009",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b26",
+    "doi-asserted-by": "crossref",
+    "first-page": "56",
+    "DOI": "10.5414/NP300993",
+    "article-title": "Validation of nuclear STAT6 immunostaining as a diagnostic marker of meningeal solitary fibrous tumor (SFT)/hemangiopericytoma",
+    "volume": "36",
+    "author": "Berghoff",
+    "year": "2017",
+    "journal-title": "Clin Neuropathol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b27",
+    "doi-asserted-by": "crossref",
+    "first-page": "4376",
+    "DOI": "10.3892/mmr.2015.3987",
+    "article-title": "Comparative study of IDH1 mutations in gliomas by high resolution melting analysis, immunohistochemistry and direct DNA sequencing",
+    "volume": "12",
+    "author": "Li",
+    "year": "2015",
+    "journal-title": "Mol Med Rep"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b28",
+    "doi-asserted-by": "crossref",
+    "first-page": "135",
+    "DOI": "10.1111/nan.12161",
+    "article-title": "Molecular stratification of medulloblastoma: comparison of histological and genetic methods to detect Wnt activated tumours",
+    "volume": "41",
+    "author": "Goschzik",
+    "year": "2015",
+    "journal-title": "Neuropathol Appl Neurobiol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b29",
+    "doi-asserted-by": "crossref",
+    "first-page": "369",
+    "DOI": "10.4103/0377-4929.138717",
+    "article-title": "Calretinin immunohistochemistry versus improvised rapid acetylcholinesterase histochemistry in the evaluation of colorectal biopsies for Hirschsprung disease",
+    "volume": "57",
+    "author": "Yadav",
+    "year": "2014",
+    "journal-title": "Indian J Pathol Microbiol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b30",
+    "doi-asserted-by": "crossref",
+    "first-page": "305",
+    "DOI": "10.4103/0377-4929.188105",
+    "article-title": "Comparative evaluation of immunoperoxidase versus immunofluorescent techniques in interpretation of kidney biopsies",
+    "volume": "59",
+    "author": "Shubham",
+    "year": "2016",
+    "journal-title": "Indian J Pathol Microbiol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b31",
+    "doi-asserted-by": "crossref",
+    "first-page": "96",
+    "DOI": "10.1097/CMR.0000000000000421",
+    "article-title": "Rapid BRAF mutation tests in patients with advanced melanoma: comparison of immunohistochemistry, droplet digital PCR, and the Idylla mutation platform",
+    "volume": "28",
+    "author": "Bisschop",
+    "year": "2018",
+    "journal-title": "Melanoma Res"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b32",
+    "doi-asserted-by": "crossref",
+    "first-page": "75",
+    "DOI": "10.1016/j.endinu.2016.12.004",
+    "article-title": "Immunohistochemical detection of the BRAF V600E mutation in papillary thyroid carcinoma. Evaluation against real-time polymerase chain reaction",
+    "volume": "64",
+    "author": "Paja Fano",
+    "year": "2017",
+    "journal-title": "Endocrinol Diabetes Nutr"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b33",
+    "doi-asserted-by": "crossref",
+    "first-page": "153",
+    "DOI": "10.1016/j.yexmp.2018.07.006",
+    "article-title": "Immunohistochemistry is a feasible method to screen BRAF V600E mutation in colorectal and papillary thyroid carcinoma",
+    "volume": "105",
+    "author": "Zhang",
+    "year": "2018",
+    "journal-title": "Exp Mol Pathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b34",
+    "doi-asserted-by": "crossref",
+    "first-page": "487",
+    "DOI": "10.1016/j.jtho.2015.12.111",
+    "article-title": "ALK protein analysis by IHC staining after recent regulatory changes: a comparison of two widely used approaches, revision of the literature, and a new testing algorithm",
+    "volume": "11",
+    "author": "Marchetti",
+    "year": "2016",
+    "journal-title": "J Thorac Oncol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b35",
+    "doi-asserted-by": "crossref",
+    "first-page": "236",
+    "DOI": "10.1016/j.yexmp.2016.01.004",
+    "article-title": "Specific immunohistochemical detection of the BRAF V600E mutation in primary and metastatic papillary thyroid carcinoma",
+    "volume": "100",
+    "author": "Zhu",
+    "year": "2016",
+    "journal-title": "Exp Mol Pathol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b36",
+    "doi-asserted-by": "crossref",
+    "first-page": "e0120422",
+    "DOI": "10.1371/journal.pone.0120422",
+    "article-title": "Detection of ROS1 gene rearrangement in lung adenocarcinoma: comparison of IHC, FISH and real-time RT-PCR",
+    "volume": "10",
+    "author": "Shan",
+    "year": "2015",
+    "journal-title": "PLoS One"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b37",
+    "doi-asserted-by": "crossref",
+    "first-page": "509",
+    "DOI": "10.1097/PAT.0000000000000119",
+    "article-title": "Immunohistochemistry with the anti-BRAF V600E (VE1) antibody: impact of pre-analytical conditions and concordance with DNA sequencing in colorectal and papillary thyroid carcinoma",
+    "volume": "46",
+    "author": "Dvorak",
+    "year": "2014",
+    "journal-title": "Pathology"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b38",
+    "article-title": "Combination of conventional immunohistochemistry and qRT-PCR to detect ALK rearrangement",
+    "volume": "9",
+    "author": "Shan",
+    "year": "2014",
+    "journal-title": "Diagn Pathol"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b39",
+    "doi-asserted-by": "crossref",
+    "first-page": "2589",
+    "DOI": "10.1093/annonc/mdt295",
+    "article-title": "Diagnostic value of a novel fully automated immunochemistry assay for detection of ALK rearrangement in primary lung adenocarcinoma",
+    "volume": "24",
+    "author": "Ying",
+    "year": "2013",
+    "journal-title": "Ann Oncol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b40",
+    "doi-asserted-by": "crossref",
+    "first-page": "33",
+    "DOI": "10.1016/j.jviromet.2018.03.012",
+    "article-title": "Comparative testing of HPV L1 protein monoclonal antibody panel for the detection of HPV in cervical exfoliated cells",
+    "volume": "257",
+    "author": "Wang",
+    "year": "2018",
+    "journal-title": "J Virol Methods"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b41",
+    "doi-asserted-by": "crossref",
+    "first-page": "522",
+    "DOI": "10.1016/j.prp.2017.01.010",
+    "article-title": "Investigation of BRAF mutation analysis with different technical platforms in metastatic melanoma",
+    "volume": "213",
+    "author": "Sener",
+    "year": "2017",
+    "journal-title": "Pathol Res Pract"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b42",
+    "doi-asserted-by": "crossref",
+    "first-page": "804",
+    "DOI": "10.1016/j.jtho.2017.01.020",
+    "article-title": "A sensitive ALK immunohistochemistry companion diagnostic test identifies patients eligible for treatment with crizotinib",
+    "volume": "12",
+    "author": "Thorne-Nuzzo",
+    "year": "2017",
+    "journal-title": "J Thorac Oncol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b43",
+    "doi-asserted-by": "crossref",
+    "first-page": "252",
+    "DOI": "10.1111/nan.12320",
+    "article-title": "MET immunolabelling is a useful predictive tool for MET gene amplification in glioblastoma",
+    "volume": "43",
+    "author": "Burel-Vandenbos",
+    "year": "2017",
+    "journal-title": "Neuropathol Appl Neurobiol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b44",
+    "doi-asserted-by": "crossref",
+    "first-page": "349",
+    "DOI": "10.2217/pme.15.3",
+    "article-title": "Ventana immunohistochemistry ALK (D5F3) detection of ALK expression in pleural effusion samples of lung adenocarcinoma",
+    "volume": "12",
+    "author": "Wang",
+    "year": "2015",
+    "journal-title": "Per Med"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b45",
+    "doi-asserted-by": "crossref",
+    "first-page": "403",
+    "DOI": "10.1111/ajco.12574",
+    "article-title": "A comparison of immunohistochemical and molecular methods used for analyzing the BRAF V600E gene mutation in malignant melanoma in Taiwan",
+    "volume": "12",
+    "author": "Huang",
+    "year": "2016",
+    "journal-title": "Asia Pac J Clin Oncol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b46",
+    "doi-asserted-by": "crossref",
+    "first-page": "223",
+    "DOI": "10.1038/bjc.2016.106",
+    "article-title": "A UK feasibility and validation study of the VE1 monoclonal antibody immunohistochemistry stain for BRAF-V600E mutations in metastatic melanoma",
+    "volume": "115",
+    "author": "Lo",
+    "year": "2016",
+    "journal-title": "Br J Cancer"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b47",
+    "doi-asserted-by": "crossref",
+    "first-page": "2436",
+    "DOI": "10.1111/jdv.13332",
+    "article-title": "Why and how immunohistochemistry should now be used to screen for the BRAFV600E status in metastatic melanoma? The experience of a single institution (LCEP, Nice, France)",
+    "volume": "29",
+    "author": "Long",
+    "year": "2015",
+    "journal-title": "J Eur Acad Dermatol Venereol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b48",
+    "doi-asserted-by": "crossref",
+    "first-page": "104",
+    "DOI": "10.1016/j.lungcan.2015.05.012",
+    "article-title": "Screening for ALK in non-small cell lung carcinomas: 5A4 and D5F3 antibodies perform equally well, but combined use with FISH is recommended",
+    "volume": "89",
+    "author": "Savic",
+    "year": "2015",
+    "journal-title": "Lung Cancer"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b49",
+    "doi-asserted-by": "crossref",
+    "first-page": "879",
+    "DOI": "10.1111/his.12510",
+    "article-title": "Immunohistochemical application of a highly sensitive and specific murine monoclonal antibody recognising the extracellular domain of the human hepatocyte growth factor receptor (MET)",
+    "volume": "65",
+    "author": "Gruver",
+    "year": "2014",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "9",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b50",
+    "doi-asserted-by": "crossref",
+    "first-page": "724",
+    "DOI": "10.1111/cup.12364",
+    "article-title": "Validation of the VE1 immunostain for the BRAF V600E mutation in melanoma",
+    "volume": "41",
+    "author": "Pearlstein",
+    "year": "2014",
+    "journal-title": "J Cutan Pathol"
+   },
+   {
+    "issue": "7",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b51",
+    "doi-asserted-by": "crossref",
+    "first-page": "1624",
+    "DOI": "10.1002/ijc.28183",
+    "article-title": "BRAF V600E-specific immunohistochemistry for the exclusion of Lynch syndrome in MSI-H colorectal cancer",
+    "volume": "133",
+    "author": "Capper",
+    "year": "2013",
+    "journal-title": "Int J Cancer"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b52",
+    "doi-asserted-by": "crossref",
+    "first-page": "341",
+    "DOI": "10.1016/j.jmoldx.2013.01.004",
+    "article-title": "ALK status testing in non-small cell lung carcinoma: Correlation between ultrasensitive IHC and FISH",
+    "volume": "15",
+    "author": "Minca",
+    "year": "2013",
+    "journal-title": "J Mol Diagn"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b53",
+    "first-page": "2642",
+    "article-title": "Concordance of immunohistochemistry and fluorescent in situ hybridization for anaplastic lymphoma kinase (ALK) rearrangement in non-small cell lung cancer: Results from a multicenter study in China",
+    "volume": "9",
+    "author": "Sun",
+    "year": "2016",
+    "journal-title": "Int J Clin Exp Med"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b54",
+    "doi-asserted-by": "crossref",
+    "first-page": "256",
+    "DOI": "10.1001/jamaoncol.2016.3015",
+    "article-title": "A quantitative comparison of antibodies to programmed cell death 1 ligand 1",
+    "volume": "3",
+    "author": "Gaule",
+    "year": "2017",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b55",
+    "doi-asserted-by": "crossref",
+    "first-page": "269",
+    "DOI": "10.1111/his.13729",
+    "article-title": "Comparison of PD-L1 immunohistochemistry assays and response to PD-1/L1 inhibitors in advanced non-small-cell lung cancer in clinical practice",
+    "volume": "74",
+    "author": "Villaruz",
+    "year": "2019",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b56",
+    "doi-asserted-by": "crossref",
+    "first-page": "377",
+    "DOI": "10.1016/j.jtho.2017.11.123",
+    "article-title": "Predictive performance of four programmed cell death ligand 1 assay systems on nivolumab response in previously treated patients with non-small cell lung cancer",
+    "volume": "13",
+    "author": "Fujimoto",
+    "year": "2018",
+    "journal-title": "J Thorac Oncol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b57",
+    "doi-asserted-by": "crossref",
+    "first-page": "367",
+    "DOI": "10.1016/j.jtho.2017.11.112",
+    "article-title": "Comparison of four PD-L1 immunohistochemical assays in lung cancer",
+    "volume": "13",
+    "author": "Hendry",
+    "year": "2018",
+    "journal-title": "J Thorac Oncol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b58",
+    "doi-asserted-by": "crossref",
+    "first-page": "623",
+    "DOI": "10.1038/modpathol.2017.188",
+    "article-title": "Concordance study of PD-L1 expression in primary and metastatic bladder carcinomas: comparison of four commonly used antibodies and RNA expression",
+    "volume": "31",
+    "author": "Tretiakova",
+    "year": "2018",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b59",
+    "doi-asserted-by": "crossref",
+    "first-page": "91",
+    "DOI": "10.1186/s13000-018-0766-0",
+    "article-title": "PD-L1 expression and the prognostic significance in gastric cancer: a retrospective comparison of three PD-L1 antibody clones (SP142, 28-8 and E1L3N)",
+    "volume": "13",
+    "author": "Ma",
+    "year": "2018",
+    "journal-title": "Diagn Pathol"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b60",
+    "doi-asserted-by": "crossref",
+    "first-page": "6891",
+    "DOI": "10.21873/anticanres.13065",
+    "article-title": "Comparison of PD-L1 assays in non-small cell lung cancer: 22C3 pharmDx and SP263",
+    "volume": "38",
+    "author": "Fujimoto",
+    "year": "2018",
+    "journal-title": "Anticancer Res"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b61",
+    "doi-asserted-by": "crossref",
+    "first-page": "1078",
+    "DOI": "10.1136/jclinpath-2018-205362",
+    "article-title": "A real-world, comparative study of FDA-approved diagnostic assays PD-L1 IHC 28-8 and 22C3 in lung cancer and other malignancies",
+    "volume": "71",
+    "author": "Batenchuk",
+    "year": "2018",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b62",
+    "doi-asserted-by": "crossref",
+    "first-page": "500",
+    "DOI": "10.1111/his.13650",
+    "article-title": "Importance of choice of materials and methods in PD-L1 and TIL assessment in oropharyngeal squamous cell carcinoma",
+    "volume": "73",
+    "author": "De Meulenaere",
+    "year": "2018",
+    "journal-title": "Histopathology"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b63",
+    "doi-asserted-by": "crossref",
+    "first-page": "6",
+    "DOI": "10.1097/PAI.0000000000000605",
+    "article-title": "Development of a diagnostic programmed cell death 1-ligand 1 immunohistochemistry assay for nivolumab therapy in melanoma",
+    "volume": "26",
+    "author": "Phillips",
+    "year": "2018",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "16",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b64",
+    "doi-asserted-by": "crossref",
+    "first-page": "4938",
+    "DOI": "10.1158/1078-0432.CCR-16-1821",
+    "article-title": "PD-L1 expression in melanoma: a quantitative immunohistochemical antibody comparison",
+    "volume": "23",
+    "author": "Sunshine",
+    "year": "2017",
+    "journal-title": "Clin Cancer Res"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b65",
+    "doi-asserted-by": "crossref",
+    "first-page": "95",
+    "DOI": "10.1186/s13000-016-0545-8",
+    "article-title": "Development of a programmed cell death ligand-1 immunohistochemical assay validated for analysis of non-small cell lung cancer and head and neck squamous cell carcinoma",
+    "volume": "11",
+    "author": "Rebelatto",
+    "year": "2016",
+    "journal-title": "Diagn Pathol"
+   },
+   {
+    "issue": "8",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b66",
+    "doi-asserted-by": "crossref",
+    "first-page": "1051",
+    "DOI": "10.1001/jamaoncol.2017.0013",
+    "article-title": "A prospective, multi-institutional, pathologist-based assessment of 4 immunohistochemistry assays for PD-L1 expression in non-small cell lung cancer",
+    "volume": "3",
+    "author": "Rimm",
+    "year": "2017",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b67",
+    "doi-asserted-by": "crossref",
+    "first-page": "208",
+    "DOI": "10.1016/j.jtho.2016.11.2228",
+    "article-title": "PD-L1 immunohistochemistry assays for lung cancer: results from phase 1 of the Blueprint PD-L1 IHC Assay Comparison Project",
+    "volume": "12",
+    "author": "Hirsch",
+    "year": "2017",
+    "journal-title": "J Thorac Oncol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b68",
+    "doi-asserted-by": "crossref",
+    "first-page": "230",
+    "DOI": "10.1016/j.lungcan.2018.10.005",
+    "article-title": "Comparative study of programmed cell death ligand-1 immunohistochemistry assays using 22C3 and 28-8 antibodies for non-small cell lung cancer: Analysis of 420 surgical specimens from Japanese patients",
+    "volume": "125",
+    "author": "Saito",
+    "year": "2018",
+    "journal-title": "Lung Cancer"
+   },
+   {
+    "issue": "11",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b69",
+    "doi-asserted-by": "crossref",
+    "first-page": "1630",
+    "DOI": "10.1038/s41379-018-0071-1",
+    "article-title": "Optimization and validation of PD-L1 immunohistochemistry staining protocols using the antibody clone 28-8 on different staining platforms",
+    "volume": "31",
+    "author": "Koppel",
+    "year": "2018",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "29",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b70",
+    "doi-asserted-by": "crossref",
+    "first-page": "20769",
+    "DOI": "10.18632/oncotarget.25100",
+    "article-title": "Four immunohistochemical assays to measure the PD-L1 expression in malignant pleural mesothelioma",
+    "volume": "9",
+    "author": "Watanabe",
+    "year": "2018",
+    "journal-title": "Oncotarget"
+   },
+   {
+    "issue": "8",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b71",
+    "doi-asserted-by": "crossref",
+    "first-page": "1059",
+    "DOI": "10.1097/PAS.0000000000001084",
+    "article-title": "PD-L1 immunohistochemistry assay concordance in urothelial carcinoma of the bladder and hypopharyngeal squamous cell carcinoma",
+    "volume": "42",
+    "author": "Hodgson",
+    "year": "2018",
+    "journal-title": "Am J Surg Pathol"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b72",
+    "doi-asserted-by": "crossref",
+    "first-page": "6993",
+    "DOI": "10.18632/oncotarget.24075",
+    "article-title": "A comparative study of PD-L1 immunohistochemical assays with four reliable antibodies in thymic carcinoma",
+    "volume": "9",
+    "author": "Sakane",
+    "year": "2018",
+    "journal-title": "Oncotarget"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b73",
+    "doi-asserted-by": "crossref",
+    "first-page": "6841",
+    "DOI": "10.18632/oncotarget.23827",
+    "article-title": "Determinants of variability of five programmed death ligand-1 immunohistochemistry assays in non-small cell lung cancer samples",
+    "volume": "9",
+    "author": "Soo",
+    "year": "2018",
+    "journal-title": "Oncotarget"
+   },
+   {
+    "issue": "58",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b74",
+    "doi-asserted-by": "crossref",
+    "first-page": "98524",
+    "DOI": "10.18632/oncotarget.21567",
+    "article-title": "PD-L1 immunohistochemical assays for assessment of therapeutic strategies involving immune checkpoint inhibitors in non-small cell lung cancer: a comparative study",
+    "volume": "8",
+    "author": "Kim",
+    "year": "2017",
+    "journal-title": "Oncotarget"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b75",
+    "doi-asserted-by": "crossref",
+    "first-page": "16956",
+    "DOI": "10.1038/s41598-017-17034-5",
+    "article-title": "Assessment of concordance between 22C3 and SP142 immunohistochemistry assays regarding PD-L1 expression in non-small cell lung cancer",
+    "volume": "7",
+    "author": "Xu",
+    "year": "2017",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b76",
+    "doi-asserted-by": "crossref",
+    "first-page": "593",
+    "DOI": "10.3889/oamjms.2018.124",
+    "article-title": "Correlation of immunohistochemistry and fluorescence in situ hybridization for HER-2 assessment in breast cancer patients: single centre experience",
+    "volume": "6",
+    "author": "Bogdanovska-Todorovska",
+    "year": "2018",
+    "journal-title": "Open Access Maced J Med Sci"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b77",
+    "doi-asserted-by": "crossref",
+    "first-page": "133",
+    "DOI": "10.1186/s13058-015-0643-7",
+    "article-title": "The relationship between quantitative human epidermal growth factor receptor 2 gene expression by the 21-gene reverse transcriptase polymerase chain reaction assay and adjuvant trastuzumab benefit in Alliance N9831",
+    "volume": "17",
+    "author": "Perez",
+    "year": "2015",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b78",
+    "doi-asserted-by": "crossref",
+    "first-page": "458",
+    "DOI": "10.1007/s10120-014-0394-7",
+    "article-title": "A novel gene-protein assay for evaluating HER2 status in gastric cancer: simultaneous analyses of HER2 protein overexpression and gene amplification reveal intratumoral heterogeneity",
+    "volume": "18",
+    "author": "Nishida",
+    "year": "2015",
+    "journal-title": "Gastric Cancer"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b79",
+    "doi-asserted-by": "crossref",
+    "first-page": "4",
+    "DOI": "10.1097/PAI.0000000000000451",
+    "article-title": "Evolution of quality assurance for clinical immunohistochemistry in the era of precision medicine: part 1: fit-for-purpose approach to classification of clinical immunohistochemistry biomarkers",
+    "volume": "25",
+    "author": "Cheung",
+    "year": "2017",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "9",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b80",
+    "doi-asserted-by": "crossref",
+    "first-page": "993",
+    "DOI": "10.5858/arpa.2023-0950-SA",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology\u2013College of American Pathologists guideline update",
+    "volume": "147",
+    "author": "Wolff",
+    "year": "2023",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b81",
+    "doi-asserted-by": "crossref",
+    "first-page": "1345",
+    "DOI": "10.5858/arpa.2016-0331-CP",
+    "article-title": "HER2 testing and clinical decision making in gastroesophageal adenocarcinoma: guideline from the College of American Pathologists, American Society for Clinical Pathology, and American Society of Clinical Oncology",
+    "volume": "140",
+    "author": "Bartley",
+    "year": "2016",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "issue": "11",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b82",
+    "doi-asserted-by": "crossref",
+    "first-page": "1481",
+    "DOI": "10.1038/modpathol.2015.98",
+    "article-title": "Assessment of a HER2 scoring system for colorectal cancer: results from a validation study",
+    "volume": "28",
+    "author": "Valtorta",
+    "year": "2015",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b83",
+    "article-title": "National Comprehensive Cancer Network. NCCN clinical practice guidelines in oncology (NCCN Guidelines): colon cancer V.3.2023",
+    "author": "Benson"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b84",
+    "article-title": "National Comprehensive Cancer Network. NCCN clinical practice guidelines in oncology (NCCN guidelines): rectal cancer V.5.2023",
+    "author": "Benson"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b85",
+    "doi-asserted-by": "crossref",
+    "first-page": "1180",
+    "DOI": "10.5858/arpa.2018-0378-CP",
+    "article-title": "Quantitative image analysis of human epidermal growth factor receptor 2 immunohistochemistry for breast cancer: guideline from the College of American Pathologists",
+    "volume": "143",
+    "author": "Bui",
+    "year": "2019",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b86",
+    "article-title": "College of American Pathologists Web site",
+    "author": "College of American Pathologists. Accreditation checklists"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b87",
+    "doi-asserted-by": "crossref",
+    "first-page": "403",
+    "DOI": "10.1093/ajcp/aqy164",
+    "article-title": "Assessment of programmed peath-ligand 1 (PD-L1) immunohistochemical expression on cytology specimens in non-small cell lung carcinoma",
+    "volume": "151",
+    "author": "Hernandez",
+    "year": "2019",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "139",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b88",
+    "first-page": "25",
+    "article-title": "Using 22C3 anti-PD-L1 antibody concentrate on biopsy and cytology samples from non-small cell lung cancer patients",
+    "volume": "139",
+    "author": "Ilie",
+    "year": "2018",
+    "journal-title": "J Vis Exp"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b89",
+    "doi-asserted-by": "crossref",
+    "first-page": "61",
+    "DOI": "10.1111/cyt.12634",
+    "article-title": "The use of cytological material in melanoma for programmed death ligand 1 immunostaining",
+    "volume": "30",
+    "author": "Bashover",
+    "year": "2019",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "7",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b90",
+    "doi-asserted-by": "crossref",
+    "first-page": "453",
+    "DOI": "10.1097/PAI.0000000000000540",
+    "article-title": "Paired comparison of PD-L1 expression on cytologic and histologic specimens from malignancies in the lung assessed with PD-L1 IHC 28-8pharmDx and PD-L1 IHC 22C3pharmDx",
+    "volume": "25",
+    "author": "Skov",
+    "year": "2017",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "11",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b91",
+    "doi-asserted-by": "crossref",
+    "first-page": "942",
+    "DOI": "10.1002/cncy.22056",
+    "article-title": "NKX2.2 immunohistochemistry in the distinction of Ewing sarcoma from cytomorphologic mimics: diagnostic utility and pitfalls",
+    "volume": "126",
+    "author": "Russell-Goldman",
+    "year": "2018",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b92",
+    "doi-asserted-by": "crossref",
+    "first-page": "264",
+    "DOI": "10.1002/cncy.21977",
+    "article-title": "Use of the 22C3 anti-programmed death-ligand 1 antibody to determine programmed death-ligand 1 expression in cytology samples obtained from non-small cell lung cancer patients",
+    "volume": "126",
+    "author": "Ilie",
+    "year": "2018",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b93",
+    "doi-asserted-by": "crossref",
+    "first-page": "253",
+    "DOI": "10.1002/cncy.21973",
+    "article-title": "Cytologic-histologic correlation of programmed death-ligand 1 immunohistochemistry in lung carcinomas",
+    "volume": "126",
+    "author": "Russell-Goldman",
+    "year": "2018",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b94",
+    "doi-asserted-by": "crossref",
+    "first-page": "58",
+    "DOI": "10.4132/jptm.2015.10.10",
+    "article-title": "Evaluation of the VE1 antibody in thyroid cytology using ex vivo papillary thyroid carcinoma specimens",
+    "volume": "50",
+    "author": "Kim",
+    "year": "2016",
+    "journal-title": "J Pathol Transl Med"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b95",
+    "doi-asserted-by": "crossref",
+    "first-page": "274",
+    "DOI": "10.1002/dc.23433",
+    "article-title": "HER 2 immunohistochemistry for breast cancer cell blocks can be used in the same way as that used for histological specimens",
+    "volume": "44",
+    "author": "Nishimura",
+    "year": "2016",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b96",
+    "doi-asserted-by": "crossref",
+    "first-page": "440",
+    "DOI": "10.1136/jclinpath-2015-203348",
+    "article-title": "Diamond: immunohistochemistry versus sequencing in EGFR analysis of lung adenocarcinomas",
+    "volume": "69",
+    "author": "Ragazzi",
+    "year": "2016",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b97",
+    "doi-asserted-by": "crossref",
+    "first-page": "706",
+    "DOI": "10.1002/cncy.21644",
+    "article-title": "Young investigator challenge: cadherin-17 and SATB2 in cytology specimens: do these new immunostains help in differentiating metastatic colorectal adenocarcinoma from adenocarcinomas of other origins",
+    "volume": "123",
+    "author": "Brandler",
+    "year": "2015",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b98",
+    "doi-asserted-by": "crossref",
+    "first-page": "723",
+    "DOI": "10.1002/cncy.21600",
+    "article-title": "Correlation of p16 immunohistochemistry in FNA biopsies with corresponding tissue specimens in HPV-related squamous cell carcinomas of the oropharynx",
+    "volume": "123",
+    "author": "Jalaly",
+    "year": "2015",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b99",
+    "doi-asserted-by": "crossref",
+    "first-page": "111",
+    "DOI": "10.1002/dc.22999",
+    "article-title": "EZH2, a unique marker of malignancy in effusion cytology",
+    "volume": "42",
+    "author": "Jiang",
+    "year": "2014",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b100",
+    "doi-asserted-by": "crossref",
+    "first-page": "717",
+    "DOI": "10.1038/s41379-018-0177-5",
+    "article-title": "Keratin 17 is a sensitive and specific biomarker of urothelial neoplasia",
+    "volume": "32",
+    "author": "Babu",
+    "year": "2019",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b101",
+    "doi-asserted-by": "crossref",
+    "first-page": "585",
+    "DOI": "10.3889/oamjms.2014.105",
+    "article-title": "Preoperative evaluation of thyroid epithelial lesions by DNA ploidy and galectin-3 expression in FNAC",
+    "volume": "2",
+    "author": "Elsharkawy",
+    "year": "2014",
+    "journal-title": "Open Access Maced J Med Sci"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b102",
+    "first-page": "523",
+    "article-title": "Steroid hormone receptors, MIB-1, p53, and c-erb-B2 expression on breast cancer: comparison of immunohistochemistry on cell block and fine needle aspiration and tissue sample, in northwest Iran",
+    "volume": "3",
+    "author": "Mardanpour",
+    "year": "2012",
+    "journal-title": "Caspian J Intern Med"
+   },
+   {
+    "issue": "9",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b103",
+    "doi-asserted-by": "crossref",
+    "first-page": "578",
+    "DOI": "10.1002/cncy.22167",
+    "article-title": "Immunocytochemistry for ARID1A as a potential biomarker in urine cytology of bladder cancer",
+    "volume": "127",
+    "author": "Dugas",
+    "year": "2019",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b104",
+    "doi-asserted-by": "crossref",
+    "first-page": "216",
+    "DOI": "10.1016/j.jasc.2020.09.012",
+    "article-title": "Cytological interpretation of p16 immunohistochemistry in head and neck carcinomas: does the choice of fixative matter",
+    "volume": "10",
+    "author": "Gargano",
+    "year": "2021",
+    "journal-title": "J Am Soc Cytopathol"
+   },
+   {
+    "issue": "19",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b105",
+    "doi-asserted-by": "crossref",
+    "first-page": "3139",
+    "DOI": "10.3889/oamjms.2019.452",
+    "article-title": "Comparison of fixation methods for preservation cytology specimens of cell block preparation using 10% neutral buffer formalin and 96% alcohol fixation in E-cadherin and Ki-67 immunohistochemical examination",
+    "volume": "7",
+    "author": "Ireka",
+    "year": "2019",
+    "journal-title": "Open Access Maced J Med Sci"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b106",
+    "doi-asserted-by": "crossref",
+    "first-page": "304",
+    "DOI": "10.1002/cncy.22383",
+    "article-title": "Formalin fixation for optimal concordance of programmed death-ligand 1 immunostaining between cytologic and histologic specimens from patients with non-small cell lung cancer",
+    "volume": "129",
+    "author": "Koomen",
+    "year": "2021",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b107",
+    "doi-asserted-by": "crossref",
+    "first-page": "303",
+    "DOI": "10.1002/dc.24646",
+    "article-title": "PD-L1 expression in NSCLC: role of cell blocks and concordance between samples",
+    "volume": "49",
+    "author": "Ambrosini-Spaltro",
+    "year": "2021",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b108",
+    "doi-asserted-by": "crossref",
+    "first-page": "48",
+    "DOI": "10.53350/pjmhs2216248",
+    "article-title": "Comparison of estrogen and progesterone receptors status between cell-blocks of fine needle aspiration and tissue-blocks of corresponding mastectomy specimen in invasive ductal breast cancer",
+    "volume": "16",
+    "author": "Malik",
+    "year": "2022",
+    "journal-title": "Pak J Med Health Sci"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b109",
+    "doi-asserted-by": "crossref",
+    "first-page": "28",
+    "DOI": "10.25259/Cytojournal_78_2020",
+    "article-title": "Comparison of programmed death ligand 1 immunostaining for pancreatic ductal adenocarcinoma between paired cytological and surgical samples",
+    "volume": "18",
+    "author": "Muggilli",
+    "year": "2021",
+    "journal-title": "Cytojournal"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b110",
+    "doi-asserted-by": "crossref",
+    "first-page": "312",
+    "DOI": "10.51847/k9udbnjjf3o936",
+    "article-title": "Role of p16 INK4A/Ki-67 dual immunostaining on cell blocks in detecting high-grade cervical intraepithelial lesions",
+    "volume": "10",
+    "author": "Omar",
+    "year": "2021",
+    "journal-title": "Clin Cancer Investig J"
+   },
+   {
+    "issue": "7",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b111",
+    "first-page": "956",
+    "article-title": "The role of p16/Ki-67 immunostaining, hTERC amplification and fibronectin in predicting cervical cancer progression: a systematic review",
+    "volume": "11",
+    "author": "Voidazan",
+    "year": "2022",
+    "journal-title": "Biology (Basel)"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b112",
+    "doi-asserted-by": "crossref",
+    "first-page": "98",
+    "DOI": "10.1093/ajcp/aqab099",
+    "article-title": "NR4A3 immunostain is a highly sensitive and specific marker for acinic cell carcinoma in cytologic and surgical specimens",
+    "volume": "157",
+    "author": "Viswanathan",
+    "year": "2022",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b113",
+    "doi-asserted-by": "crossref",
+    "first-page": "e0276064",
+    "DOI": "10.1371/journal.pone.0276064",
+    "article-title": "Improving diagnosis of tuberculous lymphadenitis by combination of cytomorphology and MPT64 immunostaining on cell blocks from the fine needle aspirates",
+    "volume": "17",
+    "author": "Ulain",
+    "year": "2022",
+    "journal-title": "PLoS One"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b114",
+    "doi-asserted-by": "crossref",
+    "first-page": "646",
+    "DOI": "10.3390/diagnostics12030646",
+    "article-title": "PRAME immunocytochemistry for the diagnosis of melanoma metastases in cytological samples",
+    "volume": "12",
+    "author": "Ronchi",
+    "year": "2022",
+    "journal-title": "Diagnostics (Basel)"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b115",
+    "doi-asserted-by": "crossref",
+    "first-page": "14",
+    "DOI": "10.1159/000519074",
+    "article-title": "Application of Hans algorithm for subcategorization of diffuse large B-cell lymphoma in fine-needle aspiration biopsy cytology",
+    "volume": "66",
+    "author": "Rohilla",
+    "year": "2022",
+    "journal-title": "Acta Cytol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b116",
+    "doi-asserted-by": "crossref",
+    "first-page": "96",
+    "DOI": "10.1007/s12029-021-00770-3",
+    "article-title": "A promising diagnostic role of immunohistochemical expression of insulin-like growth factor II mRNA binding protein 3 (IMP3) in pancreatic lesions using endoscopic ultrasound-guided fine needle aspiration (EUS-FNA) cytology",
+    "volume": "54",
+    "author": "Rashed",
+    "year": "2023",
+    "journal-title": "J Gastrointest Cancer"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b117",
+    "first-page": "16",
+    "article-title": "Detection of ALK gene rearrangements in non-small cell lung cancer by immunocytochemistry and fluorescence in situ hybridization on cytologic samples",
+    "volume": "38",
+    "author": "Rachagiri",
+    "year": "2022",
+    "journal-title": "Turk Patoloji Derg"
+   },
+   {
+    "issue": "11",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b118",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.3390/cancers14112701",
+    "article-title": "Evaluation of the cell block method using overnight-stored bile for malignant biliary stricture diagnosis",
+    "volume": "14",
+    "author": "Okuno",
+    "year": "2022",
+    "journal-title": "Cancers (Basel)"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b119",
+    "doi-asserted-by": "crossref",
+    "first-page": "253",
+    "DOI": "10.1016/j.jasc.2022.04.004",
+    "article-title": "Malignant pleural effusion cell blocks are reliable resources for PD-L1 analysis in advanced lung adenocarcinomas: a concordance study with matched histologic samples",
+    "volume": "11",
+    "author": "Mahajan",
+    "year": "2022",
+    "journal-title": "J Am Soc Cytopathol"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b120",
+    "doi-asserted-by": "crossref",
+    "first-page": "385",
+    "DOI": "10.1016/j.jasc.2022.07.003",
+    "article-title": "Diagnostic capacity of BAP1 and MTAP in cytology from effusions and biopsy in mesothelioma",
+    "volume": "11",
+    "author": "Lynggard",
+    "year": "2022",
+    "journal-title": "J Am Soc Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b121",
+    "doi-asserted-by": "crossref",
+    "first-page": "100",
+    "DOI": "10.1002/cncy.22642",
+    "article-title": "Cytohistologic immunohistochemical correlation of epithelial tubo-ovarian neoplasms: can cell blocks substitute for tissue",
+    "volume": "131",
+    "author": "Lou",
+    "year": "2023",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b122",
+    "doi-asserted-by": "crossref",
+    "first-page": "5334",
+    "DOI": "10.1002/cam4.5353",
+    "article-title": "Utility of BerEp4/calretinin and desmin/epithelial membrane antigen (EMA) dual immunocytochemical staining in effusion cytology",
+    "volume": "12",
+    "author": "Hjerpe",
+    "year": "2023",
+    "journal-title": "Cancer Med"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b123",
+    "doi-asserted-by": "crossref",
+    "first-page": "154",
+    "DOI": "10.1002/cncy.22529",
+    "article-title": "The utility of high-risk human papillomavirus in situ hybridization in cytology cell block material from cystic head and neck lesions",
+    "volume": "130",
+    "author": "Han",
+    "year": "2022",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b124",
+    "doi-asserted-by": "crossref",
+    "first-page": "96",
+    "DOI": "10.1002/cncy.22509",
+    "article-title": "Evidence-based diagnostic performance of novel biomarkers for the diagnosis of malignant mesothelioma in effusion cytology",
+    "volume": "130",
+    "author": "Girolami",
+    "year": "2022",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b125",
+    "doi-asserted-by": "crossref",
+    "first-page": "50",
+    "DOI": "10.1002/cncy.22648",
+    "article-title": "Assessment of BRAF V600E (VE1) immunochemistry for the detection of BRAF V600E mutation in non-small cell lung carcinoma cytology specimens",
+    "volume": "131",
+    "author": "Garcia",
+    "year": "2023",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "18",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b126",
+    "doi-asserted-by": "crossref",
+    "first-page": "10556",
+    "DOI": "10.3390/ijms231810556",
+    "article-title": "Comparison between immunocytochemistry, FISH and NGS for ALK and ROS1 rearrangement detection in cytological samples",
+    "volume": "23",
+    "author": "Frankel",
+    "year": "2022",
+    "journal-title": "Int J Mol Sci"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b127",
+    "doi-asserted-by": "crossref",
+    "first-page": "381",
+    "DOI": "10.1002/cncy.22557",
+    "article-title": "Validation of p16 immunocytochemical staining on alcohol-fixed aspirate smears: a single-institutional study with review of the literature",
+    "volume": "130",
+    "author": "Doonan",
+    "year": "2022",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b128",
+    "doi-asserted-by": "crossref",
+    "first-page": "426",
+    "DOI": "10.1093/ajcp/aqab141",
+    "article-title": "Performing calcitonin immunocytochemistry on an additional ThinPrep slide in fine-needle aspiration diagnosis of medullary thyroid carcinoma",
+    "volume": "157",
+    "author": "Ahmed",
+    "year": "2022",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b129",
+    "doi-asserted-by": "crossref",
+    "first-page": "100",
+    "DOI": "10.1111/cyt.12911",
+    "article-title": "Correlation of p16 immunostaining in cell-blocks with corresponding tissue specimens for squamous cell carcinomas of the oropharynx",
+    "volume": "32",
+    "author": "Song",
+    "year": "2021",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b130",
+    "doi-asserted-by": "crossref",
+    "first-page": "501",
+    "DOI": "10.1159/000517078",
+    "article-title": "PD-L1 testing in cytological non-small cell lung cancer specimens: a comparison with biopsies and review of the literature",
+    "volume": "65",
+    "author": "Mansour",
+    "year": "2021",
+    "journal-title": "Acta Cytol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b131",
+    "doi-asserted-by": "crossref",
+    "first-page": "392",
+    "DOI": "10.30699/ijp.2021.522897.2569",
+    "article-title": "Role of cell block technology as an adjunct to fine needle aspiration in evaluating as well as differentiating liver lesions",
+    "volume": "16",
+    "author": "Mallick",
+    "year": "2021",
+    "journal-title": "Iran J Pathol"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b132",
+    "doi-asserted-by": "crossref",
+    "first-page": "1108",
+    "DOI": "10.1093/jnen/nlab112",
+    "article-title": "PHOX2B as a reliable rarker for neuroblastoma in tissue and cytology specimens",
+    "volume": "80",
+    "author": "Ma",
+    "year": "2021",
+    "journal-title": "J Neuropathol Exp Neurol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b133",
+    "doi-asserted-by": "crossref",
+    "first-page": "180",
+    "DOI": "10.4103/JOC.JOC_245_20",
+    "article-title": "P16INK4a/ki67 immunocytochemistry in improving the predictive value for high grade cervical intraepithelial (\u2265CIN2) neoplasia in Pap smear",
+    "volume": "38",
+    "author": "Kumar",
+    "year": "2021",
+    "journal-title": "J Cytol"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b134",
+    "doi-asserted-by": "crossref",
+    "first-page": "e2127243",
+    "DOI": "10.1001/jamanetworkopen.2021.27243",
+    "article-title": "Development of a molecular assay for detection and quantification of the BRAF variation in residual tissue from thyroid nodule fine-needle aspiration biopsy specimens",
+    "volume": "4",
+    "author": "Fu",
+    "year": "2021",
+    "journal-title": "JAMA Netw Open"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b135",
+    "first-page": "196",
+    "article-title": "The role of immunocytochemical markers to differentiate primary from secondary neoplastic hepatic masses: a diagnostic challenge on cytology",
+    "volume": "37",
+    "author": "Bhattacharya",
+    "year": "2021",
+    "journal-title": "Turk Patoloji Derg"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b136",
+    "doi-asserted-by": "crossref",
+    "first-page": "113",
+    "DOI": "10.4103/JOC.JOC_248_20",
+    "article-title": "Diagnostic efficacy of BRAFV600E immunocytochemistry in thyroid aspirates in Bethesda category IV and papillary thyroid carcinoma",
+    "volume": "38",
+    "author": "Anand",
+    "year": "2021",
+    "journal-title": "J Cytol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b137",
+    "doi-asserted-by": "crossref",
+    "first-page": "107",
+    "DOI": "10.1097/PAI.0000000000000572",
+    "article-title": "Characterization of PD-L1 immunohistochemical expression in cell blocks with different specimen fixation and processing methods",
+    "volume": "27",
+    "author": "Lloyd",
+    "year": "2019",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b138",
+    "doi-asserted-by": "crossref",
+    "first-page": "89",
+    "DOI": "10.1002/cncy.21660",
+    "article-title": "Young investigator challenge: validation and optimization of immunohistochemistry protocols for use on Cellient cell block specimens",
+    "volume": "124",
+    "author": "Sauter",
+    "year": "2016",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b139",
+    "doi-asserted-by": "crossref",
+    "first-page": "52",
+    "DOI": "10.1002/cncy.22083",
+    "article-title": "Expression of programmed cell death ligand 1 in non-small cell lung cancer: comparison between cytologic smears, core biopsies, and whole sections using the SP263 assay",
+    "volume": "127",
+    "author": "Munari",
+    "year": "2019",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b140",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1016/j.lungcan.2018.10.017",
+    "article-title": "Validation of the immunohistochemical expression of programmed death ligand 1 (PD-L1) on cytological smears in advanced non small cell lung cancer",
+    "volume": "126",
+    "author": "Capizzi",
+    "year": "2018",
+    "journal-title": "Lung Cancer"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b141",
+    "doi-asserted-by": "crossref",
+    "first-page": "421",
+    "DOI": "10.1002/cncy.21983",
+    "article-title": "Detection of ROS1-positive non-small cell lung cancer on cytological specimens using immunocytochemistry",
+    "volume": "126",
+    "author": "Vlajnic",
+    "year": "2018",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b142",
+    "doi-asserted-by": "crossref",
+    "first-page": "37",
+    "DOI": "10.4103/JOC.JOC_211_16",
+    "article-title": "Anaplastic lymphoma kinase immunocytochemistry in fine needle aspiration diagnosis of anaplastic large-cell lymphoma",
+    "volume": "35",
+    "author": "Ramteke",
+    "year": "2018",
+    "journal-title": "J Cytol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b143",
+    "doi-asserted-by": "crossref",
+    "first-page": "5",
+    "DOI": "10.4103/0974-2727.187915",
+    "article-title": "Comparison of immunocytochemistry and immunohistochemistry on breast carcinoma: a boon or a bane",
+    "volume": "9",
+    "author": "Geethamala",
+    "year": "2017",
+    "journal-title": "J Lab Physicians"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b144",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.4103/0970-9371.155222",
+    "article-title": "Evaluation of grading and hormone receptor immunostaining on fine needle aspirates in carcinoma breast",
+    "volume": "32",
+    "author": "Handa",
+    "year": "2015",
+    "journal-title": "J Cytol"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b145",
+    "doi-asserted-by": "crossref",
+    "first-page": "465",
+    "DOI": "10.1111/cyt.12335",
+    "article-title": "Usefulness of immunocytochemistry using a breast marker antibody cocktail targeting P63/cytokeratin7/18/cytokeratin5/14 for fine needle aspiration of the breast: a retrospective cohort study of 139 cases",
+    "volume": "27",
+    "author": "Tanaka",
+    "year": "2016",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b146",
+    "doi-asserted-by": "crossref",
+    "first-page": "466",
+    "DOI": "10.1002/dc.23463",
+    "article-title": "Reliability of immunocytochemistry and fluorescence in situ hybridization on fine-needle aspiration cytology samples of breast cancers: a comparative study",
+    "volume": "44",
+    "author": "Acs",
+    "year": "2016",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b147",
+    "doi-asserted-by": "crossref",
+    "first-page": "108",
+    "DOI": "10.1111/cyt.12244",
+    "article-title": "Immunocytochemical analysis of p63 and 34betaE12 in fine needle aspiration cytology specimens for breast lesions: a potentially useful discriminatory marker between intraductal papilloma and ductal carcinoma in situ",
+    "volume": "27",
+    "author": "Hoshikawa",
+    "year": "2016",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b148",
+    "doi-asserted-by": "crossref",
+    "first-page": "88",
+    "DOI": "10.1111/cyt.12143",
+    "article-title": "Optimization and validation of immunocytochemical detection of oestrogen receptors on cytospins prepared from fine needle aspiration (FNA) samples of breast cancer",
+    "volume": "26",
+    "author": "Srebotnik",
+    "year": "2015",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "8",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b149",
+    "doi-asserted-by": "crossref",
+    "first-page": "726",
+    "DOI": "10.1002/dc.23088",
+    "article-title": "Assessment of Her-2/neu status using immunocytochemistry and fluorescence in situ hybridization on fine-needle aspiration cytology smears: experience from a tertiary care centre in India",
+    "volume": "42",
+    "author": "Durgapal",
+    "year": "2014",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b150",
+    "doi-asserted-by": "crossref",
+    "first-page": "550",
+    "DOI": "10.1111/cyt.12605",
+    "article-title": "Programmed death-ligand 1 immunoexpression in matched biopsy and liquid-based cytology samples of advanced stage non-small cell lung carcinomas",
+    "volume": "29",
+    "author": "Jain",
+    "year": "2018",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b151",
+    "doi-asserted-by": "crossref",
+    "first-page": "1277",
+    "DOI": "10.1186/s12885-018-5184-x",
+    "article-title": "Application of Ventana immunocytochemical analysis on ThinPrep cytology slides for detection of ALK rearrangement in patients with advanced non-small-cell lung cancer",
+    "volume": "18",
+    "author": "Guo",
+    "year": "2018",
+    "journal-title": "BMC Cancer"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b152",
+    "first-page": "257",
+    "article-title": "Comparison of the sensitivity and specificity of p16/Ki-67 dual staining and HPV DNA testing of abnormal cervical cytology in the detection of histology proven cervical intraepithelial neoplasia grade 2 and above (CIN 2",
+    "volume": "39",
+    "author": "Tay",
+    "year": "2017",
+    "journal-title": "Malays J Pathol"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b153",
+    "doi-asserted-by": "crossref",
+    "first-page": "96",
+    "DOI": "10.1111/cyt.12386",
+    "article-title": "Evaluation of double immunocytochemical staining for CK20 and P53 as a potential adjunct to cytology for urothelial cancer diagnosis",
+    "volume": "28",
+    "author": "Lenos",
+    "year": "2017",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "issue": "8",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b154",
+    "doi-asserted-by": "crossref",
+    "first-page": "870",
+    "DOI": "10.1038/modpathol.2016.80",
+    "article-title": "p16/Ki-67 dual-stained cytology for detecting cervical (pre)cancer in a HPV-positive gynecologic outpatient population",
+    "volume": "29",
+    "author": "Luttmer",
+    "year": "2016",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b155",
+    "doi-asserted-by": "crossref",
+    "first-page": "e2425",
+    "DOI": "10.1097/MD.0000000000002425",
+    "article-title": "Makorin ring finger protein 1 as adjunctive marker in liquid-based cervical cytology",
+    "volume": "95",
+    "author": "Lee",
+    "year": "2016",
+    "journal-title": "Medicine (Baltimore)"
+   },
+   {
+    "issue": "24",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b156",
+    "doi-asserted-by": "crossref",
+    "first-page": "e981",
+    "DOI": "10.1097/MD.0000000000000981",
+    "article-title": "Assessment of hormone receptor and human epidermal growth factor receptor 2 status in breast carcinoma using Thin-Prep cytology fine needle aspiration cytology FISH experience from China",
+    "volume": "94",
+    "author": "Zhang",
+    "year": "2015",
+    "journal-title": "Medicine (Baltimore)"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b157",
+    "doi-asserted-by": "crossref",
+    "first-page": "437",
+    "DOI": "10.1309/AJCPOBI5CUZIBMO1",
+    "article-title": "VE1 antibody is not highly specific for the BRAF V600E mutation in thyroid cytology categories with the exception of malignant cases",
+    "volume": "143",
+    "author": "Lee",
+    "year": "2015",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b158",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1097/LGT.0b013e31828aeb39",
+    "article-title": "Improved abnormal Pap smear triage using cervical cancer biomarkers",
+    "volume": "18",
+    "author": "Killeen",
+    "year": "2014",
+    "journal-title": "J Low Genit Tract Dis"
+   },
+   {
+    "issue": "2",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b159",
+    "first-page": "352",
+    "article-title": "The role of ThinPrep cytology in the investigation of Ki-67 index, p53 and HER-2 detection in fine-needle aspirates of breast tumors",
+    "volume": "18",
+    "author": "Konofaos",
+    "year": "2013",
+    "journal-title": "J BUON"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b160",
+    "doi-asserted-by": "crossref",
+    "first-page": "1029",
+    "DOI": "10.47162/RJME.62.4.15",
+    "article-title": "Role of ProEx C immunocytochemistry in cervical high-grade squamous intraepithelial lesions detection",
+    "volume": "62",
+    "author": "Ungureanu",
+    "year": "2021",
+    "journal-title": "Rom J Morphol Embryol"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b161",
+    "doi-asserted-by": "crossref",
+    "first-page": "3607",
+    "DOI": "10.1111/jog.14976",
+    "article-title": "Diagnostic performance of HPV E6/E7 mRNA testing towards HPV-DNA testing and p16/Ki67 immunostaining as a biomarker of high-risk HPV recurrence in Greek women surgically treated for their cervical lesions",
+    "volume": "47",
+    "author": "Carcea",
+    "year": "2021",
+    "journal-title": "J Obstet Gynaecol Res"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b162",
+    "doi-asserted-by": "crossref",
+    "first-page": "460",
+    "DOI": "10.1111/cyt.12690",
+    "article-title": "The immunocytochemical expression of VE-1 (BRAF V600E-related) antibody identifies the aggressive variants of papillary thyroid carcinoma on liquid-based cytology",
+    "volume": "30",
+    "author": "Straccia",
+    "year": "2019",
+    "journal-title": "Cytopathology"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b163",
+    "doi-asserted-by": "crossref",
+    "first-page": "193",
+    "DOI": "10.1016/j.humpath.2016.04.002",
+    "article-title": "The utility of p16 immunostaining in fine needle aspiration in p16-positive head and neck squamous cell carcinoma",
+    "volume": "54",
+    "author": "Xu",
+    "year": "2016",
+    "journal-title": "Hum Pathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b164",
+    "doi-asserted-by": "crossref",
+    "first-page": "223",
+    "DOI": "10.4103/JOC.JOC_127_17",
+    "article-title": "Evaluation of estrogen and progesterone receptors and Her-2 expression with grading in the fine-needle aspirates of patients with breast carcinoma",
+    "volume": "35",
+    "author": "Toi",
+    "year": "2018",
+    "journal-title": "J Cytol"
+   },
+   {
+    "issue": "8",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b165",
+    "doi-asserted-by": "crossref",
+    "first-page": "4931",
+    "DOI": "10.21037/jtd.2018.07.139",
+    "article-title": "Diagnostic benefits of the combined use of liquid-based cytology, cell block, and carcinoembryonic antigen immunocytochemistry in malignant pleural effusion",
+    "volume": "10",
+    "author": "Woo",
+    "year": "2018",
+    "journal-title": "J Thorac Dis"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b166",
+    "doi-asserted-by": "crossref",
+    "first-page": "406",
+    "DOI": "10.1002/cncy.21992",
+    "article-title": "Utility of the BRAF p.V600E immunoperoxidase stain in FNA direct smears and cell block preparations from patients with thyroid carcinoma",
+    "volume": "126",
+    "author": "Smith",
+    "year": "2018",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b167",
+    "doi-asserted-by": "crossref",
+    "first-page": "342",
+    "DOI": "10.1002/cncy.21987",
+    "article-title": "Programmed death ligand 1 testing in non-small cell lung carcinoma cytology cell block and aspirate smear preparations",
+    "volume": "126",
+    "author": "Noll",
+    "year": "2018",
+    "journal-title": "Cancer Cytopathol"
+   },
+   {
+    "issue": "11",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b168",
+    "first-page": "3041",
+    "article-title": "DNA Replication licensing proteins for early detection of lung cancer",
+    "volume": "18",
+    "author": "Veena",
+    "year": "2017",
+    "journal-title": "Asian Pac J Cancer Prev"
+   },
+   {
+    "issue": "8",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b169",
+    "doi-asserted-by": "crossref",
+    "first-page": "1004",
+    "DOI": "10.1097/JTO.0b013e3182936ca9",
+    "article-title": "Detection of ALK-positive non-small-cell lung cancers on cytological specimens: high accuracy of immunocytochemistry with the 5A4 clone",
+    "volume": "8",
+    "author": "Savic",
+    "year": "2013",
+    "journal-title": "J Thorac Oncol"
+   },
+   {
+    "issue": "6",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b170",
+    "doi-asserted-by": "crossref",
+    "first-page": "563",
+    "DOI": "10.1111/jop.13301",
+    "article-title": "Immunoexpression of oral brush biopsy enhances the accuracy of diagnosis for oral lichen planus and lichenoid lesions",
+    "volume": "51",
+    "author": "Idrees",
+    "year": "2022",
+    "journal-title": "J Oral Pathol Med"
+   },
+   {
+    "issue": "7",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b171",
+    "doi-asserted-by": "crossref",
+    "first-page": "599",
+    "DOI": "10.1002/dc.23491",
+    "article-title": "BAP1 immunostain and CDKN2A (p16) FISH analysis: clinical applicability for the diagnosis of malignant mesothelioma in effusions",
+    "volume": "44",
+    "author": "Walts",
+    "year": "2016",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b172",
+    "doi-asserted-by": "crossref",
+    "first-page": "312",
+    "DOI": "10.1002/dc.23683",
+    "article-title": "Utility of BRCA1-associated protein 1 immunoperoxidase stain to differentiate benign versus malignant mesothelial proliferations in cytologic specimens",
+    "volume": "45",
+    "author": "McCroskey",
+    "year": "2017",
+    "journal-title": "Diagn Cytopathol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b173",
+    "doi-asserted-by": "crossref",
+    "first-page": "223",
+    "DOI": "10.1097/PAI.0000000000000564",
+    "article-title": "Effects of hydrochloric acid and formic acid decalcification on breast tumor biomarkers and HER2 fluorescence in situ hybridization",
+    "volume": "27",
+    "author": "Clark",
+    "year": "2019",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b174",
+    "doi-asserted-by": "crossref",
+    "first-page": "94",
+    "DOI": "10.1016/j.humpath.2016.09.018",
+    "article-title": "Reproducibility of SOX-11 detection in decalcified bone marrow tissue in mantle cell lymphoma patients",
+    "volume": "59",
+    "author": "Righi",
+    "year": "2017",
+    "journal-title": "Hum Pathol"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b175",
+    "first-page": "182",
+    "article-title": "NKX3.1 and PSMA are sensitive diagnostic markers for prostatic carcinoma in bone metastasis after decalcification of specimens",
+    "volume": "6",
+    "author": "Huang",
+    "year": "2018",
+    "journal-title": "Am J Clin Exp Urol"
+   },
+   {
+    "issue": "12",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b176",
+    "doi-asserted-by": "crossref",
+    "first-page": "1460",
+    "DOI": "10.1038/modpathol.2016.116",
+    "article-title": "Influence of decalcification procedures on immunohistochemistry and molecular pathology in breast cancer",
+    "volume": "29",
+    "author": "Schrijver",
+    "year": "2016",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "4",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b177",
+    "doi-asserted-by": "crossref",
+    "first-page": "319",
+    "DOI": "10.1016/j.pathol.2016.03.002",
+    "article-title": "Mutation specific immunohistochemistry is highly specific for the presence of calreticulin mutations in myeloproliferative neoplasms",
+    "volume": "48",
+    "author": "Andrici",
+    "year": "2016",
+    "journal-title": "Pathology"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b178",
+    "doi-asserted-by": "crossref",
+    "first-page": "409",
+    "DOI": "10.1136/jclinpath-2015-203175",
+    "article-title": "Immunohistochemical detection of cytoplasmic nucleophosmin in formalin-fixed paraffin-embedded marrow trephine biopsies in acute myeloid leukaemia",
+    "volume": "69",
+    "author": "Lit",
+    "year": "2016",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b179",
+    "doi-asserted-by": "crossref",
+    "first-page": "10",
+    "DOI": "10.1097/PGP.0b013e3181804bc6",
+    "article-title": "TTF-1 expression in ovarian and uterine epithelial neoplasia and its potential significance, an immunohistochemical assessment with multiple monoclonal antibodies and different secondary detection systems",
+    "volume": "28",
+    "author": "Zhang",
+    "year": "2009",
+    "journal-title": "Int J Gynecol Pathol"
+   },
+   {
+    "issue": "5",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b180",
+    "doi-asserted-by": "crossref",
+    "first-page": "437",
+    "DOI": "10.1097/PAI.0b013e31820e6baf",
+    "article-title": "Thyroid transcription factor-1 in primary CNS tumors",
+    "volume": "19",
+    "author": "Kristensen",
+    "year": "2011",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b181",
+    "doi-asserted-by": "crossref",
+    "first-page": "1371",
+    "DOI": "10.1038/modpathol.3800422",
+    "article-title": "Variable sensitivity and specificity of TTF-1 antibodies in lung metastatic adenocarcinoma of colorectal origin",
+    "volume": "18",
+    "author": "Comperat",
+    "year": "2005",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b182",
+    "doi-asserted-by": "crossref",
+    "first-page": "64",
+    "DOI": "10.1097/PAI.0b013e318257f8aa",
+    "article-title": "Demonstration of CDX2 is highly antibody dependant",
+    "volume": "21",
+    "author": "Borrisholt",
+    "year": "2013",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "10",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b183",
+    "doi-asserted-by": "crossref",
+    "first-page": "688",
+    "DOI": "10.1097/PAI.0000000000000260",
+    "article-title": "Levey-Jennings analysis uncovers unsuspected causes of immunohistochemistry stain variability",
+    "volume": "24",
+    "author": "Vani",
+    "year": "2016",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "issue": "3",
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b184",
+    "doi-asserted-by": "crossref",
+    "first-page": "274",
+    "DOI": "10.1093/ajcp/aqac163",
+    "article-title": "Validation of linear range HER2/estrogen receptor/progesterone receptor IHControls for daily quality assurance",
+    "volume": "159",
+    "author": "Sompuram",
+    "year": "2023",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "2024060716021417900_i1543-2165-148-6-e111-b185",
+    "doi-asserted-by": "crossref",
+    "first-page": "531",
+    "DOI": "10.1002/cncy.21575",
+    "article-title": "Use of BRAF v600e immunocytochemistry on FNA direct smears of papillary thyroid carcinoma",
+    "volume": "123",
+    "author": "Wobker",
+    "year": "2015",
+    "journal-title": "Cancer Cytopathol"
+   }
+  ],
+  "container-title": [
+   "Archives of Pathology &amp; Laboratory Medicine"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://meridian.allenpress.com/aplm/article-pdf/148/6/e111/3384995/i1543-2165-148-6-e111.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://meridian.allenpress.com/aplm/article-pdf/148/6/e111/3384995/i1543-2165-148-6-e111.pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     3
+    ]
+   ],
+   "date-time": "2025-12-03T19:39:28Z",
+   "timestamp": 1764790768000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://aplm.kglmeridian.com/view/journals/arpa/148/6/article-pe111.xml"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ]
+  },
+  "references-count": 185,
+  "journal-issue": {
+   "issue": "6",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      2,
+      23
+     ]
+    ]
+   },
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      6,
+      1
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.5858/arpa.2023-0483-cp",
+  "relation": {},
+  "ISSN": [
+   "1543-2165",
+   "0003-9985"
+  ],
+  "issn-type": [
+   {
+    "value": "1543-2165",
+    "type": "electronic"
+   },
+   {
+    "value": "0003-9985",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4392099441",
+  "title": "Principles of Analytic Validation of Immunohistochemical Assays: Guideline Update",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://meridian.allenpress.com/aplm/article-pdf/doi/10.5858/arpa.2023-0483-CP/3333661/10.5858_arpa.2023-0483-cp.pdf",
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": {
+   "id": "doi:10.5858/arpa.2023-0483-cp",
+   "doi": "https://doi.org/10.5858/arpa.2023-0483-cp",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5858/arpa.2023-0483-cp",
+   "pdf_url": "https://meridian.allenpress.com/aplm/article-pdf/doi/10.5858/arpa.2023-0483-CP/3333661/10.5858_arpa.2023-0483-cp.pdf",
+   "source": {
+    "id": "https://openalex.org/S139062638",
+    "display_name": "Archives of Pathology & Laboratory Medicine",
+    "issn_l": "0003-9985",
+    "issn": [
+     "0003-9985",
+     "1543-2165"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "doyens",
+     "jufo-2",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320259",
+    "host_organization_name": "American Medical Association",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320259"
+    ],
+    "host_organization_lineage_names": [
+     "American Medical Association"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Archives of Pathology &amp; Laboratory Medicine",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4392099441",
+   "doi": "https://doi.org/10.5858/arpa.2023-0483-cp",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38391878"
+  },
+  "type": "article",
+  "cited_by_count": 58
+ },
+ "europepmc": {
+  "pmid": "38391878",
+  "pmcid": null,
+  "title": "Principles of Analytic Validation of Immunohistochemical Assays: Guideline Update.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "6",
+   "volume": "148",
+   "journalIssueId": 3775936,
+   "dateOfPublication": "2024 Jun",
+   "monthOfPublication": 6,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Arch Pathol Lab Med",
+    "title": "Archives of pathology & laboratory medicine",
+    "essn": "1543-2165",
+    "issn": "0003-9985",
+    "nlmid": "7607091",
+    "isoabbreviation": "Arch Pathol Lab Med"
+   },
+   "printPublicationDate": "2024-06-01"
+  }
+ }
+}

@@ -1,0 +1,817 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     1
+    ]
+   ],
+   "date-time": "2026-10-01T05:58:32Z",
+   "timestamp": 1790834312385,
+   "version": "4.1.0"
+  },
+  "reference-count": 49,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       23
+      ]
+     ],
+     "date-time": "2024-02-23T00:00:00Z",
+     "timestamp": 1708646400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       23
+      ]
+     ],
+     "date-time": "2024-02-23T00:00:00Z",
+     "timestamp": 1708646400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100014013",
+    "name": "UK Research and Innovation",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100014013",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Diagn Pathol"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>Staining tissue samples to visualise cellular detail and tissue structure is at the core of pathology diagnosis, but variations in staining can result in significantly different appearances of the tissue sample. While the human visual system is adept at compensating for stain variation, with the growth of digital imaging in pathology, the impact of this variation can be more profound. Despite the ubiquity of haematoxylin and eosin staining in clinical practice worldwide, objective quantification is not yet available. We propose a method for quantitative haematoxylin and eosin stain assessment to facilitate quality assurance of histopathology staining, enabling truly quantitative quality control and improved standardisation.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>\n                      The stain quantification method comprises conventional microscope slides with a stain-responsive biopolymer film affixed to one side, called\n                      <jats:italic>stain assessment slides</jats:italic>\n                      . The stain assessment slides were characterised with haematoxylin and eosin, and implemented in one clinical laboratory to quantify variation levels.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      Stain assessment slide stain uptake increased linearly with duration of haematoxylin and eosin staining (\n                      <jats:italic>r</jats:italic>\n                      \u2009=\u20090.99), and demonstrated linearly comparable staining to samples of human liver tissue (r values 0.98\u20130.99). Laboratory implementation of this technique quantified intra- and inter-instrument variation of staining instruments at one point in time and across a five-day period.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    <jats:p>The proposed method has been shown to reliably quantify stain uptake, providing an effective laboratory quality control method for stain variation. This is especially important for whole slide imaging and the future development of artificial intelligence in digital pathology.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.1186/s13000-024-01461-w",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ],
+   "date-time": "2024-02-23T05:02:39Z",
+   "timestamp": 1708664559000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 67,
+  "title": [
+   "Quantitative assessment of H&amp;E staining for pathology: development and clinical evaluation of a novel system"
+  ],
+  "prefix": "10.1186",
+  "volume": "19",
+  "author": [
+   {
+    "given": "Catriona",
+    "family": "Dunn",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Brettle",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Cockroft",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elizabeth",
+    "family": "Keating",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Craig",
+    "family": "Revie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Darren",
+    "family": "Treanor",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "1461_CR1",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Titford M. A Short History of Histopathology Technique, Journal of Histotechnology, vol. 29, no. 2, pp. 99\u2013110,2006/06/01 2006, https://doi.org/10.1179/his.2006.29.2.99.",
+    "DOI": "10.1179/his.2006.29.2.99"
+   },
+   {
+    "key": "1461_CR2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hussein I, Raad M, Safa R, Jurjus RA, Jurjus A. Once upon a microscopic slide: the story of histology. J Cytol Histol, 6, 2015.",
+    "DOI": "10.4172/2157-7099.1000377"
+   },
+   {
+    "key": "1461_CR3",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Lyon HO et al. Standardization of reagents and methods used in cytological and histological practice with emphasis on dyes, stains and chromogenic reagents. Histochemical J J Article 26, 7, pp. 533\u201344, July 01 1994, https://doi.org/10.1007/bf00158587.",
+    "DOI": "10.1007/bf00158587"
+   },
+   {
+    "key": "1461_CR4",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Bejnordi BE, Timofeeva N, Otte-H\u00f6ller I, Karssemeijer N. W. M. v. d. Laak, quantitative analysis of stain variability in histology slides and an algorithm for standardization. Med Imaging 2014: Digit Pathol. 2014;9041. https://doi.org/10.1117/12.2043683.",
+    "DOI": "10.1117/12.2043683"
+   },
+   {
+    "key": "1461_CR5",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Gray A, Wright A, Jackson P, Hale M, Treanor D. Quantification of histochemical stains using whole slide imaging: development of a method and demonstration of its usefulness in laboratory quality control, (in eng). J Clin Pathol. Mar 2014;68(3):192\u20139. https://doi.org/10.1136/jclinpath-2014-202526.",
+    "DOI": "10.1136/jclinpath-2014-202526"
+   },
+   {
+    "key": "1461_CR6",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Bejnordi BE et al. Stain Specific Standardization of Whole-Slide Histopathological Images, (in eng), IEEE transactions on medical imaging, vol. 35, no. 2, pp. 404\u2009\u2013\u200915, Feb 2016, https://doi.org/10.1109/tmi.2015.2476509.",
+    "DOI": "10.1109/tmi.2015.2476509"
+   },
+   {
+    "issue": "1",
+    "key": "1461_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41467-021-24698-1",
+    "volume": "12",
+    "author": "FM Howard",
+    "year": "2021",
+    "unstructured": "Howard FM, et al. The impact of site-specific digital histology signatures on deep learning model accuracy and bias. Nat Commun. 2021;12(1):1\u201313.",
+    "journal-title": "Nat Commun"
+   },
+   {
+    "key": "1461_CR8",
+    "unstructured": "The Royal College of Pathologists., How to Assess the Quality of a Pathology Service, www.rcpath.org/uploads/assets/1c3aac02-3f31-4246-83b9da4aa04899ca/How-to-Assess-the-Quality-of-a-Pathology-Service-https://www.rcpath.org/uploads/assets/1c3aac02-3f31-4246-83b9da4aa04899ca/How-to-Assess-the-Quality-of-a-Pathology-Service-meeting-report.pdf 2011. [Online]. Available:"
+   },
+   {
+    "key": "1461_CR9",
+    "unstructured": "Robert Lott JT, Sheppard E, Santiago J, Hladik C, Nasim M, Zeitner K, Haas T. Shane Kohl, Saeid Movahedi-Lankaran, Practical Guide to Specimen Handling in Surgical Pathology, <https://cap.objects.frb.io/documents/practical-guide-specimen-handling.pdf> College of American Pathologists, 2020. [Online]. Available: https://cap.objects.frb.io/documents/practical-guide-specimen-handling.pdf."
+   },
+   {
+    "issue": "10",
+    "key": "1461_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "663",
+    "DOI": "10.1136/jclinpath-2019-205944",
+    "volume": "72",
+    "author": "BJ Williams",
+    "year": "2019",
+    "unstructured": "Williams BJ, Knowles C, Treanor D. Maintaining quality diagnosis with digital pathology: a practical guide to ISO 15189 accreditation. J Clin Pathol. 2019;72(10):663\u20138.",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "key": "1461_CR11",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Griffin J, Treanor D. Digital pathology in clinical use: where are we now and what is holding us back? Histopathology, vol. 70, no. 1, pp. 134\u2013145, 2017.",
+    "DOI": "10.1111/his.12993"
+   },
+   {
+    "issue": "3",
+    "key": "1461_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "73",
+    "DOI": "10.1007/s40139-019-00200-x",
+    "volume": "7",
+    "author": "R Gupta",
+    "year": "2019",
+    "unstructured": "Gupta R, Kurc T, Sharma A, Almeida JS, Saltz J. The emergence of pathomics. Curr Pathobiol Rep. 2019;7(3):73\u201384.",
+    "journal-title": "Curr Pathobiol Rep"
+   },
+   {
+    "key": "1461_CR13",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Baxi V, Edwards R, Montalto M, Saha S. Digital pathology and artificial intelligence in translational medicine and clinical practice. Mod Pathol, 35, 1, pp. 23\u201332, 2022/01/01 2022, https://doi.org/10.1038/s41379-021-00919-2.",
+    "DOI": "10.1038/s41379-021-00919-2"
+   },
+   {
+    "key": "1461_CR14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Niazi MKK, Parwani AV, Gurcan MN. Digital pathology and artificial intelligence. Lancet Oncol, 20, 5, pp. e253-e261, 2019/05/01/ 2019.",
+    "DOI": "10.1016/S1470-2045(19)30154-8"
+   },
+   {
+    "issue": "12",
+    "key": "1461_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "1010",
+    "DOI": "10.1136/jclinpath-2017-204644",
+    "volume": "70",
+    "author": "BJ Williams",
+    "year": "2017",
+    "unstructured": "Williams BJ, Bottoms D, Treanor D. Future-proofing pathology: the case for clinical adoption of digital pathology. J Clin Pathol. 2017;70(12):1010\u20138.",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "issue": "9",
+    "key": "1461_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "2126",
+    "DOI": "10.1109/TMI.2018.2820199",
+    "volume": "37",
+    "author": "D Tellez",
+    "year": "2018",
+    "unstructured": "Tellez D, et al. Whole-slide mitosis detection in H&E breast histology using PHH3 as a reference to Train Distilled Stain-Invariant Convolutional Networks. IEEE Trans Med Imaging. 2018;37(9):2126\u201336. https://doi.org/10.1109/TMI.2018.2820199.",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "1461_CR17",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Sch\u00f6mig-Markiefka B et al. Quality control stress test for deep learning-based diagnostic model in digital pathology. Mod Pathol, 34, 12, pp. 2098\u20132108, 2021/12/01 2021, https://doi.org/10.1038/s41379-021-00859-x.",
+    "DOI": "10.1038/s41379-021-00859-x"
+   },
+   {
+    "key": "1461_CR18",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Wright AI, Dunn CM, Hale M, Hutchins GGA, Treanor DE. The Effect of Quality Control on Accuracy of Digital Pathology Image Analysis, (in eng). IEEE J Biomed Health Inf. Feb 2021;25(2):307\u201314. https://doi.org/10.1109/JBHI.2020.3046094.",
+    "DOI": "10.1109/JBHI.2020.3046094"
+   },
+   {
+    "key": "1461_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bejnordi BE et al. Stain specific standardization of whole-slide histopathological images, (in eng). IEEE Trans Med Imaging, 35, 2, pp. 404\u2009\u2013\u200915, Feb 2015.",
+    "DOI": "10.1109/TMI.2015.2476509"
+   },
+   {
+    "key": "1461_CR20",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Ciompi F et al. The importance of stain normalization in colorectal tissue classification with convolutional networks, 2017 IEEE 14th International Symposium on Biomedical Imaging (ISBI 2017), pp. 160\u2013163, 18\u201321 April 2017 2017, https://doi.org/10.1109/ISBI.2017.7950492.",
+    "DOI": "10.1109/ISBI.2017.7950492"
+   },
+   {
+    "issue": "6",
+    "key": "1461_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "volume": "61",
+    "author": "AM Khan",
+    "year": "2014",
+    "unstructured": "Khan AM, Rajpoot N, Treanor D, Magee D. A nonlinear Mapping Approach to Stain normalization in Digital Histopathology images using image-specific Color Deconvolution. IEEE Trans Biomed Eng. 2014;61(6):1729\u201338. https://doi.org/10.1109/TBME.2014.2303294.",
+    "journal-title": "IEEE Trans Biomed Eng"
+   },
+   {
+    "key": "1461_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "34",
+    "DOI": "10.1016/j.csbj.2018.01.001",
+    "volume": "16",
+    "author": "D Komura",
+    "year": "2018",
+    "unstructured": "Komura D, Ishikawa S. Machine learning methods for histopathological image analysis. Comput Struct Biotechnol J. 2018;16:34\u201342. https://doi.org/10.1016/j.csbj.2018.01.001. (in eng).",
+    "journal-title": "Comput Struct Biotechnol J"
+   },
+   {
+    "key": "1461_CR23",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Tellez D et al. Quantifying the effects of data augmentation and stain color normalization in convolutional neural networks for computational pathology. Med Image Anal, 58, p. 101544, 2019/12/01/ 2019, doi: https://doi.org/10.1016/j.media.2019.101544.",
+    "DOI": "10.1016/j.media.2019.101544"
+   },
+   {
+    "key": "1461_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "193",
+    "DOI": "10.3389/fmed.2019.00193",
+    "volume": "6",
+    "author": "A Anghel",
+    "year": "2019",
+    "unstructured": "Anghel A, et al. A high-performance system for robust stain normalization of whole-slide images in histopathology. Front Med. 2019;6:193.",
+    "journal-title": "Front Med"
+   },
+   {
+    "issue": "1",
+    "key": "1461_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "14398",
+    "DOI": "10.1038/s41598-020-71420-0",
+    "volume": "10",
+    "author": "Z Swiderska-Chadaj",
+    "year": "2020",
+    "unstructured": "Swiderska-Chadaj Z, et al. Impact of rescanning and normalization on convolutional neural network performance in multi-center, whole-slide classification of prostate cancer. Sci Rep. 2020;10(1):14398.",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "1461_CR26",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ciompi F et al. The importance of stain normalization in colorectal tissue classification with convolutional networks, in 2017 IEEE 14th International Symposium on Biomedical Imaging (ISBI 2017), 2017: IEEE, pp. 160\u2013163.",
+    "DOI": "10.1109/ISBI.2017.7950492"
+   },
+   {
+    "key": "1461_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "100004",
+    "DOI": "10.1016/j.cmpbup.2021.100004",
+    "volume": "1",
+    "author": "M Salvi",
+    "year": "2021",
+    "unstructured": "Salvi M, Molinari F, Acharya UR, Molinaro L, Meiburger KM. Impact of stain normalization and patch selection on the performance of convolutional neural networks in histological breast and prostate cancer classification. Comput Methods Programs Biomed Update. 2021;1:100004.",
+    "journal-title": "Comput Methods Programs Biomed Update"
+   },
+   {
+    "key": "1461_CR28",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Salvi M et al. Impact of Stain Normalization on Pathologist Assessment of Prostate Cancer: A Comparative Study, Cancers, vol. 15, no. 5, p. 1503, 2023.",
+    "DOI": "10.3390/cancers15051503"
+   },
+   {
+    "key": "1461_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "118",
+    "DOI": "10.1016/j.artmed.2018.10.004",
+    "volume": "95",
+    "author": "TAA Tosta",
+    "year": "2019",
+    "unstructured": "Tosta TAA, de Faria PR, Neves LA, do Nascimento MZ. Computational normalization of H&E-stained histological images: Progress, challenges and future potential. Artif Intell Med. 2019;95:118\u201332.",
+    "journal-title": "Artif Intell Med"
+   },
+   {
+    "issue": "4",
+    "key": "1461_CR30",
+    "first-page": "258867",
+    "volume": "3",
+    "author": "M Beena",
+    "year": "2016",
+    "unstructured": "Beena M. A Survey on Color Normalization Approach to Histopathology images. Int J Adv Eng Res Sci. 2016;3(4):258867.",
+    "journal-title": "Int J Adv Eng Res Sci"
+   },
+   {
+    "key": "1461_CR31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Howard FM et al. The Impact of Digital Histopathology Batch Effect on Deep Learning Model Accuracy and Bias, bioRxiv, 2020.",
+    "DOI": "10.1101/2020.12.03.410845"
+   },
+   {
+    "key": "1461_CR32",
+    "unstructured": "Cox B, Colgan E. 1 - Pathology laboratory management, in Bancroft\u2019s Theory and Practice of Histological Techniques (Eighth Edition), S. K. Suvarna, C. Layton, and J. D. Bancroft Eds.: Elsevier, 2019, pp. 1\u201311."
+   },
+   {
+    "key": "1461_CR33",
+    "unstructured": "NSH. Histology Quality Improvement Program (HistoQIP). https://www.nsh.org/learn/histoqip (accessed 15/09/2020."
+   },
+   {
+    "key": "1461_CR34",
+    "unstructured": "UKNEQAS. UK National External Quality Assessment Service. https://ukneqas.org.uk (accessed."
+   },
+   {
+    "key": "1461_CR35",
+    "unstructured": "CAP. College of American Pathologists, Laboratory Accreditation Program. https://www.cap.org/laboratory-improvement/accreditation/laboratory-accreditation-program (accessed."
+   },
+   {
+    "issue": "2",
+    "key": "1461_CR36",
+    "doi-asserted-by": "publisher",
+    "first-page": "203",
+    "DOI": "10.1111/j.1365-2818.1990.tb04776.x",
+    "volume": "159",
+    "author": "RT Allison",
+    "year": "1990",
+    "unstructured": "Allison RT, Vincent JFV. Measuring the forces acting during microtomy by the use of load cells. J Microsc. 1990;159(2):203\u201310. https://doi.org/10.1111/j.1365-2818.1990.tb04776.x.",
+    "journal-title": "J Microsc"
+   },
+   {
+    "issue": "5",
+    "key": "1461_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "345",
+    "DOI": "10.1097/pai.0000000000000593",
+    "volume": "27",
+    "author": "AS McCampbell",
+    "year": "2019",
+    "unstructured": "McCampbell AS, et al. Tissue thickness effects on immunohistochemical staining intensity of markers of Cancer. Appl Immunohistochem Mol Morphology. 2019;27(5):345\u201355. https://doi.org/10.1097/pai.0000000000000593.",
+    "journal-title": "Appl Immunohistochem Mol Morphology"
+   },
+   {
+    "issue": "11",
+    "key": "1461_CR38",
+    "doi-asserted-by": "publisher",
+    "first-page": "1520",
+    "DOI": "10.5858/arpa.2013-0691-RA",
+    "volume": "138",
+    "author": "BP Bass",
+    "year": "2014",
+    "unstructured": "Bass BP, Engel KB, Greytak SR, Moore HM. A review of preanalytical factors affecting molecular, protein, and morphological analysis of formalin-fixed, paraffin-embedded (FFPE) tissue: how well do you know your FFPE specimen? Arch Pathol Lab Med. 2014;138(11):1520\u201330.",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "issue": "4",
+    "key": "1461_CR39",
+    "doi-asserted-by": "publisher",
+    "first-page": "755",
+    "DOI": "10.1177/0192623320970534",
+    "volume": "49",
+    "author": "EA Chlipala",
+    "year": "2021",
+    "unstructured": "Chlipala EA, et al. Impact of preanalytical factors during histology processing on section suitability for digital image analysis. Toxicol Pathol. 2021;49(4):755\u201372.",
+    "journal-title": "Toxicol Pathol"
+   },
+   {
+    "key": "1461_CR40",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Hotzel KJ et al. Synthetic Antigen Gels as Practical Controls for Standardized and Quantitative Immunohistochemistry, (in eng), The journal of histochemistry and cytochemistry: official journal of the Histochemistry Society, vol. 67, no. 5, pp. 309\u2013334, May 2019, https://doi.org/10.1369/0022155419832002.",
+    "DOI": "10.1369/0022155419832002"
+   },
+   {
+    "key": "1461_CR41",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Sompuram SR, Vani K, Tracey B, Kamstock DA, Bogen SA. Standardizing Immunohistochemistry: A New Reference Control for Detecting Staining Problems, (in eng), The journal of histochemistry and cytochemistry: official journal of the Histochemistry Society, vol. 63, no. 9, pp. 681\u2009\u2013\u200990, Sep 2015, https://doi.org/10.1369/0022155415588109.",
+    "DOI": "10.1369/0022155415588109"
+   },
+   {
+    "key": "1461_CR42",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Bogen SA et al. Experimental validation of peptide immunohistochemistry controls, (in eng), Applied immunohistochemistry & molecular morphology: AIMM / official publication of the Society for Applied Immunohistochemistry, vol. 17, no. 3, pp. 239\u2009\u2013\u200946, May 2009, https://doi.org/10.1097/PAI.0b013e3181904379.",
+    "DOI": "10.1097/PAI.0b013e3181904379"
+   },
+   {
+    "issue": "5",
+    "key": "1461_CR43",
+    "doi-asserted-by": "publisher",
+    "first-page": "763",
+    "DOI": "10.1093/clinchem/hvab008",
+    "volume": "67",
+    "author": "EE Torlakovic",
+    "year": "2021",
+    "unstructured": "Torlakovic EE, et al. Development and validation of measurement traceability for in situ immunoassays. Clin Chem. 2021;67(5):763\u201371.",
+    "journal-title": "Clin Chem"
+   },
+   {
+    "key": "1461_CR44",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bogen SA et al. A Consortium for Analytic standardization in immunohistochemistry. Arch Pathol Lab Med, 2022.",
+    "DOI": "10.5858/arpa.2022-0031-RA"
+   },
+   {
+    "issue": "1",
+    "key": "1461_CR45",
+    "doi-asserted-by": "publisher",
+    "first-page": "29",
+    "DOI": "10.1080/01478885.2019.1708611",
+    "volume": "43",
+    "author": "E Chlipala",
+    "year": "2020",
+    "unstructured": "Chlipala E, et al. Optical density-based image analysis method for the evaluation of hematoxylin and eosin staining precision. J Histotechnology. 2020;43(1):29\u201337.",
+    "journal-title": "J Histotechnology"
+   },
+   {
+    "issue": "6",
+    "key": "1461_CR46",
+    "doi-asserted-by": "publisher",
+    "first-page": "303",
+    "DOI": "10.6028/jres.112.024",
+    "volume": "112",
+    "author": "DW Allen",
+    "year": "2007",
+    "unstructured": "Allen DW. Holmium Oxide Glass Wavelength standards, (in eng). J Res Natl Inst Stand Technol. 2007;112(6):303\u20136. https://doi.org/10.6028/jres.112.024.",
+    "journal-title": "J Res Natl Inst Stand Technol"
+   },
+   {
+    "key": "1461_CR47",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Eckerle KL, Weidner VR, Hsia JJ, Kafadar K. Measurement Assurance Program Transmittance standards for Spectrophotometric Linearity Testing:* Preparation and Calibration. J Res Natl Bureau Stand, 88, 1, 1983.",
+    "DOI": "10.6028/jres.088.003"
+   },
+   {
+    "key": "1461_CR48",
+    "unstructured": "National Physical Laboratory, A National Measurement Good Practise Guide. https://www.npl.co.uk/special-pages/guides/mgpg97 (accessed 09/10/19, 2019)."
+   },
+   {
+    "issue": "4",
+    "key": "1461_CR49",
+    "first-page": "291",
+    "volume": "23",
+    "author": "AC Ruifrok",
+    "year": "2001",
+    "unstructured": "Ruifrok AC, Johnston DA. Quantification of histochemical staining by color deconvolution. Anal Quant Cytol Histol. 2001;23(4):291\u20139.",
+    "journal-title": "Anal Quant Cytol Histol"
+   }
+  ],
+  "container-title": [
+   "Diagnostic Pathology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13000-024-01461-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/article/10.1186/s13000-024-01461-w/fulltext.html",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://link.springer.com/content/pdf/10.1186/s13000-024-01461-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ],
+   "date-time": "2024-02-23T05:04:24Z",
+   "timestamp": 1708664664000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://diagnosticpathology.biomedcentral.com/articles/10.1186/s13000-024-01461-w"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ]
+  },
+  "references-count": 49,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "1461"
+  ],
+  "URL": "https://doi.org/10.1186/s13000-024-01461-w",
+  "relation": {},
+  "ISSN": [
+   "1746-1596"
+  ],
+  "issn-type": [
+   {
+    "value": "1746-1596",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     23
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "8 June 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "3 February 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "23 February 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "All methods were carried out in compliance with relevant guidelines and regulations, and were under appropriate approval including NHS research ethics committee (Leeds West LREC reference 05/01205/270). The study did not involve any subjects. Samples of human tissue were used as control material in part of the work. Informed consent was not obtained for this, as these were surplus tissue samples remaining after diagnosis, they were fully anonymised, and their use without specific consent was approved by a research ethics committee.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Ethical approval"
+    }
+   },
+   {
+    "value": "Authors D.T., D.B. and C.D. are inventors on patents filed by the University of Leeds and Leeds Teaching Hospitals NHS Trust on the methodology in this paper. FFEI Ltd and Futamura Chemical UK Ltd are partners on the National Pathology Imaging Co-operative program, and are providing in-kind contributions to the research activities in NPIC. Authors M.C. and E.K. are employees of Futamura Chemical UK Ltd, and are inventors on a patent filed by Futamura Chemical UK Ltd on the composition of the biopolymer film. Author C.R. is an employee of FFEI Ltd.",
+    "order": 3,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "42"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4392126039",
+  "title": "Quantitative assessment of H&E staining for pathology: development and clinical evaluation of a novel system",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://diagnosticpathology.biomedcentral.com/counter/pdf/10.1186/s13000-024-01461-w",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1186/s13000-024-01461-w",
+   "doi": "https://doi.org/10.1186/s13000-024-01461-w",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1186/s13000-024-01461-w",
+   "pdf_url": "https://diagnosticpathology.biomedcentral.com/counter/pdf/10.1186/s13000-024-01461-w",
+   "source": {
+    "id": "https://openalex.org/S124750060",
+    "display_name": "Diagnostic Pathology",
+    "issn_l": "1746-1596",
+    "issn": [
+     "1746-1596"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320256",
+    "host_organization_name": "BioMed Central",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320256",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "BioMed Central",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Diagnostic Pathology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4392126039",
+   "doi": "https://doi.org/10.1186/s13000-024-01461-w",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38395890"
+  },
+  "type": "article",
+  "cited_by_count": 61
+ },
+ "europepmc": {
+  "pmid": "38395890",
+  "pmcid": "PMC10885446",
+  "title": "Quantitative assessment of H&E staining for pathology: development and clinical evaluation of a novel system.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "19",
+   "journalIssueId": 3709818,
+   "dateOfPublication": "2024 Feb",
+   "monthOfPublication": 2,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Diagn Pathol",
+    "title": "Diagnostic pathology",
+    "essn": "1746-1596",
+    "issn": "1746-1596",
+    "nlmid": "101251558",
+    "isoabbreviation": "Diagn Pathol"
+   },
+   "printPublicationDate": "2024-02-01"
+  }
+ }
+}

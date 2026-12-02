@@ -1,0 +1,924 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     28
+    ]
+   ],
+   "date-time": "2026-09-28T16:31:06Z",
+   "timestamp": 1790613066443,
+   "version": "4.1.0"
+  },
+  "reference-count": 31,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       16
+      ]
+     ],
+     "date-time": "2024-12-16T00:00:00Z",
+     "timestamp": 1734307200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       12,
+       16
+      ]
+     ],
+     "date-time": "2024-12-16T00:00:00Z",
+     "timestamp": 1734307200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Nat Commun"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Histological slides contain numerous artifacts that can significantly deteriorate the performance of image analysis algorithms. Here we develop the GrandQC tool for tissue and multi-class artifact segmentation. GrandQC allows for high-precision tissue segmentation (Dice score 0.957) and segmentation of tissue without artifacts (Dice score 0.919\u20130.938 dependent on magnification). Slides from 19 international pathology departments digitized with the most common scanning systems and from The Cancer Genome Atlas dataset were used to establish a QC benchmark, analyzing inter-institutional, intra-institutional, temporal, and inter-scanner slide quality variations. GrandQC improves the performance of downstream image analysis algorithms. We open-source the GrandQC tool, our large manually annotated test dataset, and all QC masks for the entire TCGA cohort to address the problem of QC in digital/computational pathology. GrandQC can be used as a tool to monitor sample preparation and scanning quality in pathology departments and help to track and eliminate major artifact sources.</jats:p>",
+  "DOI": "10.1038/s41467-024-54769-y",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     16
+    ]
+   ],
+   "date-time": "2024-12-16T06:06:50Z",
+   "timestamp": 1734329210000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 77,
+  "title": [
+   "GrandQC: A comprehensive solution to quality control problem in digital pathology"
+  ],
+  "prefix": "10.1038",
+  "volume": "15",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0002-0321-9406",
+    "authenticated-orcid": false,
+    "given": "Zhilong",
+    "family": "Weng",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexander",
+    "family": "Seper",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexey",
+    "family": "Pryalukhin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fabian",
+    "family": "Mairinger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Claudia",
+    "family": "Wickenhauser",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marcus",
+    "family": "Bauer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0006-2462-0951",
+    "authenticated-orcid": false,
+    "given": "Lennert",
+    "family": "Glamann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hendrik",
+    "family": "Bl\u00e4ker",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Lingscheidt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wolfgang",
+    "family": "Hulla",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5251-2281",
+    "authenticated-orcid": false,
+    "given": "Danny",
+    "family": "Jonigk",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon",
+    "family": "Schallenberg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4203-5696",
+    "authenticated-orcid": false,
+    "given": "Andrey",
+    "family": "Bychkov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Junya",
+    "family": "Fukuoka",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Martin",
+    "family": "Braun",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Birgid",
+    "family": "Sch\u00f6mig-Markiefka",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sebastian",
+    "family": "Klein",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Thiel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0917-6876",
+    "authenticated-orcid": false,
+    "given": "Katarzyna",
+    "family": "Bozek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "George J.",
+    "family": "Netto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexander",
+    "family": "Quaas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8806-4786",
+    "authenticated-orcid": false,
+    "given": "Reinhard",
+    "family": "B\u00fcttner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuri",
+    "family": "Tolkach",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     16
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "54769_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "703",
+    "DOI": "10.1038/s41571-019-0252-y",
+    "volume": "16",
+    "author": "K Bera",
+    "year": "2019",
+    "unstructured": "Bera, K., Schalper, K. A., Rimm, D. L., Velcheti, V. & Madabhushi, A. Artificial intelligence in digital pathology \u2014 new tools for diagnosis and precision oncology. Nat. Rev. Clin. Oncol. 16, 703\u2013715 (2019).",
+    "journal-title": "Nat. Rev. Clin. Oncol."
+   },
+   {
+    "key": "54769_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "686",
+    "DOI": "10.1038/s41416-020-01122-x",
+    "volume": "124",
+    "author": "A Echle",
+    "year": "2021",
+    "unstructured": "Echle, A. et al. Deep learning in cancer pathology: a new generation of clinical biomarkers. Br. J. Cancer 124, 686\u2013696 (2021).",
+    "journal-title": "Br. J. Cancer"
+   },
+   {
+    "key": "54769_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "411",
+    "DOI": "10.1038/s42256-020-0200-7",
+    "volume": "2",
+    "author": "Y Tolkach",
+    "year": "2020",
+    "unstructured": "Tolkach, Y., Dohmg\u00f6rgen, T., Toma, M. & Kristiansen, G. High-accuracy prostate cancer pathology using deep learning. Nat. Mach. Intell. 2, 411\u2013418 (2020).",
+    "journal-title": "Nat. Mach. Intell."
+   },
+   {
+    "key": "54769_CR4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2023.100327",
+    "volume": "36",
+    "author": "J Griem",
+    "year": "2023",
+    "unstructured": "Griem, J. et al. Artificial intelligence-based tool for tumor detection and quantitative tissue analysis in colorectal specimens. Mod. Pathol. 36, 100327 (2023).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "54769_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "e265",
+    "DOI": "10.1016/S2589-7500(23)00027-4",
+    "volume": "5",
+    "author": "Y Tolkach",
+    "year": "2023",
+    "unstructured": "Tolkach, Y. et al. Artificial intelligence for tumour tissue detection and histological regression grading in oesophageal adenocarcinomas: a retrospective algorithm development and validation study. Lancet Digit Health 5, e265\u2013e275 (2023).",
+    "journal-title": "Lancet Digit Health"
+   },
+   {
+    "key": "54769_CR6",
+    "first-page": "1",
+    "volume": "3",
+    "author": "A Janowczyk",
+    "year": "2019",
+    "unstructured": "Janowczyk, A., Zuo, R., Gilmore, H., Feldman, M. & Madabhushi, A. HistoQC: An open-source quality control tool for digital pathology slides. JCO Clin. Cancer Inf. 3, 1\u20137 (2019).",
+    "journal-title": "JCO Clin. Cancer Inf."
+   },
+   {
+    "key": "54769_CR7",
+    "first-page": "1",
+    "volume": "12",
+    "author": "M Haghighat",
+    "year": "2022",
+    "unstructured": "Haghighat, M. et al. Automated quality assessment of large digitised histology cohorts by artificial intelligence. Sci. Rep. 2022 12:1 12, 1\u201316 (2022).",
+    "journal-title": "Sci. Rep. 2022 12:1"
+   },
+   {
+    "key": "54769_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "100306",
+    "DOI": "10.1016/j.jpi.2023.100306",
+    "volume": "14",
+    "author": "A Patil",
+    "year": "2023",
+    "unstructured": "Patil, A. et al. Efficient quality control of whole slide pathology images with human-in-the-loop training. J. Pathol. Inf. 14, 100306 (2023).",
+    "journal-title": "J. Pathol. Inf."
+   },
+   {
+    "key": "54769_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "e0205387",
+    "DOI": "10.1371/journal.pone.0205387",
+    "volume": "13",
+    "author": "C Senaras",
+    "year": "2018",
+    "unstructured": "Senaras, C., Niazi, KhalidKhan, Lozanski, M. & Gurcan, G. MN. DeepFocus: Detection of out-of-focus regions in whole slide digital images using deep learning. PLoS One 13, e0205387 (2018).",
+    "journal-title": "PLoS One"
+   },
+   {
+    "key": "54769_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "25",
+    "DOI": "10.4103/2153-3539.73320",
+    "volume": "1",
+    "author": "PA Bautista",
+    "year": "2010",
+    "unstructured": "Bautista, P. A. & Yagi, Y. Improving the visualization and detection of tissue folds in whole slide images through color enhancement. J. Pathol. Inf. 1, 25 (2010).",
+    "journal-title": "J. Pathol. Inf."
+   },
+   {
+    "key": "54769_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "142",
+    "DOI": "10.1016/j.compmedimag.2017.09.001",
+    "volume": "65",
+    "author": "G Campanella",
+    "year": "2018",
+    "unstructured": "Campanella, G. et al. Towards machine learned quality control: A benchmark for sharpness quantification in digital pathology. Comput Med Imaging Graph 65, 142\u2013151 (2018).",
+    "journal-title": "Comput Med Imaging Graph"
+   },
+   {
+    "key": "54769_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.1109/TMI.2019.2919722",
+    "volume": "39",
+    "author": "MS Hosseini",
+    "year": "2020",
+    "unstructured": "Hosseini, M. S. et al. Focus quality assessment of high-throughput whole slide imaging in digital pathology. IEEE Trans. Med. Imaging 39, 62\u201374 (2020).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "54769_CR13",
+    "unstructured": "Smit, G. et al. Quality Control of Wole-Slide Images Through Multi-Class Semantic Segmentation of Artifacts. https://openreview.net/forum?id=7EZ4JOtlRl (2021)."
+   },
+   {
+    "key": "54769_CR14",
+    "first-page": "1",
+    "volume": "9",
+    "author": "W Bulten",
+    "year": "2019",
+    "unstructured": "Bulten, W. et al. Epithelium segmentation using deep learning in H&E-stained prostate specimens with immunohistochemistry as reference standard. Sci. Rep. 2019 9:1 9, 1\u201310 (2019).",
+    "journal-title": "Sci. Rep. 2019 9:1"
+   },
+   {
+    "key": "54769_CR15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kludt, C. et al. Next-generation lung cancer pathology: Development and validation of diagnostic and prognostic algorithms. Cell Rep. Med. 5, 101697 (2024).",
+    "DOI": "10.1016/j.xcrm.2024.101697"
+   },
+   {
+    "key": "54769_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "2098",
+    "DOI": "10.1038/s41379-021-00859-x",
+    "volume": "34",
+    "author": "B Sch\u00f6mig-Markiefka",
+    "year": "2021",
+    "unstructured": "Sch\u00f6mig-Markiefka, B. et al. Quality control stress test for deep learning-based diagnostic model in digital pathology. Mod. Pathol. 34, 2098\u20132108 (2021).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "54769_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "1148",
+    "DOI": "10.21105/joss.01148",
+    "volume": "4",
+    "author": "P Chen",
+    "year": "2019",
+    "unstructured": "Chen, P. & Yang, L. tissueloc: Whole slide digital pathology image tissue localization. J. Open Source Softw. 4, 1148 (2019).",
+    "journal-title": "J. Open Source Softw."
+   },
+   {
+    "key": "54769_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s43856-022-00186-5",
+    "volume": "2",
+    "author": "J Pocock",
+    "year": "2022",
+    "unstructured": "Pocock, J. et al. TIAToolbox as an end-to-end library for advanced tissue image analytics. Commun. Med. 2, 1\u201314 (2022).",
+    "journal-title": "Commun. Med."
+   },
+   {
+    "key": "54769_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "volume": "SMC-9",
+    "author": "N Otsu",
+    "year": "1979",
+    "unstructured": "Otsu, N. Threshold selection method from gray-level histograms. IEEE Trans. Syst. Man Cyber. SMC-9, 62\u201366 (1979).",
+    "journal-title": "IEEE Trans. Syst. Man Cyber."
+   },
+   {
+    "key": "54769_CR20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bandi, P. et al. Comparison of different methods for tissue segmentation in histopathological whole-slide images. Proc. International Symposium on Biomedical Imaging. 591\u2013595 (IEEE, 2017).",
+    "DOI": "10.1109/ISBI.2017.7950590"
+   },
+   {
+    "key": "54769_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "990",
+    "DOI": "10.3390/diagnostics14100990",
+    "volume": "14",
+    "author": "L Browning",
+    "year": "2024",
+    "unstructured": "Browning, L. et al. Artificial intelligence-based quality assessment of histopathology whole-slide images within a clinical workflow: assessment of \u2018PathProfiler\u2019 in a diagnostic pathology setting. Diagnostics 14, 990 (2024).",
+    "journal-title": "Diagnostics"
+   },
+   {
+    "key": "54769_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hemmatirad, K. et al. Quality control of whole slide images using the YOLO concept. Proc. 2022 IEEE 10th International Conference on Healthcare Informatics. 282\u2013287 (IEEE, 2022).",
+    "DOI": "10.1109/ICHI54592.2022.00049"
+   },
+   {
+    "key": "54769_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "268",
+    "DOI": "10.1002/path.5590",
+    "volume": "253",
+    "author": "Y Chen",
+    "year": "2021",
+    "unstructured": "Chen, Y. et al. Assessment of a computerized quantitative quality control tool for whole slide images of kidney biopsies. J. Pathol. 253, 268\u2013278 (2021).",
+    "journal-title": "J. Pathol."
+   },
+   {
+    "key": "54769_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "5442",
+    "DOI": "10.1158/1538-7445.AM2023-5442",
+    "volume": "83",
+    "author": "D Rodrigues",
+    "year": "2023",
+    "unstructured": "Rodrigues, D. et al. Abstract 5442: SlideQC: An AI-based tool for automated quality control of whole-slide digital pathology images. Cancer Res. 83, 5442 (2023).",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "54769_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "e1002730",
+    "DOI": "10.1371/journal.pmed.1002730",
+    "volume": "16",
+    "author": "JN Kather",
+    "year": "2019",
+    "unstructured": "Kather, J. N. et al. Predicting survival from colorectal cancer histology slides using deep learning: A retrospective multicenter study. PLoS Med. 16, e1002730 (2019).",
+    "journal-title": "PLoS Med."
+   },
+   {
+    "key": "54769_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "863",
+    "DOI": "10.1038/s41591-024-02856-4",
+    "volume": "30",
+    "author": "MY Lu",
+    "year": "2024",
+    "unstructured": "Lu, M. Y. et al. A visual-language foundation model for computational pathology. Nat. Med. 30, 863\u2013874 (2024).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "54769_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "850",
+    "DOI": "10.1038/s41591-024-02857-3",
+    "volume": "30",
+    "author": "RJ Chen",
+    "year": "2024",
+    "unstructured": "Chen, R. J. et al. Towards a general-purpose foundation model for computational pathology. Nat. Med. 30, 850\u2013862 (2024).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "54769_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "181",
+    "DOI": "10.1038/s41586-024-07441-w",
+    "volume": "630",
+    "author": "H Xu",
+    "year": "2024",
+    "unstructured": "Xu, H. et al. A whole-slide foundation model for digital pathology from real-world data. Nature 630, 181\u2013188 (2024).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "54769_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "volume": "7",
+    "author": "P Bankhead",
+    "year": "2017",
+    "unstructured": "Bankhead, P. et al. QuPath: Open source software for digital pathology image analysis. Sci. Rep. 7, 1\u20137 (2017).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "54769_CR30",
+    "doi-asserted-by": "publisher",
+    "first-page": "265",
+    "DOI": "10.1007/978-3-030-00934-2_30",
+    "volume": "11071",
+    "author": "U Schmidt",
+    "year": "2018",
+    "unstructured": "Schmidt, U., Weigert, M., Broaddus, C. & Myers, G. Cell detection with star-convex polygons. Lect. Notes Computer Sci. 11071, 265\u2013273 (2018).",
+    "journal-title": "Lect. Notes Computer Sci."
+   },
+   {
+    "key": "54769_CR31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.media.2023.103047",
+    "volume": "92",
+    "author": "S Graham",
+    "year": "2024",
+    "unstructured": "Graham, S. et al. CoNIC challenge: pushing the frontiers of nuclear detection, segmentation, classification and counting. Med. Image Anal. 92, 103047 (2024).",
+    "journal-title": "Med. Image Anal."
+   }
+  ],
+  "container-title": [
+   "Nature Communications"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41467-024-54769-y.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41467-024-54769-y",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41467-024-54769-y.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     16
+    ]
+   ],
+   "date-time": "2024-12-16T07:03:02Z",
+   "timestamp": 1734332582000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41467-024-54769-y"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     16
+    ]
+   ]
+  },
+  "references-count": 31,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "54769"
+  ],
+  "URL": "https://doi.org/10.1038/s41467-024-54769-y",
+  "relation": {},
+  "ISSN": [
+   "2041-1723"
+  ],
+  "issn-type": [
+   {
+    "value": "2041-1723",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     16
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "31 May 2024",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "21 November 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "16 December 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no relevant competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "10685"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4405419732",
+  "title": "GrandQC: A comprehensive solution to quality control problem in digital pathology",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41467-024-54769-y.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41467-024-54769-y",
+   "doi": "https://doi.org/10.1038/s41467-024-54769-y",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41467-024-54769-y",
+   "pdf_url": "https://www.nature.com/articles/s41467-024-54769-y.pdf",
+   "source": {
+    "id": "https://openalex.org/S64187185",
+    "display_name": "Nature Communications",
+    "issn_l": "2041-1723",
+    "issn": [
+     "2041-1723"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nature Communications",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4405419732",
+   "doi": "https://doi.org/10.1038/s41467-024-54769-y",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39681557"
+  },
+  "type": "article",
+  "cited_by_count": 67
+ },
+ "europepmc": {
+  "pmid": "39681557",
+  "pmcid": "PMC11649692",
+  "title": "GrandQC: A comprehensive solution to quality control problem in digital pathology.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "15",
+   "journalIssueId": 3862028,
+   "dateOfPublication": "2024 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Nat Commun",
+    "title": "Nature communications",
+    "essn": "2041-1723",
+    "issn": "2041-1723",
+    "isoabbreviation": "Nat Commun",
+    "nlmid": "101528555"
+   },
+   "printPublicationDate": "2024-12-01"
+  }
+ }
+}

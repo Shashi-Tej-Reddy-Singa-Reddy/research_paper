@@ -1,0 +1,795 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     17
+    ]
+   ],
+   "date-time": "2026-10-17T13:14:50Z",
+   "timestamp": 1792242890124,
+   "version": "4.4.0"
+  },
+  "reference-count": 29,
+  "publisher": "Elsevier BV",
+  "issue": "3",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       3,
+       1
+      ]
+     ],
+     "date-time": "2023-03-01T00:00:00Z",
+     "timestamp": 1677628800000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       15
+      ]
+     ],
+     "date-time": "2024-05-15T00:00:00Z",
+     "timestamp": 1715731200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 441,
+    "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "mp.uscap.org",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Modern Pathology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2023,
+     3
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.modpat.2022.100054",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     1,
+     10
+    ]
+   ],
+   "date-time": "2023-01-10T00:46:37Z",
+   "timestamp": 1673311597000
+  },
+  "page": "100054",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 105,
+  "title": [
+   "The Role of Artificial Intelligence in Accurate Interpretation of HER2 Immunohistochemical Scores 0 and 1+ in Breast Cancer"
+  ],
+  "prefix": "10.1016",
+  "volume": "36",
+  "author": [
+   {
+    "given": "Si",
+    "family": "Wu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Meng",
+    "family": "Yue",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jun",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaoxian",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zaibo",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Huina",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xinran",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiao",
+    "family": "Han",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lijing",
+    "family": "Cai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiuyan",
+    "family": "Shang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhanli",
+    "family": "Jia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaoxiao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinze",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4582-114X",
+    "authenticated-orcid": false,
+    "given": "Yueping",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "61",
+    "DOI": "10.1038/nature11412",
+    "article-title": "Comprehensive molecular portraits of human breast tumours",
+    "volume": "490",
+    "author": "Koboldt",
+    "year": "2012",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab deruxtecan in previously treated Her2-low advanced breast cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N\u00a0Engl J Med"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "1151",
+    "DOI": "10.1016/S1470-2045(21)00301-6",
+    "article-title": "Clinical and molecular characteristics of Her2-low-positive breast cancer: pooled analysis of individual patient data from four prospective, neoadjuvant clinical trials",
+    "volume": "22",
+    "author": "Denkert",
+    "year": "2021",
+    "journal-title": "Lancet Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib4",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41523-020-00208-2",
+    "article-title": "Clinical, pathological, and Pam50 gene expression features of Her2-low breast cancer",
+    "volume": "7",
+    "author": "Schettini",
+    "year": "2021",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib5",
+    "doi-asserted-by": "crossref",
+    "first-page": "561",
+    "DOI": "10.1309/AJCP4A7KTAYHZSOE",
+    "article-title": "Distinguishing score 0 from score 1+ in Her2 immunohistochemistry-negative breast cancer: clinical and pathobiological relevance",
+    "volume": "140",
+    "author": "Lambein",
+    "year": "2013",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib6",
+    "first-page": "1",
+    "article-title": "Examination of low Erbb2 protein expression in breast cancer tissue",
+    "volume": "8",
+    "author": "Ai",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "938",
+    "DOI": "10.1038/modpathol.2012.36",
+    "article-title": "Intratumoral heterogeneity of Her2 gene amplification in breast cancer: its clinicopathological significance",
+    "volume": "25",
+    "author": "Seol",
+    "year": "2012",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "3997",
+    "DOI": "10.1200/JCO.2013.50.9984",
+    "article-title": "Recommendations for human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists Clinical Practice Guideline Update",
+    "volume": "31",
+    "author": "Wolff",
+    "year": "2013",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "44",
+    "DOI": "10.1038/s41379-021-00911-w",
+    "article-title": "Deep learning trained on hematoxylin and eosin tumor region of interest predicts Her2 status and trastuzumab treatment response in Her2+ breast cancer",
+    "volume": "35",
+    "author": "Farahmand",
+    "year": "2022",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "227",
+    "DOI": "10.1111/his.13333",
+    "article-title": "Her2 challenge contest: a detailed assessment of automated Her2 scoring algorithms in whole slide images of breast cancer tissues",
+    "volume": "72",
+    "author": "Qaiser",
+    "year": "2018",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "191",
+    "DOI": "10.1007/s00428-015-1868-7",
+    "article-title": "Free digital image analysis software helps to resolve equivocal scores in Her2 immunohistochemistry",
+    "volume": "468",
+    "author": "Helin",
+    "year": "2016",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "758",
+    "DOI": "10.1111/j.1365-2559.2011.04142.x",
+    "article-title": "Immunomembrane: a publicly available web application for digital image analysis of Her2 immunohistochemistry",
+    "volume": "60",
+    "author": "Tuominen",
+    "year": "2012",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1186/1746-1596-6-87",
+    "article-title": "Membrane connectivity estimated by digital image analysis of Her2 immunohistochemistry is concordant with visual scoring and fluorescence in situ hybridization results: algorithm evaluation on breast cancer tissue microarrays",
+    "volume": "6",
+    "author": "Laurinaviciene",
+    "year": "2011",
+    "journal-title": "Diagn Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-019-44643-z",
+    "article-title": "Automated detection of the HER2 gene amplification status in fluorescence in situ hybridization images for the diagnostics of cancer tissues",
+    "volume": "9",
+    "author": "Zakrzewski",
+    "year": "2019",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib15",
+    "doi-asserted-by": "crossref",
+    "first-page": "917",
+    "DOI": "10.1111/his.13812",
+    "article-title": "What Is The Added Value Of Digital Image Analysis Of Her 2 Immunohistochemistry In Breast Cancer In Clinical Practice? A Study With Multiple Platforms",
+    "volume": "74",
+    "author": "Koopman",
+    "year": "2019",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib16",
+    "doi-asserted-by": "crossref",
+    "first-page": "2105",
+    "DOI": "10.1200/JCO.2018.77.8738",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American Society Of Clinical Oncology/College Of American Pathologists clinical practice guideline focused update",
+    "volume": "36",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "507",
+    "DOI": "10.1016/j.annpat.2021.07.014",
+    "article-title": "Mise \u00c0 Jour 2021 Des recommandations du gefpics pour l\u2019\u00e9valuation du statut HER2 dans les cancers infiltrants du sein en France",
+    "volume": "41",
+    "author": "Franchet",
+    "year": "2021",
+    "journal-title": "Ann Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib18",
+    "doi-asserted-by": "crossref",
+    "first-page": "834651",
+    "DOI": "10.3389/fmolb.2022.834651",
+    "article-title": "Her2 low, ultra-low, and novel complementary biomarkers: expanding the spectrum of Her2 positivity in breast cancer",
+    "volume": "9",
+    "author": "Venetis",
+    "year": "2022",
+    "journal-title": "Front Mol Biosci"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ronneberger O, Fischer P, Brox T. U-Net: convolutional networks for biomedical image segmentation. Published online on May 18, 2015. arxiv:1505.04597.",
+    "DOI": "10.1007/978-3-319-24574-4_28"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "101621",
+    "DOI": "10.1016/j.media.2019.101621",
+    "article-title": "Context-guided fully convolutional networks for joint craniomaxillofacial bone segmentation and landmark digitization",
+    "volume": "60",
+    "author": "Zhang",
+    "year": "2020",
+    "journal-title": "Med Image Anal"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib21",
+    "series-title": "International Conference On Medical Image Computing And Computer-Assisted Intervention",
+    "first-page": "230",
+    "author": "Payer",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu Z, Lin Y, Cao Y, et\u00a0al. Swin transformer: hierarchical vision transformer using shifted windows. Publishe online on March 25, 2021. arxiv:2103.14030.",
+    "DOI": "10.1109/ICCV48922.2021.00986"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib23",
+    "doi-asserted-by": "crossref",
+    "first-page": "236",
+    "DOI": "10.1145/357994.358023",
+    "article-title": "A\u00a0fast parallel algorithm for thinning digital patterns",
+    "volume": "27",
+    "author": "Zhang",
+    "year": "1984",
+    "journal-title": "Commun ACM"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "443",
+    "DOI": "10.1007/s00428-021-03154-x",
+    "article-title": "Can AI-assisted microscope facilitate breast Her2 interpretation? a multi-institutional ring study",
+    "volume": "479",
+    "author": "Yue",
+    "year": "2021",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib25",
+    "doi-asserted-by": "crossref",
+    "first-page": "299",
+    "DOI": "10.1007/s00428-010-0952-2",
+    "article-title": "Her2 diagnostics in gastric cancer-guideline validation and development of standardized immunohistochemical testing",
+    "volume": "457",
+    "author": "R\u00fcschoff",
+    "year": "2010",
+    "journal-title": "Virchows Arch"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "87",
+    "DOI": "10.1111/jmi.12955",
+    "article-title": "AutoIHC-Analyzer: computer-assisted microscopy for automated membrane extraction/scoring in Her2 molecular markers",
+    "volume": "281",
+    "author": "Tewary",
+    "year": "2021",
+    "journal-title": "J\u00a0Microsc"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib27",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-020-64156-4",
+    "article-title": "Deep learned tissue \u201cfingerprints\u201d classify breast cancers by Er/Pr/Her2 status from H&E images",
+    "volume": "10",
+    "author": "Rawat",
+    "year": "2020",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "164",
+    "DOI": "10.1016/j.compbiomed.2019.05.020",
+    "article-title": "Automated segmentation of cell membranes to evaluate Her2 status in whole slide images using a modified deep learning network",
+    "volume": "110",
+    "author": "Khameneh",
+    "year": "2019",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "key": "10.1016/j.modpat.2022.100054_bib29",
+    "doi-asserted-by": "crossref",
+    "first-page": "1951",
+    "DOI": "10.1200/JCO.19.02488",
+    "article-title": "Her2-low breast cancer: pathological and clinical landscape",
+    "volume": "38",
+    "author": "Tarantino",
+    "year": "2020",
+    "journal-title": "J\u00a0Clin Oncol"
+   }
+  ],
+  "container-title": [
+   "Modern Pathology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0893395222031519?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0893395222031519?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2025-10-12T01:22:59Z",
+   "timestamp": 1760232179000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0893395222031519"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3
+    ]
+   ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+   "issue": "3",
+   "published-print": {
+    "date-parts": [
+     [
+      2023,
+      3
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0893395222031519"
+  ],
+  "URL": "https://doi.org/10.1016/j.modpat.2022.100054",
+  "relation": {},
+  "ISSN": [
+   "0893-3952"
+  ],
+  "issn-type": [
+   {
+    "value": "0893-3952",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "The Role of Artificial Intelligence in Accurate Interpretation of HER2 Immunohistochemical Scores 0 and 1+ in Breast Cancer",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Modern Pathology",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.modpat.2022.100054",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2022 United States & Canadian Academy of Pathology. Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "100054"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4313897607",
+  "title": "The Role of Artificial Intelligence in Accurate Interpretation of HER2 Immunohistochemical Scores 0 and 1+ in Breast Cancer",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "oa_url": "https://doi.org/10.1016/j.modpat.2022.100054",
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.modpat.2022.100054",
+   "doi": "https://doi.org/10.1016/j.modpat.2022.100054",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.modpat.2022.100054",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S33606366",
+    "display_name": "Modern Pathology",
+    "issn_l": "0893-3952",
+    "issn": [
+     "0893-3952",
+     "1530-0285"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "doyens",
+     "jufo-2",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Modern Pathology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4313897607",
+   "doi": "https://doi.org/10.1016/j.modpat.2022.100054",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/36788100"
+  },
+  "type": "article",
+  "cited_by_count": 100
+ },
+ "europepmc": {
+  "pmid": "36788100",
+  "pmcid": null,
+  "title": "The Role of Artificial Intelligence in Accurate Interpretation of HER2 Immunohistochemical Scores 0 and 1+ in Breast Cancer.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2023",
+  "journalInfo": {
+   "issue": "3",
+   "volume": "36",
+   "journalIssueId": 3526927,
+   "dateOfPublication": "2023 Mar",
+   "monthOfPublication": 3,
+   "yearOfPublication": 2023,
+   "journal": {
+    "medlineAbbreviation": "Mod Pathol",
+    "title": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+    "essn": "1530-0285",
+    "issn": "0893-3952",
+    "isoabbreviation": "Mod Pathol",
+    "nlmid": "8806605"
+   },
+   "printPublicationDate": "2023-03-01"
+  }
+ }
+}

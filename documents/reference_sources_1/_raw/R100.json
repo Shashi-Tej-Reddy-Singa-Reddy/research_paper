@@ -1,0 +1,558 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     19
+    ]
+   ],
+   "date-time": "2026-05-19T15:36:02Z",
+   "timestamp": 1779204962628,
+   "version": "3.51.4"
+  },
+  "reference-count": 25,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       12
+      ]
+     ],
+     "date-time": "2025-03-12T00:00:00Z",
+     "timestamp": 1741737600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       3,
+       12
+      ]
+     ],
+     "date-time": "2025-03-12T00:00:00Z",
+     "timestamp": 1741737600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "npj Precis. Onc."
+  ],
+  "DOI": "10.1038/s41698-025-00841-9",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     12
+    ]
+   ],
+   "date-time": "2025-03-12T16:00:48Z",
+   "timestamp": 1741795248000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 10,
+  "title": [
+   "Integrative whole slide image and spatial transcriptomics analysis with QuST and QuPath"
+  ],
+  "prefix": "10.1038",
+  "volume": "9",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-3837-8135",
+    "authenticated-orcid": false,
+    "given": "Chao-Hui",
+    "family": "Huang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0009-0603-9997",
+    "authenticated-orcid": false,
+    "given": "Sara",
+    "family": "Lichtarge",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1365-5172",
+    "authenticated-orcid": false,
+    "given": "Diane",
+    "family": "Fernandez",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     12
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "841_CR1",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "volume": "7",
+    "author": "P Bankhead",
+    "year": "2017",
+    "unstructured": "Bankhead, P. et al. Qupath: Open source software for digital pathology image analysis. Sci. Rep. 7, 16878 (2017).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "841_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "120",
+    "DOI": "10.1038/s43856-022-00186-5",
+    "volume": "2",
+    "author": "J Pocock",
+    "year": "2022",
+    "unstructured": "Pocock, J. et al. Tiatoolbox as an end-to-end library for advanced tissue image analytics. Commun. Med. 2, 120 (2022).",
+    "journal-title": "Commun. Med."
+   },
+   {
+    "key": "841_CR3",
+    "unstructured": "Cardoso, M. J. et al. Monai: An open-source framework for deep learning in healthcare. Preprint at https://arxiv.org/abs/2211.02701 (2022)."
+   },
+   {
+    "key": "841_CR4",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/s12859-024-05758-x",
+    "volume": "25",
+    "author": "JM Dolezal",
+    "year": "2024",
+    "unstructured": "Dolezal, J. M. et al. Slideflow: deep learning for digital histopathology with real-time whole-slide visualization. BMC Bioinforma. 25, 134 (2024).",
+    "journal-title": "BMC Bioinforma."
+   },
+   {
+    "key": "841_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "742",
+    "DOI": "10.1038/s41467-024-55780-z",
+    "volume": "16",
+    "author": "K Faust",
+    "year": "2025",
+    "unstructured": "Faust, K. et al. PHARAOH: A collaborative crowdsourcing platform for phenotyping and regional analysis of histology. Nat. Commun. 16, 742 (2025).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "841_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1038/s41698-024-00499-9",
+    "volume": "8",
+    "author": "JR Kaczmarzyk",
+    "year": "2024",
+    "unstructured": "Kaczmarzyk, J. R. et al. Open and reusable deep learning for pathology with wsinfer and qupath. Nat. Precis. Oncol. 8, 9 (2024).",
+    "journal-title": "Nat. Precis. Oncol."
+   },
+   {
+    "key": "841_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1329",
+    "DOI": "10.1158/0008-5472.CAN-22-2794",
+    "volume": "83",
+    "author": "CS Wood",
+    "year": "2023",
+    "unstructured": "Wood, C. S. et al. Spatially resolved transcriptomics deconvolutes prognostic histological subgroups in patients with colorectal cancer and synchronous liver metastases. Cancer Res. 83, 1329\u20131344 (2023).",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "841_CR8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Schmidt, U., Weigert, M., Broaddus, C. & Myers, G. Cell detection with star-convex polygons. In Medical Image Computing and Computer Assisted Intervention (MICCAI), 265\u2013273 (Springer, 2018).",
+    "DOI": "10.1007/978-3-030-00934-2_30"
+   },
+   {
+    "key": "841_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "100",
+    "DOI": "10.1038/s41592-020-01018-x",
+    "volume": "18",
+    "author": "C Stringer",
+    "year": "2020",
+    "unstructured": "Stringer, C., Wang, T., Michaelos, M. & Pachitariu, M. Cellpose: a generalist algorithm for cellular segmentation. Nat. Methods 18, 100\u2013106 (2020).",
+    "journal-title": "Nat. Methods"
+   },
+   {
+    "key": "841_CR10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wang, S. et al. A deep learning-based stripe self-correction method for stitched microscopic images. Nat. Commun. 14, 5393 (2023).",
+    "DOI": "10.1038/s41467-023-41165-1"
+   },
+   {
+    "key": "841_CR11",
+    "unstructured": "Jaume, G. et al. Hest-1k: A dataset for spatial transcriptomics and histology image analysis, Advances in Neural Information Processing Systems (2024)."
+   },
+   {
+    "key": "841_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Varghese, R. & Sambath, M. Yolov8: A novel object detection algorithm with enhanced performance and robustness. In International Conference on Advances in Data Engineering and Intelligent Computing Systems (ADICS), 1\u20136 (IEEE, 2024).",
+    "DOI": "10.1109/ADICS58448.2024.10533619"
+   },
+   {
+    "key": "841_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "873",
+    "DOI": "10.1038/nmeth.4391",
+    "volume": "14",
+    "author": "D Schapiro",
+    "year": "2017",
+    "unstructured": "Schapiro, D. et al. Histocat: Analysis of cell phenotypes and interactions in multiplex image cytometry data. Nat. Methods 14, 873\u2013876 (2017).",
+    "journal-title": "Nat. Methods"
+   },
+   {
+    "key": "841_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "362",
+    "DOI": "10.1038/s41588-023-01646-x",
+    "volume": "56",
+    "author": "MJ Ruitenberg",
+    "year": "2024",
+    "unstructured": "Ruitenberg, M. J. & Nguyen, Q. H. Cellular neighborhood analysis in spatial omics reveals new tissue domains and cell subtypes. Nat. Genet. 56, 362\u2013364 (2024).",
+    "journal-title": "Nat. Genet."
+   },
+   {
+    "key": "841_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "bbaa269",
+    "DOI": "10.1093/bib/bbaa269",
+    "volume": "22",
+    "author": "X Shao",
+    "year": "2021",
+    "unstructured": "Shao, X. et al. Celltalkdb: a manually curated database of ligand-receptor interactions in humans and mice. Brief. Bioinforma. 22, bbaa269 (2021).",
+    "journal-title": "Brief. Bioinforma."
+   },
+   {
+    "key": "841_CR16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41598-023-45190-4",
+    "volume": "13",
+    "author": "L K\u00fcchenhoff",
+    "year": "2023",
+    "unstructured": "K\u00fcchenhoff, L. et al. Extended methods for spatial cell classification with dbscan-cellx. Sci. Rep. 13, 18868 (2023).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "841_CR17",
+    "unstructured": "Ester, M., Kriegel, H.-P., Sander, J. & Xu, X. A density-based algorithm for discovering clusters in large spatial databases with noise. Proceedings of the Second International Conference on Knowledge Discovery and Data Mining, KDD\u201996. 226\u2013231 vol. 1 (AAAI Press,1996)."
+   },
+   {
+    "key": "841_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "109422",
+    "DOI": "10.1016/j.celrep.2021.109422",
+    "volume": "36",
+    "author": "AB Rodriguez",
+    "year": "2021",
+    "unstructured": "Rodriguez, A. B. et al. Immune mechanisms orchestrate tertiary lymphoid structures in tumors via cancer-associated fibroblasts. Cell Rep. 36, 109422 (2021).",
+    "journal-title": "Cell Rep."
+   },
+   {
+    "key": "841_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "e0256907",
+    "DOI": "10.1371/journal.pone.0256907",
+    "volume": "16",
+    "author": "P Barmpoutis",
+    "year": "2021",
+    "unstructured": "Barmpoutis, P. et al. Tertiary lymphoid structures (tls) identification and density assessment on h&e-stained digital slides of lung cancer. PLoS ONE 16, e0256907 (2021).",
+    "journal-title": "PLoS ONE"
+   },
+   {
+    "key": "841_CR20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang, C.-H., Park, Y., Pang, J. & Bienkowska, J. R. Single-cell gene expression prediction using h&e images based on spatial transcriptomics. In Proceeding SPIE 12471, Medical Imaging 2023: Digital and Computational Pathology, vol. 12471, 1247105 (SPIE, 2023).",
+    "DOI": "10.1117/12.2654294"
+   },
+   {
+    "key": "841_CR21",
+    "unstructured": "Paszke, A. et al. PyTorch: An imperative style, high-performance deep learning library. In Advances in Neural Information Processing Systems 32, (eds. Wallach, H. Larochelle, H. Beygelzimer, A. d\u2019Alch\u00e9 Buc, F. Fox, E. Garnett, R.) 8024\u20138035 (Curran Associates, 2019)."
+   },
+   {
+    "key": "841_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. In 29th IEEE Computer Vision and Pattern Recognition (CVPR), vol. 2016, 770\u2013778 (IEEE, 2016).",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "key": "841_CR23",
+    "unstructured": "Simonyan, K. & Zisserman, A. Very deep convolutional networks for large-scale image recognition. In 3rd International Conference on Learning Representations (ICLR2015), Computational and Biological Learning Society 1\u201314. (2015)."
+   },
+   {
+    "key": "841_CR24",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang, G., Liu, Z., Maaten, L. V. D. & Weinberger, K. Q. Densely connected convolutional networks. In 30th IEEE Conference on Computer Vision and Pattern Recognition (CVPR), vol. 2017, 2261\u20132269 (IEEE, 2017).",
+    "DOI": "10.1109/CVPR.2017.243"
+   },
+   {
+    "key": "841_CR25",
+    "unstructured": "Dosovitskiy, A. et al. An image is worth 16x16 words: Transformers for image recognition at scale. In 9th International Conference on Learning Representations (ICLR2021), Computational and Biological Learning Society (2021)."
+   }
+  ],
+  "container-title": [
+   "npj Precision Oncology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41698-025-00841-9.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41698-025-00841-9",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41698-025-00841-9.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     13
+    ]
+   ],
+   "date-time": "2025-03-13T00:58:12Z",
+   "timestamp": 1741827492000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41698-025-00841-9"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     12
+    ]
+   ]
+  },
+  "references-count": 25,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "841"
+  ],
+  "URL": "https://doi.org/10.1038/s41698-025-00841-9",
+  "relation": {},
+  "ISSN": [
+   "2397-768X"
+  ],
+  "issn-type": [
+   {
+    "value": "2397-768X",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "30 May 2024",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "17 February 2025",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "12 March 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "70"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4408348619",
+  "title": "Integrative whole slide image and spatial transcriptomics analysis with QuST and QuPath",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1038/s41698-025-00841-9",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41698-025-00841-9",
+   "doi": "https://doi.org/10.1038/s41698-025-00841-9",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41698-025-00841-9",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210211538",
+    "display_name": "npj Precision Oncology",
+    "issn_l": "2397-768X",
+    "issn": [
+     "2397-768X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj Precision Oncology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4408348619",
+   "doi": "https://doi.org/10.1038/s41698-025-00841-9",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40075141"
+  },
+  "type": "article",
+  "cited_by_count": 10
+ },
+ "europepmc": {
+  "pmid": "40075141",
+  "pmcid": "PMC11904241",
+  "title": "Integrative whole slide image and spatial transcriptomics analysis with QuST and QuPath.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "9",
+   "journalIssueId": 3909071,
+   "dateOfPublication": "2025 Mar",
+   "monthOfPublication": 3,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "NPJ Precis Oncol",
+    "title": "NPJ precision oncology",
+    "essn": "2397-768X",
+    "issn": "2397-768X",
+    "isoabbreviation": "NPJ Precis Oncol",
+    "nlmid": "101708166"
+   },
+   "printPublicationDate": "2025-03-01"
+  }
+ }
+}

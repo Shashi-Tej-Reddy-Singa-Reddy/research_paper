@@ -1,0 +1,807 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     8
+    ]
+   ],
+   "date-time": "2026-10-08T13:31:51Z",
+   "timestamp": 1791466311172,
+   "version": "4.3.4"
+  },
+  "reference-count": 38,
+  "publisher": "Frontiers Media SA",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       11,
+       5
+      ]
+     ],
+     "date-time": "2025-11-05T00:00:00Z",
+     "timestamp": 1762300800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "frontierspartnerships.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Br. J. Biomed. Sci."
+  ],
+  "abstract": "<jats:sec>\n                    <jats:title>Context</jats:title>\n                    <jats:p>Immunohistochemical (IHC) testing of estrogen receptors (ER), progesterone receptors (PR), HER2 and Ki-67 on breast cancer samples is carried out in the majority of clinical departments to predict response to therapies and to determine prognosis. Issues surrounding the reproducibility of testing are well documented and guidelines recommend laboratories participate in external quality assessment (EQA) in order to ensure reliability of results.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Objective</jats:title>\n                    <jats:p>To assess the reproducibility of IHC testing for these markers in hospitals from the south, north, and centre of Vietnam, estimated to be approximately half of all clinical hospitals in the country performing these tests.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Design</jats:title>\n                    <jats:p>As cases are referred for testing between hospitals, an EQA ring study was designed that included the testing of samples from all participating laboratories. Participants were provided with unstained slides of invasive breast carcinomas with different expression levels for ER, PR, HER2 and Ki-67.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>There was a significant level of reproducibility for all four biomarkers, with ER testing giving the least variation in results (kappa 0.822, coefficient of variation [CV] 4.8%) and Ki-67 the greatest variation (kappa 0.647 CV 17%). However, 328/392 (84%) and 317/392 (81%) of the Ki-67 evaluations were in agreement when employing the clinically relevant cut points of \u226530% and \u226520%, respectively. The reproducibility of testing for HER2-low expression was relatively poor (kappa 0.323, 95% CI 0.223\u20130.424), compared to overall agreement for HER2 testing (kappa 0.794, 95% CI 0.753\u20130.836).</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    <jats:p>This is the first EQA ring study held within Vietnam for ER, PR, HER2 and Ki-67 and sets the base line as to the current level of reproducibility in the country. Continued participation in the program will help ensure the reliability of testing for clinical use.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.3389/bjbs.2025.15455",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     5
+    ]
+   ],
+   "date-time": "2025-11-05T06:10:20Z",
+   "timestamp": 1762323020000
+  },
+  "update-policy": "https://doi.org/10.3389/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Reproducibility of Immunohistochemical Testing of Estrogen Receptors, Progesterone Receptors, Human Epidermal Growth Factor Receptor-2 (HER2) and Ki-67 in Vietnam"
+  ],
+  "prefix": "10.3389",
+  "volume": "82",
+  "author": [
+   {
+    "given": "Thai Anh",
+    "family": "Tu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Van",
+    "family": "Tin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anthony",
+    "family": "Rhodes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dinh Bui Quynh",
+    "family": "Anh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Le Thi Hong",
+    "family": "Dao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Thi Truc",
+    "family": "Linh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dinh Thi Khanh",
+    "family": "Nhu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Thi Hong",
+    "family": "Nhung",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lam Thanh",
+    "family": "Cam",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ngo Thi Minh",
+    "family": "Hanh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pham Nguyen",
+    "family": "Cuong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Thanh",
+    "family": "Toan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Khac",
+    "family": "Tuyen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Do Dinh",
+    "family": "Khanh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tran Thi Truc",
+    "family": "Ngan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lam Kieu Mong",
+    "family": "Thy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Van",
+    "family": "Thanh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Quang",
+    "family": "Tuan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Vo Ngoc",
+    "family": "Nguyen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Le Thi Thuy",
+    "family": "Nhu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nguyen Dam Chau",
+    "family": "Bao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1965",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     5
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "B1",
+    "doi-asserted-by": "publisher",
+    "first-page": "1364",
+    "DOI": "10.5858/arpa.2018-0902-SA",
+    "article-title": "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: American Society of Clinical Oncology/College of American Pathologists Clinical Practice Guideline Focused Update",
+    "volume": "142",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "B2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1346",
+    "DOI": "10.1200/JCO.19.02309",
+    "article-title": "Estrogen and Progesterone Receptor Testing in Breast Cancer: ASCO/CAP Guideline Update",
+    "volume": "38",
+    "author": "Allison",
+    "year": "2020",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B3",
+    "doi-asserted-by": "publisher",
+    "first-page": "118",
+    "DOI": "10.1200/JCO.2006.09.2775",
+    "article-title": "American Society of Clinical Oncology/College of American Pathologists Guideline Recommendations for Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer",
+    "volume": "25",
+    "author": "Wolff",
+    "year": "2007",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B4",
+    "doi-asserted-by": "publisher",
+    "first-page": "e48",
+    "DOI": "10.5858/134.7.e48",
+    "article-title": "American Society of Clinical Oncology/College of American Pathologists Guideline Recommendations for Immunohistochemical Testing of Estrogen and Progesterone Receptors in Breast Cancer (Unabridged Version)",
+    "volume": "134",
+    "author": "Hammond",
+    "year": "2010",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "B5",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab Deruxtecan in Previously Treated HER2-Low Advanced Breast Cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N Engl J Med"
+   },
+   {
+    "key": "B6",
+    "doi-asserted-by": "publisher",
+    "first-page": "808",
+    "DOI": "10.1093/jnci/djaa201",
+    "article-title": "Assessment of Ki67 in Breast Cancer: Updated Recommendations from the International Ki67 in Breast Cancer Working Group",
+    "volume": "113",
+    "author": "Nielsen",
+    "year": "2021",
+    "journal-title": "JNCI"
+   },
+   {
+    "key": "B7",
+    "doi-asserted-by": "publisher",
+    "first-page": "pkad054",
+    "DOI": "10.1093/jncics/pkad054",
+    "article-title": "Ki67 and Breast Cancer Mortality in Women With Invasive Breast Cancer",
+    "volume": "7",
+    "author": "Probert",
+    "year": "2023",
+    "journal-title": "JNCI Cancer Spectr"
+   },
+   {
+    "key": "B8",
+    "doi-asserted-by": "publisher",
+    "first-page": "125",
+    "DOI": "10.1136/jcp.53.2.125",
+    "article-title": "Reliability of Immunohistochemical Demonstration of Oestrogen Receptors in Routine Practice: Inter-Laboratory Variance in the Sensitivity of Detection and Evaluation of Scoring Systems",
+    "volume": "53",
+    "author": "Rhodes",
+    "year": "2000",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "key": "B9",
+    "doi-asserted-by": "publisher",
+    "first-page": "292",
+    "DOI": "10.1136/jcp.53.4.292",
+    "article-title": "Immunohistochemical Demonstration of Oestrogen and Progesterone Receptors: Correlation of Standards Achieved on \u2018In House\u2019 Tumours with that Achieved on External Quality Assessment Material in over 150 Laboratories from 26 Countries",
+    "volume": "53",
+    "author": "Rhodes",
+    "year": "2000",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "key": "B10",
+    "doi-asserted-by": "publisher",
+    "first-page": "688",
+    "DOI": "10.1136/jcp.53.9.688",
+    "article-title": "Frequency of Oestrogen and Progesterone Receptor Positivity by Immunohistochemical Analysis in 7,016 Breast Carcinomas: Correlation with Patient Age, Assay Sensitivity, Threshold Value and Mammographic Screening",
+    "volume": "53",
+    "author": "Rhodes",
+    "year": "2000",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "key": "B11",
+    "doi-asserted-by": "publisher",
+    "first-page": "44",
+    "DOI": "10.1309/H905-HYC1-6UQQ-981P",
+    "article-title": "Study of Interlaboratory Reliability and Reproducibility of Estrogen and Progesterone Receptor Assays in Europe: Documentation of Poor Reliability and Identification of Insufficient Microwave Antigen Retrieval Time as a Major Contributory Element of Unreliable Assays",
+    "volume": "115",
+    "author": "Rhodes",
+    "year": "2001",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "B12",
+    "doi-asserted-by": "publisher",
+    "first-page": "1134",
+    "DOI": "10.1634/theoncologist.2008-0184",
+    "article-title": "Commentary: Hormone Receptor Testing in Breast Cancer: A Distress Signal from Canada",
+    "volume": "13",
+    "author": "Allred",
+    "year": "2008",
+    "journal-title": "The Oncologist"
+   },
+   {
+    "key": "B13",
+    "doi-asserted-by": "publisher",
+    "first-page": "S8",
+    "DOI": "10.1038/modpathol.2008.34",
+    "article-title": "Current Issues in ER and HER2 Testing by IHC in Breast Cancer",
+    "volume": "21",
+    "author": "Gown",
+    "year": "2008",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "B14",
+    "doi-asserted-by": "publisher",
+    "first-page": "102076",
+    "DOI": "10.1016/j.labinv.2024.102076",
+    "article-title": "Fit for Purpose Ki-67 Immunohistochemistry Assays for Breast Cancer",
+    "volume": "104",
+    "author": "Torlakovic",
+    "year": "2024",
+    "journal-title": "Lab Invest"
+   },
+   {
+    "key": "B15",
+    "doi-asserted-by": "publisher",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: Asco-College of American Pathologists Guideline Update",
+    "volume": "41",
+    "author": "Wolf",
+    "year": "2023",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B16",
+    "unstructured": "WHO. Over-view of External Quality Assessment\n          \n          \n          2009"
+   },
+   {
+    "key": "B17",
+    "unstructured": "United Kingdom National External Quality Assessment Scheme (Ukneqas)For Immunocytochemistry and in Situ Hybridisation\n          \n          \n          2024"
+   },
+   {
+    "key": "B18",
+    "unstructured": "Laboratory Quality Solutions: Proficiency Testing\n          \n          \n          2024"
+   },
+   {
+    "key": "B19",
+    "unstructured": "The Royal College of Pathologists of Australasia Quality Assurance Programme (RCPAQAP)\n          \n          \n          2024"
+   },
+   {
+    "key": "B20",
+    "article-title": "Center for Standardization and Quality Control in Medical Laboratory of Ho Chi Minh City (CSQL)",
+    "volume-title": "75A Cao Thang Street, Ward 3, District 3, Ho Chiminh City",
+    "year": "2024"
+   },
+   {
+    "key": "B21",
+    "doi-asserted-by": "publisher",
+    "first-page": "86",
+    "DOI": "10.1309/QPHD-RB00-QXGM-UQ9N",
+    "article-title": "Minimum Formalin Fixation Time for Consistent Estrogen Receptor Immunohistochemical Staining of Invasive Breast Carcinoma",
+    "volume": "120",
+    "author": "Goldstein",
+    "year": "2003",
+    "journal-title": "Am J Clin Patho"
+   },
+   {
+    "key": "B22",
+    "doi-asserted-by": "crossref",
+    "first-page": "1474",
+    "DOI": "10.1200/JCO.1999.17.5.1474",
+    "article-title": "Estrogen Recep-Tor Status by Immunohistochemistry Is Superior to the Ligand-Binding Assays for Predicting Response to Adjuvant Therapy in Breast Cancer",
+    "volume": "17",
+    "author": "Harvey",
+    "year": "1999",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B23",
+    "doi-asserted-by": "publisher",
+    "first-page": "82",
+    "DOI": "10.1016/j.breast.2023.06.005",
+    "article-title": "Concordance of HER2-Low Scoring in Breast Carcinoma Among Expert Pathologists in the United Kingdom and the Republic of Ireland -on Behalf of the UK National Coordinating Committee for Breast Pathology",
+    "volume": "70",
+    "author": "Zaakouk",
+    "year": "2023",
+    "journal-title": "The Breast"
+   },
+   {
+    "key": "B24",
+    "doi-asserted-by": "publisher",
+    "first-page": "37",
+    "DOI": "10.1177/001316446002000104",
+    "article-title": "A Coefficient of Agreement for Nominal Scales",
+    "volume": "20",
+    "author": "Cohen",
+    "year": "1960",
+    "journal-title": "Educ Psychol Meas"
+   },
+   {
+    "key": "B25",
+    "doi-asserted-by": "publisher",
+    "first-page": "3987",
+    "DOI": "10.1200/JCO.20.02514",
+    "article-title": "Abemaciclib Combined With Endocrine Therapy for the Adjuvant Treatment of HR+, HER2-Node-Positive, High-Risk, Early Breast Cancer (Monarche)",
+    "volume": "38",
+    "author": "Johnston",
+    "year": "2020",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "B26",
+    "doi-asserted-by": "publisher",
+    "first-page": "276",
+    "DOI": "10.11613/bm.2012.031",
+    "article-title": "Interrater Reliability: The Kappa Statistic",
+    "volume": "22",
+    "author": "McHugh",
+    "year": "2012",
+    "journal-title": "Biochemia Med"
+   },
+   {
+    "key": "B27",
+    "unstructured": "Enhertu (Trastuzumab Deruxtecan) an Overview of Enhertu and It Is Authorized in the EU\n          \n          \n          2024"
+   },
+   {
+    "key": "B28",
+    "unstructured": "Trastuzumab Deruxtecan for Treating HER2 Positive Unresectable or Metastatic Breast Cancer After 1 or More anti-HER2 Treatments. TA862. Technology Appraisal Guidance\n          \n          \n            \n              NifHaC\n              E\n            \n          \n          \n          2023"
+   },
+   {
+    "key": "B29",
+    "doi-asserted-by": "publisher",
+    "first-page": "217",
+    "DOI": "10.1136/jcp-2022-208632",
+    "article-title": "UK Recommendations for HER2 Assessment in Breast Cancer: An Update",
+    "volume": "76",
+    "author": "Rakha",
+    "year": "2023",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "key": "B30",
+    "doi-asserted-by": "publisher",
+    "first-page": "187",
+    "DOI": "10.1016/j.ejca.2022.08.022",
+    "article-title": "Selecting Patients With HER2-low Breast Cancer: Getting Out of the Tangle",
+    "volume": "175",
+    "author": "Baez-Navarro",
+    "year": "2022",
+    "journal-title": "Eur J Cancer"
+   },
+   {
+    "key": "B31",
+    "first-page": "1",
+    "article-title": "Examination of Low ERB2 Protein Expression in Breast Cancer Tissue",
+    "volume": "8",
+    "author": "Fernandex",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "B32",
+    "doi-asserted-by": "publisher",
+    "first-page": "86",
+    "DOI": "10.1097/PAI.0000000000000899",
+    "article-title": "UK NEQAS ICC and ISH Ki-67 Data Reveal Differences in Performance of Primary Antibody Clones",
+    "volume": "29",
+    "author": "Parry",
+    "year": "2021",
+    "journal-title": "Appl Immunohistochem Mol Morphol"
+   },
+   {
+    "key": "B33",
+    "doi-asserted-by": "publisher",
+    "first-page": "1656",
+    "DOI": "10.1093/jnci/djr393",
+    "article-title": "Assessment of Ki67 in Breast Cancer: Recommendations from the International Ki67 in Breast Cancer Working Group",
+    "volume": "103",
+    "author": "Dowsett",
+    "year": "2011",
+    "journal-title": "JNCI"
+   },
+   {
+    "key": "B34",
+    "doi-asserted-by": "publisher",
+    "first-page": "621",
+    "DOI": "10.1309/AJCPOG3O3KTPZQNK",
+    "article-title": "The Reliability of Rabbit Monoclonal Antibodies in the Immunohistochemical Assessment of Estrogen Receptors, Progesterone Receptors, and HER2 in Human Breast Carcinomas",
+    "volume": "134",
+    "author": "Rhodes",
+    "year": "2010",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "B35",
+    "doi-asserted-by": "publisher",
+    "first-page": "13",
+    "DOI": "10.1038/s41523-021-00221-z",
+    "article-title": "Systematic Evaluation of Scoring Methods for Ki67 as a Surrogate for 21-Gene Recurrence Score",
+    "volume": "7",
+    "author": "Paik",
+    "year": "2021",
+    "journal-title": "npj Breast Cancer"
+   },
+   {
+    "key": "B36",
+    "doi-asserted-by": "publisher",
+    "first-page": "385",
+    "DOI": "10.1136/jcp.54.5.385",
+    "article-title": "Observer Accuracy in Estimating Proportions in Images: Implications for the Semiquantitative Assessment of Staining Reactions and a Proposal for a New System",
+    "volume": "54",
+    "author": "Cross",
+    "year": "2001",
+    "journal-title": "J Clin Pathol"
+   },
+   {
+    "key": "B37",
+    "unstructured": "Global Cancer observatory\u2014Vietnam Fact Sheet\n          \n          \n          2022"
+   },
+   {
+    "key": "B38",
+    "doi-asserted-by": "publisher",
+    "first-page": "117320",
+    "DOI": "10.1016/j.socscimed.2024.117320",
+    "article-title": "Financial Struggles and Coping With the Aftermath of Breast Cancer Care: An Ethnographic Study in Vietnam",
+    "volume": "360",
+    "author": "Do",
+    "year": "2024",
+    "journal-title": "Social Sci and Med"
+   }
+  ],
+  "updated-by": [
+   {
+    "DOI": "10.3389/bjbs.2025.15864",
+    "type": "correction",
+    "label": "Correction",
+    "source": "publisher",
+    "updated": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2025-12-02T00:00:00Z",
+     "timestamp": 1764633600000
+    }
+   }
+  ],
+  "container-title": [
+   "British Journal of Biomedical Science"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://www.frontierspartnerships.org/articles/10.3389/bjbs.2025.15455/full",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     2
+    ]
+   ],
+   "date-time": "2025-12-02T11:25:23Z",
+   "timestamp": 1764674723000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.frontierspartnerships.org/articles/10.3389/bjbs.2025.15455/full"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     5
+    ]
+   ]
+  },
+  "references-count": 38,
+  "alternative-id": [
+   "10.3389/bjbs.2025.15455"
+  ],
+  "URL": "https://doi.org/10.3389/bjbs.2025.15455",
+  "relation": {},
+  "ISSN": [
+   "2474-0896"
+  ],
+  "issn-type": [
+   {
+    "value": "2474-0896",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     5
+    ]
+   ]
+  },
+  "article-number": "15455"
+ },
+ "openalex_status": 504,
+ "openalex": {},
+ "europepmc": {
+  "pmid": "41278571",
+  "pmcid": "PMC12636235",
+  "title": "Reproducibility of Immunohistochemical Testing of Estrogen Receptors, Progesterone Receptors, Human Epidermal Growth Factor Receptor-2 (HER2) and Ki-67 in Vietnam.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "volume": "82",
+   "journalIssueId": 3904871,
+   "dateOfPublication": "2025 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Br J Biomed Sci",
+    "title": "British journal of biomedical science",
+    "essn": "2474-0896",
+    "issn": "0967-4845",
+    "nlmid": "9309208",
+    "isoabbreviation": "Br J Biomed Sci"
+   },
+   "printPublicationDate": "2025-01-01"
+  }
+ }
+}

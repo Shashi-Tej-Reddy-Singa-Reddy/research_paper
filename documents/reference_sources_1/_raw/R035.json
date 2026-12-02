@@ -1,0 +1,952 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     15
+    ]
+   ],
+   "date-time": "2026-10-15T18:25:50Z",
+   "timestamp": 1792088750729,
+   "version": "4.4.0"
+  },
+  "reference-count": 35,
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "funder": [
+   {
+    "name": "NIH"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "spj.science.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "BME Front"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "abstract": "<jats:p>\n                    <jats:bold>Objective and Impact Statement:</jats:bold>\n                    Human epidermal growth factor receptor 2 (HER2) is a critical protein in cancer cell growth that signifies the aggressiveness of breast cancer (BC) and helps predict its prognosis. Here, we introduce a deep learning-based approach utilizing pyramid sampling for the automated classification of HER2 status in immunohistochemically (IHC) stained BC tissue images.\n                    <jats:bold>Introduction:</jats:bold>\n                    Accurate assessment of IHC-stained tissue slides for HER2 expression levels is essential for both treatment guidance and understanding of cancer mechanisms. Nevertheless, the traditional workflow of manual examination by board-certified pathologists encounters challenges, including inter- and intra-observer inconsistency and extended turnaround times.\n                    <jats:bold>Methods:</jats:bold>\n                    Our deep learning-based method analyzes morphological features at various spatial scales, efficiently managing the computational load and facilitating a detailed examination of cellular and larger-scale tissue-level details.\n                    <jats:bold>Results:</jats:bold>\n                    This approach addresses the tissue heterogeneity of HER2 expression by providing a comprehensive view, leading to a blind testing classification accuracy of 84.70%, on a dataset of 523 core images from tissue microarrays.\n                    <jats:bold>Conclusion:</jats:bold>\n                    This automated system, proving reliable as an adjunct pathology tool, has the potential to enhance diagnostic precision and evaluation speed, and might substantially impact cancer treatment planning.\n                  </jats:p>",
+  "DOI": "10.34133/bmef.0048",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     21
+    ]
+   ],
+   "date-time": "2024-06-21T11:10:09Z",
+   "timestamp": 1718968209000
+  },
+  "update-policy": "https://doi.org/10.34133/aaas_crossmark_01",
+  "source": "Crossref",
+  "is-referenced-by-count": 40,
+  "title": [
+   "Automated HER2 Scoring in Breast Cancer Images Using Deep Learning and Pyramid Sampling"
+  ],
+  "prefix": "10.34133",
+  "volume": "5",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-6721-3540",
+    "authenticated-orcid": false,
+    "given": "Sahan Yoruc",
+    "family": "Selcuk",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xilin",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bijie",
+    "family": "Bai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yijie",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuzhu",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5825-2230",
+    "authenticated-orcid": true,
+    "given": "Musa",
+    "family": "Aydin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aras Firat",
+    "family": "Unal",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Aditya",
+    "family": "Gomatam",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhen",
+    "family": "Guo",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Darrow Morgan",
+    "family": "Angus",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Pathology and Laboratory Medicine, \rUniversity of California at Davis, Sacramento, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Goren",
+    "family": "Kolodney",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bnai-Zion Medical Center, Haifa, Israel."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karine",
+    "family": "Atlan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hadassah Hebrew University Medical Center, Jerusalem, Israel."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tal Keidar",
+    "family": "Haran",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Hadassah Hebrew University Medical Center, Jerusalem, Israel."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nir",
+    "family": "Pillar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0717-683X",
+    "authenticated-orcid": true,
+    "given": "Aydogan",
+    "family": "Ozcan",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Electrical and Computer Engineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "Bioengineering Department, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "California NanoSystems Institute, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     },
+     {
+      "name": "David Geffen School of Medicine, \rUniversity of California, Los Angeles, Los Angeles, CA, USA."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "221",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "e_1_3_4_2_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1329",
+    "DOI": "10.2165/00003495-200767090-00006",
+    "article-title": "HER2-positive breast cancer",
+    "volume": "67",
+    "author": "Engel RH",
+    "year": "2007",
+    "unstructured": "Engel RH, Kaklamani VG. HER2-positive breast cancer. Drugs. 2007;67:1329\u20131341.",
+    "journal-title": "Drugs"
+   },
+   {
+    "issue": "10",
+    "key": "e_1_3_4_3_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "2569",
+    "DOI": "10.3390/cancers14102569",
+    "article-title": "Breast cancer\u2014Epidemiology, classification, pathogenesis and treatment (review of literature)",
+    "volume": "14",
+    "author": "Smolarz B",
+    "year": "2022",
+    "unstructured": "Smolarz B, Nowak AZ, Romanowicz H. Breast cancer\u2014Epidemiology, classification, pathogenesis and treatment (review of literature). Cancers. 2022;14(10):2569.",
+    "journal-title": "Cancers"
+   },
+   {
+    "key": "e_1_3_4_4_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "632079",
+    "DOI": "10.3389/fphar.2020.632079",
+    "article-title": "Advanced approaches to breast cancer classification and diagnosis",
+    "volume": "11",
+    "author": "Zubair M",
+    "year": "2021",
+    "unstructured": "Zubair M, Wang S, Ali N. Advanced approaches to breast cancer classification and diagnosis. Front Pharmacol. 2021;11:632079.",
+    "journal-title": "Front Pharmacol"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_3_4_5_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1159/000325746",
+    "article-title": "HER2 evaluation and its impact on breast cancer treatment decisions",
+    "volume": "15",
+    "author": "Goddard KAB",
+    "year": "2011",
+    "unstructured": "Goddard KAB, Weinmann S, Richert-Boe K, Chen C, Bulkley J, Wax C. HER2 evaluation and its impact on breast cancer treatment decisions. Public Health Genomics. 2011;15(1):1\u201310.",
+    "journal-title": "Public Health Genomics"
+   },
+   {
+    "issue": "6",
+    "key": "e_1_3_4_6_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "313",
+    "DOI": "10.1111/pin.12407",
+    "article-title": "The assessment of HER2 status in breast cancer: The past, the present, and the future",
+    "volume": "66",
+    "author": "Nitta H",
+    "year": "2016",
+    "unstructured": "Nitta H, Kelly BD, Allred C, Jewell S, Banks P, Dennis E, Grogan TM. The assessment of HER2 status in breast cancer: The past, the present, and the future. Pathol Int. 2016;66(6):313\u2013324.",
+    "journal-title": "Pathol Int"
+   },
+   {
+    "issue": "20",
+    "key": "e_1_3_4_7_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "2105",
+    "DOI": "10.1200/JCO.2018.77.8738",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update",
+    "volume": "36",
+    "author": "Wolff AC",
+    "year": "2018",
+    "unstructured": "Wolff AC, Hammond MEH, Allison KH, Harvey BE, Mangu PB, Bartlett JM, Bilous M, Ellis IO, Fitzgibbons P, Hanna W, et al. Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update. J Clin Oncol. 2018;36(20):2105\u20132122.",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "issue": "22",
+    "key": "e_1_3_4_8_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: ASCO\u2013College of American Pathologists guideline update",
+    "volume": "41",
+    "author": "Wolff AC",
+    "year": "2023",
+    "unstructured": "Wolff AC, Somerfield MR, Dowsett M, Hammond MEH, Hayes DF, McShane LM, Saphner TJ, Spears PA, Allison KH. Human epidermal growth factor receptor 2 testing in breast cancer: ASCO\u2013College of American Pathologists guideline update. J Clin Oncol. 2023;41(22):3867\u20133872.",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "e_1_3_4_9_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "2946",
+    "DOI": "10.1016/j.ejca.2006.06.020",
+    "article-title": "High inter-observer agreement in immunohistochemical evaluation of HER-2/neu expression in breast cancer: A multicentre GEFPICS study",
+    "volume": "42",
+    "author": "Lacroix-Triki M",
+    "year": "2006",
+    "unstructured": "Lacroix-Triki M, Mathoulin-Pelissier S, Ghnassia J-P, Macgrogan G, Vincent-Salomon A, Brouste V, Mathieu M-C, Roger P, Bibeau F, Jacquemier J, et al. High inter-observer agreement in immunohistochemical evaluation of HER-2/neu expression in breast cancer: A multicentre GEFPICS study. Eur J Cancer. 2006;42:2946\u20132953.",
+    "journal-title": "Eur J Cancer"
+   },
+   {
+    "key": "e_1_3_4_10_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/j.cmpb.2010.02.002",
+    "article-title": "Automated segmentation of tissue images for computerized IHC analysis",
+    "volume": "100",
+    "author": "Di Cataldo S",
+    "year": "2010",
+    "unstructured": "Di Cataldo S, Ficarra E, Acquaviva A, Macii E. Automated segmentation of tissue images for computerized IHC analysis. Comput Methods Prog Biomed. 2010;100:1\u201315.",
+    "journal-title": "Comput Methods Prog Biomed"
+   },
+   {
+    "key": "e_1_3_4_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/ijc.25516"
+   },
+   {
+    "key": "e_1_3_4_12_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "548",
+    "DOI": "10.3332/ecancer.2015.548",
+    "article-title": "Presence of human papillomavirus in breast cancer and its association with prognostic factors",
+    "volume": "9",
+    "author": "Fernandes A",
+    "year": "2015",
+    "unstructured": "Fernandes A, Bianchi G, Feltri AP, P\u00e9rez M, Correnti M. Presence of human papillomavirus in breast cancer and its association with prognostic factors. Ecancermedicalscience. 2015;9:548.",
+    "journal-title": "Ecancermedicalscience"
+   },
+   {
+    "issue": "6",
+    "key": "e_1_3_4_13_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "707",
+    "DOI": "10.1586/14737159.8.6.707",
+    "article-title": "Automated image analysis in histopathology: A valuable tool in medical diagnostics",
+    "volume": "8",
+    "author": "Mulrane L",
+    "year": "2008",
+    "unstructured": "Mulrane L, Rexhepaj E, Penney S, Callanan JJ, Gallagher WM. Automated image analysis in histopathology: A valuable tool in medical diagnostics. Expert Rev Mol Diagn. 2008;8(6):707\u2013725.",
+    "journal-title": "Expert Rev Mol Diagn"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_3_4_14_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "211",
+    "DOI": "10.1177/0300985813503570",
+    "article-title": "Whole-slide imaging and automated image analysis: Considerations and opportunities in the practice of pathology",
+    "volume": "51",
+    "author": "Webster JD",
+    "year": "2014",
+    "unstructured": "Webster JD, Dunstan RW. Whole-slide imaging and automated image analysis: Considerations and opportunities in the practice of pathology. Vet Pathol. 2014;51(1):211\u2013223.",
+    "journal-title": "Vet Pathol"
+   },
+   {
+    "issue": "1",
+    "key": "e_1_3_4_15_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "59",
+    "DOI": "10.1016/j.ymeth.2014.06.015",
+    "article-title": "Digital pathology and image analysis in tissue biomarker research",
+    "volume": "70",
+    "author": "Hamilton PW",
+    "year": "2014",
+    "unstructured": "Hamilton PW, Bankhead P, Wang Y, Hutchinson R, Kieran D, McArt DG, James J, Salto-Tellez M. Digital pathology and image analysis in tissue biomarker research. Methods. 2014;70(1):59\u201373.",
+    "journal-title": "Methods"
+   },
+   {
+    "issue": "3",
+    "key": "e_1_3_4_16_2",
+    "first-page": "349",
+    "article-title": "Review of imaging solutions for integrated quantitative immunohistochemistry in the pathology daily practice",
+    "volume": "47",
+    "author": "Rojo MG",
+    "year": "2009",
+    "unstructured": "Rojo MG, Bueno G, Slodkowska J. Review of imaging solutions for integrated quantitative immunohistochemistry in the pathology daily practice. Folia Histochem Cytobiol. 2009;47(3):349\u2013354.",
+    "journal-title": "Folia Histochem Cytobiol"
+   },
+   {
+    "issue": "2",
+    "key": "e_1_3_4_17_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "227",
+    "DOI": "10.1111/his.13333",
+    "article-title": "HER2 challenge contest: A detailed assessment of automated HER2 scoring algorithms in whole slide images of breast cancer tissues",
+    "volume": "72",
+    "author": "Qaiser T",
+    "year": "2018",
+    "unstructured": "Qaiser T, Mukherjee A. HER2 challenge contest: A detailed assessment of automated HER2 scoring algorithms in whole slide images of breast cancer tissues. Histopathology. 2018;72(2):227\u2013238.",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "e_1_3_4_18_2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "P. Singh R. Mukundan A robust HER2 neural network classification algorithm using biomarker-specific feature descriptors. Paper presented at: 2018 IEEE 20th International Workshop on Multimedia Signal Processing (MMSP); 2018 Aug 29\u201331; Vancouver BC Canada.",
+    "DOI": "10.1109/MMSP.2018.8547043"
+   },
+   {
+    "issue": "3",
+    "key": "e_1_3_4_19_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "35",
+    "DOI": "10.3390/jimaging5030035",
+    "article-title": "Analysis of image feature characteristics for automated scoring of HER2 in histology slides",
+    "volume": "5",
+    "author": "Mukundan R",
+    "year": "2019",
+    "unstructured": "Mukundan R. Analysis of image feature characteristics for automated scoring of HER2 in histology slides. J Imaging. 2019;5(3):35.",
+    "journal-title": "J Imaging"
+   },
+   {
+    "key": "e_1_3_4_20_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.ebiom.2017.12.026"
+   },
+   {
+    "key": "e_1_3_4_21_2",
+    "unstructured": "T. Pitk\u00e4aho T. M. Lehtim\u00e4ki J. McDonald T. J. Naughton Classifying HER2 breast cancer cell samples using deep learning. Proc Irish Mach Vis Image Process Conf. 2016:1\u2013104."
+   },
+   {
+    "key": "e_1_3_4_22_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "45938",
+    "DOI": "10.1038/srep45938",
+    "article-title": "Relevance of deep learning to facilitate the diagnosis of HER2 status in breast cancer",
+    "volume": "7",
+    "author": "Vandenberghe ME",
+    "year": "2017",
+    "unstructured": "Vandenberghe ME, Scott MLJ, Scorer PW, S\u00f6derberg M, Balcerzak D, Barker C. Relevance of deep learning to facilitate the diagnosis of HER2 status in breast cancer. Sci Rep. 2017;7:45938.",
+    "journal-title": "Sci Rep"
+   },
+   {
+    "issue": "5",
+    "key": "e_1_3_4_23_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "2189",
+    "DOI": "10.1109/TIP.2018.2795742",
+    "article-title": "Her2Net: A deep framework for semantic segmentation and classification of cell membranes and nuclei in breast cancer evaluation",
+    "volume": "27",
+    "author": "Saha M",
+    "year": "2018",
+    "unstructured": "Saha M, Chakraborty C. Her2Net: A deep framework for semantic segmentation and classification of cell membranes and nuclei in breast cancer evaluation. IEEE Trans Image Process. 2018;27(5):2189\u20132200.",
+    "journal-title": "IEEE Trans Image Process"
+   },
+   {
+    "issue": "11",
+    "key": "e_1_3_4_24_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "2620",
+    "DOI": "10.1109/TMI.2019.2907049",
+    "article-title": "Learning where to see: A novel attention model for automated Immunohistochemical scoring",
+    "volume": "38",
+    "author": "Qaiser T",
+    "year": "2019",
+    "unstructured": "Qaiser T, Rajpoot NM. Learning where to see: A novel attention model for automated Immunohistochemical scoring. IEEE Trans Med Imaging. 2019;38(11):2620\u20132631.",
+    "journal-title": "IEEE Trans Med Imaging"
+   },
+   {
+    "key": "e_1_3_4_25_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "164",
+    "DOI": "10.1016/j.compbiomed.2019.05.020",
+    "article-title": "Automated segmentation of cell membranes to evaluate HER2 status in whole slide images using a modified deep learning network",
+    "volume": "110",
+    "author": "Khameneh FD",
+    "year": "2019",
+    "unstructured": "Khameneh FD, Razavi S, Kamasak M. Automated segmentation of cell membranes to evaluate HER2 status in whole slide images using a modified deep learning network. Comput Biol Med. 2019;110:164\u2013174.",
+    "journal-title": "Comput Biol Med"
+   },
+   {
+    "key": "e_1_3_4_26_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.patcog.2017.10.009"
+   },
+   {
+    "key": "e_1_3_4_27_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "858453",
+    "DOI": "10.3389/fonc.2022.858453",
+    "article-title": "Breast cancer molecular subtype prediction on pathological images with discriminative patch selection and multi-instance learning",
+    "volume": "12",
+    "author": "Liu H",
+    "year": "2022",
+    "unstructured": "Liu H, Xu W-D, Shang Z-H, Wang X-D, Wang K-S. Breast cancer molecular subtype prediction on pathological images with discriminative patch selection and multi-instance learning. Front Oncol. 2022;12:858453.",
+    "journal-title": "Front Oncol"
+   },
+   {
+    "issue": "2",
+    "key": "e_1_3_4_28_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "173",
+    "DOI": "10.1097/01.MP.0000052102.90815.82",
+    "article-title": "Current perspectives on HER2 testing: A review of national testing guidelines",
+    "volume": "16",
+    "author": "Bilous M",
+    "year": "2003",
+    "unstructured": "Bilous M, Dowsett M, Hanna W, Isola J, Lebeau A, Moreno A, Penault-Llorca F, R\u00fcschoff J, Tomasic G, van de Vijver M. Current perspectives on HER2 testing: A review of national testing guidelines. Mod Pathol. 2003;16(2):173\u2013182.",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "issue": "2",
+    "key": "e_1_3_4_29_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "276",
+    "DOI": "10.1016/j.ctrv.2013.09.001",
+    "article-title": "HER2 testing: Current status and future directions",
+    "volume": "40",
+    "author": "Perez EA",
+    "year": "2014",
+    "unstructured": "Perez EA, Cort\u00e9s J, Gonzalez-Angulo AM, Bartlett JMS. HER2 testing: Current status and future directions. Cancer Treat Rev. 2014;40(2):276\u2013284.",
+    "journal-title": "Cancer Treat Rev"
+   },
+   {
+    "issue": "4",
+    "key": "e_1_3_4_30_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "article-title": "Examination of low ERBB2 protein expression in breast cancer tissue",
+    "volume": "8",
+    "author": "Fernandez AI",
+    "year": "2022",
+    "unstructured": "Fernandez AI, Liu M, Bellizzi A, Brock J, Fadare O, Hanley K, Harigopal M, Jorns JM, Kuba MG, Ly A, et al. Examination of low ERBB2 protein expression in breast cancer tissue. JAMA Oncol. 2022;8(4):1\u20134.",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "issue": "2",
+    "key": "e_1_3_4_31_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "144",
+    "DOI": "10.1007/BF02596120",
+    "article-title": "Does physician uncertainty affect patient satisfaction?",
+    "volume": "3",
+    "author": "Johnson CG",
+    "year": "1988",
+    "unstructured": "Johnson CG, Levenkron JC, Suchman AL, Manchester R. Does physician uncertainty affect patient satisfaction? J Gen Intern Med. 1988;3(2):144\u2013149.",
+    "journal-title": "J Gen Intern Med"
+   },
+   {
+    "issue": "11",
+    "key": "e_1_3_4_32_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "2606",
+    "DOI": "10.1016/j.pec.2021.07.028",
+    "article-title": "Patient and clinician experiences of uncertainty in the diagnostic process: Current understanding and future directions",
+    "volume": "104",
+    "author": "Meyer AN",
+    "year": "2021",
+    "unstructured": "Meyer AN, Giardina TD, Khawaja L, Singh H. Patient and clinician experiences of uncertainty in the diagnostic process: Current understanding and future directions. Patient Educ Couns. 2021;104(11):2606\u20132615.",
+    "journal-title": "Patient Educ Couns"
+   },
+   {
+    "key": "e_1_3_4_33_2",
+    "unstructured": "TissueArray.Com http://www.tissuearray.com/."
+   },
+   {
+    "issue": "1",
+    "key": "e_1_3_4_34_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "71",
+    "DOI": "10.1016/0262-8856(90)90059-E",
+    "article-title": "Comparative study of Hough transform methods for circle finding",
+    "volume": "8",
+    "author": "Yuen H",
+    "year": "1990",
+    "unstructured": "Yuen H, Princen J, Illingworth J, Kittler J. Comparative study of Hough transform methods for circle finding. Image Vis Comput. 1990;8(1):71\u201377.",
+    "journal-title": "Image Vis Comput"
+   },
+   {
+    "key": "e_1_3_4_35_2",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang G Liu Z van der Maaten L Weinberger KQ. Densely connected convolutional networks. Paper presented at: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR); 2017; Honolulu HI USA.",
+    "DOI": "10.1109/CVPR.2017.243"
+   },
+   {
+    "key": "e_1_3_4_36_2",
+    "unstructured": "Loshchilov I Hutter F. Decoupled weight decay regularization. arXiv. 2019. https://doi.org/10.48550/arXiv.1711.05101."
+   }
+  ],
+  "container-title": [
+   "BME Frontiers"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://spj.science.org/doi/pdf/10.34133/bmef.0048",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     23
+    ]
+   ],
+   "date-time": "2024-07-23T22:06:09Z",
+   "timestamp": 1721772369000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://spj.science.org/doi/10.34133/bmef.0048"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "references-count": 35,
+  "alternative-id": [
+   "10.34133/bmef.0048"
+  ],
+  "URL": "https://doi.org/10.34133/bmef.0048",
+  "relation": {},
+  "ISSN": [
+   "2765-8031"
+  ],
+  "issn-type": [
+   {
+    "value": "2765-8031",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2024-04-01",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2024-06-14",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2024-07-23",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ],
+  "article-number": "0048"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4393725271",
+  "title": "Automated HER2 Scoring in Breast Cancer Images Using Deep Learning and Pyramid Sampling",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.34133/bmef.0048",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.34133/bmef.0048",
+   "doi": "https://doi.org/10.34133/bmef.0048",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.34133/bmef.0048",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210233487",
+    "display_name": "BME Frontiers",
+    "issn_l": "2765-8031",
+    "issn": [
+     "2765-8031"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "ki-jl-1"
+    ],
+    "host_organization": "https://openalex.org/P4310315823",
+    "host_organization_name": "American Association for the Advancement of Science",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315823"
+    ],
+    "host_organization_lineage_names": [
+     "American Association for the Advancement of Science"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "BME Frontiers",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4393725271",
+   "doi": "https://doi.org/10.34133/bmef.0048",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39045139"
+  },
+  "type": "article",
+  "cited_by_count": 37
+ },
+ "europepmc": {
+  "pmid": "39045139",
+  "pmcid": "PMC11265840",
+  "title": "Automated HER2 Scoring in Breast Cancer Images Using Deep Learning and Pyramid Sampling.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "volume": "5",
+   "journalIssueId": 3703743,
+   "dateOfPublication": "2024 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "BME Front",
+    "title": "BME frontiers",
+    "essn": "2765-8031",
+    "issn": "2765-8031",
+    "nlmid": "101775616",
+    "isoabbreviation": "BME Front"
+   },
+   "printPublicationDate": "2024-01-01"
+  }
+ }
+}

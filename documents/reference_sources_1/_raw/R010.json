@@ -1,0 +1,680 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:07Z",
+   "timestamp": 1791220447522,
+   "version": "4.1.0"
+  },
+  "reference-count": 23,
+  "publisher": "Elsevier BV",
+  "issue": "8",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2024-08-01T00:00:00Z",
+     "timestamp": 1722470400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       1
+      ]
+     ],
+     "date-time": "2025-08-01T00:00:00Z",
+     "timestamp": 1754006400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 365,
+    "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100005205",
+    "name": "AstraZeneca Australia",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100005205",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "mp.uscap.org",
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Modern Pathology"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.modpat.2024.100535",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     12
+    ]
+   ],
+   "date-time": "2024-06-12T16:57:18Z",
+   "timestamp": 1718211438000
+  },
+  "page": "100535",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 19,
+  "title": [
+   "Development and Validation of a HER2-Low Focused Immunohistochemical Scoring System With High-Interobserver Concordance: The Australian HER2-Low Breast Cancer Concordance Study"
+  ],
+  "prefix": "10.1016",
+  "volume": "37",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-2056-0561",
+    "authenticated-orcid": false,
+    "given": "Gelareh",
+    "family": "Farshid",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jane",
+    "family": "Armes",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Benjamin",
+    "family": "Dessauvagie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Amardeep",
+    "family": "Gilhotra",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Beena",
+    "family": "Kumar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hema",
+    "family": "Mahajan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ewan",
+    "family": "Millar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nirmala",
+    "family": "Pathmanathan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cameron",
+    "family": "Snell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N\u00a0Engl J Med"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "S187",
+    "DOI": "10.1016/j.annonc.2023.09.553",
+    "article-title": "Trastuzumab deruxtecan (T-DXD) versus treatment of physician\u2019s choice (TPC) in patients (pts) with HER2-low unresectable and/or metastatic breast cancer (mBC): Updated survival results of the randomized, phase III DESTINY-Breast04 study",
+    "volume": "34",
+    "author": "Modi",
+    "year": "2023",
+    "journal-title": "Ann Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "article-title": "Examination of low ERBB2 protein expression in breast cancer tissue",
+    "volume": "8",
+    "author": "Fernandez",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib4",
+    "doi-asserted-by": "crossref",
+    "first-page": "139",
+    "DOI": "10.1186/s13058-023-01739-9",
+    "article-title": "High inter-laboratory variability in the assessment of HER2-low breast cancer: a national registry study on 50,714 Danish patients",
+    "volume": "25",
+    "author": "Nielsen",
+    "year": "2023",
+    "journal-title": "Breast Cancer Res"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib5",
+    "doi-asserted-by": "crossref",
+    "first-page": "610",
+    "DOI": "10.1001/jamaoncol.2021.7082",
+    "article-title": "ERBB2-low breast cancer\u2014is it a fact or fiction, and do we have the right assay?",
+    "volume": "8",
+    "author": "Allison",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1887",
+    "DOI": "10.1200/JCO.19.02318",
+    "article-title": "Antitumor activity and safety of trastuzumab deruxtecan in patients with HER2-low-expressing advanced breast cancer: results from a phase Ib study",
+    "volume": "38",
+    "author": "Modi",
+    "year": "2020",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41523-020-00208-2",
+    "article-title": "Clinical, pathological, and PAM50 gene expression features of HER2-low breast cancer",
+    "volume": "7",
+    "author": "Schettini",
+    "year": "2021",
+    "journal-title": "NPJ Breast Cancer"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "7496",
+    "DOI": "10.1038/s41467-023-43324-w",
+    "article-title": "Comprehensive genomic characterization of HER2-low and HER2-0 breast cancer",
+    "volume": "14",
+    "author": "Tarantino",
+    "year": "2023",
+    "journal-title": "Nat Commun"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "e48",
+    "DOI": "10.5858/arpa.2023-0129-OA",
+    "article-title": "Correlation of in situ HER2 RNA expression with HER2 immunohistochemistry and fluorescence in situ hybridization categories in breast cancer",
+    "volume": "148",
+    "author": "Tseng",
+    "year": "2024",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "1031",
+    "DOI": "10.1186/s12885-023-11530-w",
+    "article-title": "Impact of the OncotypeDX score and HER2 RNA PCR levels on HER2-low IHC levels in primary and metastasized tumors",
+    "volume": "23",
+    "author": "Feldman",
+    "year": "2023",
+    "journal-title": "BMC Cancer"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib11",
+    "doi-asserted-by": "crossref",
+    "first-page": "345",
+    "DOI": "10.1016/j.pathol.2019.02.004",
+    "article-title": "ASCO/CAP 2018 breast cancer HER2 testing guidelines: summary of pertinent recommendations for practice in Australia",
+    "volume": "51",
+    "author": "Farshid",
+    "year": "2019",
+    "journal-title": "Pathology"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "1364",
+    "DOI": "10.5858/arpa.2018-0902-SA",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update",
+    "volume": "142",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "Arch Pathol Lab Med"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "82",
+    "DOI": "10.1016/j.breast.2023.06.005",
+    "article-title": "Concordance of HER2-low scoring in breast carcinoma among expert pathologists in the United Kingdom and the Republic of Ireland -on behalf of the UK national coordinating committee for breast pathology",
+    "volume": "70",
+    "author": "Zaakouk",
+    "year": "2023",
+    "journal-title": "Breast"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib14",
+    "unstructured": "Turashvili G, Gao Y, Ai DA, et\u00a0al. Low interobserver agreement among subspecialised breast pathologists in evaluating HER2-low breast cancer. J Clin Pathol, in press."
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib15",
+    "author": "R\u00fcschoff",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib16",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.esmoop.2023.101615",
+    "article-title": "Retrospective study to estimate the prevalence and describe the clinicopathological characteristics, treatments received, and outcomes of HER2-low breast cancer",
+    "volume": "8",
+    "author": "Viale",
+    "year": "2023",
+    "journal-title": "ESMO Open"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "802",
+    "DOI": "10.1136/jclinpath-2017-204981",
+    "article-title": "Diagnostic concordance of reporting lymphovascular invasion in breast cancer",
+    "volume": "71",
+    "author": "Rakha",
+    "year": "2018",
+    "journal-title": "J\u00a0Clin Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib18",
+    "doi-asserted-by": "crossref",
+    "first-page": "51",
+    "DOI": "10.1136/jclinpath-2016-203800",
+    "article-title": "Review of the national external quality assessment (EQA) scheme for breast pathology in the UK",
+    "volume": "70",
+    "author": "Rakha",
+    "year": "2017",
+    "journal-title": "J\u00a0Clin Pathol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib19",
+    "doi-asserted-by": "crossref",
+    "first-page": "2110",
+    "DOI": "10.1038/s41591-023-02478-2",
+    "article-title": "Trastuzumab deruxtecan in metastatic breast cancer with variable HER2 expression: the phase 2 DAISY trial",
+    "volume": "29",
+    "author": "Mosele",
+    "year": "2023",
+    "journal-title": "Nat Med"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: ASCO-College of American Pathologists guideline update",
+    "volume": "41",
+    "author": "Wolff",
+    "year": "2023",
+    "journal-title": "J\u00a0Clin Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "645",
+    "DOI": "10.1016/j.annonc.2023.05.008",
+    "article-title": "ESMO expert consensus statements (ECS) on the definition, diagnosis, and management of HER2-low breast cancer",
+    "volume": "34",
+    "author": "Tarantino",
+    "year": "2023",
+    "journal-title": "Ann. Oncol"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib23",
+    "series-title": "A\u00a0comparison of the biological profiles of HER2-low, HER2-amplified and HER2-zero breast cancers",
+    "author": "Farshid",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.modpat.2024.100535_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "137",
+    "DOI": "10.1038/s41523-021-00343-4",
+    "article-title": "Evolution of HER2-low expression from primary to recurrent breast cancer",
+    "volume": "7",
+    "author": "Miglietta",
+    "year": "2021",
+    "journal-title": "NPJ Breast Cancer"
+   }
+  ],
+  "container-title": [
+   "Modern Pathology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0893395224001157?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0893395224001157?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     5
+    ]
+   ],
+   "date-time": "2025-11-05T03:59:35Z",
+   "timestamp": 1762315175000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0893395224001157"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "references-count": 23,
+  "journal-issue": {
+   "issue": "8",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      8
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0893395224001157"
+  ],
+  "URL": "https://doi.org/10.1016/j.modpat.2024.100535",
+  "relation": {},
+  "ISSN": [
+   "0893-3952"
+  ],
+  "issn-type": [
+   {
+    "value": "0893-3952",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Development and Validation of a HER2-Low Focused Immunohistochemical Scoring System With High-Interobserver Concordance: The Australian HER2-Low Breast Cancer Concordance Study",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Modern Pathology",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.modpat.2024.100535",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2024 United States & Canadian Academy of Pathology. Published by Elsevier Inc.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "100535"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4399510702",
+  "title": "Development and Validation of a HER2-Low Focused Immunohistochemical Scoring System With High-Interobserver Concordance: The Australian HER2-Low Breast Cancer Concordance Study",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "oa_url": "https://doi.org/10.1016/j.modpat.2024.100535",
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.modpat.2024.100535",
+   "doi": "https://doi.org/10.1016/j.modpat.2024.100535",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.modpat.2024.100535",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S33606366",
+    "display_name": "Modern Pathology",
+    "issn_l": "0893-3952",
+    "issn": [
+     "0893-3952",
+     "1530-0285"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "doyens",
+     "jufo-2",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Modern Pathology",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399510702",
+   "doi": "https://doi.org/10.1016/j.modpat.2024.100535",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38852812"
+  },
+  "type": "article",
+  "cited_by_count": 16
+ },
+ "europepmc": {
+  "pmid": "38852812",
+  "pmcid": null,
+  "title": "Development and Validation of a HER2-Low Focused Immunohistochemical Scoring System With High-Interobserver Concordance: The Australian HER2-Low Breast Cancer Concordance Study.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "8",
+   "volume": "37",
+   "journalIssueId": 3818882,
+   "dateOfPublication": "2024 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Mod Pathol",
+    "title": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+    "essn": "1530-0285",
+    "issn": "0893-3952",
+    "isoabbreviation": "Mod Pathol",
+    "nlmid": "8806605"
+   },
+   "printPublicationDate": "2024-08-01"
+  }
+ }
+}

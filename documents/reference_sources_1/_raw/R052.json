@@ -1,0 +1,1178 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     24
+    ]
+   ],
+   "date-time": "2026-10-24T14:34:33Z",
+   "timestamp": 1792852473166,
+   "version": "4.5.0"
+  },
+  "reference-count": 73,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2024-05-01T00:00:00Z",
+     "timestamp": 1714521600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2024-05-01T00:00:00Z",
+     "timestamp": 1714521600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       3,
+       13
+      ]
+     ],
+     "date-time": "2024-03-13T00:00:00Z",
+     "timestamp": 1710288000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100008349",
+    "name": "University of Duisburg-Essen",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100008349",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Medical Image Analysis"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     5
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.media.2024.103143",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     16
+    ]
+   ],
+   "date-time": "2024-03-16T01:25:32Z",
+   "timestamp": 1710552332000
+  },
+  "page": "103143",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 363,
+  "special_numbering": "C",
+  "title": [
+   "CellViT: Vision Transformers for precise cell segmentation and classification"
+  ],
+  "prefix": "10.1016",
+  "volume": "94",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-8906-7644",
+    "authenticated-orcid": false,
+    "given": "Fabian",
+    "family": "H\u00f6rst",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7137-2624",
+    "authenticated-orcid": false,
+    "given": "Moritz",
+    "family": "Rempe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0004-3405-0556",
+    "authenticated-orcid": false,
+    "given": "Lukas",
+    "family": "Heine",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6042-8437",
+    "authenticated-orcid": false,
+    "given": "Constantin",
+    "family": "Seibold",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5617-091X",
+    "authenticated-orcid": false,
+    "given": "Julius",
+    "family": "Keyl",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5929-0271",
+    "authenticated-orcid": false,
+    "given": "Giulia",
+    "family": "Baldini",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9384-6704",
+    "authenticated-orcid": false,
+    "given": "Selma",
+    "family": "Ugurel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8772-4778",
+    "authenticated-orcid": false,
+    "given": "Jens",
+    "family": "Siveke",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7541-5206",
+    "authenticated-orcid": false,
+    "given": "Barbara",
+    "family": "Gr\u00fcnwald",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jan",
+    "family": "Egger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8686-0682",
+    "authenticated-orcid": false,
+    "given": "Jens",
+    "family": "Kleesiek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.media.2024.103143_b1",
+    "series-title": "2019 IEEE 16th International Symposium on Biomedical Imaging (ISBI 2019)",
+    "first-page": "683",
+    "article-title": "A novel focal tversky loss function with improved attention U-net for lesion segmentation",
+    "author": "Abraham",
+    "year": "2019"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103143_b2",
+    "doi-asserted-by": "crossref",
+    "first-page": "1448",
+    "DOI": "10.1109/TMI.2012.2190089",
+    "article-title": "An Integrated Region-, boundary-, shape-based active contour for multiple object overlap resolution in histological imagery",
+    "volume": "31",
+    "author": "Ali",
+    "year": "2012",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b3",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/s41598-017-17204-5",
+    "article-title": "QuPath: Open source software for digital pathology image analysis",
+    "volume": "7",
+    "author": "Bankhead",
+    "year": "2017",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b4",
+    "series-title": "On the opportunities and risks of foundation models",
+    "author": "Bommasani",
+    "year": "2021"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2024.103143_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "125",
+    "DOI": "10.3390/info11020125",
+    "article-title": "Albumentations: fast and flexible image augmentations",
+    "volume": "11",
+    "author": "Buslaev",
+    "year": "2020",
+    "journal-title": "Information"
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.media.2024.103143_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1301",
+    "DOI": "10.1038/s41591-019-0508-1",
+    "article-title": "Clinical-grade computational pathology using weakly supervised deep learning on whole slide images",
+    "volume": "25",
+    "author": "Campanella",
+    "year": "2019",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b7",
+    "first-page": "9912",
+    "article-title": "Unsupervised learning of visual features by contrasting cluster assignments",
+    "volume": "33",
+    "author": "Caron",
+    "year": "2020",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b8",
+    "series-title": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
+    "first-page": "9650",
+    "article-title": "Emerging properties in self-supervised vision transformers",
+    "author": "Caron",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b9",
+    "series-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "first-page": "16144",
+    "article-title": "Scaling vision transformers to gigapixel images via hierarchical self-supervised learning",
+    "author": "Chen",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b10",
+    "doi-asserted-by": "crossref",
+    "first-page": "980",
+    "DOI": "10.1109/TIP.2023.3237013",
+    "article-title": "CPP-Net: Context-aware polygon proposal network for nucleus segmentation",
+    "volume": "32",
+    "author": "Chen",
+    "year": "2023",
+    "journal-title": "IEEE Trans. Image Process."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b11",
+    "series-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "first-page": "15750",
+    "article-title": "Exploring simple siamese representation learning",
+    "author": "Chen",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b12",
+    "series-title": "International Conference on Machine Learning",
+    "first-page": "1597",
+    "article-title": "A simple framework for contrastive learning of visual representations",
+    "author": "Chen",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b13",
+    "series-title": "2016 IEEE Conference on Computer Vision and Pattern Recognition",
+    "first-page": "2487",
+    "article-title": "DCAN: Deep contour-aware networks for accurate gland segmentation",
+    "author": "Chen",
+    "year": "2016"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b14",
+    "series-title": "Transformers make strong encoders for medical image segmentation",
+    "author": "Chen",
+    "year": "2021"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.media.2024.103143_b15",
+    "doi-asserted-by": "crossref",
+    "first-page": "741",
+    "DOI": "10.1109/TBME.2008.2008635",
+    "article-title": "Segmentation of clustered nuclei with shape markers and marking function",
+    "volume": "56",
+    "author": "Cheng",
+    "year": "2009",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2024.103143_b16",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1117/1.JMI.4.2.021105",
+    "article-title": "Training a cell-level classifier for detecting basal-cell carcinoma by combining human visual attention maps with low-level handcrafted features",
+    "volume": "4",
+    "author": "Corredor",
+    "year": "2017",
+    "journal-title": "J. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b17",
+    "series-title": "An image is worth 16x16 words: Transformers for image recognition at scale",
+    "author": "Dosovitskiy",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b18",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.compmedimag.2023.102238",
+    "article-title": "Valuing vicinity: Memory attention framework for context-based semantic segmentation in histopathology",
+    "volume": "107",
+    "author": "Ester",
+    "year": "2023",
+    "journal-title": "Comput. Med. Imaging Graph."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "24",
+    "DOI": "10.1038/s41591-018-0316-z",
+    "article-title": "A guide to deep learning in healthcare",
+    "volume": "25",
+    "author": "Esteva",
+    "year": "2019",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b20",
+    "series-title": "PanNuke dataset extension, insights and baselines",
+    "author": "Gamper",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b21",
+    "series-title": "Proceedings of the IEEE International Conference on Computer Vision",
+    "first-page": "1440",
+    "article-title": "Fast R-CNN",
+    "author": "Girshick",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b22",
+    "series-title": "CoNIC: Colon nuclei identification and counting challenge 2022",
+    "author": "Graham",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b23",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102685",
+    "article-title": "One model is all you need: Multi-task learning enables simultaneous histology image segmentation and classification",
+    "volume": "83",
+    "author": "Graham",
+    "year": "2023",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b24",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2019.101563",
+    "article-title": "Hover-net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "volume": "58",
+    "author": "Graham",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "27",
+    "DOI": "10.1016/j.immuni.2019.06.025",
+    "article-title": "Inflammation and cancer: Triggers, mechanisms, and consequences",
+    "volume": "51",
+    "author": "Greten",
+    "year": "2019",
+    "journal-title": "Immunity"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b26",
+    "first-page": "21271",
+    "article-title": "Bootstrap your own latent-a new approach to self-supervised learning",
+    "volume": "33",
+    "author": "Grill",
+    "year": "2020",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.media.2024.103143_b27",
+    "doi-asserted-by": "crossref",
+    "first-page": "5577",
+    "DOI": "10.1016/j.cell.2021.09.022",
+    "article-title": "Spatially confined sub-tumor microenvironments in pancreatic cancer",
+    "volume": "184",
+    "author": "Gr\u00fcnwald",
+    "year": "2021",
+    "journal-title": "Cell"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b28",
+    "series-title": "Brainlesion: Glioma, Multiple Sclerosis, Stroke and Traumatic Brain Injuries",
+    "first-page": "272",
+    "article-title": "Swin UNETR: Swin transformers for semantic segmentation of brain tumors in MRI images",
+    "author": "Hatamizadeh",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b29",
+    "series-title": "2022 IEEE/CVF Winter Conference on Applications of Computer Vision",
+    "first-page": "1748",
+    "article-title": "UNETR: Transformers for 3D medical image segmentation",
+    "author": "Hatamizadeh",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b30",
+    "series-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "first-page": "9729",
+    "article-title": "Momentum contrast for unsupervised visual representation learning",
+    "author": "He",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b31",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Gkioxari, G., Dollar, P., Girshick, R., 2017. Mask R-CNN. In: Proceedings of the IEEE International Conference on Computer Vision. ICCV, pp. 2961\u20132969.",
+    "DOI": "10.1109/ICCV.2017.322"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b32",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S., Sun, J., 2016. Deep residual learning for image recognition. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. pp. 770\u2013778.",
+    "DOI": "10.1109/CVPR.2016.90"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103143_b33",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1200/CCI.23.00038",
+    "article-title": "Histology-based prediction of therapy response to neoadjuvant chemotherapy for esophageal and esophagogastric junction adenocarcinomas using deep learning",
+    "author": "H\u00f6rst",
+    "year": "2023",
+    "journal-title": "JCO Clin. Cancer Inform."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b34",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/j.neunet.2022.02.020",
+    "article-title": "TSFD-Net: Tissue specific feature distillation network for nuclei segmentation and classification",
+    "volume": "151",
+    "author": "Ilyas",
+    "year": "2022",
+    "journal-title": "Neural Netw."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2024.103143_b35",
+    "doi-asserted-by": "crossref",
+    "first-page": "203",
+    "DOI": "10.1038/s41592-020-01008-z",
+    "article-title": "nnU-net: a self-configuring method for deep learning-based biomedical image segmentation",
+    "volume": "18",
+    "author": "Isensee",
+    "year": "2020",
+    "journal-title": "Nature Methods"
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.media.2024.103143_b36",
+    "doi-asserted-by": "crossref",
+    "first-page": "7998",
+    "DOI": "10.1007/s00330-022-08784-6",
+    "article-title": "Radiology artificial intelligence: a systematic review and evaluation of methods (RAISE)",
+    "volume": "32",
+    "author": "Kelly",
+    "year": "2022",
+    "journal-title": "Eur. Radiol."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b37",
+    "series-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "first-page": "9404",
+    "article-title": "Panoptic segmentation",
+    "author": "Kirillov",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b38",
+    "series-title": "Segment anything",
+    "author": "Kirillov",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b39",
+    "series-title": "Lecture Notes in Computer Science",
+    "doi-asserted-by": "crossref",
+    "first-page": "622",
+    "DOI": "10.1007/978-3-030-32239-7_69",
+    "article-title": "Nuclear instance segmentation using a proposal-free spatially aware deep learning framework",
+    "author": "Koohbanani",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b40",
+    "series-title": "2009 Annual International Conference of the IEEE Engineering in Medicine and Biology Society",
+    "first-page": "6706",
+    "article-title": "Extraction of informative cell features by segmentation of densely clustered tissue images",
+    "author": "Kothari",
+    "year": "2009"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.media.2024.103143_b41",
+    "doi-asserted-by": "crossref",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "article-title": "A multi-organ nucleus segmentation challenge",
+    "volume": "39",
+    "author": "Kumar",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103143_b42",
+    "doi-asserted-by": "crossref",
+    "first-page": "1550",
+    "DOI": "10.1109/TMI.2017.2677499",
+    "article-title": "A dataset and a technique for generalized nuclear segmentation for computational pathology",
+    "volume": "36",
+    "author": "Kumar",
+    "year": "2017",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "7553",
+    "key": "10.1016/j.media.2024.103143_b43",
+    "doi-asserted-by": "crossref",
+    "first-page": "436",
+    "DOI": "10.1038/nature14539",
+    "article-title": "Deep learning",
+    "volume": "521",
+    "author": "LeCun",
+    "year": "2015",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b44",
+    "series-title": "Medical image segmentation using squeeze-and-expansion transformers",
+    "author": "Li",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b45",
+    "doi-asserted-by": "crossref",
+    "first-page": "615",
+    "DOI": "10.1016/j.neucom.2015.08.006",
+    "article-title": "Automatic segmentation for cell images based on bottleneck detection and ellipse fitting",
+    "volume": "173",
+    "author": "Liao",
+    "year": "2016",
+    "journal-title": "Neurocomputing"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b46",
+    "series-title": "2017 IEEE Conference on Computer Vision and Pattern Recognition",
+    "first-page": "936",
+    "article-title": "Feature pyramid networks for object detection",
+    "author": "Lin",
+    "year": "2017"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b47",
+    "series-title": "Proceedings of the IEEE International Conference on Computer Vision",
+    "first-page": "2980",
+    "article-title": "Focal loss for dense object detection",
+    "author": "Lin",
+    "year": "2017"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.media.2024.103143_b48",
+    "doi-asserted-by": "crossref",
+    "first-page": "555",
+    "DOI": "10.1038/s41551-020-00682-w",
+    "article-title": "Data-efficient and weakly supervised computational pathology on whole-slide images",
+    "volume": "5",
+    "author": "Lu",
+    "year": "2021",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.media.2024.103143_b49",
+    "doi-asserted-by": "crossref",
+    "first-page": "289",
+    "DOI": "10.1002/(SICI)1097-0320(19970801)28:4<289::AID-CYTO3>3.0.CO;2-7",
+    "article-title": "Applying watershed algorithms to the segmentation of clustered nuclei",
+    "volume": "28",
+    "author": "Malpica",
+    "year": "1998",
+    "journal-title": "Cytometry"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103143_b50",
+    "first-page": "3523",
+    "article-title": "Image segmentation using deep learning: A survey",
+    "volume": "44",
+    "author": "Minaee",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b51",
+    "doi-asserted-by": "crossref",
+    "first-page": "32",
+    "DOI": "10.1007/s00117-019-00617-w",
+    "article-title": "Wie funktioniert radiomics?",
+    "volume": "60",
+    "author": "Murray",
+    "year": "2019",
+    "journal-title": "Der Radiol."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2024.103143_b52",
+    "doi-asserted-by": "crossref",
+    "first-page": "448",
+    "DOI": "10.1109/TMI.2018.2865709",
+    "article-title": "Segmentation of nuclei in histopathology images by deep regression of the distance map",
+    "volume": "38",
+    "author": "Naylor",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b53",
+    "series-title": "okunator/cellseg_models.pytorch: v0.1.23",
+    "author": "Okunator",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b54",
+    "first-page": "12116",
+    "article-title": "Do vision transformers see like convolutional neural networks?",
+    "volume": "34",
+    "author": "Raghu",
+    "year": "2021",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b55",
+    "doi-asserted-by": "crossref",
+    "first-page": "160",
+    "DOI": "10.1016/j.media.2018.12.003",
+    "article-title": "Micro-net: A unified model for segmentation of various objects in microscopy images",
+    "volume": "52",
+    "author": "Raza",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b56",
+    "series-title": "Lecture Notes in Computer Science",
+    "doi-asserted-by": "crossref",
+    "first-page": "234",
+    "DOI": "10.1007/978-3-319-24574-4_28",
+    "article-title": "U-net: Convolutional networks for biomedical image segmentation",
+    "author": "Ronneberger",
+    "year": "2015"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b57",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention \u2013 MICCAI 2018",
+    "first-page": "265",
+    "article-title": "Cell detection with star-convex polygons",
+    "author": "Schmidt",
+    "year": "2018"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b58",
+    "doi-asserted-by": "crossref",
+    "first-page": "82031",
+    "DOI": "10.1109/ACCESS.2021.3086020",
+    "article-title": "U-net and its variants for medical image segmentation: A review of theory and applications",
+    "volume": "9",
+    "author": "Siddique",
+    "year": "2021",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.media.2024.103143_b59",
+    "doi-asserted-by": "crossref",
+    "first-page": "1196",
+    "DOI": "10.1109/TMI.2016.2525803",
+    "article-title": "Locality sensitive deep learning for detection and classification of nuclei in routine colon cancer histology images",
+    "volume": "35",
+    "author": "Sirinukunwattana",
+    "year": "2016",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b60",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/s41598-018-31799-3",
+    "article-title": "Novel digital signatures of tissue phenotypes for predicting distant metastasis in colorectal cancer",
+    "volume": "8",
+    "author": "Sirinukunwattana",
+    "year": "2018",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b61",
+    "doi-asserted-by": "crossref",
+    "first-page": "288",
+    "DOI": "10.1109/TMI.2016.2606380",
+    "article-title": "Accurate cervical cell segmentation from overlapping clumps in pap smear images",
+    "volume": "36",
+    "author": "Song",
+    "year": "2017",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b62",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1186/s40425-016-0165-6",
+    "article-title": "Clinical significance of tumor-infiltrating lymphocytes in breast cancer",
+    "volume": "4",
+    "author": "Stanton",
+    "year": "2016",
+    "journal-title": "J. ImmunoTherapy Cancer"
+   },
+   {
+    "issue": "9",
+    "key": "10.1016/j.media.2024.103143_b63",
+    "doi-asserted-by": "crossref",
+    "first-page": "2044",
+    "DOI": "10.1109/TMI.2018.2815013",
+    "article-title": "Multi-pass fast watershed for accurate segmentation of overlapping cervical cells",
+    "volume": "37",
+    "author": "Tareef",
+    "year": "2018",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "10352",
+    "key": "10.1016/j.media.2024.103143_b64",
+    "doi-asserted-by": "crossref",
+    "first-page": "563",
+    "DOI": "10.1016/S0140-6736(22)01438-6",
+    "article-title": "The global burden of cancer attributable to risk factors, 2010\u201319: a systematic analysis for the Global Burden of Disease Study 2019",
+    "volume": "400",
+    "author": "Tran",
+    "year": "2022",
+    "journal-title": "Lancet"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b65",
+    "article-title": "Attention is all you need",
+    "volume": "30",
+    "author": "Vaswani",
+    "year": "2017",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103143_b66",
+    "doi-asserted-by": "crossref",
+    "first-page": "null",
+    "DOI": "10.1371/journal.pone.0070221",
+    "article-title": "Automatic nuclei segmentation in H&E stained breast cancer histopathology images",
+    "volume": "8",
+    "author": "Veta",
+    "year": "2013",
+    "journal-title": "PLOS ONE"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b67",
+    "doi-asserted-by": "crossref",
+    "first-page": "261",
+    "DOI": "10.1038/s41592-019-0686-2",
+    "article-title": "SciPy 1.0: Fundamental Algorithms for Scientific Computing in Python",
+    "volume": "17",
+    "author": "Virtanen",
+    "year": "2020",
+    "journal-title": "Nature Methods"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b68",
+    "series-title": "2022 IEEE International Symposium on Biomedical Imaging Challenges (ISBIC)",
+    "first-page": "1",
+    "article-title": "Nuclei instance segmentation and classification in histopathology images with stardist",
+    "author": "Weigert",
+    "year": "2022"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103143_b69",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1038/srep00503",
+    "article-title": "Detection and segmentation of cell nuclei in virtual microscopy images: A minimum-model approach",
+    "volume": "2",
+    "author": "Wienert",
+    "year": "2012",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b70",
+    "first-page": "12077",
+    "article-title": "SegFormer: Simple and efficient design for semantic segmentation with transformers",
+    "volume": "34",
+    "author": "Xie",
+    "year": "2021",
+    "journal-title": "Adv. Neural Inf. Process. Syst."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.media.2024.103143_b71",
+    "doi-asserted-by": "crossref",
+    "first-page": "2405",
+    "DOI": "10.1109/TCSI.2006.884469",
+    "article-title": "Nuclei segmentation using marker-controlled watershed, tracking using mean-shift, and Kalman filter in time-lapse microscopy",
+    "volume": "53",
+    "author": "Yang",
+    "year": "2006",
+    "journal-title": "IEEE Trans. Circuits Syst. I. Regul. Pap."
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b72",
+    "series-title": "2021 IEEE/CVF International Conference on Computer Vision Workshops",
+    "first-page": "2799",
+    "article-title": "ViT-YOLO:Transformer-based YOLO for object detection",
+    "author": "Zhang",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103143_b73",
+    "series-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "first-page": "6881",
+    "article-title": "Rethinking semantic segmentation from a sequence-to-sequence perspective with transformers",
+    "author": "Zheng",
+    "year": "2021"
+   }
+  ],
+  "container-title": [
+   "Medical Image Analysis"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1361841524000689?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1361841524000689?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     12
+    ]
+   ],
+   "date-time": "2024-04-12T12:16:25Z",
+   "timestamp": 1712924185000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1361841524000689"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5
+    ]
+   ]
+  },
+  "references-count": 73,
+  "alternative-id": [
+   "S1361841524000689"
+  ],
+  "URL": "https://doi.org/10.1016/j.media.2024.103143",
+  "relation": {},
+  "ISSN": [
+   "1361-8415"
+  ],
+  "issn-type": [
+   {
+    "value": "1361-8415",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     5
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "CellViT: Vision Transformers for precise cell segmentation and classification",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Medical Image Analysis",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.media.2024.103143",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2024 The Author(s). Published by Elsevier B.V.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103143"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4392883923",
+  "title": "CellViT: Vision Transformers for precise cell segmentation and classification",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "hybrid",
+   "oa_url": "https://doi.org/10.1016/j.media.2024.103143",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.media.2024.103143",
+   "doi": "https://doi.org/10.1016/j.media.2024.103143",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.media.2024.103143",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S116571295",
+    "display_name": "Medical Image Analysis",
+    "issn_l": "1361-8415",
+    "issn": [
+     "1361-8415",
+     "1361-8423",
+     "1361-8431"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "ccf-c",
+     "cwts-core",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Medical Image Analysis",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4392883923",
+   "doi": "https://doi.org/10.1016/j.media.2024.103143",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38507894"
+  },
+  "type": "article",
+  "cited_by_count": 345
+ },
+ "europepmc": {
+  "pmid": "38507894",
+  "pmcid": null,
+  "title": "CellViT: Vision Transformers for precise cell segmentation and classification.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "volume": "94",
+   "journalIssueId": 3756157,
+   "dateOfPublication": "2024 May",
+   "monthOfPublication": 5,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Med Image Anal",
+    "title": "Medical image analysis",
+    "essn": "1361-8423",
+    "issn": "1361-8415",
+    "nlmid": "9713490",
+    "isoabbreviation": "Med Image Anal"
+   },
+   "printPublicationDate": "2024-05-01"
+  }
+ }
+}

@@ -1,0 +1,899 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     7
+    ]
+   ],
+   "date-time": "2026-08-07T15:29:45Z",
+   "timestamp": 1786116585407,
+   "version": "build-2736575974"
+  },
+  "update-to": [
+   {
+    "DOI": "10.12688/f1000research.175934.1",
+    "type": "new_version",
+    "label": "New version",
+    "source": "publisher",
+    "updated": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       3
+      ]
+     ],
+     "date-time": "2026-08-03T00:00:00Z",
+     "timestamp": 1785715200000
+    }
+   }
+  ],
+  "reference-count": 29,
+  "publisher": "F1000 Research Ltd",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       8,
+       3
+      ]
+     ],
+     "date-time": "2026-08-03T00:00:00Z",
+     "timestamp": 1785715200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Applied Materials, Bangalore",
+    "award": [
+     "MUIND10002256"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "MUIND10002256"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "f1000research.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "F1000Res"
+  ],
+  "abstract": "<ns5:p>Background Scoring of estrogen receptor (ER) and progesterone receptor (PR) expression in breast cancer is critical for identifying patients who would benefit with hormonal therapy. Since manual scoring of immunohistochemistry (IHC) is influenced by pathologist experience, fatigue, inter-observer variability, and subjectivity, artificial intelligence (AI)\u2013based algorithms, trained on large datasets can aid to improve diagnostic accuracy. Methodology This study evaluated an AI-based algorithm for ER and PR IHC scoring in 297 ER and 293 PR cases of invasive breast carcinoma and compared the scores with that of pathologists (two senior and two junior) A pre-trained automated algorithm (Mimansa) identified region of interest and provided the scoreswhich was compared with the consensus score of pathologists-ground truth(GT).Concordance was evaluated using Cohen\u2019s kappa and F1 score. Results For ER IHC, GT scores included 169 strong positive, 31 low positive, and 98 negative cases. Agreement with GT was 99% and 98% for senior pathologists, 97% for the AI algorithm, and 95% and 93% for junior pathologists. The algorithm correctly classified all strong positive cases but showed discordance in 16 low-score cases, with four false negatives and ten false positives. Notably, it identified two true positive cases missed by all pathologists. For PR IHC, agreement rates were 98% and 97% for senior pathologists, 92% for the algorithm, and 93% and 91% for junior pathologists. The algorithm achieved perfect accuracy in strong positive cases but produced 16 false negatives and eight false positives among low-score cases. Cohen\u2019s kappa values were 0.91 (ER) and 0.84 (PR). Conclusion: The AI algorithm demonstrated high concordance with expert consensus, performing comparably to senior pathologists and outperforming junior pathologists in several metrics. It shows promise as a supportive second-reader tool, particularly in low-positive cases where diagnostic errors may significantly impact patient management.</ns5:p>",
+  "DOI": "10.12688/f1000research.175934.2",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     3
+    ]
+   ],
+   "date-time": "2026-08-03T07:54:08Z",
+   "timestamp": 1785743648000
+  },
+  "page": "702",
+  "update-policy": "https://doi.org/10.12688/f1000research.crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Leveraging Artificial Intelligence (AI) Based Algorithm for Accurate Estrogen Receptor (ER) and Progesterone Receptor (PR) Analysis in Breast Cancer Diagnostics: Potential to be a Crucial Aid in Routine Workflow"
+  ],
+  "prefix": "10.12688",
+  "volume": "15",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-6947-5552",
+    "authenticated-orcid": false,
+    "given": "Kanthilatha",
+    "family": "Pai",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Dept of Pathology Manipal Karnataka 576104 Kasturba Medical College, Manipal Academy of Higher Education"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Brij Mohan Kumar",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dept of Pathology Manipal Karnataka 576104 Kasturba Medical College, Manipal Academy of Higher Education"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chethana Babu",
+    "family": "Udupa",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dept of Pathology Manipal Karnataka 576104 Kasturba Medical College, Manipal Academy of Higher Education"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Madhavi",
+    "family": "Pai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dept of Pathology Manipal Karnataka 576104 Kasturba Medical College, Manipal Academy of Higher Education"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Vani",
+    "family": "Verma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dept of Pathology Manipal Karnataka 576104 Kasturba Medical College, Manipal Academy of Higher Education"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sumit",
+    "family": "Jha",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0423-5176",
+    "authenticated-orcid": false,
+    "given": "Kiran",
+    "family": "Aatre",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Purnendu",
+    "family": "Mishra",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Vishwapriya Mahadev",
+    "family": "Godkhindi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Mangaluru Karnataka 576104 Mangalore Institute of Oncology"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8098-8455",
+    "authenticated-orcid": false,
+    "given": "Swati",
+    "family": "Sharma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Dept of Pathology Manipal Karnataka 576104 Kasturba Medical College, Manipal Academy of Higher Education"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Gursevak",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shubham",
+    "family": "Mathur",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Akash",
+    "family": "Modi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rajiv",
+    "family": "Kumar",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Bangalore Karnataka 560066 Applied Materials India"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "2560",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     3
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref1",
+    "doi-asserted-by": "publisher",
+    "first-page": "1346-1366",
+    "DOI": "10.1200/JCO.19.02309",
+    "article-title": "Estrogen and progesterone receptor testing in breast cancer: ASCO/CAP guideline update.",
+    "volume": "38",
+    "author": "K Allison",
+    "year": "2020",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref2",
+    "doi-asserted-by": "publisher",
+    "first-page": "5637-5644",
+    "DOI": "10.1200/JCO.2005.05.4155",
+    "article-title": "Immunohistochemical detection using the new rabbit monoclonal antibody SP1 of estrogen receptor in breast cancer is superior to mouse monoclonal antibody 1D5 in predicting survival.",
+    "volume": "24",
+    "author": "M Cheang",
+    "year": "2006",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref3",
+    "doi-asserted-by": "publisher",
+    "first-page": "325-347",
+    "DOI": "10.1080/10408360600739218",
+    "article-title": "Estrogen receptors: role in breast cancer.",
+    "volume": "43",
+    "author": "M Duffy",
+    "year": "2006",
+    "journal-title": "Crit. Rev. Clin. Lab. Sci."
+   },
+   {
+    "key": "ref4",
+    "doi-asserted-by": "publisher",
+    "first-page": "587-593",
+    "DOI": "10.1111/j.1365-2559.2009.03419.x",
+    "article-title": "Automated image analysis for high-throughput quantitative detection of ER and PR expression levels in large-scale clinical studies: the TEAM Trial experience.",
+    "volume": "55",
+    "author": "D Faratian",
+    "year": "2009",
+    "journal-title": "Histopathology."
+   },
+   {
+    "key": "ref5",
+    "doi-asserted-by": "publisher",
+    "first-page": "43-47",
+    "DOI": "10.1080/02841860300672",
+    "article-title": "Estrogen and progesterone receptor assay in paraffin-embedded breast cancer.",
+    "volume": "42",
+    "author": "G Chebil",
+    "year": "2003",
+    "journal-title": "Acta Oncol."
+   },
+   {
+    "key": "ref6",
+    "doi-asserted-by": "publisher",
+    "first-page": "42",
+    "DOI": "10.1186/1746-1596-7-42",
+    "article-title": "Quantitative comparison of immunohistochemical staining measured by digital image analysis versus pathologist visual scoring.",
+    "volume": "7",
+    "author": "A Rizzardi",
+    "year": "2012",
+    "journal-title": "Diagn. Pathol."
+   },
+   {
+    "key": "ref7",
+    "doi-asserted-by": "publisher",
+    "first-page": "451-455",
+    "DOI": "10.1097/PAI.0b013e31802ee998",
+    "article-title": "Assessment of two automated imaging systems in evaluating estrogen receptor status in breast carcinoma.",
+    "volume": "15",
+    "author": "S Gokhale",
+    "year": "2007",
+    "journal-title": "Appl. Immunohistochem. Mol. Morphol."
+   },
+   {
+    "key": "ref8",
+    "doi-asserted-by": "publisher",
+    "first-page": "417-426",
+    "DOI": "10.1007/s10549-007-9736-z",
+    "article-title": "Automated quantitative analysis of estrogen receptor expression in breast carcinoma does not differ from expert pathologist scoring: a tissue microarray study of 3,484 cases.",
+    "volume": "110",
+    "author": "D Turbin",
+    "year": "2008",
+    "journal-title": "Breast Cancer Res. Treat."
+   },
+   {
+    "key": "ref9",
+    "doi-asserted-by": "publisher",
+    "first-page": "703-715",
+    "DOI": "10.1038/s41571-019-0252-y",
+    "article-title": "Artificial intelligence in digital pathology\u2014new tools for diagnosis and precision oncology.",
+    "volume": "16",
+    "author": "K Bera",
+    "year": "2019",
+    "journal-title": "Nat. Rev. Clin. Oncol."
+   },
+   {
+    "key": "ref10",
+    "doi-asserted-by": "publisher",
+    "first-page": "1-15",
+    "DOI": "10.65278/IJTACI.2026.1",
+    "article-title": "Machine Learning\u2013Based Classification Framework for Human Health Care Monitoring.",
+    "volume": "2026",
+    "author": "S Kurdi",
+    "year": "2026",
+    "journal-title": "Int. J. Theor. Appl. Comput. Intell."
+   },
+   {
+    "key": "ref11",
+    "first-page": "5041-5043",
+    "article-title": "Extraction of breast border and removal of pectoral muscle in wavelet domain.",
+    "volume": "28",
+    "author": "B Mughal",
+    "year": "2017",
+    "journal-title": "Biomed. Res."
+   },
+   {
+    "key": "ref12",
+    "first-page": "120-131",
+    "article-title": "White Blood Cells Classification Based on a New Strategy to Cluster Channels RGB of Blood Smear Image Using Resnet-18 Model.",
+    "author": "A Abdzaid",
+    "year": "2026",
+    "journal-title": "Int. J. Theor. Appl. Comput. Intell."
+   },
+   {
+    "key": "ref13",
+    "first-page": "155-168",
+    "article-title": "Prognostic and predictive factors in breast cancer by immunohistochemical analysis.",
+    "volume": "11",
+    "author": "D Allred",
+    "year": "1998",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref14",
+    "doi-asserted-by": "publisher",
+    "first-page": "293-300",
+    "DOI": "10.1007/BF01806024",
+    "article-title": "Prognostic implication of estrogen receptor content in breast cancer.",
+    "volume": "5",
+    "author": "H Adami",
+    "year": "1985",
+    "journal-title": "Breast Cancer Res. Treat."
+   },
+   {
+    "key": "ref15",
+    "doi-asserted-by": "publisher",
+    "first-page": "966-978",
+    "DOI": "10.5858/2000-124-0966-PFIBC",
+    "article-title": "Prognostic factors in breast cancer.",
+    "volume": "124",
+    "author": "P Fitzgibbons",
+    "year": "2000",
+    "journal-title": "Arch. Pathol. Lab Med."
+   },
+   {
+    "key": "ref16",
+    "doi-asserted-by": "publisher",
+    "first-page": "125-130",
+    "DOI": "10.1136/jcp.53.2.125",
+    "article-title": "Reliability of immunohistochemical demonstration of oestrogen receptors in routine practice: interlaboratory variance in sensitivity of detection and evaluation of scoring systems.",
+    "volume": "53",
+    "author": "A Rhodes",
+    "year": "2000",
+    "journal-title": "J. Clin. Pathol."
+   },
+   {
+    "key": "ref17",
+    "doi-asserted-by": "publisher",
+    "first-page": "20-24",
+    "DOI": "10.1053/ejso.2002.1373",
+    "article-title": "Objective measurement of breast cancer oestrogen receptor status through digital image analysis.",
+    "volume": "29",
+    "author": "R Mofidi",
+    "year": "2003",
+    "journal-title": "Eur. J. Surg. Oncol."
+   },
+   {
+    "key": "ref18",
+    "doi-asserted-by": "publisher",
+    "first-page": "244-255",
+    "DOI": "10.1111/j.1365-2818.2007.01772.x",
+    "article-title": "Semi-automated imaging system to quantitate estrogen and progesterone receptor immunoreactivity in human breast cancer.",
+    "volume": "226",
+    "author": "G Sharangpani",
+    "year": "2007",
+    "journal-title": "J. Microsc."
+   },
+   {
+    "key": "ref19",
+    "doi-asserted-by": "publisher",
+    "first-page": "13",
+    "DOI": "10.4103/2153-3539.109871",
+    "article-title": "Immunohistochemical analysis of breast tissue microarray images using contextual classifiers.",
+    "volume": "4",
+    "author": "S McKenna",
+    "year": "2013",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "ref20",
+    "doi-asserted-by": "publisher",
+    "first-page": "18-32",
+    "DOI": "10.1002/cjp2.3",
+    "article-title": "Performance of automated scoring of ER, PR, HER2, CK5/6 and EGFR in breast cancer tissue microarrays in the Breast Cancer Association Consortium.",
+    "volume": "1",
+    "author": "W Howat",
+    "year": "2015",
+    "journal-title": "J. Pathol. Clin. Res."
+   },
+   {
+    "key": "ref21",
+    "doi-asserted-by": "publisher",
+    "first-page": "3093",
+    "DOI": "10.3390/diagnostics12123093",
+    "article-title": "Allred scoring of ER-IHC stained whole-slide images for hormone receptor status in breast carcinoma.",
+    "volume": "12",
+    "author": "M Ahmad Fauzi",
+    "year": "2022",
+    "journal-title": "Diagnostics (Basel)."
+   },
+   {
+    "key": "ref22",
+    "doi-asserted-by": "publisher",
+    "first-page": "R89",
+    "DOI": "10.1186/bcr2187",
+    "article-title": "Novel image analysis approach for quantifying expression of nuclear proteins assessed by immunohistochemistry: application to measurement of oestrogen and progesterone receptor levels in breast cancer.",
+    "volume": "10",
+    "author": "E Rexhepaj",
+    "year": "2008",
+    "journal-title": "Breast Cancer Res."
+   },
+   {
+    "key": "ref23",
+    "doi-asserted-by": "publisher",
+    "first-page": "43",
+    "DOI": "10.4103/2153-3539.192814",
+    "article-title": "Computer-based image analysis in breast pathology.",
+    "volume": "7",
+    "author": "Z Gandomkar",
+    "year": "2016",
+    "journal-title": "J Pathol Inform."
+   },
+   {
+    "key": "ref24",
+    "doi-asserted-by": "publisher",
+    "first-page": "300633",
+    "DOI": "10.1016/j.hpr.2022.300633",
+    "article-title": "Clinical tissue biomarker digital image analysis: a review of current applications.",
+    "volume": "28",
+    "author": "Z Li",
+    "year": "2022",
+    "journal-title": "Hum Pathol Rep."
+   },
+   {
+    "key": "ref25",
+    "doi-asserted-by": "publisher",
+    "first-page": "31",
+    "DOI": "10.1186/s13058-024-01784-y",
+    "article-title": "Augmented interpretation of HER2, ER, and PR in breast cancer by artificial intelligence analyzer: enhancing interobserver agreement through a reader study of 201 cases.",
+    "volume": "26",
+    "author": "M Jung",
+    "year": "2024",
+    "journal-title": "Breast Cancer Res."
+   },
+   {
+    "key": "ref26",
+    "doi-asserted-by": "publisher",
+    "first-page": "100122",
+    "DOI": "10.1016/j.jpi.2022.100122",
+    "article-title": "Integrating and validating automated digital imaging analysis of estrogen receptor immunohistochemistry in a fully digital workflow for clinical use.",
+    "volume": "13",
+    "author": "S Shafi",
+    "year": "2022",
+    "journal-title": "J Pathol Inform."
+   },
+   {
+    "key": "ref27",
+    "doi-asserted-by": "publisher",
+    "first-page": "15-26",
+    "DOI": "10.1038/labinvest.2017.131",
+    "article-title": "Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer.",
+    "volume": "98",
+    "author": "P Bankhead",
+    "year": "2018",
+    "journal-title": "Lab. Investig."
+   },
+   {
+    "key": "ref28",
+    "doi-asserted-by": "publisher",
+    "first-page": "6",
+    "DOI": "10.1186/1746-1596-6-6",
+    "article-title": "Technical note on the validation of a semi-automated image analysis software application for estrogen and progesterone receptor detection in breast cancer.",
+    "volume": "6",
+    "author": "L Krecs\u00e1k",
+    "year": "2011",
+    "journal-title": "Diagn. Pathol."
+   },
+   {
+    "key": "ref29",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.6084/m9.figshare.31313629",
+    "author": "P Kanthilatha",
+    "year": "2026",
+    "journal-title": "figshare."
+   }
+  ],
+  "container-title": [
+   "F1000Research"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://f1000research.com/articles/15-702/v2/xml",
+    "content-type": "application/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://f1000research.com/articles/15-702/v2/pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://f1000research.com/articles/15-702/v2/iparadigms",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     6
+    ]
+   ],
+   "date-time": "2026-08-06T11:09:09Z",
+   "timestamp": 1786014549000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://f1000research.com/articles/15-702/v2"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     3
+    ]
+   ]
+  },
+  "references-count": 29,
+  "URL": "https://doi.org/10.12688/f1000research.175934.2",
+  "relation": {
+   "has-version": [
+    {
+     "id-type": "doi",
+     "id": "10.12688/f1000research.175934.1",
+     "asserted-by": "subject"
+    }
+   ],
+   "has-review": [
+    {
+     "id-type": "doi",
+     "id": "10.5256/f1000research.206638.r507384",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.5256/f1000research.206638.r507383",
+     "asserted-by": "subject"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.5256/f1000research.206638.r507384",
+     "asserted-by": "object"
+    },
+    {
+     "id-type": "doi",
+     "id": "10.5256/f1000research.206638.r507383",
+     "asserted-by": "object"
+    }
+   ]
+  },
+  "ISSN": [
+   "2046-1402"
+  ],
+  "issn-type": [
+   {
+    "value": "2046-1402",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     3
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Indexed",
+    "URL": "https://f1000research.com/articles/15-702/v2#article-reports",
+    "order": 0,
+    "name": "referee-status",
+    "label": "Referee status",
+    "group": {
+     "name": "current-referee-status",
+     "label": "Current Referee Status"
+    }
+   },
+   {
+    "value": "10.5256/f1000research.206638.r507383, Chiman Haydar Salh, Erbil Polytechnic University, Erbil, 06 Aug 2026, version 2, indexed",
+    "URL": "https://f1000research.com/articles/15-702/v2#referee-response-507383",
+    "order": 0,
+    "name": "referee-response-507383",
+    "label": "Referee Report",
+    "group": {
+     "name": "article-reports",
+     "label": "Article Reports"
+    }
+   },
+   {
+    "value": "10.5256/f1000research.206638.r507384, Amjad Rehman, Prince Sultan University, Riyadh, 05 Aug 2026, version 2, indexed",
+    "URL": "https://f1000research.com/articles/15-702/v2#referee-response-507384",
+    "order": 1,
+    "name": "referee-response-507384",
+    "label": "Referee Report",
+    "group": {
+     "name": "article-reports",
+     "label": "Article Reports"
+    }
+   },
+   {
+    "value": "Industry Grant (APPLIED MATERIALS INDIA) Grant No: MUIND 10002256 towards development of Artificial Intelligence based decision support system for breast cancer diagnosis. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.",
+    "order": 2,
+    "name": "grant-information",
+    "label": "Grant Information"
+   },
+   {
+    "value": "This is an open access article distributed under the terms of the Creative Commons Attribution Licence, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+    "order": 0,
+    "name": "copyright-info",
+    "label": "Copyright"
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W7160864385",
+  "title": "Leveraging Artificial Intelligence (AI) Based Algorithm for Accurate Estrogen Receptor (ER) and Progesterone Receptor (PR) Analysis in Breast Cancer Diagnostics: Potential to be a Crucial Aid in Routine Workflow",
+  "publication_year": 2026,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://f1000research.com/articles/15-702/pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.12688/f1000research.175934.1",
+   "doi": "https://doi.org/10.12688/f1000research.175934.1",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.12688/f1000research.175934.1",
+   "pdf_url": "https://f1000research.com/articles/15-702/pdf",
+   "source": {
+    "id": "https://openalex.org/S4210239046",
+    "display_name": "F1000Research",
+    "issn_l": "2046-1402",
+    "issn": [
+     "2046-1402"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320357",
+    "host_organization_name": "Faculty of 1000",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320357",
+     "https://openalex.org/P4310320547"
+    ],
+    "host_organization_lineage_names": [
+     "Faculty of 1000",
+     "Taylor & Francis"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "F1000Research",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7160864385",
+   "doi": "https://doi.org/10.12688/f1000research.175934.1",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/42729012"
+  },
+  "type": "article",
+  "cited_by_count": 0
+ },
+ "europepmc": {
+  "pmid": "42729012",
+  "pmcid": "PMC13560799",
+  "title": "Leveraging Artificial Intelligence (AI) Based Algorithm for Accurate Estrogen Receptor (ER) and Progesterone Receptor (PR) Analysis in Breast Cancer Diagnostics: Potential to be a Crucial Aid in Routine Workflow.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2026",
+  "journalInfo": {
+   "volume": "15",
+   "journalIssueId": 4095621,
+   "dateOfPublication": "2026 ",
+   "monthOfPublication": 0,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "F1000Res",
+    "title": "F1000Research",
+    "essn": "2046-1402",
+    "issn": "2046-1402",
+    "isoabbreviation": "F1000Res",
+    "nlmid": "101594320"
+   },
+   "printPublicationDate": "2026-01-01"
+  }
+ }
+}

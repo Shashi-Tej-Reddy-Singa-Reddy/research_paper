@@ -1,0 +1,1032 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     2
+    ]
+   ],
+   "date-time": "2026-10-02T17:38:48Z",
+   "timestamp": 1790962728342,
+   "version": "4.1.0"
+  },
+  "reference-count": 46,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2025-04-01T00:00:00Z",
+     "timestamp": 1743465600000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62102247"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62102247"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62131015"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62131015"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "U23A20295"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U23A20295"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "82394432"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "82394432"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "82441023"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "82441023"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100007219",
+    "name": "Natural Science Foundation of Shanghai Municipality",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "23ZR1430700"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "23ZR1430700"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100007219",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100002855",
+    "name": "Ministry of Science and Technology of the People's Republic of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "STI2030-Major Projects-2022ZD0209000"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "STI2030-Major Projects-2022ZD0209000"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100002855",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100002855",
+    "name": "Ministry of Science and Technology of the People's Republic of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "STI2030-Major Projects-2022ZD0213100"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "STI2030-Major Projects-2022ZD0213100"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100002855",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100012600",
+    "name": "ShanghaiTech University",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/501100012600",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100020595",
+    "name": "Republic of China Ministry of Science and Technology",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100020595",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Medical Image Analysis"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     4
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.media.2024.103424",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     24
+    ]
+   ],
+   "date-time": "2024-12-24T11:52:49Z",
+   "timestamp": 1735041169000
+  },
+  "page": "103424",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 11,
+  "special_numbering": "C",
+  "title": [
+   "Learnable color space conversion and fusion for stain normalization in pathology images"
+  ],
+  "prefix": "10.1016",
+  "volume": "101",
+  "author": [
+   {
+    "given": "Jing",
+    "family": "Ke",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3162-3502",
+    "authenticated-orcid": false,
+    "given": "Yijin",
+    "family": "Zhou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7866-3339",
+    "authenticated-orcid": false,
+    "given": "Yiqing",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yi",
+    "family": "Guo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ning",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaodan",
+    "family": "Han",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dinggang",
+    "family": "Shen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.media.2024.103424_b1",
+    "series-title": "2010 6th Iranian Conference on Machine Vision and Image Processing",
+    "first-page": "1",
+    "article-title": "Automatic extraction of positive cells in pathology images of meningioma based on the maximal entropy principle and HSV color space",
+    "author": "Anari",
+    "year": "2010"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b2",
+    "doi-asserted-by": "crossref",
+    "first-page": "122",
+    "DOI": "10.1016/j.media.2019.05.010",
+    "article-title": "Bach: Grand challenge on breast cancer histology images",
+    "volume": "56",
+    "author": "Aresta",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2024.103424_b3",
+    "doi-asserted-by": "crossref",
+    "first-page": "404",
+    "DOI": "10.1109/TMI.2015.2476509",
+    "article-title": "Stain specific standardization of whole-slide histopathological images",
+    "volume": "35",
+    "author": "Bejnordi",
+    "year": "2015",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b4",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.patcog.2022.108827",
+    "article-title": "GasHis-transformer: A multi-scale visual transformer approach for gastric histopathological image detection",
+    "volume": "130",
+    "author": "Chen",
+    "year": "2022",
+    "journal-title": "Pattern Recognit."
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b5",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102482",
+    "article-title": "Weakly supervised segmentation on neural compressed histopathology with self-equivariant regularization",
+    "volume": "80",
+    "author": "Chikontwe",
+    "year": "2022",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.media.2024.103424_b6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1341",
+    "DOI": "10.1089/thy.2017.0500",
+    "article-title": "The 2017 Bethesda system for reporting thyroid cytopathology",
+    "volume": "27",
+    "author": "Cibas",
+    "year": "2017",
+    "journal-title": "Thyroid"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102580",
+    "article-title": "Colour adaptive generative networks for stain normalisation of histopathology images",
+    "volume": "82",
+    "author": "Cong",
+    "year": "2022",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b8",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2021.102004",
+    "article-title": "Residual cyclegan for robust domain transformation of histopathological tissue slides",
+    "volume": "70",
+    "author": "de Bel",
+    "year": "2021",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.media.2024.103424_b9",
+    "doi-asserted-by": "crossref",
+    "first-page": "pdb",
+    "DOI": "10.1101/pdb.prot4986",
+    "article-title": "Hematoxylin and eosin staining of tissue and cell sections",
+    "volume": "2008",
+    "author": "Fischer",
+    "year": "2008",
+    "journal-title": "Cold Spring Harbor Protocols"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b10",
+    "series-title": "2014 International Conference on Control, Instrumentation, Communication and Computational Technologies",
+    "first-page": "101",
+    "article-title": "HSV color space based segmentation of region of interest in satellite images",
+    "author": "Ganesan",
+    "year": "2014"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.media.2024.103424_b11",
+    "doi-asserted-by": "crossref",
+    "first-page": "983",
+    "DOI": "10.1109/TMI.2013.2239655",
+    "article-title": "Blind color decomposition of histological images",
+    "volume": "32",
+    "author": "Gavrilovic",
+    "year": "2013",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b12",
+    "first-page": "4",
+    "article-title": "Digital image processing",
+    "volume": "3",
+    "author": "Gonzales",
+    "year": "2008",
+    "journal-title": "Image"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Graham, S., Jahanifar, M., Azam, A., Nimir, M., Tsang, Y.-W., Dodd, K., Hero, E., Sahota, H., Tank, A., Benes, K., et al., 2021. Lizard: A Large-Scale Dataset for Colonic Nuclear Instance Segmentation and Classification. In: Proceedings of the IEEE/CVF International Conference on Computer Vision. pp. 684\u2013693.",
+    "DOI": "10.1109/ICCVW54120.2021.00082"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b14",
+    "series-title": "Every pixel has its moments: Ultra-high-resolution unpaired image-to-image translation via dense normalization",
+    "author": "Ho",
+    "year": "2024"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hu, J., Shen, L., Sun, G., 2018. Squeeze-and-excitation networks. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. pp. 7132\u20137141.",
+    "DOI": "10.1109/CVPR.2018.00745"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103424_b16",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1371/journal.pmed.1002730",
+    "article-title": "Predicting survival from colorectal cancer histology slides using deep learning: A retrospective multicenter study",
+    "volume": "16",
+    "author": "Kather",
+    "year": "2019",
+    "journal-title": "PLoS Med."
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b17",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ke, Z., Liu, Y., Zhu, L., Zhao, N., Lau, R.W., 2023a. Neural Preset for Color Style Transfer. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. pp. 14173\u201314182.",
+    "DOI": "10.1109/CVPR52729.2023.01362"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b18",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2023.102758",
+    "article-title": "ClusterSeg: A crowd cluster pinpointed nucleus segmentation framework with cross-modality datasets",
+    "volume": "85",
+    "author": "Ke",
+    "year": "2023",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b19",
+    "series-title": "2021 IEEE 18th International Symposium on Biomedical Imaging",
+    "first-page": "953",
+    "article-title": "Style normalization in histology with federated learning",
+    "author": "Ke",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b20",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2021",
+    "first-page": "571",
+    "article-title": "Contrastive learning based stain normalization across multiple tumor in histopathology",
+    "author": "Ke",
+    "year": "2021"
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.media.2024.103424_b21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "article-title": "A nonlinear mapping approach to stain normalization in digital histopathology images using image-specific color deconvolution",
+    "volume": "61",
+    "author": "Khan",
+    "year": "2014",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.media.2024.103424_b22",
+    "doi-asserted-by": "crossref",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "article-title": "A nonlinear mapping approach to stain normalization in digital histopathology images using image-specific color deconvolution",
+    "volume": "61",
+    "author": "Khan",
+    "year": "2014",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.media.2024.103424_b23",
+    "doi-asserted-by": "crossref",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "article-title": "A multi-organ nucleus segmentation challenge",
+    "volume": "39",
+    "author": "Kumar",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103424_b24",
+    "doi-asserted-by": "crossref",
+    "first-page": "1550",
+    "DOI": "10.1109/TMI.2017.2677499",
+    "article-title": "A dataset and a technique for generalized nuclear segmentation for computational pathology",
+    "volume": "36",
+    "author": "Kumar",
+    "year": "2017",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2024.103424_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "2289",
+    "DOI": "10.1109/TMI.2020.2968472",
+    "article-title": "SACNN: Self-attention convolutional neural network for low-dose CT denoising with self-supervised perceptual loss network",
+    "volume": "39",
+    "author": "Li",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b26",
+    "series-title": "IEEE 10th International Conference on Industrial Informatics",
+    "first-page": "481",
+    "article-title": "Regions of interest extraction based on HSV color space",
+    "author": "Liu",
+    "year": "2012"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b27",
+    "series-title": "2009 IEEE International Symposium on Biomedical Imaging: From Nano To Macro",
+    "first-page": "1107",
+    "article-title": "A method for normalizing histology slides for quantitative analysis",
+    "author": "Macenko",
+    "year": "2009"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b28",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.jpi.2022.100145",
+    "article-title": "Stain normalization in digital pathology: Clinical multi-center evaluation of image quality",
+    "volume": "13",
+    "author": "Michielli",
+    "year": "2022",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nazki, H., Arandjelovic, O., Um, I.H., Harrison, D., 2023. MultiPathGAN: Structure preserving stain normalization using unsupervised multi-domain adversarial network with perception loss. In: Proceedings of the 38th ACM/SIGAPP Symposium on Applied Computing. pp. 1197\u20131204.",
+    "DOI": "10.1145/3555776.3578612"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103424_b30",
+    "doi-asserted-by": "crossref",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "article-title": "A threshold selection method from gray-level histograms",
+    "volume": "9",
+    "author": "Otsu",
+    "year": "1979",
+    "journal-title": "IEEE Trans. Syst. Man Cybern."
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b31",
+    "series-title": "2020 IEEE International Conference on Bioinformatics and Biomedicine",
+    "first-page": "700",
+    "article-title": "Attention-based transformers for instance segmentation of cells in microstructures",
+    "author": "Prangemeier",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b32",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2020: 23rd International Conference, Lima, Peru, October 4\u20138, 2020, Proceedings, Part V 23",
+    "first-page": "529",
+    "article-title": "Graph attention multi-instance learning for accurate colorectal cancer staging",
+    "author": "Raju",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b33",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Rao, A., Park, J., Woo, S., Lee, J.-Y., Aalami, O., 2021. Studying the effects of self-attention for medical image analysis. In: Proceedings of the IEEE/CVF International Conference on Computer Vision. pp. 3416\u20133425.",
+    "DOI": "10.1109/ICCVW54120.2021.00381"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b34",
+    "series-title": "Color Imaging: Fundamentals and Applications",
+    "author": "Reinhard",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b35",
+    "doi-asserted-by": "crossref",
+    "first-page": "42",
+    "DOI": "10.1016/j.micron.2018.07.005",
+    "article-title": "A study about color normalization methods for histopathology images",
+    "volume": "114",
+    "author": "Roy",
+    "year": "2018",
+    "journal-title": "Micron"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b36",
+    "series-title": "2020 International Conference on Machine Vision and Image Processing",
+    "first-page": "1",
+    "article-title": "Pix2pix-based stain-to-stain translation: A solution for robust stain normalization in histopathology images analysis",
+    "author": "Salehi",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b37",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Selvaraju, R.R., Cogswell, M., Das, A., Vedantam, R., Parikh, D., Batra, D., 2017. Grad-cam: Visual explanations from deep networks via gradient-based localization. In: Proceedings of the IEEE International Conference on Computer Vision. pp. 618\u2013626.",
+    "DOI": "10.1109/ICCV.2017.74"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b38",
+    "series-title": "2019 Ieee 16th International Symposium on Biomedical Imaging (Isbi 2019)",
+    "first-page": "953",
+    "article-title": "Staingan: Stain style transfer for digital histological images",
+    "author": "Shaban",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b39",
+    "series-title": "International Conference on Medical Image Computing and Computer-Assisted Intervention",
+    "first-page": "212",
+    "article-title": "Randstainna: Learning stain-agnostic features from histology slides by bridging stain augmentation and normalization",
+    "author": "Shen",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b40",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2023",
+    "first-page": "TBD",
+    "article-title": "StainDiff: Transfer stain styles of histology images with denoising diffusion probabilistic models and self-ensemble",
+    "author": "Shen",
+    "year": "2023"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b41",
+    "series-title": "Digital Pathology",
+    "author": "Sucaet",
+    "year": "2014"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2024.103424_b42",
+    "doi-asserted-by": "crossref",
+    "first-page": "14398",
+    "DOI": "10.1038/s41598-020-71420-0",
+    "article-title": "Impact of rescanning and normalization on convolutional neural network performance in multi-center, whole-slide classification of prostate cancer",
+    "volume": "10",
+    "author": "Swiderska-Chadaj",
+    "year": "2020",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "issue": "8",
+    "key": "10.1016/j.media.2024.103424_b43",
+    "doi-asserted-by": "crossref",
+    "first-page": "1962",
+    "DOI": "10.1109/TMI.2016.2529665",
+    "article-title": "Structure-preserving color normalization and sparse stain separation for histological images",
+    "volume": "35",
+    "author": "Vahadane",
+    "year": "2016",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b44",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2021: 24th International Conference, Strasbourg, France, September 27\u2013October 1, 2021, Proceedings, Part I 24",
+    "first-page": "36",
+    "article-title": "Medical transformer: Gated axial-attention for medical image segmentation",
+    "author": "Valanarasu",
+    "year": "2021"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b45",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Woo, S., Park, J., Lee, J.-Y., Kweon, I.S., 2018. Cbam: Convolutional block attention module. In: Proceedings of the European Conference on Computer Vision. ECCV, pp. 3\u201319.",
+    "DOI": "10.1007/978-3-030-01234-2_1"
+   },
+   {
+    "key": "10.1016/j.media.2024.103424_b46",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhu, J.-Y., Park, T., Isola, P., Efros, A.A., 2017. Unpaired image-to-image translation using cycle-consistent adversarial networks. In: Proceedings of the IEEE International Conference on Computer Vision. pp. 2223\u20132232.",
+    "DOI": "10.1109/ICCV.2017.244"
+   }
+  ],
+  "container-title": [
+   "Medical Image Analysis"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1361841524003499?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1361841524003499?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     5
+    ]
+   ],
+   "date-time": "2026-02-05T17:23:33Z",
+   "timestamp": 1770312213000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1361841524003499"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4
+    ]
+   ]
+  },
+  "references-count": 46,
+  "alternative-id": [
+   "S1361841524003499"
+  ],
+  "URL": "https://doi.org/10.1016/j.media.2024.103424",
+  "relation": {},
+  "ISSN": [
+   "1361-8415"
+  ],
+  "issn-type": [
+   {
+    "value": "1361-8415",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     4
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Learnable color space conversion and fusion for stain normalization in pathology images",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Medical Image Analysis",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.media.2024.103424",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103424"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4405757233",
+  "title": "Learnable color space conversion and fusion for stain normalization in pathology images",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4405757233",
+   "doi": "https://doi.org/10.1016/j.media.2024.103424",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39740473"
+  },
+  "type": "article",
+  "cited_by_count": 11
+ },
+ "europepmc": {
+  "pmid": "39740473",
+  "pmcid": null,
+  "title": "Learnable color space conversion and fusion for stain normalization in pathology images.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2025",
+  "journalInfo": {
+   "volume": "101",
+   "journalIssueId": 3908688,
+   "dateOfPublication": "2025 Apr",
+   "monthOfPublication": 4,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Med Image Anal",
+    "title": "Medical image analysis",
+    "essn": "1361-8423",
+    "issn": "1361-8415",
+    "isoabbreviation": "Med Image Anal",
+    "nlmid": "9713490"
+   },
+   "printPublicationDate": "2025-04-01"
+  }
+ }
+}

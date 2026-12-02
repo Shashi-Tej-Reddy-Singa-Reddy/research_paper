@@ -1,0 +1,1227 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     15
+    ]
+   ],
+   "date-time": "2026-10-15T17:00:48Z",
+   "timestamp": 1792083648736,
+   "version": "4.4.0"
+  },
+  "reference-count": 42,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       1
+      ]
+     ],
+     "date-time": "2024-02-01T00:00:00Z",
+     "timestamp": 1706745600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       1
+      ]
+     ],
+     "date-time": "2024-02-01T00:00:00Z",
+     "timestamp": 1706745600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2023,
+       12,
+       7
+      ]
+     ],
+     "date-time": "2023-12-07T00:00:00Z",
+     "timestamp": 1701907200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100000266",
+    "name": "Engineering and Physical Sciences Research Council",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "EP/W02909X/1"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "EP/W02909X/1"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100000266",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100014013",
+    "name": "UK Research and Innovation",
+    "doi-asserted-by": "publisher",
+    "id": [
+     {
+      "id": "10.13039/100014013",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Medical Image Analysis"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.media.2023.103047",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     12,
+     13
+    ]
+   ],
+   "date-time": "2023-12-13T12:39:19Z",
+   "timestamp": 1702471159000
+  },
+  "page": "103047",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 70,
+  "special_numbering": "C",
+  "title": [
+   "CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting"
+  ],
+  "prefix": "10.1016",
+  "volume": "92",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-2214-8212",
+    "authenticated-orcid": false,
+    "given": "Simon",
+    "family": "Graham",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Quoc Dang",
+    "family": "Vu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mostafa",
+    "family": "Jahanifar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7780-9057",
+    "authenticated-orcid": false,
+    "given": "Martin",
+    "family": "Weigert",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Uwe",
+    "family": "Schmidt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wenhua",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5579-7094",
+    "authenticated-orcid": false,
+    "given": "Jun",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sen",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jinxi",
+    "family": "Xiang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3597-9090",
+    "authenticated-orcid": false,
+    "given": "Xiyue",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Josef Lorenz",
+    "family": "Rumberger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Elias",
+    "family": "Baumann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Hirsch",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8983-2342",
+    "authenticated-orcid": false,
+    "given": "Lihao",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chenyang",
+    "family": "Hong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Angelica I.",
+    "family": "Aviles-Rivero",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ayushi",
+    "family": "Jain",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Heeyoung",
+    "family": "Ahn",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yiyu",
+    "family": "Hong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7267-8919",
+    "authenticated-orcid": false,
+    "given": "Hussam",
+    "family": "Azzuni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Min",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6896-1105",
+    "authenticated-orcid": false,
+    "given": "Mohammad",
+    "family": "Yaqub",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marie-Claire",
+    "family": "Blache",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Beno\u00eet",
+    "family": "Pi\u00e9gu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7843-3872",
+    "authenticated-orcid": false,
+    "given": "Bertrand",
+    "family": "Vernay",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8755-2825",
+    "authenticated-orcid": false,
+    "given": "Tim",
+    "family": "Scherr",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9321-8169",
+    "authenticated-orcid": false,
+    "given": "Moritz",
+    "family": "B\u00f6hland",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9769-3517",
+    "authenticated-orcid": false,
+    "given": "Katharina",
+    "family": "L\u00f6ffler",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiachen",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weiqin",
+    "family": "Ying",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chixin",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David",
+    "family": "Snead",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1097-1738",
+    "authenticated-orcid": false,
+    "given": "Shan E. Ahmed",
+    "family": "Raza",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fayyaz",
+    "family": "Minhas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4706-1308",
+    "authenticated-orcid": false,
+    "given": "Nasir M.",
+    "family": "Rajpoot",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "issue": "10",
+    "key": "10.1016/j.media.2023.103047_b1",
+    "doi-asserted-by": "crossref",
+    "first-page": "1340",
+    "DOI": "10.1093/bioinformatics/btq134",
+    "article-title": "Permutation importance: a corrected feature importance measure",
+    "volume": "26",
+    "author": "Altmann",
+    "year": "2010",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2023.103047_b2",
+    "doi-asserted-by": "crossref",
+    "first-page": "16852",
+    "DOI": "10.1038/s41598-017-16516-w",
+    "article-title": "Glandular morphometrics for objective grading of colorectal adenocarcinoma histology images",
+    "volume": "7",
+    "author": "Awan",
+    "year": "2017",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "issue": "22",
+    "key": "10.1016/j.media.2023.103047_b3",
+    "doi-asserted-by": "crossref",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "article-title": "Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer",
+    "volume": "318",
+    "author": "Bejnordi",
+    "year": "2017",
+    "journal-title": "JAMA"
+   },
+   {
+    "issue": "6547",
+    "key": "10.1016/j.media.2023.103047_b4",
+    "doi-asserted-by": "crossref",
+    "first-page": "eaba2609",
+    "DOI": "10.1126/science.aba2609",
+    "article-title": "Analysis of multispectral imaging with the AstroPath platform informs efficacy of PD-1 blockade",
+    "volume": "372",
+    "author": "Berry",
+    "year": "2021",
+    "journal-title": "Science"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2023.103047_b5",
+    "doi-asserted-by": "crossref",
+    "first-page": "154",
+    "DOI": "10.1038/s41591-021-01620-2",
+    "article-title": "Artificial intelligence for diagnosis and gleason grading of prostate cancer: the PANDA challenge",
+    "volume": "28",
+    "author": "Bulten",
+    "year": "2022",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b6",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Chen, T., Guestrin, C., 2016. Xgboost: A scalable tree boosting system. In: Proceedings of the 22nd Acm Sigkdd International Conference on Knowledge Discovery and Data Mining. pp. 785\u2013794.",
+    "DOI": "10.1145/2939672.2939785"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b7",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2022.102485",
+    "article-title": "DigestPath: A benchmark dataset with challenge review for the pathological detection and segmentation of digestive-system",
+    "volume": "80",
+    "author": "Da",
+    "year": "2022",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b8",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dawood, M., Branson, K., Rajpoot, N.M., Minhas, F., 2021. Albrt: Cellular composition prediction in routine histology images. In: Proceedings of the IEEE/CVF International Conference on Computer Vision. pp. 664\u2013673.",
+    "DOI": "10.1109/ICCVW54120.2021.00080"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b9",
+    "series-title": "SynCLay: Interactive synthesis of histology images from bespoke cellular layouts",
+    "author": "Deshpande",
+    "year": "2022"
+   },
+   {
+    "issue": "12",
+    "key": "10.1016/j.media.2023.103047_b10",
+    "doi-asserted-by": "crossref",
+    "first-page": "3312",
+    "DOI": "10.1093/bioinformatics/btac315",
+    "article-title": "REET: robustness evaluation and enhancement toolbox for computational pathology",
+    "volume": "38",
+    "author": "Foote",
+    "year": "2022",
+    "journal-title": "Bioinformatics"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b11",
+    "series-title": "Digital Pathology: 15th European Congress, ECDP 2019, Warwick, UK, April 10\u201313, 2019, Proceedings 15",
+    "first-page": "11",
+    "article-title": "PanNuke: an open pan-cancer histology dataset for nuclei instance segmentation and classification",
+    "author": "Gamper",
+    "year": "2019"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b12",
+    "series-title": "Pannuke dataset extension, insights and baselines",
+    "author": "Gamper",
+    "year": "2020"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Graham, S., Jahanifar, M., Azam, A., Nimir, M., Tsang, Y.-W., Dodd, K., Hero, E., Sahota, H., Tank, A., Benes, K., et al., 2021. Lizard: A large-scale dataset for colonic nuclear instance segmentation and classification. In: Proceedings of the IEEE/CVF International Conference on Computer Vision. pp. 684\u2013693.",
+    "DOI": "10.1109/ICCVW54120.2021.00082"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b14",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2019.101563",
+    "article-title": "Hover-net: Simultaneous segmentation and classification of nuclei in multi-tissue histology images",
+    "volume": "58",
+    "author": "Graham",
+    "year": "2019",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2023.103047_b15",
+    "doi-asserted-by": "crossref",
+    "first-page": "206",
+    "DOI": "10.1007/s10147-016-0957-1",
+    "article-title": "Tumor angiogenesis\u2014characteristics of tumor endothelial cells",
+    "volume": "21",
+    "author": "Hida",
+    "year": "2016",
+    "journal-title": "Int. J. Clin. Oncol."
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2023.103047_b16",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1371/journal.pmed.1002730",
+    "article-title": "Predicting survival from colorectal cancer histology slides using deep learning: A retrospective multicenter study",
+    "volume": "16",
+    "author": "Kather",
+    "year": "2019",
+    "journal-title": "PLoS Med."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b17",
+    "series-title": "Machine Learning Proceedings 1992",
+    "first-page": "249",
+    "article-title": "A practical approach to feature selection",
+    "author": "Kira",
+    "year": "1992"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b18",
+    "article-title": "NuClick: a deep learning framework for interactive segmentation of microscopic images",
+    "volume": "65",
+    "author": "Koohbanani",
+    "year": "2020",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.media.2023.103047_b19",
+    "doi-asserted-by": "crossref",
+    "first-page": "1380",
+    "DOI": "10.1109/TMI.2019.2947628",
+    "article-title": "A multi-organ nucleus segmentation challenge",
+    "volume": "39",
+    "author": "Kumar",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b20",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.18637/jss.v036.i11",
+    "article-title": "Feature selection with the boruta package",
+    "volume": "36",
+    "author": "Kursa",
+    "year": "2010",
+    "journal-title": "J. Stat. Softw."
+   },
+   {
+    "issue": "sup170",
+    "key": "10.1016/j.media.2023.103047_b21",
+    "doi-asserted-by": "crossref",
+    "first-page": "2",
+    "DOI": "10.3109/00365528909091339",
+    "article-title": "Classification of inflammatory bowel disease",
+    "volume": "24",
+    "author": "Lennard-Jones",
+    "year": "1989",
+    "journal-title": "Scand. J. Gastroenterol."
+   },
+   {
+    "issue": "7861",
+    "key": "10.1016/j.media.2023.103047_b22",
+    "doi-asserted-by": "crossref",
+    "first-page": "106",
+    "DOI": "10.1038/s41586-021-03512-4",
+    "article-title": "AI-based pathology predicts origins for cancers of unknown primary",
+    "volume": "594",
+    "author": "Lu",
+    "year": "2021",
+    "journal-title": "Nature"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.media.2023.103047_b23",
+    "doi-asserted-by": "crossref",
+    "first-page": "827",
+    "DOI": "10.1016/j.crohns.2013.06.001",
+    "article-title": "European consensus on the histopathology of inflammatory bowel disease",
+    "volume": "7",
+    "author": "Magro",
+    "year": "2013",
+    "journal-title": "J. Crohn\u2019s Colitis"
+   },
+   {
+    "issue": "1",
+    "key": "10.1016/j.media.2023.103047_b24",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41598-021-93746-z",
+    "article-title": "CAD systems for colorectal cancer from WSI are still not ready for clinical acceptance",
+    "volume": "11",
+    "author": "Oliveira",
+    "year": "2021",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "issue": "19",
+    "key": "10.1016/j.media.2023.103047_b25",
+    "doi-asserted-by": "crossref",
+    "first-page": "3153",
+    "DOI": "10.1200/JCO.2007.15.5986",
+    "article-title": "Prognostic significance of nottingham histologic grade in invasive breast carcinoma",
+    "volume": "26",
+    "author": "Rakha",
+    "year": "2008",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.media.2023.103047_b26",
+    "doi-asserted-by": "crossref",
+    "first-page": "388",
+    "DOI": "10.1158/2326-6066.CIR-18-0494",
+    "article-title": "Activated eosinophils exert antitumorigenic activities in colorectal CancerEosinophils in colorectal cancer",
+    "volume": "7",
+    "author": "Reichman",
+    "year": "2019",
+    "journal-title": "Cancer Immunol. Res."
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.media.2023.103047_b27",
+    "first-page": "318",
+    "article-title": "Prognostic value of tumour-infiltrating lymphocytes (TILs) in colorectal cancer",
+    "volume": "182",
+    "author": "Ropponen",
+    "year": "1997",
+    "journal-title": "J. Pathol. J. Pathol. Soc. Great Britain Ireland"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.media.2023.103047_b28",
+    "doi-asserted-by": "crossref",
+    "first-page": "174",
+    "DOI": "10.1038/s41568-019-0238-1",
+    "article-title": "A framework for advancing our understanding of cancer-associated fibroblasts",
+    "volume": "20",
+    "author": "Sahai",
+    "year": "2020",
+    "journal-title": "Nat. Rev. Cancer"
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2023.103047_b29",
+    "doi-asserted-by": "crossref",
+    "first-page": "259",
+    "DOI": "10.1093/annonc/mdu450",
+    "article-title": "The evaluation of tumor-infiltrating lymphocytes (TILs) in breast cancer: recommendations by an international TILs working group 2014",
+    "volume": "26",
+    "author": "Salgado",
+    "year": "2015",
+    "journal-title": "Ann. Oncol."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b30",
+    "series-title": "Medical Image Computing and Computer Assisted Intervention\u2013MICCAI 2018: 21st International Conference, Granada, Spain, September 16-20, 2018, Proceedings, Part II 11",
+    "first-page": "265",
+    "article-title": "Cell detection with star-convex polygons",
+    "author": "Schmidt",
+    "year": "2018"
+   },
+   {
+    "issue": "10",
+    "key": "10.1016/j.media.2023.103047_b31",
+    "doi-asserted-by": "crossref",
+    "first-page": "653",
+    "DOI": "10.1038/s41577-021-00534-x",
+    "article-title": "The inflammatory pathogenesis of colorectal cancer",
+    "volume": "21",
+    "author": "Schmitt",
+    "year": "2021",
+    "journal-title": "Nat. Rev. Immunol."
+   },
+   {
+    "issue": "7",
+    "key": "10.1016/j.media.2023.103047_b32",
+    "doi-asserted-by": "crossref",
+    "first-page": "2395",
+    "DOI": "10.1109/TMI.2020.2971006",
+    "article-title": "Context-aware convolutional neural network for grading of colorectal cancer histology images",
+    "volume": "39",
+    "author": "Shaban",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "issue": "4",
+    "key": "10.1016/j.media.2023.103047_b33",
+    "doi-asserted-by": "crossref",
+    "first-page": "599",
+    "DOI": "10.1038/modpathol.2016.198",
+    "article-title": "Morphological characterization of colorectal cancers in the cancer genome atlas reveals distinct morphology\u2013molecular associations: clinical and biological implications",
+    "volume": "30",
+    "author": "Shia",
+    "year": "2017",
+    "journal-title": "Modern Pathol."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b34",
+    "doi-asserted-by": "crossref",
+    "first-page": "489",
+    "DOI": "10.1016/j.media.2016.08.008",
+    "article-title": "Gland segmentation in colon histology images: The glas challenge contest",
+    "volume": "35",
+    "author": "Sirinukunwattana",
+    "year": "2017",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b35",
+    "doi-asserted-by": "crossref",
+    "first-page": "63",
+    "DOI": "10.3389/fonc.2015.00063",
+    "article-title": "Cancer-associated fibroblasts connect metastasis-promoting communication in colorectal cancer",
+    "volume": "5",
+    "author": "Tommelein",
+    "year": "2015",
+    "journal-title": "Front. Oncology"
+   },
+   {
+    "issue": "1380\u20131391",
+    "key": "10.1016/j.media.2023.103047_b36",
+    "first-page": "8",
+    "article-title": "Multi-organ nuclei segmentation and classification challenge 2020",
+    "volume": "39",
+    "author": "Verma",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b37",
+    "doi-asserted-by": "crossref",
+    "first-page": "53",
+    "DOI": "10.3389/fbioe.2019.00053",
+    "article-title": "Methods for segmentation and classification of digital microscopy tissue images",
+    "author": "Vu",
+    "year": "2019",
+    "journal-title": "Front. Bioeng. Biotechnol."
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b38",
+    "series-title": "Machine Learning in Medical Imaging: 13th International Workshop, MLMI 2022, Held in Conjunction with MICCAI 2022, Singapore, September 18, 2022, Proceedings",
+    "first-page": "249",
+    "article-title": "Nuclear segmentation and classification: On color and compression generalization",
+    "author": "Vu",
+    "year": "2022"
+   },
+   {
+    "key": "10.1016/j.media.2023.103047_b39",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.media.2023.102743",
+    "article-title": "Handcrafted histological transformer (H2T): Unsupervised representation of whole slide images",
+    "author": "Vu",
+    "year": "2023",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.media.2023.103047_b40",
+    "doi-asserted-by": "crossref",
+    "first-page": "116",
+    "DOI": "10.1002/cjp2.256",
+    "article-title": "Semantic annotation for computational pathology: Multidisciplinary experience and best practice recommendations",
+    "volume": "8",
+    "author": "Wahab",
+    "year": "2022",
+    "journal-title": "J. Pathol. Clin. Res."
+   },
+   {
+    "issue": "6",
+    "key": "10.1016/j.media.2023.103047_b41",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1371/journal.pone.0233678",
+    "article-title": "Deep learning-based survival prediction for multiple cancer types using histopathology images",
+    "volume": "15",
+    "author": "Wulczyn",
+    "year": "2020",
+    "journal-title": "PLoS One"
+   },
+   {
+    "issue": "3",
+    "key": "10.1016/j.media.2023.103047_b42",
+    "doi-asserted-by": "crossref",
+    "first-page": "603",
+    "DOI": "10.3390/cancers12030603",
+    "article-title": "The application of deep learning in cancer prognosis prediction",
+    "volume": "12",
+    "author": "Zhu",
+    "year": "2020",
+    "journal-title": "Cancers"
+   }
+  ],
+  "container-title": [
+   "Medical Image Analysis"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1361841523003079?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1361841523003079?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     2
+    ]
+   ],
+   "date-time": "2024-06-02T05:09:18Z",
+   "timestamp": 1717304958000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1361841523003079"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2
+    ]
+   ]
+  },
+  "references-count": 42,
+  "alternative-id": [
+   "S1361841523003079"
+  ],
+  "URL": "https://doi.org/10.1016/j.media.2023.103047",
+  "relation": {},
+  "ISSN": [
+   "1361-8415"
+  ],
+  "issn-type": [
+   {
+    "value": "1361-8415",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     2
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Medical Image Analysis",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.media.2023.103047",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "\u00a9 2023 The Author(s). Published by Elsevier B.V.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ],
+  "article-number": "103047"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4389688203",
+  "title": "CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "hybrid",
+   "oa_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1361841523003079-ga1_lrg.jpg",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1016/j.media.2023.103047",
+   "doi": "https://doi.org/10.1016/j.media.2023.103047",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.media.2023.103047",
+   "pdf_url": "https://ars.els-cdn.com/content/image/1-s2.0-S1361841523003079-ga1_lrg.jpg",
+   "source": {
+    "id": "https://openalex.org/S116571295",
+    "display_name": "Medical Image Analysis",
+    "issn_l": "1361-8415",
+    "issn": [
+     "1361-8415",
+     "1361-8423",
+     "1361-8431"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "ccf-c",
+     "cwts-core",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-1",
+     "poland-200",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Medical Image Analysis",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4389688203",
+   "doi": "https://doi.org/10.1016/j.media.2023.103047",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38157647"
+  },
+  "type": "article",
+  "cited_by_count": 62
+ },
+ "europepmc": {
+  "pmid": "38157647",
+  "pmcid": null,
+  "title": "CoNIC Challenge: Pushing the frontiers of nuclear detection, segmentation, classification and counting.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "volume": "92",
+   "journalIssueId": 3695352,
+   "dateOfPublication": "2024 Feb",
+   "monthOfPublication": 2,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Med Image Anal",
+    "title": "Medical image analysis",
+    "essn": "1361-8423",
+    "issn": "1361-8415",
+    "nlmid": "9713490",
+    "isoabbreviation": "Med Image Anal"
+   },
+   "printPublicationDate": "2024-02-01"
+  }
+ }
+}

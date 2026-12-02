@@ -1,0 +1,642 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     17
+    ]
+   ],
+   "date-time": "2026-10-17T13:14:49Z",
+   "timestamp": 1792242889160,
+   "version": "4.4.0"
+  },
+  "reference-count": 42,
+  "publisher": "BMJ",
+  "funder": [
+   {
+    "DOI": "10.13039/100002750",
+    "name": "College of American Pathologists Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "2022 Young Investigator HER2 Research Award, spons"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "2022 Young Investigator HER2 Research Award, spons"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100002750",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "bmj.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "J Clin Pathol"
+  ],
+  "abstract": "<jats:sec><jats:title>Aims</jats:title><jats:p>Metastatic HER2-low breast cancer (HLBC) can be treated by trastuzumab deruxtecan. Assessment of low levels of HER2 protein expression suffers from poor interobserver reproducibility. The aim of the study was to evaluate the interobserver agreement among subspecialised breast pathologists and develop a practical algorithm for assessing HLBC.</jats:p></jats:sec><jats:sec><jats:title>Methods</jats:title><jats:p>Six breast pathologists (4 juniors, 2 seniors) evaluated 106 HER2 immunostained slides with 0/1+expression. Two rounds (R1, R2) of ring study were performed before and after training with a modified Ki-67 algorithm, and concordance was assessed.</jats:p></jats:sec><jats:sec><jats:title>Results</jats:title><jats:p>Agreement with 5% increments increased from substantial to almost perfect (R1: 0.796, R2: 0.804), and remained substantial for three categories (&lt;1%\u2009vs 1%\u201310% vs &gt;10%) (R1: 0.768, R2: 0.764). Seniors and juniors had almost perfect agreement with 5% increments (R1: 0.859 and 0.821, R2: 0.872 and 0.813). For the three categories, agreement remained almost perfect among seniors (R1: 0.837, R2: 0.860) and substantial among juniors (R1: 0.792, R2: 0.768). Binary analysis showed suboptimal agreement, decreasing for both juniors and seniors from substantial (R1: 0.650 and 0.620) to moderate (R2: 0.560 and 0.554) using the 1% cut-off, and increasing from moderate to substantial (R1: 0.478, R2: 0.712) among seniors but remaining moderate (R1: 0.576, R2: 0.465) among juniors using the 10% cut-off. The average scoring time per case was higher (72 vs 92\u2009s).</jats:p></jats:sec><jats:sec><jats:title>Conclusions</jats:title><jats:p>Subspecialised breast pathologists have suboptimal agreement for immunohistochemical evaluation of HLBC using the modified Ki-67 methodology. An urgent need remains for a new assay/algorithm to reliably evaluate HLBC.</jats:p></jats:sec>",
+  "DOI": "10.1136/jcp-2023-209055",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2023-09-15T17:20:21Z",
+   "timestamp": 1694798421000
+  },
+  "page": "jcp-2023-209055",
+  "update-policy": "https://doi.org/10.1136/crossmarkpolicy",
+  "source": "Crossref",
+  "is-referenced-by-count": 10,
+  "title": [
+   "Low interobserver agreement among subspecialised breast pathologists in evaluating HER2-low breast cancer"
+  ],
+  "prefix": "10.1136",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6125-5865",
+    "authenticated-orcid": false,
+    "given": "Gulisa",
+    "family": "Turashvili",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuan",
+    "family": "Gao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Di (Andy)",
+    "family": "Ai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abdulwahab M",
+    "family": "Ewaz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sandra Gjorgova",
+    "family": "Gjeorgjievski",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qun",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thi T A",
+    "family": "Nguyen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chao",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaoxian",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "239",
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     15
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Gampenrieder SP , Rinnerthaler G , Tinchon C , et al . Landscape of HER2-low metastatic breast cancer (MBC): results from the Austrian AGMT_MBC-Registry. Breast Cancer Res 2021;23:112. doi:10.1186/s13058-021-01492-x",
+    "DOI": "10.1186/s13058-021-01492-x"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5858/arpa.2018-0902-SA"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.5858/arpa.2013-0953-SA"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.4",
+    "doi-asserted-by": "crossref",
+    "first-page": "3867",
+    "DOI": "10.1200/JCO.22.02864",
+    "article-title": "Human epidermal growth factor receptor 2 testing in breast cancer: American society of clinical oncology-college of American Pathologists guideline update",
+    "volume": "41",
+    "author": "Wolff",
+    "year": "2023",
+    "journal-title": "JCO"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.5",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJM200103153441101"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.6"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.7",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/OP.21.00172"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1512",
+    "DOI": "10.1016/S1470-2045(17)30604-6",
+    "article-title": "Safety, pharmacokinetics, and antitumour activity of trastuzumab deruxtecan (DS-8201), a HER2-targeting antibody-drug conjugate, in patients with advanced breast and gastric or gastro-oesophageal tumours: a phase 1 dose-escalation study",
+    "volume": "18",
+    "author": "Doi",
+    "year": "2017",
+    "journal-title": "Lancet Oncol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.9",
+    "doi-asserted-by": "crossref",
+    "first-page": "501",
+    "DOI": "10.1007/s40265-020-01281-4",
+    "article-title": "Trastuzumab deruxtecan: first approval",
+    "volume": "80",
+    "author": "Keam",
+    "year": "2020",
+    "journal-title": "Drugs"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.10",
+    "doi-asserted-by": "crossref",
+    "first-page": "297",
+    "DOI": "10.1002/cac2.12387",
+    "article-title": "Resistance to antibody-drug conjugates in breast cancer: mechanisms and solutions",
+    "volume": "43",
+    "author": "Chen",
+    "year": "2023",
+    "journal-title": "Cancer Commun (Lond)"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.11",
+    "unstructured": "Enhertu granted breakthrough therapy designation in the US for patients with HER2-low metastatic breast cancer. 2022. Available: https://www.astrazeneca.com/media-centre/press-releases/2022/enhertu-granted-btd-her2-low-breast-cancer.html"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.12",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa1914510"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.13",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2115022"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.14",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "article-title": "Examination of low ERBB2 protein expression in breast cancer tissue",
+    "volume": "8",
+    "author": "Fernandez",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.15",
+    "doi-asserted-by": "crossref",
+    "first-page": "100009",
+    "DOI": "10.1016/j.modpat.2022.100009",
+    "article-title": "Interobserver variation in the assessment of immunohistochemistry expression levels in HER2-negative breast cancer: can we improve the identification of low levels of HER2 expression by adjusting the criteria? An international interobserver study",
+    "volume": "36",
+    "author": "Baez-Navarro",
+    "year": "2023",
+    "journal-title": "Mod Pathol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.16",
+    "doi-asserted-by": "crossref",
+    "first-page": "437",
+    "DOI": "10.1200/JOP.18.00206",
+    "article-title": "Her2 testing in breast cancer: American society of clinical oncology/college of American pathologists clinical practice guideline focused update summary",
+    "volume": "14",
+    "author": "Wolff",
+    "year": "2018",
+    "journal-title": "J Oncol Pract"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.17",
+    "doi-asserted-by": "crossref",
+    "first-page": "153155",
+    "DOI": "10.1016/j.prp.2020.153155",
+    "article-title": "HER2 immunohistochemistry staining positivity is strongly predictive of tumor response to Neoadjuvant chemotherapy in HER2 positive breast cancer",
+    "volume": "216",
+    "author": "Zhao",
+    "year": "2020",
+    "journal-title": "Pathol Res Pract"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.18",
+    "doi-asserted-by": "crossref",
+    "first-page": "19",
+    "DOI": "10.1016/j.clbc.2019.09.003",
+    "article-title": "Clinicopathologic factors associated with response to neoadjuvant anti-HER2-directed chemotherapy in HER2-positive breast cancer",
+    "volume": "20",
+    "author": "Meisel",
+    "year": "2020",
+    "journal-title": "Clin Breast Cancer"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.19",
+    "doi-asserted-by": "crossref",
+    "first-page": "504",
+    "DOI": "10.1093/ajcp/aqy171",
+    "article-title": "The FDA-approved breast cancer HER2 evaluation kit (Herceptest; Dako) may miss some HER2-positive breast cancers",
+    "volume": "151",
+    "author": "Schneider",
+    "year": "2019",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41573-022-00579-0"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.21",
+    "doi-asserted-by": "crossref",
+    "first-page": "629",
+    "DOI": "10.1001/jamaoncol.2021.6597",
+    "article-title": "Aiming at a tailored cure for ERBB2-positive metastatic breast cancer: a review",
+    "volume": "8",
+    "author": "Tarantino",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Venetis K , Crimini E , Sajjadi E , et al . HER2 low, ultra-low, and novel complementary biomarkers: expanding the spectrum of HER2 positivity in breast cancer. Front Mol Biosci 2022;9:834651. doi:10.3389/fmolb.2022.834651",
+    "DOI": "10.3389/fmolb.2022.834651"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Indini A , Rijavec E , Grossi F . Trastuzumab deruxtecan: changing the destiny of HER2 expressing solid tumors. Int J Mol Sci 2021;22:4774. doi:10.3390/ijms22094774",
+    "DOI": "10.3390/ijms22094774"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.24",
+    "doi-asserted-by": "crossref",
+    "first-page": "1887",
+    "DOI": "10.1200/JCO.19.02318",
+    "article-title": "Antitumor activity and safety of trastuzumab deruxtecan in patients with HER2-low-expressing advanced breast cancer: results from a phase IB study",
+    "volume": "38",
+    "author": "Modi",
+    "year": "2020",
+    "journal-title": "J Clin Oncol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.25",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S1470-2045(19)30328-6"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.26",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Schettini F , Chic N , Bras\u00f3-Maristany F , et al . Clinical, pathological, and PAM50 gene expression features of HER2-low breast cancer. NPJ Breast Cancer 2021;7:1. doi:10.1038/s41523-020-00208-2",
+    "DOI": "10.1038/s41523-020-00208-2"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.27",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.19.02488"
+   },
+   {
+    "issue": "4_Supplement",
+    "key": "2023091510201002000_jcp-2023-209055v1.28",
+    "doi-asserted-by": "crossref",
+    "first-page": "D8",
+    "DOI": "10.1158/1538-7445.SABCS21-PD8-02",
+    "article-title": "Trastuzumab deruxtecan (T-Dxd) for advanced breast cancer patients (ABC), regardless HER2 status: a phase II study with biomarkers analysis (DAISY)",
+    "volume": "82",
+    "author": "Di\u00e9ras",
+    "year": "2022",
+    "journal-title": "Cancer Res"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.29",
+    "first-page": "1177",
+    "article-title": "Prognostic and biologic significance of ERBB2-low expression in early-stage breast cancer",
+    "volume": "8",
+    "author": "Tarantino",
+    "year": "2022",
+    "journal-title": "JAMA Oncol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.30",
+    "doi-asserted-by": "crossref",
+    "first-page": "1151",
+    "DOI": "10.1016/S1470-2045(21)00301-6",
+    "article-title": "Clinical and molecular characteristics of HER2-low-positive breast cancer: pooled analysis of individual patient data from four prospective, neoadjuvant clinical trials",
+    "volume": "22",
+    "author": "Denkert",
+    "year": "2021",
+    "journal-title": "Lancet Oncol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.31",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/jnci/djaa201"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.32",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Palm C , Connolly CE , Masser R , et al . Determining HER2 status by artificial intelligence: an investigation of primary, metastatic, and HER2 low breast tumors. Diagnostics (Basel) 2023;13:168. doi:10.3390/diagnostics13010168",
+    "DOI": "10.3390/diagnostics13010168"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.33",
+    "doi-asserted-by": "crossref",
+    "first-page": "770",
+    "DOI": "10.1111/his.14780",
+    "article-title": "Refining the definition of HER2-low class in invasive breast cancer",
+    "volume": "81",
+    "author": "Atallah",
+    "year": "2022",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.34",
+    "unstructured": "College of American Pathologists . Breast biomarker reporting V1.5.0.1. 2023. Available: https://www.cap.org/protocols-and-guidelines/cancer-reporting-tools/cancer-protocol-templates"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.35",
+    "doi-asserted-by": "crossref",
+    "first-page": "882",
+    "DOI": "10.20517/cdr.2022.29",
+    "article-title": "Improving HER2 testing reproducibility in HER2-low breast cancer",
+    "volume": "5",
+    "author": "Sajjadi",
+    "year": "2022",
+    "journal-title": "Cancer Drug Resist"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.36",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhang H , Moisini I , Ajabnoor RM , et al . Applying the new guidelines of HER2 testing in breast cancer. Curr Oncol Rep 2020;22:51. doi:10.1007/s11912-020-0901-4",
+    "DOI": "10.1007/s11912-020-0901-4"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.37",
+    "doi-asserted-by": "crossref",
+    "first-page": "328",
+    "DOI": "10.1093/ajcp/aqab117",
+    "article-title": "HER2-low breast cancers",
+    "volume": "157",
+    "author": "Zhang",
+    "year": "2022",
+    "journal-title": "Am J Clin Pathol"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Sapino A , Goia M , Recupero D , et al . Current challenges for HER2 testing in diagnostic pathology: state of the art and controversial issues. Front Oncol 2013;3:129. doi:10.3389/fonc.2013.00129",
+    "DOI": "10.3389/fonc.2013.00129"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.39",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1111/j.1365-2559.2011.04034.x"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.40",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Angerilli V , Galuppini F , Pagni F , et al . The role of the pathologist in the next-generation era of tumor molecular characterization. Diagnostics (Basel) 2021;11:339. doi:10.3390/diagnostics11020339",
+    "DOI": "10.3390/diagnostics11020339"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.41",
+    "doi-asserted-by": "crossref",
+    "first-page": "775",
+    "DOI": "10.1016/j.jmoldx.2022.04.002",
+    "article-title": "Discordance between immunohistochemistry and ERB-B2 receptor tyrosine kinase 2 mRNA to determine human epidermal growth factor receptor 2 low status for breast cancer",
+    "volume": "24",
+    "author": "Xu",
+    "year": "2022",
+    "journal-title": "J Mol Diagn"
+   },
+   {
+    "key": "2023091510201002000_jcp-2023-209055v1.42",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Scott M , Vandenberghe ME , Scorer P , et al . Prevalence of HER2 low in breast cancer subtypes using the VENTANA anti-HER2/neu (4B5) assay. JCO 2021;39.(15_suppl) doi:10.1200/JCO.2021.39.15_suppl.1021",
+    "DOI": "10.1200/JCO.2021.39.15_suppl.1021"
+   }
+  ],
+  "container-title": [
+   "Journal of Clinical Pathology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://syndication.highwire.org/content/doi/10.1136/jcp-2023-209055",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2023-09-15T17:20:44Z",
+   "timestamp": 1694798444000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://jcp.bmj.com/lookup/doi/10.1136/jcp-2023-209055"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     15
+    ]
+   ]
+  },
+  "references-count": 42,
+  "alternative-id": [
+   "10.1136/jcp-2023-209055"
+  ],
+  "URL": "https://doi.org/10.1136/jcp-2023-209055",
+  "relation": {},
+  "ISSN": [
+   "0021-9746",
+   "1472-4146"
+  ],
+  "issn-type": [
+   {
+    "value": "0021-9746",
+    "type": "print"
+   },
+   {
+    "value": "1472-4146",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     15
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4386767586",
+  "title": "Low interobserver agreement among subspecialised breast pathologists in evaluating HER2-low breast cancer",
+  "publication_year": 2023,
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": null,
+  "ids": {
+   "openalex": "https://openalex.org/W4386767586",
+   "doi": "https://doi.org/10.1136/jcp-2023-209055",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37714693"
+  },
+  "type": "article",
+  "cited_by_count": 16
+ },
+ "europepmc": {
+  "pmid": "37714693",
+  "pmcid": null,
+  "title": "Low interobserver agreement among subspecialised breast pathologists in evaluating HER2-low breast cancer.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "12",
+   "volume": "77",
+   "journalIssueId": 3859828,
+   "dateOfPublication": "2024 Nov",
+   "monthOfPublication": 11,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "J Clin Pathol",
+    "title": "Journal of clinical pathology",
+    "essn": "1472-4146",
+    "issn": "0021-9746",
+    "isoabbreviation": "J Clin Pathol",
+    "nlmid": "0376601"
+   },
+   "printPublicationDate": "2024-11-01"
+  }
+ }
+}

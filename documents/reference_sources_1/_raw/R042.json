@@ -1,0 +1,755 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T19:50:21Z",
+   "timestamp": 1792785021667,
+   "version": "4.5.0"
+  },
+  "reference-count": 18,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       27
+      ]
+     ],
+     "date-time": "2024-05-27T00:00:00Z",
+     "timestamp": 1716768000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       5,
+       27
+      ]
+     ],
+     "date-time": "2024-05-27T00:00:00Z",
+     "timestamp": 1716768000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "name": "AstraZeneca"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Many targeted cancer therapies rely on biomarkers assessed by scoring of immunohistochemically (IHC)-stained tissue, which is subjective, semiquantitative, and does not account for expression heterogeneity. We describe an image analysis-based method for quantitative continuous scoring (QCS) of digital whole-slide images acquired from baseline human epidermal growth factor receptor 2 (HER2) IHC-stained breast cancer tissue. Candidate signatures for patient stratification using QCS of HER2 expression on subcellular compartments were identified, addressing the spatial distribution of tumor cells and tumor-infiltrating lymphocytes. Using data from trastuzumab deruxtecan-treated patients with HER2-positive and HER2-negative breast cancer from a phase 1 study (NCT02564900; DS8201-A-J101; N = 151), QCS-based patient stratification showed longer progression-free survival (14.8 vs 8.6 months) with higher prevalence of patient selection (76.4 vs 56.9%) and a better cross-validated log-rank\n                    <jats:italic>p</jats:italic>\n                    value (0.026 vs 0.26) than manual scoring based on the American Society of Clinical Oncology / College of American Pathologists guidelines. QCS-based features enriched the HER2-negative subgroup by correctly predicting 20 of 26 responders.\n                  </jats:p>",
+  "DOI": "10.1038/s41598-024-61957-9",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     27
+    ]
+   ],
+   "date-time": "2024-05-27T11:02:40Z",
+   "timestamp": 1716807760000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 53,
+  "title": [
+   "HER2 quantitative continuous scoring for accurate patient selection in HER2 negative trastuzumab deruxtecan treated breast cancer"
+  ],
+  "prefix": "10.1038",
+  "volume": "14",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-5079-6997",
+    "authenticated-orcid": false,
+    "given": "Ansh",
+    "family": "Kapil",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Spitzm\u00fcller",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nicolas",
+    "family": "Brieu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Susanne",
+    "family": "Haneder",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anatoliy",
+    "family": "Shumilov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Armin",
+    "family": "Meier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fabiola",
+    "family": "Cecchi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alice",
+    "family": "Barkell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nathalie",
+    "family": "Harder",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Katrin",
+    "family": "Mittermaier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ana",
+    "family": "Hidalgo-Sastre",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Regina",
+    "family": "Alleze",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Markus",
+    "family": "Schick",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "G\u00fcnter",
+    "family": "Schmidt",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hadassah",
+    "family": "Sade",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zenta",
+    "family": "Tsuchihashi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fumitaka",
+    "family": "Suto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mark",
+    "family": "Gustavson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "J. Carl",
+    "family": "Barrett",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Danielle",
+    "family": "Carroll",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     27
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "61957_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "123",
+    "DOI": "10.1016/j.canlet.2005.01.041",
+    "volume": "232",
+    "author": "R Nahta",
+    "year": "2006",
+    "unstructured": "Nahta, R. & Esteva, F. J. Herceptin: Mechanisms of action and resistance. Cancer Lett. 232, 123\u2013138 (2006).",
+    "journal-title": "Cancer Lett."
+   },
+   {
+    "key": "61957_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "1364",
+    "DOI": "10.5858/arpa.2018-0902-SA",
+    "volume": "142",
+    "author": "AC Wolff",
+    "year": "2018",
+    "unstructured": "Wolff, A. C. et al. Human epidermal growth factor receptor 2 testing in breast cancer: American Society of Clinical Oncology/College of American Pathologists clinical practice guideline focused update. Arch. Pathol. Lab. Med. 142, 1364\u20131382 (2018).",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "61957_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "689",
+    "DOI": "10.1016/S1470-2045(14)70178-0",
+    "volume": "15",
+    "author": "IE Krop",
+    "year": "2014",
+    "unstructured": "Krop, I. E. et al. Trastuzumab emtansine versus treatment of physician\u2019s choice for pretreated HER2-positive advanced breast cancer (TH3RESA): A randomised, open-label, phase 3 trial. Lancet Oncol. 15, 689\u2013699 (2014).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "61957_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "635",
+    "DOI": "10.1208/s12248-016-9892-3",
+    "volume": "18",
+    "author": "KF Maass",
+    "year": "2016",
+    "unstructured": "Maass, K. F., Kulkarni, C., Betts, A. M. & Wittrup, K. D. Determination of cellular processing rates for a trastuzumab-maytansinoid antibody-drug conjugate (ADC) highlights key parameters for ADC design. AAPS J. 18, 635\u2013646 (2016).",
+    "journal-title": "AAPS J."
+   },
+   {
+    "key": "61957_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "3214",
+    "DOI": "10.1158/0008-5472.CAN-05-3973",
+    "volume": "66",
+    "author": "YV Kovtun",
+    "year": "2006",
+    "unstructured": "Kovtun, Y. V. et al. Antibody-drug conjugates designed to eradicate tumors with homogeneous and heterogeneous expression of the target antigen. Cancer Res. 66, 3214\u20133221 (2006).",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "61957_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "610",
+    "DOI": "10.1056/NEJMoa1914510",
+    "volume": "382",
+    "author": "S Modi",
+    "year": "2020",
+    "unstructured": "Modi, S. et al. Trastuzumab deruxtecan in previously treated HER2-positive breast cancer. N. Engl. J. Med. 382, 610\u2013621 (2020).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "61957_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "1143",
+    "DOI": "10.1056/NEJMoa2115022",
+    "volume": "386",
+    "author": "J Cort\u00e9s",
+    "year": "2022",
+    "unstructured": "Cort\u00e9s, J. et al. Trastuzumab deruxtecan versus trastuzumab emtansine for breast cancer. N. Engl. J. Med. 386, 1143\u20131154 (2022).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "61957_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "816",
+    "DOI": "10.1016/S1470-2045(19)30097-X",
+    "volume": "20",
+    "author": "K Tamura",
+    "year": "2019",
+    "unstructured": "Tamura, K. et al. Trastuzumab deruxtecan (DS-8201a) in patients with advanced HER2-positive breast cancer previously treated with trastuzumab emtansine: A dose-expansion, phase 1 study. Lancet Oncol. 20, 816\u2013826 (2019).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "61957_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "1887",
+    "DOI": "10.1200/JCO.19.02318",
+    "volume": "38",
+    "author": "S Modi",
+    "year": "2020",
+    "unstructured": "Modi, S. et al. Antitumor activity and safety of trastuzumab deruxtecan in patients with HER2-low\u2013expressing advanced breast cancer: Results from a phase Ib study. J. Clin. Oncol. 38, 1887\u20131896 (2020).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "issue": "15 suppl",
+    "key": "61957_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "2501",
+    "DOI": "10.1200/JCO.2018.36.15_suppl.2501",
+    "volume": "36",
+    "author": "H Iwata",
+    "year": "2018",
+    "unstructured": "Iwata, H. et al. Trastuzumab deruxtecan (DS-8201a) in subjects with HER2-expressing solid tumors: long-term results of a large phase 1 study with multiple expansion cohorts. J. Clin. Oncol. 36(15 suppl), 2501 (2018).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "61957_CR11",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1136/jitc-2021-SITC2021.365",
+    "author": "G Schmidt",
+    "year": "2021",
+    "unstructured": "Schmidt, G. et al. Computational pathology delivers objective and quantitative PD-L1 expression analysis for enrichment of responders to durvalumab in non-small cell lung cancer (NSCLC). J. Immunother. Cancer https://doi.org/10.1136/jitc-2021-SITC2021.365 (2021).",
+    "journal-title": "J. Immunother. Cancer"
+   },
+   {
+    "key": "61957_CR12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Gkioxari, G., Doll\u00e1r, P. & Girshick, R. Mask R-CNN. In Proc. of the IEEE International Conference on Computer Vision, 2961\u20132969 (2017).",
+    "DOI": "10.1109/ICCV.2017.322"
+   },
+   {
+    "key": "61957_CR13",
+    "first-page": "234",
+    "volume": "9351",
+    "author": "O Ronneberger",
+    "year": "2015",
+    "unstructured": "Ronneberger, O. et al. U-net: convolutional networks for biomedical image segmentation. Int. Conf. Med. Image Comput. Comput.-Assist. Interv. 9351, 234\u2013241 (2015).",
+    "journal-title": "Int. Conf. Med. Image Comput. Comput.-Assist. Interv."
+   },
+   {
+    "key": "61957_CR14",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Delving deep into rectifiers: surpassing human-level performance on ImageNet classification. In Proc. of the IEEE International Conference on Computer Vision, 1026\u20131034 (2015).",
+    "DOI": "10.1109/ICCV.2015.123"
+   },
+   {
+    "key": "61957_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "275",
+    "DOI": "10.1002/(SICI)1097-0320(20000401)39:4<275::AID-CYTO5>3.0.CO;2-8",
+    "volume": "39",
+    "author": "JA Van der Laak",
+    "year": "2000",
+    "unstructured": "Van der Laak, J. A., Pahlplatz, M. M., Hanselaar, A. G. & de Wilde, P. C. Hue-saturation-density (HSD) model for stain recognition in digital images from transmitted light microscopy. Cytometry 39, 275\u2013284 (2000).",
+    "journal-title": "Cytometry"
+   },
+   {
+    "key": "61957_CR16",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1538-7445.SABCS22-P2-09-03",
+    "author": "J Drago",
+    "year": "2023",
+    "unstructured": "Drago, J. et al. Quantification of HER2 expression and spatial biology using computational pathology: A cross-assay validation study in breast cancer. Cancer Res. https://doi.org/10.1158/1538-7445.SABCS22-P2-09-03 (2023).",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "61957_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "5097",
+    "DOI": "10.1158/1078-0432.CCR-15-2822",
+    "volume": "22",
+    "author": "Y Ogitani",
+    "year": "2016",
+    "unstructured": "Ogitani, Y. et al. DS-8201a, a novel HER2-targeting ADC with a novel DNA topoisomerase I inhibitor, demonstrates a promising antitumor efficacy with differentiation from T-DM1. Clin. Cancer Res. 22, 5097\u20135108 (2016).",
+    "journal-title": "Clin. Cancer Res."
+   },
+   {
+    "key": "61957_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "203",
+    "DOI": "10.1093/bib/bbr001",
+    "volume": "12",
+    "author": "RM Simon",
+    "year": "2011",
+    "unstructured": "Simon, R. M., Subramanian, J., Li, M.-C. & Menezes, S. Using cross-validation to evaluate predictive accuracy of survival risk classifiers based on high-dimensional data. Brief. Bioinform. 12, 203\u2013214 (2011).",
+    "journal-title": "Brief. Bioinform."
+   }
+  ],
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-61957-9.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-61957-9",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-61957-9.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     27
+    ]
+   ],
+   "date-time": "2024-05-27T11:07:48Z",
+   "timestamp": 1716808068000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-024-61957-9"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     27
+    ]
+   ]
+  },
+  "references-count": 18,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "61957"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-024-61957-9",
+  "relation": {},
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     27
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "11 December 2023",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "12 May 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "27 May 2024",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare the following competing interests: all authors were full-time employees of AstraZeneca Oncology R&D/Daiichi Sankyo Inc. at the time of their contributions to this work and received non-financial support (assistance with manuscript preparation) from Articulate Science and Helios Medical Communications. Additional disclosures are as follows: A.K. reports travel fees from AstraZeneca; pending patents; and ownership of AstraZeneca stock or stock options. A.Sp. and N.B. report pending patents. S.H reports travel fees from AstraZeneca and ownership of Daiichi Sankyo stock or stock options. A.Sh., A.M., K.M., N.H., R.A. and M.S. reports travel fees from AstraZeneca. F.C., A.B., and A.H.S. report ownership of AstraZeneca stock or stock options. G.S. reports pending patents, and ownership of AstraZeneca and Merck KGAA stock or stock options. H.S. and M.G. reports travel fees from AstraZeneca and ownership of AstraZeneca stock or stock options. Z.T. and F.S. report ownership of Daiichi Sankyo, Inc. stock or stock options. J.C.B. reports consulting fees from Corista and ownership of Daiichi Sankyo, Inc. stock or stock options. D.C. reports travel fees from AstraZeneca; pending patents; participation in data safety monitoring advisory boards for AstraZeneca; and ownership of AstraZeneca stock or stock options.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "12129"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4399042410",
+  "title": "HER2 quantitative continuous scoring for accurate patient selection in HER2 negative trastuzumab deruxtecan treated breast cancer",
+  "publication_year": 2024,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1038/s41598-024-61957-9",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41598-024-61957-9",
+   "doi": "https://doi.org/10.1038/s41598-024-61957-9",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41598-024-61957-9",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S196734849",
+    "display_name": "Scientific Reports",
+    "issn_l": "2045-2322",
+    "issn": [
+     "2045-2322"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Reports",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4399042410",
+   "doi": "https://doi.org/10.1038/s41598-024-61957-9",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/38802399"
+  },
+  "type": "article",
+  "cited_by_count": 50
+ },
+ "europepmc": {
+  "pmid": "38802399",
+  "pmcid": "PMC11130140",
+  "title": "HER2 quantitative continuous scoring for accurate patient selection in HER2 negative trastuzumab deruxtecan treated breast cancer.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2024",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "14",
+   "journalIssueId": 3763648,
+   "dateOfPublication": "2024 May",
+   "monthOfPublication": 5,
+   "yearOfPublication": 2024,
+   "journal": {
+    "medlineAbbreviation": "Sci Rep",
+    "title": "Scientific reports",
+    "essn": "2045-2322",
+    "issn": "2045-2322",
+    "nlmid": "101563288",
+    "isoabbreviation": "Sci Rep"
+   },
+   "printPublicationDate": "2024-05-01"
+  }
+ }
+}

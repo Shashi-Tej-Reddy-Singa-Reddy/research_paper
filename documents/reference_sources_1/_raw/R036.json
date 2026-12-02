@@ -1,0 +1,650 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T20:59:36Z",
+   "timestamp": 1792789176530,
+   "version": "4.5.0"
+  },
+  "reference-count": 34,
+  "publisher": "MDPI AG",
+  "issue": "17",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       8,
+       23
+      ]
+     ],
+     "date-time": "2025-08-23T00:00:00Z",
+     "timestamp": 1755907200000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Quanta Medical Technology Foundation (QMTF)"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Diagnostics"
+  ],
+  "abstract": "<jats:p>Background/Objectives: Human epidermal growth factor 2 (HER2) scoring is critical for modern breast cancer therapies, especially with emerging indications of antibody\u2013drug conjugates for HER2-low tumors. However, inter-observer agreement remains limited in borderline cases. Automatic artificial intelligence-based scoring has the potential to improve diagnostic consistency and scalability. This study aimed to develop two transformer-based models for HER2 scoring of breast cancer whole-slide images (WSIs) and compare their performance. Methods: We adapted a large-scale foundation model (Virchow) and a lightweight model (TinyViT). Both were trained using patch-level annotations and integrated into a WSI scoring pipeline. Performance was evaluated on a clinical test set (n = 66), including clinical decision tasks and inference efficiency. Results: Both models achieved substantial agreement with pathologist reports (linear weighted kappa: 0.860 for Virchow, 0.825 for TinyViT). Virchow showed slightly higher WSI-level accuracy than TinyViT, whereas TinyViT reduced inference times by 60%. In three binary clinical tasks, both models demonstrated a diagnostic performance comparable to pathologists, particularly in identifying HER2-low tumors for antibody\u2013drug conjugate (ADC) therapy. A continuous scoring framework demonstrated a strong correlation between the two models (Pearson\u2019s r = 0.995) and aligned with human assessments. Conclusions: Both transformer-based artificial intelligence models achieved human-level accuracy for automated HER2 scoring with interpretable outputs. While the foundation model offers marginally higher accuracy, the lightweight model provides practical advantages for clinical deployment. In addition, continuous scoring may provide a more granular HER2 quantification, especially in borderline cases. This could support a new interpretive paradigm for HER2 assessment aligned with the evolving indications of ADC.</jats:p>",
+  "DOI": "10.3390/diagnostics15172131",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     25
+    ]
+   ],
+   "date-time": "2025-08-25T00:09:32Z",
+   "timestamp": 1756080572000
+  },
+  "page": "2131",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+   "Transformer-Based HER2 Scoring in Breast Cancer: Comparative Performance of a Foundation and a Lightweight Model"
+  ],
+  "prefix": "10.3390",
+  "volume": "15",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-2630-0397",
+    "authenticated-orcid": false,
+    "given": "Yeh-Han",
+    "family": "Wang",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Anatomical Pathology, Fu Jen Catholic University Hospital, Fu Jen Catholic University, New Taipei City 24352, Taiwan"
+     },
+     {
+      "name": "School of Medicine, College of Medicine, Fu Jen Catholic University, New Taipei City 24205, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Min-Hsiang",
+    "family": "Chang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Li Jen Pathology Clinic, Taipei 11469, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hsin-Hsiu",
+    "family": "Tsai",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "AI Lab., Quanta Computer Inc., Taoyuan City 33377, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chun-Jui",
+    "family": "Chien",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "AI Lab., Quanta Computer Inc., Taoyuan City 33377, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jian-Chiao",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "AI Lab., Quanta Computer Inc., Taoyuan City 33377, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     23
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "article-title": "Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer",
+    "volume": "387",
+    "author": "Modi",
+    "year": "2022",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "920",
+    "DOI": "10.1111/his.15273",
+    "article-title": "Quantitative comparison of immunohistochemical HER2-low detection in an interlaboratory study",
+    "volume": "85",
+    "author": "Hempenius",
+    "year": "2024",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Bornstein-Quevedo, L., de Anda-Gonz\u00e1lez, J., Lara-Torres, C.O., Flores-Guti\u00e9rrez, J.P., Dorantes-Heredia, R., Bautista-Pi\u00f1a, V., Zaragoza-Vargas, P., Alcaraz-Wong, A., Soto-Sa\u00f1udo, A.K., and Mendoza-Ram\u00edrez, S. (2024). Navigating HER2-low testing in invasive breast cancer: Update recommendations for pathologists. J. Pers. Med., 14.",
+    "DOI": "10.3390/jpm14050467"
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "first-page": "100009",
+    "DOI": "10.1016/j.modpat.2022.100009",
+    "article-title": "Interobserver variation in the assessment of immunohistochemistry expression levels in HER2-negative breast cancer: Can we improve the identification of low levels of HER2 expression by adjusting the criteria? An international interobserver study",
+    "volume": "36",
+    "author": "Nawawi",
+    "year": "2023",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Franchina, M., Pizzimenti, C., Fiorentino, V., Martini, M., Ricciardi, G.R.R., Silvestris, N., Ieni, A., and Tuccari, G. (2023). Low and ultra-low HER2 in human breast cancer: An effort to define new neoplastic subtypes. Int. J. Mol. Sci., 24.",
+    "DOI": "10.20944/preprints202306.1670.v1"
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "102261",
+    "DOI": "10.1016/j.compmedimag.2023.102261",
+    "article-title": "Interpretable HER2 scoring by evaluating clinical guidelines through a weakly supervised, constrained deep learning approach",
+    "volume": "108",
+    "author": "Pham",
+    "year": "2023",
+    "journal-title": "Comput. Med. Imaging Graph."
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "first-page": "104134",
+    "DOI": "10.1016/j.labinv.2025.104134",
+    "article-title": "Systematic analysis of factors affecting human epidermal growth factor receptor 2 interpretation consistency: Staining protocols, artificial intelligence-based image standardization, and classification criteria",
+    "volume": "105",
+    "author": "Jiang",
+    "year": "2025",
+    "journal-title": "Lab. Invest."
+   },
+   {
+    "key": "ref_8",
+    "doi-asserted-by": "crossref",
+    "first-page": "35",
+    "DOI": "10.1186/s13000-025-01624-3",
+    "article-title": "Accuracy of human epidermal growth factor receptor 2 (HER2) immunohistochemistry scoring by pathologists in breast cancer, including the HER2-low cutoff: HER2 IHC scoring concordance in breast cancer",
+    "volume": "20",
+    "author": "Vandenberghe",
+    "year": "2025",
+    "journal-title": "Diagn. Pathol."
+   },
+   {
+    "key": "ref_9",
+    "doi-asserted-by": "crossref",
+    "first-page": "100693",
+    "DOI": "10.1016/j.modpat.2024.100693",
+    "article-title": "Independent validation of a HER2-low focused immunohistochemistry scoring system for enhanced pathologist precision and consistency",
+    "volume": "38",
+    "author": "Farshid",
+    "year": "2025",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "ref_10",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Shaaban, A.M., Kaur, T., and Provenzano, E. (2025). HER2-low breast cancer-current knowledge and future directions. Medicina, 61.",
+    "DOI": "10.3390/medicina61040644"
+   },
+   {
+    "key": "ref_11",
+    "doi-asserted-by": "crossref",
+    "first-page": "431",
+    "DOI": "10.5858/arpa.2024-0052-OA",
+    "article-title": "Global study on the accuracy of human epidermal growth factor receptor 2-low diagnosis in breast cancer",
+    "volume": "149",
+    "author": "Penner",
+    "year": "2025",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "first-page": "104127",
+    "DOI": "10.1016/j.esmoop.2024.104127",
+    "article-title": "Interobserver consistency and diagnostic challenges in HER2-ultralow breast cancer: A multicenter study",
+    "volume": "10",
+    "author": "Wu",
+    "year": "2025",
+    "journal-title": "ESMO Open"
+   },
+   {
+    "key": "ref_13",
+    "doi-asserted-by": "crossref",
+    "first-page": "164",
+    "DOI": "10.1016/j.compbiomed.2019.05.020",
+    "article-title": "Automated segmentation of cell membranes to evaluate HER2 status in whole slide images using a modified deep learning network",
+    "volume": "110",
+    "author": "Khameneh",
+    "year": "2019",
+    "journal-title": "Comput. Biol. Med."
+   },
+   {
+    "key": "ref_14",
+    "doi-asserted-by": "crossref",
+    "first-page": "668",
+    "DOI": "10.1097/PAI.0000000000001079",
+    "article-title": "Using deep learning to predict final HER2 status in invasive breast cancers that are equivocal (2+) by immunohistochemistry",
+    "volume": "30",
+    "author": "Rasmussen",
+    "year": "2022",
+    "journal-title": "Appl. Immunohistochem. Mol. Morphol."
+   },
+   {
+    "key": "ref_15",
+    "doi-asserted-by": "crossref",
+    "first-page": "116471",
+    "DOI": "10.1016/j.eswa.2021.116471",
+    "article-title": "Deep learning-based instance segmentation for the precise automated quantification of digital breast cancer immunohistochemistry images",
+    "volume": "193",
+    "year": "2022",
+    "journal-title": "Expert Syst. Appl."
+   },
+   {
+    "key": "ref_16",
+    "unstructured": "Jha, S.K., Mishra, P., Mathur, S., Singh, G., Kumar, R., Aatre, K., and Rengarajan, S. (2024). Development and validation of fully automatic deep learning-based algorithms for immunohistochemistry reporting of invasive breast ductal carcinoma. arXiv."
+   },
+   {
+    "key": "ref_17",
+    "unstructured": "Abdulsadig, R.S., Williams, B.M., and Burlutskiy, N. (2024). Leveraging transfer learning and multiple instance learning for HER2 automatic scoring of H&E whole slide images. arXiv."
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "first-page": "0048",
+    "DOI": "10.34133/bmef.0048",
+    "article-title": "Automated HER2 scoring in breast cancer images using deep learning and pyramid sampling",
+    "volume": "5",
+    "author": "Selcuk",
+    "year": "2024",
+    "journal-title": "BME Front."
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Shamshoian, J., Shanis, Z., Cabeen, R., Yu, L., Chakraborty, S., Thibault, M., Martin, B., Pagidela, H., Juyal, D., and Javed, S.A. (2025). Impact of a machine learning-powered algorithm on pathologist HER2 IHC scoring in breast cancer. medRxiv.",
+    "DOI": "10.1101/2025.02.04.25321335"
+   },
+   {
+    "key": "ref_20",
+    "doi-asserted-by": "crossref",
+    "first-page": "155472",
+    "DOI": "10.1016/j.prp.2024.155472",
+    "article-title": "Artificial intelligence for assisted HER2 immunohistochemistry evaluation of breast cancer: A systematic review and meta-analysis",
+    "volume": "260",
+    "author": "Wu",
+    "year": "2024",
+    "journal-title": "Pathol. Res. Pract."
+   },
+   {
+    "key": "ref_21",
+    "doi-asserted-by": "crossref",
+    "first-page": "e13029",
+    "DOI": "10.1200/JCO.2024.42.16_suppl.e13029",
+    "article-title": "Evaluation of AI-assisted HER2 scoring in breast carcinoma-stained whole-slide images",
+    "volume": "42",
+    "author": "Thomas",
+    "year": "2024",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "ref_22",
+    "doi-asserted-by": "crossref",
+    "first-page": "e2400353",
+    "DOI": "10.1200/PO.24.00353",
+    "article-title": "Fully automated artificial intelligence solution for human epidermal growth factor receptor 2 immunohistochemistry scoring in breast cancer: A multireader study",
+    "volume": "8",
+    "author": "Krishnamurthy",
+    "year": "2024",
+    "journal-title": "JCO Precis. Oncol."
+   },
+   {
+    "key": "ref_23",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Avidan, S., Brostow, G., Ciss\u00e9, M., Farinella, G.M., and Hassner, T. (2022). TinyViT: Fast pretraining distillation for small vision transformers. Computer Vision\u2014ECCV 2022, Springer Nature.",
+    "DOI": "10.1007/978-3-031-20068-7"
+   },
+   {
+    "key": "ref_24",
+    "first-page": "5034",
+    "article-title": "PathAsst: A generative foundation AI assistant towards artificial general intelligence of pathologyProc",
+    "volume": "38",
+    "author": "Sun",
+    "year": "2024",
+    "journal-title": "AAAI Conf. Artif. Intel."
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "863",
+    "DOI": "10.1038/s41591-024-02856-4",
+    "article-title": "A visual-language foundation model for computational pathology",
+    "volume": "30",
+    "author": "Lu",
+    "year": "2024",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "ref_26",
+    "doi-asserted-by": "crossref",
+    "first-page": "2924",
+    "DOI": "10.1038/s41591-024-03141-0",
+    "article-title": "A foundation model for clinical-grade computational pathology and rare cancers detection",
+    "volume": "30",
+    "author": "Vorontsov",
+    "year": "2024",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "ref_27",
+    "doi-asserted-by": "crossref",
+    "first-page": "121",
+    "DOI": "10.31662/jmaj.2024-0206",
+    "article-title": "Pathology foundation models",
+    "volume": "8",
+    "author": "Ochi",
+    "year": "2025",
+    "journal-title": "JMA J."
+   },
+   {
+    "key": "ref_28",
+    "first-page": "729",
+    "article-title": "Consecutive cytokeratin immunochemistry-supervised algorithm for predicting tumor areas in Ki67 breast cancer images",
+    "volume": "94",
+    "author": "Wu",
+    "year": "2024",
+    "journal-title": "Hum. Biol."
+   },
+   {
+    "key": "ref_29",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Che, Y., Ren, F., Zhang, X., Cui, L., Wu, H., and Zhao, Z. (2023). Immunohistochemical HER2 recognition and analysis of breast cancer based on deep learning. Diagnostics, 13.",
+    "DOI": "10.3390/diagnostics13020263"
+   },
+   {
+    "key": "ref_30",
+    "doi-asserted-by": "crossref",
+    "first-page": "2026",
+    "DOI": "10.1158/2159-8290.CD-22-0703",
+    "article-title": "Navigating the HER2-low paradigm in breast oncology: New standards, future horizons",
+    "volume": "12",
+    "author": "Tarantino",
+    "year": "2022",
+    "journal-title": "Cancer Discov."
+   },
+   {
+    "key": "ref_31",
+    "doi-asserted-by": "crossref",
+    "first-page": "100435",
+    "DOI": "10.1016/j.jpi.2025.100435",
+    "article-title": "Fully automatic HER2 tissue segmentation for interpretable HER2 scoring",
+    "volume": "17",
+    "author": "Steenpass",
+    "year": "2025",
+    "journal-title": "J. Pathol. Inform."
+   },
+   {
+    "key": "ref_32",
+    "doi-asserted-by": "crossref",
+    "first-page": "PD6-01",
+    "DOI": "10.1158/1538-7445.SABCS20-PD6-01",
+    "article-title": "Abstract PD6-01: Novel approach to HER2 quantification: Digital pathology coupled with AI-based image and data analysis delivers objective and quantitative HER2 expression analysis for enrichment of responders to trastuzumab deruxtecan (T-DXd; DS-8201), specifically in HER2-low patients",
+    "volume": "81",
+    "author": "Gustavson",
+    "year": "2021",
+    "journal-title": "Cancer Res."
+   },
+   {
+    "key": "ref_33",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Pedraza, A., Gonzalez, L., Deniz, O., and Bueno, G. (2024). Deep Neural Networks for HER2 Grading of Whole Slide Images with Subclasses Levels. Algorithms, 17.",
+    "DOI": "10.3390/a17030097"
+   },
+   {
+    "key": "ref_34",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Wang, J., Zhu, X., Chen, K., Hao, L., and Liu, Y. (2023). HAHNet: A convolutional neural network for HER2 status classification of breast cancer. BMC Bioinform., 24.",
+    "DOI": "10.1186/s12859-023-05474-y"
+   }
+  ],
+  "container-title": [
+   "Diagnostics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2075-4418/15/17/2131/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     9
+    ]
+   ],
+   "date-time": "2025-10-09T18:34:47Z",
+   "timestamp": 1760034887000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/2075-4418/15/17/2131"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     23
+    ]
+   ]
+  },
+  "references-count": 34,
+  "journal-issue": {
+   "issue": "17",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      9
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "diagnostics15172131"
+  ],
+  "URL": "https://doi.org/10.3390/diagnostics15172131",
+  "relation": {},
+  "ISSN": [
+   "2075-4418"
+  ],
+  "issn-type": [
+   {
+    "value": "2075-4418",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     23
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4413480405",
+  "title": "Transformer-Based HER2 Scoring in Breast Cancer: Comparative Performance of a Foundation and a Lightweight Model",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2075-4418/15/17/2131/pdf?version=1755941410",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.3390/diagnostics15172131",
+   "doi": "https://doi.org/10.3390/diagnostics15172131",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/diagnostics15172131",
+   "pdf_url": "https://www.mdpi.com/2075-4418/15/17/2131/pdf?version=1755941410",
+   "source": {
+    "id": "https://openalex.org/S4210172076",
+    "display_name": "Diagnostics",
+    "issn_l": "2075-4418",
+    "issn": [
+     "2075-4418"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Diagnostics",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4413480405",
+   "doi": "https://doi.org/10.3390/diagnostics15172131",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40941619"
+  },
+  "type": "article",
+  "cited_by_count": 3
+ },
+ "europepmc": {
+  "pmid": "40941619",
+  "pmcid": "PMC12428388",
+  "title": "Transformer-Based &lt;i&gt;HER2&lt;/i&gt; Scoring in Breast Cancer: Comparative Performance of a Foundation and a Lightweight Model.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "17",
+   "volume": "15",
+   "journalIssueId": 4016409,
+   "dateOfPublication": "2025 Aug",
+   "monthOfPublication": 8,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Diagnostics (Basel)",
+    "title": "Diagnostics (Basel, Switzerland)",
+    "essn": "2075-4418",
+    "issn": "2075-4418",
+    "isoabbreviation": "Diagnostics (Basel)",
+    "nlmid": "101658402"
+   },
+   "printPublicationDate": "2025-08-01"
+  }
+ }
+}

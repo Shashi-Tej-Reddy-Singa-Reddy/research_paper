@@ -1,0 +1,592 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:05Z",
+   "timestamp": 1791220445568,
+   "version": "4.1.0"
+  },
+  "reference-count": 0,
+  "publisher": "Archives of Pathology and Laboratory Medicine",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     5
+    ]
+   ]
+  },
+  "abstract": "<jats:sec>\n                    <jats:title>Context.\u2014</jats:title>\n                    <jats:p>Advances in computer vision have fueled the development of artificial intelligence (AI)\u2013based algorithms for pathology. AI-assisted approaches may streamline the diagnostic workflow and reduce variability.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Objective.\u2014</jats:title>\n                    <jats:p>To assess the impact of an AI-assist model for human epidermal growth factor receptor 2 (HER2) scoring on pathologist reproducibility and accuracy and to understand pathologist-model interactions.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Design.\u2014</jats:title>\n                    <jats:p>An AI-Assist algorithm for HER2 scoring, AI-Measurement of HER2 (AIM-HER2), was developed to generate slide-level scores of HER2 immunohistochemistry (IHC) aligned with guidelines from the American Society of Clinical Oncology/College of American Pathologists. AIM-HER2 was assessed in a retrospective reader study wherein HER2-trained pathologists (n = 20) scored breast cancer cases (n = 200) with and without model assistance using a 2-cohort crossover design with a 3-week washout. A separate panel of expert pathologists (n = 5) provided manual reference scores.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results.\u2014</jats:title>\n                    <jats:p>As an AI-assist tool, AIM-HER2 improved interrater agreement both overall and at the 0/1+ and 1+/2+ cutoffs and significantly increased positive percentage agreement at the 0/1+ and 1+/2+ cutoffs. Pathologists displayed a wide range of model override rates, and the quality of these overrides was correlated with each pathologist\u2019s manual accuracy. Measurements of AIM-HER2 accuracy were highly dependent on reference panel composition.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions.\u2014</jats:title>\n                    <jats:p>The use of AI-assist tools, such as AIM-HER2, for scoring HER2 IHC in breast cancer may improve pathologist reproducibility and accuracy, particularly at the 0/1+ and 1+/2+ cutoffs. However, improved consistency of pathologist interpretation of AI-assisted IHC scoring guidance may be necessary for AI-assist tools to reach their full potential.</jats:p>\n                  </jats:sec>",
+  "DOI": "10.5858/arpa.2025-0262-oa",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     7
+    ]
+   ],
+   "date-time": "2026-05-07T02:00:57Z",
+   "timestamp": 1778119257000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+   "Examination of Pathologist\u2013Artificial Intelligence Interactions and Their Impact on Pathologist Accuracy Using Artificial Intelligence\u2013Assisted Scoring of Immunohistochemistry for Human Epidermal Growth Factor Receptor 2"
+  ],
+  "prefix": "10.5858",
+  "author": [
+   {
+    "given": "John",
+    "family": "Shamshoian",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zahil",
+    "family": "Shanis",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ryan",
+    "family": "Cabeen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Limin",
+    "family": "Yu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shreya",
+    "family": "Chakraborty",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marc",
+    "family": "Thibault",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Blake",
+    "family": "Martin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Harshith",
+    "family": "Padigela",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dinkar",
+    "family": "Juyal",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Syed Ashar",
+    "family": "Javed",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "William",
+    "family": "Qian",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Juhyun",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ylaine",
+    "family": "Gerardin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Beckett",
+    "family": "Rucker",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jacqueline",
+    "family": "Brosnan-Cashman",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Harsha",
+    "family": "Pokkalla",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jimish",
+    "family": "Mehta",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Amaro",
+    "family": "Taylor-Weiner",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Walk",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Beck",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Michael C.",
+    "family": "Montalto",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ben",
+    "family": "Glass",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Santhosh",
+    "family": "Balasubramanian",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "From PathAI, Boston, Massachusetts"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "3906",
+  "container-title": [
+   "Archives of Pathology &amp; Laboratory Medicine"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://aplm.kglmeridian.com/view/journals/arpa/aop/article-10.5858-arpa.2025-0262-OA/article-10.5858-arpa.2025-0262-OA.xml",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://aplm.kglmeridian.com/downloadpdf/journals/arpa/aop/article-10.5858-arpa.2025-0262-OA/article-10.5858-arpa.2025-0262-OA.xml",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "syndication"
+   },
+   {
+    "URL": "https://aplm.kglmeridian.com/downloadpdf/journals/arpa/aop/article-10.5858-arpa.2025-0262-OA/article-10.5858-arpa.2025-0262-OA.xml",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     27
+    ]
+   ],
+   "date-time": "2026-08-27T14:53:52Z",
+   "timestamp": 1787842432000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://aplm.kglmeridian.com/view/journals/arpa/aop/article-10.5858-arpa.2025-0262-OA/article-10.5858-arpa.2025-0262-OA.xml"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     5
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.5858/arpa.2025-0262-oa",
+  "relation": {},
+  "ISSN": [
+   "1543-2165",
+   "0003-9985"
+  ],
+  "issn-type": [
+   {
+    "value": "1543-2165",
+    "type": "electronic"
+   },
+   {
+    "value": "0003-9985",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     5
+    ]
+   ]
+  }
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W7160415977",
+  "title": "Examination of Pathologist\u2013Artificial Intelligence Interactions and Their Impact on Pathologist Accuracy Using Artificial Intelligence\u2013Assisted Scoring of Immunohistochemistry for Human Epidermal Growth Factor Receptor 2",
+  "publication_year": 2026,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.5858/arpa.2025-0262-oa",
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": {
+   "id": "doi:10.5858/arpa.2025-0262-oa",
+   "doi": "https://doi.org/10.5858/arpa.2025-0262-oa",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5858/arpa.2025-0262-oa",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S139062638",
+    "display_name": "Archives of Pathology & Laboratory Medicine",
+    "issn_l": "0003-9985",
+    "issn": [
+     "0003-9985",
+     "1543-2165"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "doyens",
+     "jufo-2",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320259",
+    "host_organization_name": "American Medical Association",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320259"
+    ],
+    "host_organization_lineage_names": [
+     "American Medical Association"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Archives of Pathology &amp; Laboratory Medicine",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7160415977",
+   "doi": "https://doi.org/10.5858/arpa.2025-0262-oa",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/42091132"
+  },
+  "type": "article",
+  "cited_by_count": 0
+ },
+ "europepmc": {
+  "pmid": "42091132",
+  "pmcid": null,
+  "title": "Examination of Pathologist-Artificial Intelligence Interactions and Their Impact on Pathologist Accuracy Using Artificial Intelligence-Assisted Scoring of Immunohistochemistry for Human Epidermal Growth Factor Receptor 2.",
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "pubYear": "2026",
+  "journalInfo": {
+   "journalIssueId": 4190952,
+   "dateOfPublication": "2026 May",
+   "monthOfPublication": 5,
+   "yearOfPublication": 2026,
+   "journal": {
+    "medlineAbbreviation": "Arch Pathol Lab Med",
+    "title": "Archives of pathology & laboratory medicine",
+    "essn": "1543-2165",
+    "issn": "0003-9985",
+    "nlmid": "7607091",
+    "isoabbreviation": "Arch Pathol Lab Med"
+   },
+   "printPublicationDate": "2026-05-01"
+  }
+ }
+}

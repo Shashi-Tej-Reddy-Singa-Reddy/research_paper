@@ -1,0 +1,550 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     21
+    ]
+   ],
+   "date-time": "2026-10-21T16:06:50Z",
+   "timestamp": 1792598810394,
+   "version": "4.5.0"
+  },
+  "reference-count": 40,
+  "publisher": "American Society of Clinical Oncology (ASCO)",
+  "issue": "16",
+  "content-domain": {
+   "domain": [
+    "ascopubs.org"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "JCO"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "abstract": "<jats:sec>\n            <jats:title>PURPOSE</jats:title>\n            <jats:p>Adjuvant endocrine therapy (ET) improves overall survival (OS) in estrogen receptor (ER)\u2013positive early-stage breast cancer (BC). However, the benefit of ET for those with ER-low BC (ER 1%-10%) is unclear.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>METHODS</jats:title>\n            <jats:p>Using the National Cancer Database, we studied patients with high-risk stage I to III, ER-low BC (defined as immunohistochemistry 1%-10%) who received (neo)adjuvant chemotherapy and did or did not initiate ET. OS was analyzed with ET initiation as a time-dependent covariate using Cox proportional hazards regression.</jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>RESULTS</jats:title>\n            <jats:p>\n              Of 10,362 patients with stage I to III ER-low BC, 7,018 received chemotherapy and met inclusion criteria. ET omission was 42% at 12 months and more common in patients with tumors that were progesterone receptor\u2013negative, human epidermal growth factor receptor 2\u2013negative, higher-grade (grade 2/3) and higher Ki-67 (\u226520%; all\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              &lt; .001) and those who received neoadjuvant chemotherapy (NAC;\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              &lt; .001). With a median follow-up of 3 years, 586 deaths were observed. In a multivariable analysis, ET omission was associated with a higher risk of death (hazard ratio [HR], 1.23 [95% CI, 1.04 to 1.46];\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              = .02), with a greater impact in those with higher ER levels: ER 1%-5% (HR, 1.15 [95% CI, 0.91 to 1.45];\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              = .24) versus ER 6%-10% (HR, 1.42 [95% CI, 1.00 to 2.02];\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              = .048). Among patients treated with NAC (n = 4,377, 62%), ET omission was associated with worse OS in those with residual disease (RD; HR, 1.26 [95% CI, 1.00 to 1.57];\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              = .046) but not in those who achieved a pathologic complete response (HR, 1.06 [95% CI, 0.62 to 1.80];\n              <jats:italic toggle=\"yes\">P</jats:italic>\n              = .84).\n            </jats:p>\n          </jats:sec>\n          <jats:sec>\n            <jats:title>CONCLUSION</jats:title>\n            <jats:p>In ER-low, early-stage BC, ET omission is associated with significantly worse OS, especially in patients with RD after NAC and those with higher (6%-10%) ER levels. Until prospective data are available, patients with ER-low BC should be counseled regarding the potential benefit of ET.</jats:p>\n          </jats:sec>",
+  "DOI": "10.1200/jco-24-02263",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     11
+    ]
+   ],
+   "date-time": "2025-04-11T19:59:07Z",
+   "timestamp": 1744401547000
+  },
+  "page": "1875-1885",
+  "update-policy": "https://doi.org/10.1200/crossmark",
+  "source": "Crossref",
+  "is-referenced-by-count": 30,
+  "title": [
+   "Endocrine Therapy Omission in Estrogen Receptor\u2013Low (1%-10%) Early-Stage Breast Cancer"
+  ],
+  "prefix": "10.1200",
+  "volume": "43",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-9668-6072",
+    "authenticated-orcid": true,
+    "given": "Grace M.",
+    "family": "Choong",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Oncology, Mayo Clinic, Rochester, MN"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7429-7674",
+    "authenticated-orcid": true,
+    "given": "Tanya L.",
+    "family": "Hoskin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Clinical Trials and Biostatistics, Mayo Clinic, Rochester, MN"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-3820-3228",
+    "authenticated-orcid": true,
+    "given": "Judy C.",
+    "family": "Boughey",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Breast and Melanoma Surgical Oncology, Mayo Clinic, Rochester, MN"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-1257-7731",
+    "authenticated-orcid": true,
+    "given": "James N.",
+    "family": "Ingle",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Oncology, Mayo Clinic, Rochester, MN"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-4383-270X",
+    "authenticated-orcid": true,
+    "given": "Matthew P.",
+    "family": "Goetz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Oncology, Mayo Clinic, Rochester, MN"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "233",
+  "reference": [
+   {
+    "key": "e_1_3_7_2_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2013.54.2258"
+   },
+   {
+    "key": "e_1_3_7_3_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0140-6736(15)61074-1"
+   },
+   {
+    "key": "e_1_3_7_4_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0140-6736(11)60993-8"
+   },
+   {
+    "key": "e_1_3_7_5_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S0140-6736(05)66544-0"
+   },
+   {
+    "key": "e_1_3_7_6_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/annonc/mdn646"
+   },
+   {
+    "key": "e_1_3_7_7_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10549-012-2114-5"
+   },
+   {
+    "key": "e_1_3_7_8_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2009.25.6529"
+   },
+   {
+    "key": "e_1_3_7_9_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.lanepe.2024.100886"
+   },
+   {
+    "key": "e_1_3_7_10_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41523-021-00308-7"
+   },
+   {
+    "key": "e_1_3_7_11_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.19.02309"
+   },
+   {
+    "key": "e_1_3_7_12_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2023.11.016"
+   },
+   {
+    "key": "e_1_3_7_13_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/annonc/mdv221"
+   },
+   {
+    "key": "e_1_3_7_14_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41523-023-00543-0"
+   },
+   {
+    "key": "e_1_3_7_15_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41591-019-0432-4"
+   },
+   {
+    "key": "e_1_3_7_16_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1158/1078-0432.CCR-21-2260"
+   },
+   {
+    "key": "e_1_3_7_17_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2020.38.15_suppl.TPS598"
+   },
+   {
+    "key": "e_1_3_7_18_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1001/jamaoncol.2016.6905"
+   },
+   {
+    "key": "e_1_3_7_19_2",
+    "volume-title": "Site Specific Data Items (SSDI)/Grade: ER (Estrogen Receptor) Percentage Positive or Range",
+    "author": "North American Association of Central Cancer Registries (NAACCR)",
+    "year": "2024",
+    "unstructured": "North American Association of Central Cancer Registries (NAACCR): Site Specific Data Items (SSDI)/Grade: ER (Estrogen Receptor) Percentage Positive or Range, 2024. https://apps.naaccr.org/ssdi/schema/breast/?breadcrumbs=(\u223cschema_list\u223c)"
+   },
+   {
+    "key": "e_1_3_7_20_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2011.38.8595"
+   },
+   {
+    "key": "e_1_3_7_21_2",
+    "unstructured": "NCDB: Getting started with the 2020 PUF data 2020. https://www.facs.org/media/kezhorot/getting-started-with-the-2020-puf.pdf"
+   },
+   {
+    "key": "e_1_3_7_22_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1002/sim.4780030106"
+   },
+   {
+    "key": "e_1_3_7_23_2",
+    "unstructured": "R Core Team. R: A language and environment for statistical computing. Vienna Austria: R Foundation for Statistical Computing R version 4.3.1; 2023. https://www.R-project.org/"
+   },
+   {
+    "key": "e_1_3_7_24_2",
+    "unstructured": "Gray B: cmprsk: Subdistribution analysis of competing risks R package version 2.2-11 2022. https://cran.r-project.org/web//packages/cmprsk/cmprsk.pdf"
+   },
+   {
+    "key": "e_1_3_7_25_2",
+    "unstructured": "Therneau T: A package for survival analysis in R R package version 3.4-0 2022. https://CRAN.R-project.org/package=survival"
+   },
+   {
+    "key": "e_1_3_7_26_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2011.36.2574"
+   },
+   {
+    "key": "e_1_3_7_27_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.modpat.2023.100284"
+   },
+   {
+    "key": "e_1_3_7_28_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2023.10.010"
+   },
+   {
+    "key": "e_1_3_7_29_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2023.10.011"
+   },
+   {
+    "key": "e_1_3_7_30_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1007/s10549-023-07040-9"
+   },
+   {
+    "key": "e_1_3_7_31_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/jnci/djz206"
+   },
+   {
+    "key": "e_1_3_7_32_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2023.09.439"
+   },
+   {
+    "key": "e_1_3_7_33_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.breast.2022.09.008"
+   },
+   {
+    "key": "e_1_3_7_34_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1634/theoncologist.2014-0372"
+   },
+   {
+    "key": "e_1_3_7_35_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1200/JCO.2012.44.8027"
+   },
+   {
+    "key": "e_1_3_7_36_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1093/jnci/djh166"
+   },
+   {
+    "key": "e_1_3_7_37_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1186/bcr3067"
+   },
+   {
+    "key": "e_1_3_7_38_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa1612645"
+   },
+   {
+    "key": "e_1_3_7_39_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1056/NEJMoa2305488"
+   },
+   {
+    "key": "e_1_3_7_40_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/S1470-2045(22)00694-5"
+   },
+   {
+    "key": "e_1_3_7_41_2",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.annonc.2023.09.438"
+   }
+  ],
+  "container-title": [
+   "Journal of Clinical Oncology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://ascopubs.org/doi/pdfdirect/10.1200/JCO-24-02263",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     28
+    ]
+   ],
+   "date-time": "2025-05-28T21:59:23Z",
+   "timestamp": 1748469563000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ascopubs.org/doi/10.1200/JCO-24-02263"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "references-count": 40,
+  "journal-issue": {
+   "issue": "16",
+   "published-print": {
+    "date-parts": [
+     [
+      2025,
+      6
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1200/JCO-24-02263"
+  ],
+  "URL": "https://doi.org/10.1200/jco-24-02263",
+  "relation": {},
+  "ISSN": [
+   "0732-183X",
+   "1527-7755"
+  ],
+  "issn-type": [
+   {
+    "value": "0732-183X",
+    "type": "print"
+   },
+   {
+    "value": "1527-7755",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     6
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "2024-10-11",
+    "order": 0,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-01-21",
+    "order": 1,
+    "name": "revised",
+    "label": "Revised",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-02-24",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   },
+   {
+    "value": "2025-04-11",
+    "order": 3,
+    "name": "published",
+    "label": "Published",
+    "group": {
+     "name": "publication_history",
+     "label": "Publication History"
+    }
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4409350432",
+  "title": "Endocrine Therapy Omission in Estrogen Receptor\u2013Low (1%-10%) Early-Stage Breast Cancer",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://pubmed.ncbi.nlm.nih.gov/40215443/",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "pmh:oai:pubmedcentral.nih.gov:12119225",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/40215443/",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764455111",
+    "display_name": "PubMed Central",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1299303238",
+    "host_organization_name": "National Institutes of Health",
+    "host_organization_lineage": [
+     "https://openalex.org/I1299303238"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "J Clin Oncol",
+   "raw_type": "Text"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4409350432",
+   "doi": "https://doi.org/10.1200/jco-24-02263",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/40215443"
+  },
+  "type": "article",
+  "cited_by_count": 28
+ },
+ "europepmc": {
+  "pmid": "40215443",
+  "pmcid": "PMC12119225",
+  "title": "Endocrine Therapy Omission in Estrogen Receptor-Low (1%-10%) Early-Stage Breast Cancer.",
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "16",
+   "volume": "43",
+   "journalIssueId": 3948588,
+   "dateOfPublication": "2025 Jun",
+   "monthOfPublication": 6,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "J Clin Oncol",
+    "title": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+    "essn": "1527-7755",
+    "issn": "0732-183X",
+    "isoabbreviation": "J Clin Oncol",
+    "nlmid": "8309333"
+   },
+   "printPublicationDate": "2025-06-01"
+  }
+ }
+}

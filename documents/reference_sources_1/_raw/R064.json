@@ -1,0 +1,753 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     23
+    ]
+   ],
+   "date-time": "2026-10-23T19:50:11Z",
+   "timestamp": 1792785011466,
+   "version": "4.5.0"
+  },
+  "reference-count": 28,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       18
+      ]
+     ],
+     "date-time": "2025-01-18T00:00:00Z",
+     "timestamp": 1737158400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       18
+      ]
+     ],
+     "date-time": "2025-01-18T00:00:00Z",
+     "timestamp": 1737158400000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100014221",
+    "name": "Heritage Medical Research Institute",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "HMRI-15-09-01"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "HMRI-15-09-01"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100014221",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "Caltech Rothenberg Innovation Initiative",
+    "award": [
+     "A4188-Yang-3-A1"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "A4188-Yang-3-A1"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "National Cancer Institute",
+    "award": [
+     "5R01CA182746"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "5R01CA182746"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "National Cancer Institute",
+    "award": [
+     "U01CA233363"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "U01CA233363"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    In recent years, deep neural networks (DNNs) have demonstrated remarkable performance in pathology applications, potentially even outperforming expert pathologists due to their ability to learn subtle features from large datasets. One complication in preparing digital pathology datasets for DNN tasks is the variation in tinctorial qualities. A common way to address this is to perform stain normalization on the images. In this study, we show that a well-trained DNN model trained on one batch of histological slides failed to generalize to another batch prepared at a different time from the same tissue blocks, even when stain normalization methods were applied. This study used sample data from a previously reported DNN that was able to identify patients with early-stage non-small cell lung cancer (NSCLC) whose tumors did and did not metastasize, with high accuracy, based on training and then testing of digital images from H&amp;E stained primary tumor tissue sections processed at the same time. In this study, we obtained a new series of histologic slides from the adjacent recuts of the same tissue blocks processed in the same lab but at a different time. We found that the DNN trained on either batch of slides/images was unable to generalize and failed to predict progression in the other batch of slides/images (AUC\n                    <jats:sub>cross-batch</jats:sub>\n                    = 0.52 - 0.53 compared to AUC\n                    <jats:sub>same-batch</jats:sub>\n                    = 0.74 - 0.81). The failure to generalize did not improve even when the tinctorial difference corrections were made through either traditional color-tuning or stain normalization with the help of a Cycle Generative Adversarial Network (CycleGAN) process. This highlights the need to develop an entirely new way to process and collect consistent microscopy images from histologic slides that can be used to both train and allow for the general application of predictive DNN algorithms.\n                  </jats:p>",
+  "DOI": "10.1038/s41598-024-83267-w",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     18
+    ]
+   ],
+   "date-time": "2025-01-18T00:23:02Z",
+   "timestamp": 1737159782000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 35,
+  "title": [
+   "Impact of stain variation and color normalization for prognostic predictions in pathology"
+  ],
+  "prefix": "10.1038",
+  "volume": "15",
+  "author": [
+   {
+    "given": "Siyu",
+    "family": "Lin",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Haowen",
+    "family": "Zhou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mark",
+    "family": "Watson",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ramaswamy",
+    "family": "Govindan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Richard J.",
+    "family": "Cote",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Changhuei",
+    "family": "Yang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     18
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "83267_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "3395",
+    "DOI": "10.1038/s41598-018-21758-3",
+    "volume": "8",
+    "author": "D Bychkov",
+    "year": "2018",
+    "unstructured": "Bychkov, D. et al. Deep learning based tissue analysis predicts outcome in colorectal cancer. Sci. Rep. 8, 3395. https://doi.org/10.1038/s41598-018-21758-3 (2018).",
+    "journal-title": "Sci. Rep."
+   },
+   {
+    "key": "83267_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "91",
+    "DOI": "10.1016/j.ejca.2019.06.012",
+    "volume": "118",
+    "author": "A Hekler",
+    "year": "2019",
+    "unstructured": "Hekler, A. et al. Deep learning outperformed 11 pathologists in the classification of histopathological melanoma images. Eur. J. Cancer 118, 91\u201396. https://doi.org/10.1016/j.ejca.2019.06.012 (2019).",
+    "journal-title": "Eur. J. Cancer"
+   },
+   {
+    "key": "83267_CR3",
+    "doi-asserted-by": "publisher",
+    "first-page": "938",
+    "DOI": "10.1016/S1470-2045(19)30333-X",
+    "volume": "20",
+    "author": "P Tschandl",
+    "year": "2019",
+    "unstructured": "Tschandl, P. et al. Comparison of the accuracy of human readers versus machine-learning algorithms for pigmented skin lesion classification: an open, web-based, international, diagnostic study. Lancet Oncol. 20, 938\u2013947. https://doi.org/10.1016/S1470-2045(19)30333-X (2019).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "83267_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "404",
+    "DOI": "10.1109/TMI.2015.2476509",
+    "volume": "35",
+    "author": "B Ehteshami Bejnordi",
+    "year": "2016",
+    "unstructured": "Ehteshami Bejnordi, B. et al. Stain specific standardization of whole-slide histopathological images. IEEE Trans. Med. Imaging 35, 404\u2013415. https://doi.org/10.1109/TMI.2015.2476509 (2016).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "83267_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "89",
+    "DOI": "10.1002/path.6263",
+    "volume": "263",
+    "author": "H Zhou",
+    "year": "2024",
+    "unstructured": "Zhou, H. et al. AI-guided histopathology predicts brain metastasis in lung cancer patients. J. Pathol. 263, 89\u201398. https://doi.org/10.1002/path.6263 (2024).",
+    "journal-title": "J. Pathol."
+   },
+   {
+    "key": "83267_CR6",
+    "doi-asserted-by": "publisher",
+    "unstructured": "He, K., Zhang, X., Ren, S. & Sun, J. Deep Residual Learning for Image Recognition. CVPR https://doi.org/10.48550/ARXIV.1512.03385 (2015). Publisher: [object Object] Version Number: 1.",
+    "DOI": "10.48550/ARXIV.1512.03385"
+   },
+   {
+    "key": "83267_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "466",
+    "DOI": "10.1038/s41586-024-07618-3",
+    "volume": "634",
+    "author": "MY Lu",
+    "year": "2024",
+    "unstructured": "Lu, M. Y. et al. A multimodal generative AI copilot for human pathology. Nature 634, 466\u2013473. https://doi.org/10.1038/s41586-024-07618-3 (2024).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "83267_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "181",
+    "DOI": "10.1038/s41586-024-07441-w",
+    "volume": "630",
+    "author": "H Xu",
+    "year": "2024",
+    "unstructured": "Xu, H. et al. A whole-slide foundation model for digital pathology from real-world data. Nature 630, 181\u2013188. https://doi.org/10.1038/s41586-024-07441-w (2024).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "83267_CR9",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41586-024-07894-z",
+    "author": "X Wang",
+    "year": "2024",
+    "unstructured": "Wang, X. et al. A pathology foundation model for cancer diagnosis and prognosis prediction. Nature https://doi.org/10.1038/s41586-024-07894-z (2024).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "83267_CR10",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1038/s41551-024-01223-5",
+    "author": "Z Huang",
+    "year": "2024",
+    "unstructured": "Huang, Z. et al. A pathologist-AI collaboration framework for enhancing diagnostic accuracies and efficiencies. Nat. Biomed. Eng. https://doi.org/10.1038/s41551-024-01223-5 (2024).",
+    "journal-title": "Nat. Biomed. Eng."
+   },
+   {
+    "key": "83267_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "e253",
+    "DOI": "10.1016/S1470-2045(19)30154-8",
+    "volume": "20",
+    "author": "MKK Niazi",
+    "year": "2019",
+    "unstructured": "Niazi, M. K. K., Parwani, A. V. & Gurcan, M. N. Digital pathology and artificial intelligence. Lancet Oncol. 20, e253\u2013e261. https://doi.org/10.1016/S1470-2045(19)30154-8 (2019).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "83267_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "319",
+    "DOI": "10.1111/j.1365-2818.2011.03579.x",
+    "volume": "245",
+    "author": "C Bilgin",
+    "year": "2012",
+    "unstructured": "Bilgin, C., Rittscher, J., Filkins, R. & Can, A. Digitally adjusting chromogenic dye proportions in brightfield microscopy images. J. Microsc. 245, 319\u2013330. https://doi.org/10.1111/j.1365-2818.2011.03579.x (2012).",
+    "journal-title": "J. Microsc."
+   },
+   {
+    "key": "83267_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "222",
+    "DOI": "10.1016/S1470-2045(19)30738-7",
+    "volume": "21",
+    "author": "P Str\u00f6m",
+    "year": "2020",
+    "unstructured": "Str\u00f6m, P. et al. Artificial intelligence for diagnosis and grading of prostate cancer in biopsies: a population-based, diagnostic study. Lancet Oncol. 21, 222\u2013232. https://doi.org/10.1016/S1470-2045(19)30738-7 (2020).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "83267_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "e407",
+    "DOI": "10.1016/S2589-7500(20)30159-X",
+    "volume": "2",
+    "author": "L Pantanowitz",
+    "year": "2020",
+    "unstructured": "Pantanowitz, L. et al. An artificial intelligence algorithm for prostate cancer diagnosis in whole slide images of core needle biopsies: a blinded clinical validation and deployment study. Lancet Digit. Health 2, e407\u2013e416. https://doi.org/10.1016/S2589-7500(20)30159-X (2020).",
+    "journal-title": "Lancet Digit. Health"
+   },
+   {
+    "key": "83267_CR15",
+    "doi-asserted-by": "publisher",
+    "first-page": "1962",
+    "DOI": "10.1109/TMI.2016.2529665",
+    "volume": "35",
+    "author": "A Vahadane",
+    "year": "2016",
+    "unstructured": "Vahadane, A. et al. Structure-preserving color normalization and sparse stain separation for histological images. IEEE Trans. Med. Imaging 35, 1962\u20131971. https://doi.org/10.1109/TMI.2016.2529665 (2016).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "83267_CR16",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Macenko, M. et al. A method for normalizing histology slides for quantitative analysis. In booktitle2009 IEEE International Symposium on Biomedical Imaging: From Nano to Macro, 1107\u20131110, https://doi.org/10.1109/ISBI.2009.5193250 (IEEE, 2009).",
+    "DOI": "10.1109/ISBI.2009.5193250"
+   },
+   {
+    "key": "83267_CR17",
+    "doi-asserted-by": "publisher",
+    "first-page": "34",
+    "DOI": "10.1109/38.946629",
+    "volume": "21",
+    "author": "E Reinhard",
+    "year": "2001",
+    "unstructured": "Reinhard, E., Adhikhmin, M., Gooch, B. & Shirley, P. Color transfer between images. IEEE Comput. Graph. Appl. 21, 34\u201341. https://doi.org/10.1109/38.946629 (2001).",
+    "journal-title": "IEEE Comput. Graph. Appl."
+   },
+   {
+    "key": "83267_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "1729",
+    "DOI": "10.1109/TBME.2014.2303294",
+    "volume": "61",
+    "author": "AM Khan",
+    "year": "2014",
+    "unstructured": "Khan, A. M., Rajpoot, N., Treanor, D. & Magee, D. A nonlinear mapping approach to stain normalization in digital histopathology images using image-specific color deconvolution. IEEE Trans. Biomed. Eng. 61, 1729\u20131738. https://doi.org/10.1109/TBME.2014.2303294 (2014).",
+    "journal-title": "IEEE Trans. Biomed. Eng."
+   },
+   {
+    "key": "83267_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "1969",
+    "DOI": "10.1109/TMI.2022.3221724",
+    "volume": "42",
+    "author": "Y Shen",
+    "year": "2023",
+    "unstructured": "Shen, Y. et al. A federated learning system for histopathology image analysis with an orchestral stain-normalization GAN. IEEE Trans. Med. Imaging 42, 1969\u20131981. https://doi.org/10.1109/TMI.2022.3221724 (2023).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "83267_CR20",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fmed.2021.746307",
+    "author": "H Kang",
+    "year": "2021",
+    "unstructured": "Kang, H. et al. StainNet: a fast and robust stain normalization network. Front. Med. https://doi.org/10.3389/fmed.2021.746307 (2021).",
+    "journal-title": "Front. Med."
+   },
+   {
+    "key": "83267_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "23",
+    "DOI": "10.1038/s41377-019-0129-y",
+    "volume": "8",
+    "author": "Y Rivenson",
+    "year": "2019",
+    "unstructured": "Rivenson, Y. et al. PhaseStain: the digital staining of label-free quantitative phase microscopy images using deep learning. Light Sci. Appl. 8, 23. https://doi.org/10.1038/s41377-019-0129-y (2019).",
+    "journal-title": "Light Sci. Appl."
+   },
+   {
+    "key": "83267_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.1109/TSMC.1979.4310076",
+    "volume": "9",
+    "author": "N Otsu",
+    "year": "1979",
+    "unstructured": "Otsu, N. A threshold selection method from gray-level histograms. IEEE Trans. Syst. Man Cybern. 9, 62\u201366. https://doi.org/10.1109/TSMC.1979.4310076 (1979).",
+    "journal-title": "IEEE Trans. Syst. Man Cybern."
+   },
+   {
+    "key": "83267_CR23",
+    "doi-asserted-by": "publisher",
+    "first-page": "739",
+    "DOI": "10.1038/nphoton.2013.187",
+    "volume": "7",
+    "author": "G Zheng",
+    "year": "2013",
+    "unstructured": "Zheng, G., Horstmeyer, R. & Yang, C. Wide-field, high-resolution Fourier ptychographic microscopy. Nat. Photonics 7, 739\u2013745. https://doi.org/10.1038/nphoton.2013.187 (2013).",
+    "journal-title": "Nat. Photonics"
+   },
+   {
+    "key": "83267_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "38",
+    "DOI": "10.1016/j.compmedimag.2014.11.005",
+    "volume": "42",
+    "author": "R Horstmeyer",
+    "year": "2015",
+    "unstructured": "Horstmeyer, R., Ou, X., Zheng, G., Willems, P. & Yang, C. Digital pathology with Fourier ptychography. Comput. Med. Imaging Graph. 42, 38\u201343. https://doi.org/10.1016/j.compmedimag.2014.11.005 (2015).",
+    "journal-title": "Comput. Med. Imaging Graph."
+   },
+   {
+    "key": "83267_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "4713",
+    "DOI": "10.1038/s41467-024-49126-y",
+    "volume": "15",
+    "author": "R Cao",
+    "year": "2024",
+    "unstructured": "Cao, R., Shen, C. & Yang, C. High-resolution, large field-of-view label-free imaging via aberration-corrected, closed-form complex field reconstruction. Nat. Commun. 15, 4713. https://doi.org/10.1038/s41467-024-49126-y (2024).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "83267_CR26",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1364/BOE.538148",
+    "author": "S Zhao",
+    "year": "2024",
+    "unstructured": "Zhao, S., Zhou, H., Lin, S., Cao, R. & Yang, C. Efficient, gigapixel-scale, aberration-free whole slide scanner using angular ptychographic imaging with closed-form solution. Biomed. Opt. Express https://doi.org/10.1364/BOE.538148 (2024).",
+    "journal-title": "Biomed. Opt. Express"
+   },
+   {
+    "key": "83267_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "2125",
+    "DOI": "10.1038/s41467-018-04470-8",
+    "volume": "9",
+    "author": "S You",
+    "year": "2018",
+    "unstructured": "You, S. et al. Intravital imaging by simultaneous label-free autofluorescence-multiharmonic microscopy. Nat. Commun. 9, 2125. https://doi.org/10.1038/s41467-018-04470-8 (2018).",
+    "journal-title": "Nat. Commun."
+   },
+   {
+    "key": "83267_CR28",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Tu, H. et al. Stain-free histopathology by programmable supercontinuum pulses. Nat. Photonics 10, 534\u2013540 https://doi.org/10.1038/nphoton.2016.94 (2016)",
+    "DOI": "10.1038/nphoton.2016.94"
+   }
+  ],
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-83267-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-83267-w",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41598-024-83267-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     18
+    ]
+   ],
+   "date-time": "2025-01-18T12:40:39Z",
+   "timestamp": 1737204039000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-024-83267-w"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     18
+    ]
+   ]
+  },
+  "references-count": 28,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2025,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "83267"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-024-83267-w",
+  "relation": {},
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     18
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "11 September 2024",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "12 December 2024",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "18 January 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 2,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "2369"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4402816272",
+  "title": "Impact of stain variation and color normalization for prognostic predictions in pathology",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41598-024-83267-w.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41598-024-83267-w",
+   "doi": "https://doi.org/10.1038/s41598-024-83267-w",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41598-024-83267-w",
+   "pdf_url": "https://www.nature.com/articles/s41598-024-83267-w.pdf",
+   "source": {
+    "id": "https://openalex.org/S196734849",
+    "display_name": "Scientific Reports",
+    "issn_l": "2045-2322",
+    "issn": [
+     "2045-2322"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Reports",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4402816272",
+   "doi": "https://doi.org/10.1038/s41598-024-83267-w",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39314500"
+  },
+  "type": "article",
+  "cited_by_count": 30
+ },
+ "europepmc": {
+  "pmid": "39827151",
+  "pmcid": "PMC11742970",
+  "title": "Impact of stain variation and color normalization for prognostic predictions in pathology.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "15",
+   "journalIssueId": 3878777,
+   "dateOfPublication": "2025 Jan",
+   "monthOfPublication": 1,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "Sci Rep",
+    "title": "Scientific reports",
+    "essn": "2045-2322",
+    "issn": "2045-2322",
+    "isoabbreviation": "Sci Rep",
+    "nlmid": "101563288"
+   },
+   "printPublicationDate": "2025-01-01"
+  }
+ }
+}

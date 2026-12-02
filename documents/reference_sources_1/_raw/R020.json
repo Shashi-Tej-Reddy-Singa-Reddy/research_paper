@@ -1,0 +1,410 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2026-10-12T17:53:32Z",
+   "timestamp": 1791827612956,
+   "version": "4.3.4"
+  },
+  "reference-count": 0,
+  "publisher": "Springer Science and Business Media LLC",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       12
+      ]
+     ],
+     "date-time": "2026-10-12T00:00:00Z",
+     "timestamp": 1791763200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       12
+      ]
+     ],
+     "date-time": "2026-10-12T00:00:00Z",
+     "timestamp": 1791763200000
+    },
+    "content-version": "am",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100010693",
+    "name": "Telekom Malaysia Berhad",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "RDTC/231104"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "RDTC/231104"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100010693",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Sci Rep"
+  ],
+  "DOI": "10.1038/s41598-026-74598-x",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2026-10-12T17:41:13Z",
+   "timestamp": 1791826873000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Automated whole slide Allred score estimation for estrogen receptor assessment in breast cancer"
+  ],
+  "prefix": "10.1038",
+  "author": [
+   {
+    "given": "Arbab Sufyan",
+    "family": "Wadood",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mohammad Faizal Ahmad",
+    "family": "Fauzi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lai Kuan",
+    "family": "Wong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zaka Ur",
+    "family": "Rehman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Md Serajun",
+    "family": "Nabi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jenny Tung Hiong",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "See Yee",
+    "family": "Khor",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lai-Meng",
+    "family": "Looi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ]
+  },
+  "container-title": [
+   "Scientific Reports"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41598-026-74598-x",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ],
+   "date-time": "2026-10-12T17:41:13Z",
+   "timestamp": 1791826873000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41598-026-74598-x"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ]
+  },
+  "references-count": 0,
+  "alternative-id": [
+   "74598"
+  ],
+  "URL": "https://doi.org/10.1038/s41598-026-74598-x",
+  "relation": {},
+  "ISSN": [
+   "2045-2322"
+  ],
+  "issn-type": [
+   {
+    "value": "2045-2322",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     12
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "29 April 2026",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "30 September 2026",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "12 October 2026",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "This study used human breast cancer tissue samples from the University Malaya Medical Centre ER-IHC dataset. Ethical approval was granted by the Medical Research Ethics Committee of the University Malaya Medical Centre (MREC ID NO: 2016720-4037), with approval dated 22 December 2016. All methods were carried out in accordance with relevant guidelines and regulations. The requirement for informed consent was waived by the Medical Research Ethics Committee of the University Malaya Medical Centre because the study used retrospective and de-identified tissue image data.",
+    "order": 1,
+    "name": "Ethics",
+    "label": "Ethical approval",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 2,
+    "name": "Ethics",
+    "label": "Competing interests",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Declarations"
+    }
+   }
+  ]
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W7221503174",
+  "title": "Automated whole slide Allred score estimation for estrogen receptor assessment in breast cancer",
+  "publication_year": 2026,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41598-026-74598-x_reference.pdf",
+   "any_repository_has_fulltext": false
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41598-026-74598-x",
+   "doi": "https://doi.org/10.1038/s41598-026-74598-x",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41598-026-74598-x",
+   "pdf_url": "https://www.nature.com/articles/s41598-026-74598-x_reference.pdf",
+   "source": {
+    "id": "https://openalex.org/S196734849",
+    "display_name": "Scientific Reports",
+    "issn_l": "2045-2322",
+    "issn": [
+     "2045-2322"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Reports",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W7221503174",
+   "doi": "https://doi.org/10.1038/s41598-026-74598-x"
+  },
+  "type": "article",
+  "cited_by_count": 0
+ },
+ "europepmc": {
+  "pmid": null,
+  "pmcid": null,
+  "title": null,
+  "isOpenAccess": null,
+  "inEPMC": null,
+  "pubYear": null,
+  "journalInfo": null
+ }
+}

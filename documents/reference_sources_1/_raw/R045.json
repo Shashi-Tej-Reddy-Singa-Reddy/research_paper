@@ -1,0 +1,689 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2026-10-05T17:14:09Z",
+   "timestamp": 1791220449348,
+   "version": "4.1.0"
+  },
+  "reference-count": 23,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2025,
+       12,
+       9
+      ]
+     ],
+     "date-time": "2025-12-09T00:00:00Z",
+     "timestamp": 1765238400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       12
+      ]
+     ],
+     "date-time": "2026-01-12T00:00:00Z",
+     "timestamp": 1768176000000
+    },
+    "content-version": "vor",
+    "delay-in-days": 34,
+    "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "the National Natural Science Foundation of China",
+    "doi-asserted-by": "crossref",
+    "award": [
+     "No. 82404068"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No. 82404068"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "crossref"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100005047",
+    "name": "Natural Science Foundation of Liaoning Province",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "No.2024-MS-065"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No.2024-MS-065"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100005047",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "name": "The Basic Scientific Research Project of Liaoning Provincial Department of Education",
+    "award": [
+     "No.LJ212410159098"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "No.LJ212410159098"
+      ]
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "npj Breast Cancer"
+  ],
+  "DOI": "10.1038/s41523-025-00872-2",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     9
+    ]
+   ],
+   "date-time": "2025-12-09T17:53:28Z",
+   "timestamp": 1765302808000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 6,
+  "title": [
+   "HER2-low and ultralow expression of invasive breast carcinoma: clinicopathological features and immunohistochemical consistency analysis"
+  ],
+  "prefix": "10.1038",
+  "volume": "12",
+  "author": [
+   {
+    "given": "Yu-han",
+    "family": "Dong",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yi-tong",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xi-zi",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lu",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rui-Jiao",
+    "family": "Yu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rui",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qing-fu",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     9
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "872_CR1",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Ge, S. et al. Review: Radionuclide molecular imaging targeting HER2 in breast cancer with a focus on molecular probes into clinical trials and small peptides. Molecules https://doi.org/10.3390/molecules26216482 (2021).",
+    "DOI": "10.3390/molecules26216482"
+   },
+   {
+    "key": "872_CR2",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Angerilli, V. et al. The role of the pathologist in the next-generation era of tumor molecular characterization. Diagnostics https://doi.org/10.3390/diagnostics11020339 (2021).",
+    "DOI": "10.3390/diagnostics11020339"
+   },
+   {
+    "key": "872_CR3",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.3389/fphar.2023.1274088",
+    "volume": "14",
+    "author": "F Riccardi",
+    "year": "2023",
+    "unstructured": "Riccardi, F., Dal Bo, M., Macor, P. & Toffoli, G. A comprehensive overview on antibody-drug conjugates: from the conceptualization to cancer therapy. Front. Pharmacol. 14, 1274088 (2023).",
+    "journal-title": "Front. Pharmacol."
+   },
+   {
+    "key": "872_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "292",
+    "DOI": "10.32074/1591-951X-942",
+    "volume": "115",
+    "author": "C Marchi\u00f2",
+    "year": "2023",
+    "unstructured": "Marchi\u00f2, C. et al. Think \u201cHER2\u201d different: integrative diagnostic approaches for HER2-low breast cancer. Pathologica 115, 292\u2013301 (2023).",
+    "journal-title": "Pathologica"
+   },
+   {
+    "key": "872_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "444",
+    "DOI": "10.1200/JCO.19.01455",
+    "volume": "38",
+    "author": "L Fehrenbacher",
+    "year": "2020",
+    "unstructured": "Fehrenbacher, L. et al. NSABP B-47/NRG oncology phase III randomized trial comparing adjuvant chemotherapy with or without trastuzumab in high-risk invasive breast cancer negative for HER2 by FISH and with IHC 1+ or 2. J. Clin. Oncol. 38, 444\u2013453 (2020).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "872_CR6",
+    "doi-asserted-by": "publisher",
+    "DOI": "10.1016/j.ejmech.2019.111682",
+    "volume": "183",
+    "author": "Z Xu",
+    "year": "2019",
+    "unstructured": "Xu, Z. et al. Novel HER2-targeting antibody-drug conjugates of trastuzumab beyond T-DM1 in breast cancer: trastuzumab deruxtecan(DS-8201a) and (Vic-)trastuzumab duocarmazine (SYD985). Eur. J. Med. Chem. 183, 111682 (2019).",
+    "journal-title": "Eur. J. Med. Chem."
+   },
+   {
+    "key": "872_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "173",
+    "DOI": "10.1248/cpb.c18-00744",
+    "volume": "67",
+    "author": "T Nakada",
+    "year": "2019",
+    "unstructured": "Nakada, T., Sugihara, K., Jikoh, T., Abe, Y. & Agatsuma, T. The latest research and development into the antibody-drug conjugate, [fam-] trastuzumab deruxtecan (DS-8201a), for HER2 cancer therapy. Chem. Pharm. Bull. 67, 173\u2013185, https://doi.org/10.1248/cpb.c18-00744 (2019).",
+    "journal-title": "Chem. Pharm. Bull."
+   },
+   {
+    "key": "872_CR8",
+    "doi-asserted-by": "publisher",
+    "first-page": "47",
+    "DOI": "10.1200/JCO.23.02005",
+    "volume": "42",
+    "author": "F Meric-Bernstam",
+    "year": "2024",
+    "unstructured": "Meric-Bernstam, F. et al. Efficacy and safety of trastuzumab deruxtecan in patients with HER2-expressing solid tumors: primary results from the DESTINY-PanTumor02 phase II trial. J. Clin. Oncol. 42, 47\u201358 (2024).",
+    "journal-title": "J. Clin. Oncol."
+   },
+   {
+    "key": "872_CR9",
+    "doi-asserted-by": "publisher",
+    "first-page": "2208",
+    "DOI": "10.1038/s41591-024-03021-7",
+    "volume": "30",
+    "author": "J Cort\u00e9s",
+    "year": "2024",
+    "unstructured": "Cort\u00e9s, J. et al. Trastuzumab deruxtecan versus trastuzumab emtansine in HER2-positive metastatic breast cancer: long-term survival analysis of the DESTINY-Breast03 trial. Nat. Med. 30, 2208\u20132215 (2024).",
+    "journal-title": "Nat. Med."
+   },
+   {
+    "key": "872_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "9",
+    "DOI": "10.1056/NEJMoa2203690",
+    "volume": "387",
+    "author": "S Modi",
+    "year": "2022",
+    "unstructured": "Modi, S. et al. Trastuzumab deruxtecan in previously treated HER2-low advanced breast cancer. N. Engl. J. Med. 387, 9\u201320 (2022).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "872_CR11",
+    "doi-asserted-by": "publisher",
+    "first-page": "3",
+    "DOI": "10.1007/s00428-023-03656-w",
+    "volume": "484",
+    "author": "M Ivanova",
+    "year": "2024",
+    "unstructured": "Ivanova, M. et al. Standardized pathology report for HER2 testing in compliance with 2023 ASCO/CAP updates and 2023 ESMO consensus statements on HER2-low breast cancer. Virchows Arch. 484, 3\u201314 (2024).",
+    "journal-title": "Virchows Arch."
+   },
+   {
+    "key": "872_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "2110",
+    "DOI": "10.1056/NEJMoa2407086",
+    "volume": "391",
+    "author": "A Bardia",
+    "year": "2024",
+    "unstructured": "Bardia, A. et al. Trastuzumab deruxtecan after endocrine therapy in metastatic breast cancer. N. Engl. J. Med. 391, 2110\u20132122 (2024).",
+    "journal-title": "N. Engl. J. Med."
+   },
+   {
+    "key": "872_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "408",
+    "DOI": "10.1309/97WN-W6UX-XJWT-02H2",
+    "volume": "118",
+    "author": "A Rhodes",
+    "year": "2002",
+    "unstructured": "Rhodes, A., Jasani, B., Anderson, E., Dodson, A. R. & Balaton, A. J. Evaluation of HER-2/neu immunohistochemical assay sensitivity and scoring on formalin-fixed and paraffin-processed cell lines and breast tumors: a comparative study involving results from laboratories in 21 countries. Am. J. Clin. Pathol. 118, 408\u2013417 (2002).",
+    "journal-title": "Am. J. Clin. Pathol."
+   },
+   {
+    "key": "872_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "855",
+    "DOI": "10.1093/jnci/94.11.855",
+    "volume": "94",
+    "author": "PC Roche",
+    "year": "2002",
+    "unstructured": "Roche, P. C. et al. Concordance between local and central laboratory HER2 testing in the breast intergroup trial N9831. J. Natl Cancer Inst. 94, 855\u2013857 (2002).",
+    "journal-title": "J. Natl Cancer Inst."
+   },
+   {
+    "key": "872_CR15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hatami, E., Fanaei, S. M., Hasteh, F., Fadare, O. & Zare, S. 162 HER2-ultra low and HER2-null Breast Cancers, Incidence and Correlation with Clinicopathologic Parameters. Lab. Invest. 105, 102386 (2025).",
+    "DOI": "10.1016/j.labinv.2024.102386"
+   },
+   {
+    "key": "872_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "40",
+    "DOI": "10.1016/S1470-2045(17)30904-X",
+    "volume": "19",
+    "author": "C Denkert",
+    "year": "2018",
+    "unstructured": "Denkert, C. et al. Tumour-infiltrating lymphocytes and prognosis in different subtypes of breast cancer: a pooled analysis of 3771 patients treated with neoadjuvant therapy. Lancet Oncol. 19, 40\u201350 (2018).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "872_CR17",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Tesch, M. E. et al. Association of tumor-infiltrating lymphocyte subtypes with clinical characteristics and prognosis in young women with hormone receptor-positive breast cancer. Clinical cancer research : an official journal of the American Association for Cancer Research, https://doi.org/10.1158/1078-0432.Ccr-25-0948 (2025).",
+    "DOI": "10.1158/1078-0432.Ccr-25-0948"
+   },
+   {
+    "key": "872_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "403",
+    "DOI": "10.1097/PAI.0000000000000646",
+    "volume": "27",
+    "author": "E Lucas",
+    "year": "2019",
+    "unstructured": "Lucas, E. et al. Comparison of Dako HercepTest and Ventana PATHWAY anti-HER2 (4B5) tests and their correlation with fluorescent in situ hybridization in breast carcinoma. Appl. Immunohistochem. Mol. Morphol. 27, 403\u2013409 (2019).",
+    "journal-title": "Appl. Immunohistochem. Mol. Morphol."
+   },
+   {
+    "key": "872_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "645",
+    "DOI": "10.1016/j.annonc.2023.05.008",
+    "volume": "34",
+    "author": "P Tarantino",
+    "year": "2023",
+    "unstructured": "Tarantino, P. et al. ESMO expert consensus statements (ECS) on the definition, diagnosis, and management of HER2-low breast cancer. Ann. Oncol. 34, 645\u2013659 (2023).",
+    "journal-title": "Ann. Oncol."
+   },
+   {
+    "key": "872_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "1",
+    "DOI": "10.1001/jamaoncol.2021.7239",
+    "volume": "8",
+    "author": "AI Fernandez",
+    "year": "2022",
+    "unstructured": "Fernandez, A. I. et al. Examination of low ERBB2 protein expression in breast cancer tissue. JAMA Oncol. 8, 1\u20134 (2022).",
+    "journal-title": "JAMA Oncol."
+   },
+   {
+    "key": "872_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1003",
+    "DOI": "10.5858/arpa.2022-0457-RA",
+    "volume": "147",
+    "author": "Y Liu",
+    "year": "2023",
+    "unstructured": "Liu, Y., Han, D., Parwani, A. V. & Li, Z. Applications of artificial intelligence in breast pathology. Arch. Pathol. Lab. Med. 147, 1003\u20131013 (2023).",
+    "journal-title": "Arch. Pathol. Lab. Med."
+   },
+   {
+    "key": "872_CR22",
+    "doi-asserted-by": "publisher",
+    "first-page": "18",
+    "DOI": "10.21037/tbcr-24-31",
+    "volume": "5",
+    "author": "J Li",
+    "year": "2024",
+    "unstructured": "Li, J. et al. Chinese Society of Clinical Oncology (CSCO) breast cancer guidelines 2024. Transl. Breast Cancer Res. 5, 18 (2024).",
+    "journal-title": "Transl. Breast Cancer Res."
+   },
+   {
+    "key": "872_CR23",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Chinese Society of Pathology, C. M. A. Guideline for HER2 testing in breast cancer (2024 version). Zhonghua bing li xue za zhi = Chinese journal of pathology 53, 1192\u22121202. https://doi.org/10.3760/cma.j.cn112151-20241009-00664 (2024).",
+    "DOI": "10.3760/cma.j.cn112151-20241009-00664"
+   }
+  ],
+  "container-title": [
+   "npj Breast Cancer"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41523-025-00872-2.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41523-025-00872-2",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41523-025-00872-2.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     13
+    ]
+   ],
+   "date-time": "2026-01-13T22:19:55Z",
+   "timestamp": 1768342795000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41523-025-00872-2"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     9
+    ]
+   ]
+  },
+  "references-count": 23,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2026,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "872"
+  ],
+  "URL": "https://doi.org/10.1038/s41523-025-00872-2",
+  "relation": {},
+  "ISSN": [
+   "2374-4677"
+  ],
+  "issn-type": [
+   {
+    "value": "2374-4677",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     9
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "18 August 2025",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "21 November 2025",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "9 December 2025",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare no competing interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "9"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4417167453",
+  "title": "HER2-low and ultralow expression of invasive breast carcinoma: clinicopathological features and immunohistochemical consistency analysis",
+  "publication_year": 2025,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41523-025-00872-2_reference.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41523-025-00872-2",
+   "doi": "https://doi.org/10.1038/s41523-025-00872-2",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41523-025-00872-2",
+   "pdf_url": "https://www.nature.com/articles/s41523-025-00872-2_reference.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210207747",
+    "display_name": "npj Breast Cancer",
+    "issn_l": "2374-4677",
+    "issn": [
+     "2374-4677"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj Breast Cancer",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4417167453",
+   "doi": "https://doi.org/10.1038/s41523-025-00872-2",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/41366209"
+  },
+  "type": "article",
+  "cited_by_count": 5
+ },
+ "europepmc": {
+  "pmid": "41366209",
+  "pmcid": "PMC12796190",
+  "title": "HER2-low and ultralow expression of invasive breast carcinoma: clinicopathological features and immunohistochemical consistency analysis.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2025",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "12",
+   "journalIssueId": 4086687,
+   "dateOfPublication": "2025 Dec",
+   "monthOfPublication": 12,
+   "yearOfPublication": 2025,
+   "journal": {
+    "medlineAbbreviation": "NPJ Breast Cancer",
+    "title": "NPJ breast cancer",
+    "essn": "2374-4677",
+    "issn": "2374-4677",
+    "nlmid": "101674891",
+    "isoabbreviation": "NPJ Breast Cancer"
+   },
+   "printPublicationDate": "2025-12-01"
+  }
+ }
+}

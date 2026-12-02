@@ -1,0 +1,986 @@
+{
+ "crossref_status": 200,
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     19
+    ]
+   ],
+   "date-time": "2026-08-19T20:18:01Z",
+   "timestamp": 1787170681110,
+   "version": "build-2736575974"
+  },
+  "reference-count": 44,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       11,
+       8
+      ]
+     ],
+     "date-time": "2022-11-08T00:00:00Z",
+     "timestamp": 1667865600000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2022,
+       11,
+       8
+      ]
+     ],
+     "date-time": "2022-11-08T00:00:00Z",
+     "timestamp": 1667865600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/100010661",
+    "name": "EC | Horizon 2020 Framework Programme",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "825292"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "825292"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100010661",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/100010661",
+    "name": "EC | Horizon 2020 Framework Programme",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "825292"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "825292"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/100010661",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "link.springer.com"
+   ],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "npj Breast Cancer"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>To guide the choice of treatment, every new breast cancer is assessed for aggressiveness (i.e., graded) by an experienced histopathologist. Typically, this tumor grade consists of three components, one of which is the nuclear pleomorphism score (the extent of abnormalities in the overall appearance of tumor nuclei). The degree of nuclear pleomorphism is subjectively classified from 1 to 3, where a score of 1 most closely resembles epithelial cells of normal breast epithelium and 3 shows the greatest abnormalities. Establishing numerical criteria for grading nuclear pleomorphism is challenging, and inter-observer agreement is poor. Therefore, we studied the use of deep learning to develop fully automated nuclear pleomorphism scoring in breast cancer. The reference standard used for training the algorithm consisted of the collective knowledge of an international panel of 10 pathologists on a curated set of regions of interest covering the entire spectrum of tumor morphology in breast cancer. To fully exploit the information provided by the pathologists, a first-of-its-kind deep regression model was trained to yield a continuous scoring rather than limiting the pleomorphism scoring to the standard three-tiered system. Our approach preserves the continuum of nuclear pleomorphism without necessitating a large data set with explicit annotations of tumor nuclei. Once translated to the traditional system, our approach achieves top pathologist-level performance in multiple experiments on regions of interest and whole-slide images, compared to a panel of 10 and 4 pathologists, respectively.</jats:p>",
+  "DOI": "10.1038/s41523-022-00488-w",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     8
+    ]
+   ],
+   "date-time": "2022-11-08T02:42:43Z",
+   "timestamp": 1667875363000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 24,
+  "title": [
+   "Deep learning for fully-automated nuclear pleomorphism scoring in breast cancer"
+  ],
+  "prefix": "10.1038",
+  "volume": "8",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-1913-4669",
+    "authenticated-orcid": false,
+    "given": "Caner",
+    "family": "Mercan",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maschenka",
+    "family": "Balkenhol",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-1110-3801",
+    "authenticated-orcid": false,
+    "given": "Roberto",
+    "family": "Salgado",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9222-8808",
+    "authenticated-orcid": false,
+    "given": "Mark",
+    "family": "Sherman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philippe",
+    "family": "Vielh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Willem",
+    "family": "Vreuls",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ant\u00f3nio",
+    "family": "Pol\u00f3nia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4782-8828",
+    "authenticated-orcid": false,
+    "given": "Hugo M.",
+    "family": "Horlings",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wilko",
+    "family": "Weichert",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jodi M.",
+    "family": "Carter",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Peter",
+    "family": "Bult",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Matthias",
+    "family": "Christgen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2249-0982",
+    "authenticated-orcid": false,
+    "given": "Carsten",
+    "family": "Denkert",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-2026-9790",
+    "authenticated-orcid": false,
+    "given": "Koen",
+    "family": "van de Vijver",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "John-Melle",
+    "family": "Bokhorst",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7982-0754",
+    "authenticated-orcid": false,
+    "given": "Jeroen",
+    "family": "van der Laak",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8327-9606",
+    "authenticated-orcid": false,
+    "given": "Francesco",
+    "family": "Ciompi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "297",
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     8
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "488_CR1",
+    "doi-asserted-by": "publisher",
+    "first-page": "359",
+    "DOI": "10.1038/bjc.1957.43",
+    "volume": "11",
+    "author": "H Bloom",
+    "year": "1957",
+    "unstructured": "Bloom, H. & Richardson, W. Histological grading and prognosis in breast cancer. Br. J. Cancer 11, 359\u2013377 (1957).",
+    "journal-title": "Br. J. Cancer"
+   },
+   {
+    "key": "488_CR2",
+    "doi-asserted-by": "publisher",
+    "first-page": "403",
+    "DOI": "10.1111/j.1365-2559.1991.tb00229.x",
+    "volume": "19",
+    "author": "CW Elston",
+    "year": "1991",
+    "unstructured": "Elston, C. W. & Ellis, I. Pathological prognostic factors in breast cancer. I. The value of histological grade in breast cancer: experience from a large study with long-term follow-up. Histopathology 19, 403\u2013410 (1991).",
+    "journal-title": "Histopathology"
+   },
+   {
+    "key": "488_CR3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Ginter, P. S. et al. Histologic grading of breast carcinoma: a multi-institution study of interobserver variation using virtual microscopy. Mod. Pathol. 34, 701\u2013709 (2021)",
+    "DOI": "10.1038/s41379-020-00698-2"
+   },
+   {
+    "key": "488_CR4",
+    "doi-asserted-by": "publisher",
+    "first-page": "703",
+    "DOI": "10.1038/s41571-019-0252-y",
+    "volume": "16",
+    "author": "K Bera",
+    "year": "2019",
+    "unstructured": "Bera, K., Schalper, K. A., Rimm, D. L., Velcheti, V. & Madabhushi, A. Artificial intelligence in digital pathology-new tools for diagnosis and precision oncology. Nat. Rev. Clin. Oncol. 16, 703\u2013715 (2019).",
+    "journal-title": "Nat. Rev. Clin. Oncol."
+   },
+   {
+    "key": "488_CR5",
+    "doi-asserted-by": "publisher",
+    "first-page": "e253",
+    "DOI": "10.1016/S1470-2045(19)30154-8",
+    "volume": "20",
+    "author": "MKK Niazi",
+    "year": "2019",
+    "unstructured": "Niazi, M. K. K., Parwani, A. V. & Gurcan, M. N. Digital pathology and artificial intelligence. Lancet Oncol. 20, e253\u2013e261 (2019).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "488_CR6",
+    "doi-asserted-by": "publisher",
+    "first-page": "660",
+    "DOI": "10.1038/s41379-020-0640-y",
+    "volume": "34",
+    "author": "W Bulten",
+    "year": "2021",
+    "unstructured": "Bulten, W. et al. Artificial intelligence assistance significantly improves gleason grading of prostate biopsies by pathologists. Mod. Pathol. 34, 660\u2013671 (2021).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "488_CR7",
+    "doi-asserted-by": "publisher",
+    "first-page": "62",
+    "DOI": "10.1111/joim.13030",
+    "volume": "288",
+    "author": "B \u00c1cs",
+    "year": "2020",
+    "unstructured": "\u00c1cs, B., Rantalainen, M. & Hartman, J. Artificial intelligence as the next step towards precision pathology. J. Int. Med. 288, 62\u201381 (2020).",
+    "journal-title": "J. Int. Med."
+   },
+   {
+    "key": "488_CR8",
+    "unstructured": "Krizhevsky, A., Sutskever, I. & Hinton, G. E. Imagenet classification with deep convolutional neural networks. In: Advances in Neural Information Processing Systems. vol. 25, 1097\u20131105 (NIPS, 2012)."
+   },
+   {
+    "key": "488_CR9",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Le, Q. et al. Building high-level features using large scale unsupervised learning. In: International Conference on Acoustics, Speech and Signal Processing. 8595\u20138598 (IEEE, 2013).",
+    "DOI": "10.1109/ICASSP.2013.6639343"
+   },
+   {
+    "key": "488_CR10",
+    "doi-asserted-by": "publisher",
+    "first-page": "484",
+    "DOI": "10.1038/nature16961",
+    "volume": "529",
+    "author": "D Silver",
+    "year": "2016",
+    "unstructured": "Silver, D. et al. Mastering the game of go with deep neural networks and tree search. Nature 529, 484\u2013489 (2016).",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "488_CR11",
+    "unstructured": "Devlin, J., Chang, M. W., Lee, K. & Toutanova, K. Bert: pre-training of deep bidirectional transformers for language understanding. In: North American Chapter of the Association for Computational Linguistics. 4171\u20134186 (Association for Computational Linguistics, 2018)."
+   },
+   {
+    "key": "488_CR12",
+    "doi-asserted-by": "publisher",
+    "first-page": "29",
+    "DOI": "10.4103/2153-3539.186902",
+    "volume": "7",
+    "author": "A Janowczyk",
+    "year": "2016",
+    "unstructured": "Janowczyk, A. & Madabhushi, A. Deep learning for digital pathology image analysis: a comprehensive tutorial with selected use cases. J. Patholo. Inform. 7, 29 (2016).",
+    "journal-title": "J. Patholo. Inform."
+   },
+   {
+    "key": "488_CR13",
+    "doi-asserted-by": "publisher",
+    "first-page": "2199",
+    "DOI": "10.1001/jama.2017.14585",
+    "volume": "318",
+    "author": "BE Bejnordi",
+    "year": "2017",
+    "unstructured": "Bejnordi, B. E. et al. Diagnostic assessment of deep learning algorithms for detection of lymph node metastases in women with breast cancer. JAMA 318, 2199\u20132210 (2017).",
+    "journal-title": "JAMA"
+   },
+   {
+    "key": "488_CR14",
+    "doi-asserted-by": "publisher",
+    "first-page": "111",
+    "DOI": "10.1016/j.media.2019.02.012",
+    "volume": "54",
+    "author": "M Veta",
+    "year": "2019",
+    "unstructured": "Veta, M. et al. Predicting breast tumor proliferation from whole-slide images: the TUPAC16 challenge. Med. Image Anal. 54, 111\u2013121 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "488_CR15",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1038/s41746-018-0076-7",
+    "volume": "2",
+    "author": "K Nagpal",
+    "year": "2019",
+    "unstructured": "Nagpal, K. et al. Development and validation of a deep learning algorithm for improving gleason scoring of prostate cancer. NPJ Digit. Med. 2, 1\u201310 (2019).",
+    "journal-title": "NPJ Digit. Med."
+   },
+   {
+    "key": "488_CR16",
+    "doi-asserted-by": "publisher",
+    "first-page": "233",
+    "DOI": "10.1016/S1470-2045(19)30739-9",
+    "volume": "21",
+    "author": "W Bulten",
+    "year": "2020",
+    "unstructured": "Bulten, W. et al. Automated deep-learning system for gleason grading of prostate cancer using biopsies: a diagnostic study. Lancet Oncol. 21, 233\u2013241 (2020).",
+    "journal-title": "Lancet Oncol."
+   },
+   {
+    "key": "488_CR17",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Cire\u015fan, D. C., Giusti, A., Gambardella, L. M. & Schmidhuber, J. Mitosis detection in breast cancer histology images with deep neural networks. In: Mori, K., Sakuma, I., Sato, Y., Barillot, C., Navab, N. (eds) Medical Image Computing and Computer-Assisted Intervention \u2013 MICCAI 2013. MICCAI 2013. Lecture Notes in Computer Science, vol. 8150. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-40763-5_51 (2013).",
+    "DOI": "10.1007/978-3-642-40763-5_51"
+   },
+   {
+    "key": "488_CR18",
+    "doi-asserted-by": "publisher",
+    "first-page": "237",
+    "DOI": "10.1016/j.media.2014.11.010",
+    "volume": "20",
+    "author": "M Veta",
+    "year": "2015",
+    "unstructured": "Veta, M. et al. Assessment of algorithms for mitosis detection in breast cancer histopathology images. Med. Image Anal. 20, 237\u2013248 (2015).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "488_CR19",
+    "doi-asserted-by": "publisher",
+    "first-page": "2126",
+    "DOI": "10.1109/TMI.2018.2820199",
+    "volume": "37",
+    "author": "D Tellez",
+    "year": "2018",
+    "unstructured": "Tellez, D. et al. Whole-slide mitosis detection in H&E breast histology using PHH3 as a reference to train distilled stain-invariant convolutional networks. IEEE Trans. Med. Imaging 37, 2126\u20132136 (2018).",
+    "journal-title": "IEEE Trans. Med. Imaging"
+   },
+   {
+    "key": "488_CR20",
+    "doi-asserted-by": "publisher",
+    "first-page": "555",
+    "DOI": "10.1007/s13402-019-00445-z",
+    "volume": "42",
+    "author": "M Balkenhol",
+    "year": "2019",
+    "unstructured": "Balkenhol, M. et al. Deep learning and manual assessment show that the absolute mitotic count does not contain prognostic information in triple negative breast cancer. Cell. Oncol. 42, 555\u2013569 (2019).",
+    "journal-title": "Cell. Oncol."
+   },
+   {
+    "key": "488_CR21",
+    "doi-asserted-by": "publisher",
+    "first-page": "1596",
+    "DOI": "10.1038/s41374-019-0275-0",
+    "volume": "99",
+    "author": "M Balkenhol",
+    "year": "2019",
+    "unstructured": "Balkenhol, M. et al. Deep learning assisted mitotic counting for breast cancer. Lab. Investig. 99, 1596\u20131606 (2019).",
+    "journal-title": "Lab. Investig."
+   },
+   {
+    "key": "488_CR22",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Nguyen, K., Barnes, M., Srinivas, C. & Chefd\u2019Hotel, C. Automatic glandular and tubule region segmentation in histological grading of breast cancer. In: SPIE Medical Imaging. International Society for Optics and Photonics. 94200G (International Society for Optics and Photonics, 2015).",
+    "DOI": "10.1117/12.2082322"
+   },
+   {
+    "key": "488_CR23",
+    "first-page": "199",
+    "volume": "2018",
+    "author": "S Lee",
+    "year": "2018",
+    "unstructured": "Lee, S., Fu, C., Salama, P., Dunn, K. W. & Delp, E. J. Tubule segmentation of fluorescence microscopy images based on convolutional neural networks with inhomogeneity correction. Electron. Imaging 2018, 199\u20131 (2018).",
+    "journal-title": "Electron. Imaging"
+   },
+   {
+    "key": "488_CR24",
+    "doi-asserted-by": "publisher",
+    "first-page": "32706",
+    "DOI": "10.1038/srep32706",
+    "volume": "6",
+    "author": "D Romo-Bucheli",
+    "year": "2016",
+    "unstructured": "Romo-Bucheli, D., Janowczyk, A., Gilmore, H., Romero, E. & Madabhushi, A. Automated tubule nuclei quantification and correlation with oncotype Dx risk categories in Er+ breast cancer whole slide images. Nat. Sci. Rep. 6, 32706 (2016).",
+    "journal-title": "Nat. Sci. Rep."
+   },
+   {
+    "key": "488_CR25",
+    "doi-asserted-by": "publisher",
+    "first-page": "195",
+    "DOI": "10.1093/ajcp/103.2.195",
+    "volume": "103",
+    "author": "HF Frierson Jr.",
+    "year": "1995",
+    "unstructured": "Frierson, H. F. Jr. et al. Interobserver reproducibility of the nottingham modification of the bloom and richardson histologic grading scheme for infiltrating ductal carcinoma. Am. J. Clin. Pathol. 103, 195\u2013198 (1995).",
+    "journal-title": "Am. J. Clin. Pathol."
+   },
+   {
+    "key": "488_CR26",
+    "doi-asserted-by": "publisher",
+    "first-page": "1067",
+    "DOI": "10.1038/modpathol.3800388",
+    "volume": "18",
+    "author": "JS Meyer",
+    "year": "2005",
+    "unstructured": "Meyer, J. S. et al. Breast carcinoma malignancy grading by bloom-richardson system vs. proliferation index: reproducibility of grade and advantages of proliferation index. Mod. Pathol. 18, 1067\u20131078 (2005).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "488_CR27",
+    "doi-asserted-by": "publisher",
+    "first-page": "195",
+    "DOI": "10.1038/modpathol.3800496",
+    "volume": "19",
+    "author": "TA Longacre",
+    "year": "2006",
+    "unstructured": "Longacre, T. A. et al. Interobserver agreement and reproducibility in classification of invasive breast carcinoma: an NCI Breast Cancer Family Registry Study. Mod. Pathol. 19, 195\u2013207 (2006).",
+    "journal-title": "Mod. Pathol."
+   },
+   {
+    "key": "488_CR28",
+    "doi-asserted-by": "publisher",
+    "first-page": "233",
+    "DOI": "10.1111/jmi.12237",
+    "volume": "258",
+    "author": "C Lu",
+    "year": "2015",
+    "unstructured": "Lu, C., Ji, M., Ma, Z. & Mandal, M. Automated image analysis of nuclear atypia in high-power field histopathological image. J. Microsc. 258, 233\u2013240 (2015).",
+    "journal-title": "J. Microsc."
+   },
+   {
+    "key": "488_CR29",
+    "doi-asserted-by": "publisher",
+    "first-page": "702",
+    "DOI": "10.1007/s10278-019-00181-8",
+    "volume": "32",
+    "author": "Z Gandomkar",
+    "year": "2019",
+    "unstructured": "Gandomkar, Z., Brennan, P. C. & Mello-Thoms, C. Computer-assisted nuclear atypia scoring of breast cancer: a preliminary study. J. Digit. Imaging 32, 702\u2013712 (2019).",
+    "journal-title": "J. Digit. Imaging"
+   },
+   {
+    "key": "488_CR30",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Maqlin, P., Thamburaj, R., Mammen, J. J. & Manipadam, M. T. Automated nuclear pleomorphism scoring in breast cancer histopathology images using deep neural networks. In Proceedings of the Third International Conference on Mining Intelligence and Knowledge Exploration - Volume 9468. December 2015 pp. 269\u2013276 https://doi.org/10.1007/978-3-319-26832-3_26.",
+    "DOI": "10.1007/978-3-319-26832-3_26"
+   },
+   {
+    "key": "488_CR31",
+    "doi-asserted-by": "publisher",
+    "first-page": "1637",
+    "DOI": "10.1109/JBHI.2015.2447008",
+    "volume": "19",
+    "author": "AM Khan",
+    "year": "2015",
+    "unstructured": "Khan, A. M., Sirinukunwattana, K. & Rajpoot, N. A global covariance descriptor for nuclear atypia scoring in breast histopathology images. IEEE J Biomed Health Inform. 19, 1637\u20131647 (2015).",
+    "journal-title": "IEEE J Biomed Health Inform."
+   },
+   {
+    "key": "488_CR32",
+    "doi-asserted-by": "crossref",
+    "unstructured": "No\u00ebl, H., Roux, L., Lu, S. & Boudier, T. Detection of high-grade atypia nuclei in breast cancer imaging. In: SPIE Medical Imaging. International Society for Optics and Photonics. 94200R (International Society for Optics and Photonics, 2015)",
+    "DOI": "10.1117/12.2081793"
+   },
+   {
+    "key": "488_CR33",
+    "doi-asserted-by": "publisher",
+    "first-page": "1248",
+    "DOI": "10.1109/TIP.2018.2877337",
+    "volume": "28",
+    "author": "A Das",
+    "year": "2019",
+    "unstructured": "Das, A., Nair, M. S. & Peter, D. S. Sparse representation over learned dictionaries on the Riemannian manifold for automated grading of nuclear pleomorphism in breast cancer. IEEE Trans. Image Process. 28, 1248\u20131260 (2019).",
+    "journal-title": "IEEE Trans. Image Process."
+   },
+   {
+    "key": "488_CR34",
+    "doi-asserted-by": "publisher",
+    "first-page": "101805",
+    "DOI": "10.1016/j.artmed.2020.101805",
+    "volume": "103",
+    "author": "A Das",
+    "year": "2020",
+    "unstructured": "Das, A., Nair, M. S. & Peter, D. S. Batch mode active learning on the riemannian manifold for automated scoring of nuclear pleomorphism in breast cancer. Artif. Intell. Med. 103, 101805 (2020).",
+    "journal-title": "Artif. Intell. Med."
+   },
+   {
+    "key": "488_CR35",
+    "unstructured": "Mercan, C., Balkenhol, M., van der Laak, J. & Ciompi, F. From point annotations to epithelial cell detection in breast cancer histopathology using RetinaNet. In: Medical Imaging with Deep Learning (2019). arXiv:1907.08612v2."
+   },
+   {
+    "key": "488_CR36",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Selvaraju, R. R., Cogswell, M., Das, A., Vedantam, R., Parikh, D. & Batra, D. Grad-cam: visual explanations from deep networks via gradient-based localization. In: International Conference on Computer Vision. 618\u2013626 (IEEE, 2017).",
+    "DOI": "10.1109/ICCV.2017.74"
+   },
+   {
+    "key": "488_CR37",
+    "doi-asserted-by": "publisher",
+    "first-page": "101890",
+    "DOI": "10.1016/j.media.2020.101890",
+    "volume": "68",
+    "author": "M van Rijthoven",
+    "year": "2021",
+    "unstructured": "van Rijthoven, M., Balkenhol, M., Silina, K., van der Laak, J. & Ciompi, F. HookNet: multi-resolution convolutional neural networks for semantic segmentation in histopathology whole-slide images. Med. Image Anal. 68, 101890 (2021).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "488_CR38",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lin, T. Y., Goyal, P., Girshick, R., He, K. & Doll\u00e1r, P. Focal loss for dense object detection. In: International Conference on Computer Vision. 2999\u20133007 (IEEE, 2017).",
+    "DOI": "10.1109/ICCV.2017.324"
+   },
+   {
+    "key": "488_CR39",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Huang, G., Liu, Z., Van Der Maaten, L., Weinberger, K. Q. Densely connected convolutional networks. In: Computer Vision and Pattern Recognition. 2261\u20132269 (IEEE, 2017).",
+    "DOI": "10.1109/CVPR.2017.243"
+   },
+   {
+    "key": "488_CR40",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Girshick, R. Fast R-CNN. In: IEEE International Conference on Computer Vision (ICCV). 1440\u20131448 (IEEE, 2015).",
+    "DOI": "10.1109/ICCV.2015.169"
+   },
+   {
+    "key": "488_CR41",
+    "unstructured": "Loshchilov, I. & Hutter, F. Decoupled weight decay regularization. International Conference on Learning Representations (ICLR) (2019)."
+   },
+   {
+    "key": "488_CR42",
+    "doi-asserted-by": "publisher",
+    "first-page": "101544",
+    "DOI": "10.1016/j.media.2019.101544",
+    "volume": "58",
+    "author": "D Tellez",
+    "year": "2019",
+    "unstructured": "Tellez, D. et al. Quantifying the effects of data augmentation and stain color normalization in convolutional neural networks for computational pathology. Med. Image Anal. 58, 101544 (2019).",
+    "journal-title": "Med. Image Anal."
+   },
+   {
+    "key": "488_CR43",
+    "doi-asserted-by": "publisher",
+    "first-page": "276",
+    "DOI": "10.11613/BM.2012.031",
+    "volume": "22",
+    "author": "ML McHugh",
+    "year": "2012",
+    "unstructured": "McHugh, M. L. Interrater reliability: the kappa statistic. Biochem. Medica 22, 276\u2013282 (2012).",
+    "journal-title": "Biochem. Medica"
+   },
+   {
+    "key": "488_CR44",
+    "doi-asserted-by": "publisher",
+    "unstructured": "Mercan, C., Balkenhol, M., Bokhorst, J. M., van der Laak, J. & Ciompi, F. Automated nuclear pleomorphism scoring in breast cancer: slide-study test set. https://doi.org/10.5281/zenodo.7285896 (2022).",
+    "DOI": "10.5281/zenodo.7285896"
+   }
+  ],
+  "container-title": [
+   "npj Breast Cancer"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.nature.com/articles/s41523-022-00488-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41523-022-00488-w",
+    "content-type": "text/html",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://www.nature.com/articles/s41523-022-00488-w.pdf",
+    "content-type": "application/pdf",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     8
+    ]
+   ],
+   "date-time": "2022-11-08T02:42:58Z",
+   "timestamp": 1667875378000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.nature.com/articles/s41523-022-00488-w"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     8
+    ]
+   ]
+  },
+  "references-count": 44,
+  "journal-issue": {
+   "issue": "1",
+   "published-online": {
+    "date-parts": [
+     [
+      2022,
+      12
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "488"
+  ],
+  "URL": "https://doi.org/10.1038/s41523-022-00488-w",
+  "relation": {},
+  "ISSN": [
+   "2374-4677"
+  ],
+  "issn-type": [
+   {
+    "value": "2374-4677",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     11,
+     8
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "23 September 2021",
+    "order": 1,
+    "name": "received",
+    "label": "Received",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "21 October 2022",
+    "order": 2,
+    "name": "accepted",
+    "label": "Accepted",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "8 November 2022",
+    "order": 3,
+    "name": "first_online",
+    "label": "First Online",
+    "group": {
+     "name": "ArticleHistory",
+     "label": "Article History"
+    }
+   },
+   {
+    "value": "The authors declare the following competing financial interests. C.M. received research funding from Philips, NWO-Perspectief program EDL (Efficient Deep Learning), the Netherlands, and ExaMode in the last 5 years. J.v.d.L. was a member of the advisory boards of Philips, the Netherlands and ContextVision, Sweden, and received research funding from Philips, the Netherlands, ContextVision, Sweden, and Sectra, Sweden in the last 5 years. He is chief scientific officer (CSO) and shareholder of Aiosyn BV, the Netherlands. F.C. was Chair of the Scientific and Medical Advisory Board of TRIBVN Healthcare, France, and received advisory board fees from TRIBVN Healthcare, France in the last 5 years. He is shareholder of Aiosyn BV, the Netherlands. R.S. reports non-financial support from Merck and Bristol Myers Squibb; research support from Merck, Puma Biotechnology, and Roche; and advisory board fees for Bristol Myers Squibb; and personal fees from Roche for an advisory board related to a trial-research project. W.W. receives research funding from Roche, MSD, BMS, Roche, and AstraZeneca. C.D. is a member of the advisory boards of MSD Oncology, Daiichi Sankyo, Molecular Health, AstraZeneca, Merck, and receives research funding from Myriad Genetics and Roche. All other authors declare no competing financial or non-financial interests.",
+    "order": 1,
+    "name": "Ethics",
+    "group": {
+     "name": "EthicsHeading",
+     "label": "Competing interests"
+    }
+   }
+  ],
+  "article-number": "120"
+ },
+ "openalex_status": 200,
+ "openalex": {
+  "id": "https://openalex.org/W4308569225",
+  "title": "Deep learning for fully-automated nuclear pleomorphism scoring in breast cancer",
+  "publication_year": 2022,
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.nature.com/articles/s41523-022-00488-w.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "best_oa_location": {
+   "id": "doi:10.1038/s41523-022-00488-w",
+   "doi": "https://doi.org/10.1038/s41523-022-00488-w",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41523-022-00488-w",
+   "pdf_url": "https://www.nature.com/articles/s41523-022-00488-w.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210207747",
+    "display_name": "npj Breast Cancer",
+    "issn_l": "2374-4677",
+    "issn": [
+     "2374-4677"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "npj Breast Cancer",
+   "raw_type": "journal-article"
+  },
+  "ids": {
+   "openalex": "https://openalex.org/W4308569225",
+   "doi": "https://doi.org/10.1038/s41523-022-00488-w",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/36347887"
+  },
+  "type": "article",
+  "cited_by_count": 24
+ },
+ "europepmc": {
+  "pmid": "36347887",
+  "pmcid": "PMC9643392",
+  "title": "Deep learning for fully-automated nuclear pleomorphism scoring in breast cancer.",
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "pubYear": "2022",
+  "journalInfo": {
+   "issue": "1",
+   "volume": "8",
+   "journalIssueId": 3451629,
+   "dateOfPublication": "2022 Nov",
+   "monthOfPublication": 11,
+   "yearOfPublication": 2022,
+   "journal": {
+    "medlineAbbreviation": "NPJ Breast Cancer",
+    "title": "NPJ breast cancer",
+    "essn": "2374-4677",
+    "issn": "2374-4677",
+    "nlmid": "101674891",
+    "isoabbreviation": "NPJ Breast Cancer"
+   },
+   "printPublicationDate": "2022-11-01"
+  }
+ }
+}
