@@ -1,0 +1,30 @@
+Update `Final/DCS_PathIMS_IHC_12.docx` and `Final/DCS_PathIMS_IHC_12_submission.docx` to generate **v13** (`DCS_PathIMS_IHC_13.docx`, `DCS_PathIMS_IHC_13.pdf`, and `DCS_PathIMS_IHC_13_submission.docx`), and update `Final/VERSION_LOG.md`. Follow every rule below strictly:
+
+### A. Clean-Up & Formatting Rules (Mandatory)
+1. **Remove all inline `[AQn]` tags** (such as `[AQ5]`, `[AQ13]`, `[AQ30]`) from the entire manuscript text, tables, and figure captions.
+2. **Delete the "Author queries" appendix** from the end of the manuscript files—keep all open queries solely inside `questions/DCS_PathIMS_IHC_10_evaluator_questions.md`.
+3. **Eliminate all `"pending"` placeholders** in the Abstract, Results, and Supplementary Table S1 so the PDF reads as a complete, cohesive manuscript.
+4. Preserve the exact author order, page-1 layout, and 90 verified references from v12 (adding only the approved citations below).
+
+### B. Confirmed Facts & Numbers to Inject (Replacing v12 Draft Placeholders/Errors)
+1. **ER/PR Detector Architecture (`§3.6`, Abstract, Table 1, Table 5):**
+   - Replace `YOLOv5n6` (nano) with **`YOLOv5m6u`** (323 layers, 41.13M parameters, 65.1 GFLOPs, input size `512 × 512`), matching the detector architecture used in our related work (`all_links.txt` / Shaistha Aara reference).
+   - Clarify that **two separate models** were trained (one dedicated model for ER and one for PR), not a single combined model.
+2. **Training Hardware & Inference Speed (`§3.6`, `§3.11`, Table 5):**
+   - Both ER and PR models were trained for **800 epochs** (~16 hours) on **4× NVIDIA A100 GPUs (80 GB total VRAM)** using PyTorch and Ultralytics (`v8.1.31` / `v8.2.11`).
+   - Validation inference speed measured on an **NVIDIA Tesla T4 (15 GB VRAM)**: **16.0 ms per tile** for ER (`0.2 ms` preprocess, `13.1 ms` inference, `2.7 ms` postprocess) and **37.6 ms per tile** for PR (`0.6 ms` preprocess, `13.5 ms` inference, `23.5 ms` postprocess).
+3. **Verified ER & PR Per-Class Detection Metrics (`§4.2`, Table 5):**
+   - **ER validation set (`2,833` tiles, `201,841` nuclei):** Overall `Precision = 0.935`, `Recall = 0.925`, `mAP@0.5 = 0.970`, `mAP@0.5:0.95 = 0.714`. Per-class `mAP@0.5` / `mAP@0.5:0.95`: Negative `0.962 / 0.683`, Weak `0.971 / 0.727`, Moderate `0.969 / 0.737`, Strong `0.978 / 0.720`.
+   - **PR validation set (`336` tiles, `14,998` nuclei):** Overall `Precision = 0.969`, `Recall = 0.958`, `mAP@0.5 = 0.987`, `mAP@0.5:0.95 = 0.771`. Per-class `mAP@0.5` / `mAP@0.5:0.95`: Negative `0.981 / 0.723`, Weak `0.989 / 0.784`, Moderate `0.990 / 0.796`, Strong `0.990 / 0.781`.
+4. **HER2 Model Provenance & Per-Class Results (`§3.7`, `§4.4`, Table 5):**
+   - Clarify that `DenseNet-121` was trained and evaluated on an external four-class HER2 dataset (`40,000` training and `6,000` test tiles; `50` epochs, ~2 hours training time) rather than the 75 BIACH&RI slides.
+   - Report the exact test accuracies: **94.10% overall**, with per-class accuracies of **90.47% (Class 0)**, **95.53% (Class 1)**, **91.13% (Class 2)**, and **99.27% (Class 3)**.
+5. **Interactive Tile-Review & Quality Audit Workflow (`§3.8`, `§5.6`):**
+   - Add that on the platform, pathologists can review AI-predicted tiles and flag each tile as *benign*, *malignant*, or *none* to audit model accuracy and curate verified feedback for future model updates.
+6. **Reframing Scope, Data Availability & Limitations (`§1`, `§2.5`, `§3.10`, `§4.5`, `§5.7`, `Declarations`):**
+   - **No Retraining / Tile-Level Split (`§5.7(1)`):** Retain the transparent limitation that model training was conducted during an earlier development phase using tile-level partitions (`train_test_split`), and because the raw WSI repository belongs to the diagnostic partner, retraining from scratch on a patient-level re-split could not be performed in this retrospective study.
+   - **Slide-Level Pathologist Agreement (`§1`, `§3.10`, `§4.5`):** Remove the empty `Table 7` placeholder and reframe `RQ3` so the study is presented as a complete **platform architecture, traceable Allred scoring, and tile-level development study**. Explain in `§3.10` and `§5.8` that original hospital diagnostic reports were not bundled with the anonymized TIFF archive, making blinded multi-reader WSI concordance the immediate next validation milestone.
+   - **Data & Code Availability (`§2.5`, `Declarations`):** Reword Contribution 2 so it describes the annotated dataset as an *internal study resource* rather than a public release. State in Data Availability that the 75 BIACH&RI/TDC WSIs and nucleus annotations were acquired commercially by DigiClinics and are proprietary (not publicly distributable), whereas all scoring rules and system architecture specifications are fully detailed in the manuscript.
+7. **Literature Additions (`DOC/prompt.txt` + `DOC/100_REFERENCES.md`):**
+   - Run the similarity comparison in `DOC/prompt.txt` against `DOC/100_REFERENCES.md` to generate the `paper/analysis/` summary tables.
+   - Add **Lin et al. 2024 (`R019`, ISCAS-Net)** to `§2.1`, `Table 1`, and `§5.2`, and add a short paragraph in `§5.4` positioning our lightweight detector against pathology foundation models (`R084–R089`).
