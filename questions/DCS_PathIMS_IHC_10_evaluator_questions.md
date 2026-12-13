@@ -817,3 +817,54 @@ Fill in the **Answer** lines (or use the .docx version of this file, which has a
 **What we need from you:** Answer AQ2–AQ4, AQ34–AQ36, AQ39 and AQ40. *(Linked: AQ2–4, AQ34–36)*
 
 **Answer:** 
+
+---
+
+## Open author queries after v13 (13 Dec 2026)
+
+From v13 the manuscript has no Author-queries appendix and no [AQn] marks. The author queries still open live only here. Numbers are the v9–v12 AQ numbers, so older notes still match.
+
+### Answered or closed in v13
+
+| AQ | How v13 handles it |
+|---|---|
+| AQ5 | The abstract no longer promises slide-level agreement. The hospital reports were not bundled with the TIFF archive, so the blinded multi-reader concordance study is presented as the next step (§3.10, §5.8). |
+| AQ8 | Contribution 2 is now an "internal study resource". The Data availability statement says the WSIs and annotations were acquired commercially by DigiClinics and are proprietary. |
+| AQ22 | Retraining is not possible because the data owner holds the raw WSIs. The tile-level split stays as limitation 1 (§5.7); patient-level retraining is listed under future work (§5.8). |
+| AQ23 | The model is YOLOv5m6u (medium, not nano), with separate ER and PR models. T4 inference times are now in §3.11 and §5.4. |
+| AQ33 | Table 7 is removed and RQ3 now asks about the platform workflow (upload → auditable score). |
+| AQ37 | A Data availability statement has been added. |
+
+### Partly answered — what is still needed
+
+| AQ | Still needed |
+|---|---|
+| AQ20 | The partition is now described as a random tile-level `train_test_split`. Still needed: confirm whether PR was split before augmentation and ER and HER2 after it. |
+| AQ21 | HER2 now comes from the external KMIT_HER2 dataset. The new brief says 40,000 training tiles, but the confirmed per-class count gives 40,500 (10,125 × 4). v13 keeps 40,500. Which number is right? |
+| AQ24 | Given: 800 epochs, 4× A100, PyTorch, Ultralytics 8.1.31 / 8.2.11. Still needed: pretrained-weight source, batch size, optimiser, learning rate and schedule, augmentation settings, seed, checkpoint rule. |
+| AQ25 | Given: KMIT_HER2 is external, not from the study slides. Still needed: the mapping from folders 0–3 to HER2 0 / 1+ / 2+ / 3+, who labelled the tiles, and where the dataset came from. |
+| AQ26 | Given: 50 epochs, ~2 h. Still needed: initial weights, input size, which layers were fine-tuned, batch size, optimiser, learning rate, loss, checkpoint rule. |
+| AQ29 | Given: training and inference GPUs, Ultralytics versions. Still needed: OS; Python, PyTorch, pyvips/libvips, OpenSeadragon, Annotorious, React, Node and Flask versions; processing time per WSI from upload to report; code repository. |
+| AQ30 | Given: ER and PR overall P/R/mAP and per-class mAP. Still needed: per-class precision and recall, detection confusion matrix, HER2 precision/recall and confusion matrix, loss curves, 95% CIs. |
+| AQ41 | Given: pyvips, 512 × 512 JPEG tiles. Still needed: libvips version, overlap, JPEG quality, base level, SVS support. |
+| AQ42 | Given: Annotorious is used for annotation. Still needed: Annotorious version, the zoom level at which nuclei were annotated, and how boxes become per-tile YOLO labels. |
+| AQ45 | Given: Pillow draws the boxes and stitches them into a TIFF and result DZI. Still needed: pyramidal or flat TIFF, what fills skipped background tiles, storage and time per WSI. |
+
+### Still open (unchanged)
+
+AQ1 (target journal) · AQ6 · AQ7 · AQ9 · AQ10 · AQ11 · AQ12 (ethics) · AQ13 (Table 2 cohort facts) · AQ14 · AQ15 · AQ16 · AQ17 · AQ18 · AQ19 · AQ27 · AQ28 (concordance-study design, now future work) · AQ31 · AQ32 · AQ34 (CRediT) · AQ35 (competing interests) · AQ36 (funding) · AQ38 (code availability) · AQ39 · AQ40 · AQ43 · AQ44. The full wording is in the v12 appendix (`Final/DCS_PathIMS_IHC_12.docx`, "Author queries").
+
+In v13 the CRediT, competing-interest, funding, code-availability and ethics statements are `xxxxxxxxxxxxxxx` placeholders.
+
+### New questions raised by the v13 facts
+
+| ID | Question |
+|---|---|
+| NQ1 | The ER and PR validation runs used 2,833 and 336 tiles, but Table 2 gives 3,542 (ER) and 356 (PR) test tiles. Which set produced the reported metrics, and why do the counts differ? |
+| NQ2 | Is "≈16 h" the time for each model or for both? Does "80 GB total VRAM" mean 4 × 20 GB slices (MIG) or something else? A standard A100 has 40 or 80 GB per card. |
+| NQ3 | Version 8 confirmed one combined ER/PR model; the v13 brief says two separate YOLOv5m6u models. v13 follows the brief. Please confirm. |
+| NQ4 | Which Ultralytics release trained which model (8.1.31 vs 8.2.11)? |
+| NQ5 | Fig. 2 was edited to read "ER, PR: YOLOv5m6u (×2)" and "HER2: DenseNet-121 (external)". If you have the source file, please re-export the figure. |
+| NQ6 | Is it "Tapadia Diagnostics Center" (page 1) or "Tapadia Diagnostic Center" (elsewhere)? |
+| NQ7 | `all_links.txt` lists a paper by Shaistha Aara that the manuscript does not cite. Should it be cited, and for what? |
+| NQ8 | Ref. [62] cites YOLOv5 v7.0 (Jocher et al., Zenodo). The "u" models (YOLOv5m6u, anchor-free head) come from the Ultralytics 8.x package, which has no citation, because only approved references could be added. Add the Ultralytics YOLO software citation? |

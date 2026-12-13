@@ -1,0 +1,502 @@
+{
+"R001": {
+"doi": "10.5858/arpa.2023-0483-cp",
+"v12_ref": 83,
+"access": "Abstract only"
+},
+"R002": {
+"doi": "10.1200/jco.22.02864",
+"v12_ref": 6,
+"access": "Abstract only"
+},
+"R003": {
+"doi": "10.1200/jco-24-02263",
+"v12_ref": 72,
+"access": "Abstract only"
+},
+"R004": {
+"doi": "10.1056/nejmoa2203690",
+"v12_ref": 7,
+"access": "Full text"
+},
+"R005": {
+"doi": "10.1056/nejmoa2407086",
+"v12_ref": 89,
+"access": "Full text"
+},
+"R006": {
+"doi": "10.1001/jamaoncol.2021.7239",
+"v12_ref": 12,
+"access": "Abstract only"
+},
+"R007": {
+"doi": "10.1093/ajcp/aqac184",
+"v12_ref": 13,
+"access": "Full text"
+},
+"R008": {
+"doi": "10.1136/jcp-2023-209055",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R009": {
+"doi": "10.1007/s10549-024-07256-3",
+"v12_ref": 14,
+"access": "Full text"
+},
+"R010": {
+"doi": "10.1016/j.modpat.2024.100535",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R011": {
+"doi": "10.1016/j.esmoop.2024.104127",
+"v12_ref": null,
+"access": "Full text"
+},
+"R012": {
+"doi": "10.1186/s13000-025-01624-3",
+"v12_ref": null,
+"access": "Full text"
+},
+"R013": {
+"doi": "10.1016/j.jpi.2022.100122",
+"v12_ref": 22,
+"access": "Full text"
+},
+"R014": {
+"doi": "10.1016/j.ajpath.2024.08.011",
+"v12_ref": 32,
+"access": "Abstract only"
+},
+"R015": {
+"doi": "10.1186/s13058-024-01784-y",
+"v12_ref": 35,
+"access": "Full text"
+},
+"R016": {
+"doi": "10.18103/mra.v13i4.6481",
+"v12_ref": 54,
+"access": "Full text"
+},
+"R017": {
+"doi": "10.3390/diagnostics12123093",
+"v12_ref": 23,
+"access": "Full text"
+},
+"R018": {
+"doi": "10.1109/access.2023.3296848",
+"v12_ref": 24,
+"access": "Abstract only"
+},
+"R019": {
+"doi": "10.1109/icsipa62061.2024.10686193",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R020": {
+"doi": "10.1038/s41598-026-74598-x",
+"v12_ref": 25,
+"access": "Full text"
+},
+"R021": {
+"doi": "10.3390/diagnostics16091295",
+"v12_ref": 26,
+"access": "Full text"
+},
+"R022": {
+"doi": "10.3390/data11080189",
+"v12_ref": 27,
+"access": "Abstract only"
+},
+"R023": {
+"doi": "10.12688/f1000research.175934.2",
+"v12_ref": 28,
+"access": "Full text"
+},
+"R024": {
+"doi": "10.3390/cancers18183003",
+"v12_ref": 36,
+"access": "Full text"
+},
+"R025": {
+"doi": "10.1177/15330338251407734",
+"v12_ref": 34,
+"access": "Full text"
+},
+"R026": {
+"doi": "10.1016/j.heliyon.2024.e32529",
+"v12_ref": 33,
+"access": "Full text"
+},
+"R027": {
+"doi": "10.1111/his.70181",
+"v12_ref": null,
+"access": "Full text"
+},
+"R028": {
+"doi": "10.3390/diagnostics13010168",
+"v12_ref": null,
+"access": "Full text"
+},
+"R029": {
+"doi": "10.1016/j.modpat.2022.100054",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R030": {
+"doi": "10.1200/po.24.00353",
+"v12_ref": 39,
+"access": "Full text"
+},
+"R031": {
+"doi": "10.21037/gs-2024-560",
+"v12_ref": null,
+"access": "Full text"
+},
+"R032": {
+"doi": "10.1016/j.labinv.2026.106150",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R033": {
+"doi": "10.5858/arpa.2025-0262-oa",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R034": {
+"doi": "10.1186/s12885-024-12980-6",
+"v12_ref": 85,
+"access": "Full text"
+},
+"R035": {
+"doi": "10.34133/bmef.0048",
+"v12_ref": 71,
+"access": "Full text"
+},
+"R036": {
+"doi": "10.3390/diagnostics15172131",
+"v12_ref": 40,
+"access": "Full text"
+},
+"R037": {
+"doi": "10.3389/fpubh.2026.1940487",
+"v12_ref": null,
+"access": "Full text"
+},
+"R038": {
+"doi": "10.3390/diagnostics13020263",
+"v12_ref": null,
+"access": "Full text"
+},
+"R039": {
+"doi": "10.1111/his.15274",
+"v12_ref": null,
+"access": "Full text"
+},
+"R040": {
+"doi": "10.1371/journal.pone.0332362",
+"v12_ref": null,
+"access": "Full text"
+},
+"R041": {
+"doi": "10.3389/fphys.2026.1868102",
+"v12_ref": 41,
+"access": "Full text"
+},
+"R042": {
+"doi": "10.1038/s41598-024-61957-9",
+"v12_ref": null,
+"access": "Full text"
+},
+"R043": {
+"doi": "10.1016/j.jpi.2025.100513",
+"v12_ref": null,
+"access": "Full text"
+},
+"R044": {
+"doi": "10.1016/j.labinv.2025.104134",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R045": {
+"doi": "10.1038/s41523-025-00872-2",
+"v12_ref": null,
+"access": "Full text"
+},
+"R046": {
+"doi": "10.3390/cancers14246233",
+"v12_ref": 88,
+"access": "Full text"
+},
+"R047": {
+"doi": "10.1002/2056-4538.70024",
+"v12_ref": 42,
+"access": "Full text"
+},
+"R048": {
+"doi": "10.7717/peerj-cs.2373",
+"v12_ref": null,
+"access": "Full text"
+},
+"R049": {
+"doi": "10.1093/gigascience/giac037",
+"v12_ref": 75,
+"access": "Full text"
+},
+"R050": {
+"doi": "10.1038/s41598-026-50544-9",
+"v12_ref": null,
+"access": "Full text"
+},
+"R051": {
+"doi": "10.1038/s41467-025-61349-1",
+"v12_ref": null,
+"access": "Full text"
+},
+"R052": {
+"doi": "10.1016/j.media.2024.103143",
+"v12_ref": 86,
+"access": "Full text"
+},
+"R053": {
+"doi": "10.1016/j.cmpb.2025.109206",
+"v12_ref": null,
+"access": "Full text"
+},
+"R054": {
+"doi": "10.1016/j.media.2023.103047",
+"v12_ref": 76,
+"access": "Full text"
+},
+"R055": {
+"doi": "10.1038/s41597-024-03117-2",
+"v12_ref": null,
+"access": "Full text"
+},
+"R056": {
+"doi": "10.1016/j.compbiomed.2024.108667",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R057": {
+"doi": "10.1016/j.csbj.2024.10.046",
+"v12_ref": null,
+"access": "Full text"
+},
+"R058": {
+"doi": "10.1016/j.modpat.2023.100196",
+"v12_ref": 77,
+"access": "Full text"
+},
+"R059": {
+"doi": "10.1016/j.jpi.2022.100145",
+"v12_ref": 81,
+"access": "Full text"
+},
+"R060": {
+"doi": "10.1016/j.bspc.2023.104978",
+"v12_ref": null,
+"access": "Metadata only"
+},
+"R061": {
+"doi": "10.1016/j.media.2024.103424",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R062": {
+"doi": "10.1038/s41598-023-46619-6",
+"v12_ref": 78,
+"access": "Full text"
+},
+"R063": {
+"doi": "10.1117/1.jmi.10.6.067502",
+"v12_ref": null,
+"access": "Full text"
+},
+"R064": {
+"doi": "10.1038/s41598-024-83267-w",
+"v12_ref": 79,
+"access": "Full text"
+},
+"R065": {
+"doi": "10.1038/s41467-024-54769-y",
+"v12_ref": 87,
+"access": "Full text"
+},
+"R066": {
+"doi": "10.1186/s13000-024-01461-w",
+"v12_ref": null,
+"access": "Full text"
+},
+"R067": {
+"doi": "10.1038/s43856-022-00186-5",
+"v12_ref": 52,
+"access": "Full text"
+},
+"R068": {
+"doi": "10.1038/s41698-024-00499-9",
+"v12_ref": 53,
+"access": "Full text"
+},
+"R069": {
+"doi": "10.1186/s12859-024-05758-x",
+"v12_ref": null,
+"access": "Full text"
+},
+"R070": {
+"doi": "10.1038/s41597-023-02422-6",
+"v12_ref": 55,
+"access": "Full text"
+},
+"R071": {
+"doi": "10.1186/s13073-025-01484-y",
+"v12_ref": null,
+"access": "Full text"
+},
+"R072": {
+"doi": "10.1038/s43856-024-00695-5",
+"v12_ref": 46,
+"access": "Full text"
+},
+"R073": {
+"doi": "10.1016/j.esmorw.2026.100702",
+"v12_ref": null,
+"access": "Full text"
+},
+"R074": {
+"doi": "10.1038/s41598-023-48830-x",
+"v12_ref": null,
+"access": "Full text"
+},
+"R075": {
+"doi": "10.3389/fmed.2025.1593143",
+"v12_ref": null,
+"access": "Full text"
+},
+"R076": {
+"doi": "10.1186/s13058-025-02008-7",
+"v12_ref": null,
+"access": "Full text"
+},
+"R077": {
+"doi": "10.1097/pai.0000000000001258",
+"v12_ref": 44,
+"access": "Abstract only"
+},
+"R078": {
+"doi": "10.1109/cvprw56347.2022.00198",
+"v12_ref": 49,
+"access": "Full text"
+},
+"R079": {
+"doi": "10.1109/cvpr52733.2024.01070",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R080": {
+"doi": "10.1109/cvpr52734.2025.02414",
+"v12_ref": null,
+"access": "Abstract only"
+},
+"R081": {
+"doi": "10.3389/fonc.2026.1867968",
+"v12_ref": null,
+"access": "Full text"
+},
+"R082": {
+"doi": "10.3390/diagnostics16091319",
+"v12_ref": null,
+"access": "Full text"
+},
+"R083": {
+"doi": "10.1038/s41746-025-01741-9",
+"v12_ref": 50,
+"access": "Full text"
+},
+"R084": {
+"doi": "10.1038/s41591-024-03141-0",
+"v12_ref": null,
+"access": "Full text"
+},
+"R085": {
+"doi": "10.1038/s41591-024-02857-3",
+"v12_ref": null,
+"access": "Full text"
+},
+"R086": {
+"doi": "10.1038/s41591-024-02856-4",
+"v12_ref": null,
+"access": "Full text"
+},
+"R087": {
+"doi": "10.1038/s41591-025-03982-3",
+"v12_ref": null,
+"access": "Full text"
+},
+"R088": {
+"doi": "10.1038/s41746-025-02027-w",
+"v12_ref": null,
+"access": "Full text"
+},
+"R089": {
+"doi": "10.1038/s41698-024-00770-z",
+"v12_ref": null,
+"access": "Full text"
+},
+"R090": {
+"doi": "10.1038/s41598-022-19112-9",
+"v12_ref": null,
+"access": "Full text"
+},
+"R091": {
+"doi": "10.1038/s41523-022-00488-w",
+"v12_ref": null,
+"access": "Full text"
+},
+"R092": {
+"doi": "10.3389/bjbs.2025.15455",
+"v12_ref": 11,
+"access": "Full text"
+},
+"R093": {
+"doi": "10.1371/journal.pone.0311185",
+"v12_ref": null,
+"access": "Full text"
+},
+"R094": {
+"doi": "10.3390/cancers17030363",
+"v12_ref": null,
+"access": "Full text"
+},
+"R095": {
+"doi": "10.1016/j.media.2022.102699",
+"v12_ref": 84,
+"access": "Full text"
+},
+"R096": {
+"doi": "10.1148/ryai.240300",
+"v12_ref": 56,
+"access": "Abstract only"
+},
+"R097": {
+"doi": "10.1136/bmj-2023-078378",
+"v12_ref": null,
+"access": "Full text"
+},
+"R098": {
+"doi": "10.1038/s41591-025-03953-8",
+"v12_ref": 57,
+"access": "Full text"
+},
+"R099": {
+"doi": "10.1038/s41591-022-01772-9",
+"v12_ref": null,
+"access": "Full text"
+},
+"R100": {
+"doi": "10.1038/s41698-025-00841-9",
+"v12_ref": null,
+"access": "Full text"
+}
+}
